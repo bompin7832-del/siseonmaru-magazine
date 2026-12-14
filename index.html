@@ -17,40 +17,53 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&family=Noto+Serif+KR:wght@900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <a class="skip-link" href="#main">본문 바로가기</a>
 
-<header class="mast">
-  <div class="wrap">
-    <div class="mast__top">
-      <p class="mast__issue">창간호 · 제1호 <span class="mast__sep" aria-hidden="true">|</span> 2026년 12월 14일 월요일</p>
-      <p class="mast__staff">발행·편집 최하진 <span class="mast__sep" aria-hidden="true">|</span> 문화시민 기자단</p>
-    </div>
-    <div class="mast__name-wrap">
-      <a class="mast__name" href="#/" aria-label="시선마루 홈">시선마루</a>
-      <p class="mast__tag">문화예술정보지</p>
+<header class="sitehead">
+  <div class="sitehead__util">
+    <div class="wrap sitehead__utilrow">
+      <p class="sitehead__issue">창간호 · 제1호 <span class="sitehead__dot" aria-hidden="true">·</span> 2026년 12월 14일 월요일</p>
+      <p class="sitehead__staff">발행·편집 최하진 <span class="sitehead__dot" aria-hidden="true">·</span> 문화시민 기자단</p>
     </div>
   </div>
-</header>
 
-<nav class="sections" aria-label="기사 검색과 카테고리">
-  <div class="wrap">
-    <div class="searchrow">
+  <div class="sitehead__main">
+    <div class="wrap sitehead__mainrow">
+      <a class="brand" href="#/" aria-label="시선마루 홈">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="32" height="32" fill="none">
+            <rect width="32" height="32" rx="10" fill="#E0553F"/>
+            <circle cx="16" cy="11.6" r="3.3" fill="#fff"/>
+            <path d="M7.4 20.2h17.2" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+            <path d="M10.2 25.2h11.6" stroke="#fff" stroke-width="2.6" stroke-linecap="round" opacity=".5"/>
+          </svg>
+        </span>
+        <span class="brand__word">시선마루</span>
+        <span class="brand__tag">문화예술정보지</span>
+      </a>
+
       <form class="search" id="searchForm" role="search" autocomplete="off" action="#" onsubmit="return false">
         <label class="visually-hidden" for="searchInput">기사 검색</label>
         <span class="search__icon" aria-hidden="true">
-          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="6.8" cy="6.8" r="4.8" stroke="currentColor" stroke-width="1.7"/><path d="M10.4 10.4L14.4 14.4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="7.6" cy="7.6" r="5.4" stroke="currentColor" stroke-width="1.8"/><path d="M11.7 11.7L16 16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
         </span>
-        <input class="search__input" id="searchInput" type="search" name="q" placeholder="검색어를 입력하세요 — 예: 온천, 뮤지컬, 박물관, 강아지똥" aria-controls="articleGrid" enterkeyhint="search">
+        <input class="search__input" id="searchInput" type="search" name="q" placeholder="검색어를 입력하세요 — 예: 온천, 뮤지컬, 박물관" aria-controls="listView" enterkeyhint="search">
         <button class="search__clear" type="button" id="searchClear" aria-label="검색어 지우기" hidden>
-          <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 1l10 10M11 1L1 11" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>
+          <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 1l10 10M11 1L1 11" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round"/></svg>
+        </button>
+        <button class="search__go" type="submit" aria-label="검색">
+          <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </button>
       </form>
     </div>
-    <div class="sections__row">
+  </div>
+
+  <nav class="sitenav" aria-label="지면과 상설 지도">
+    <div class="wrap sitenav__row">
       <div class="tabs" role="tablist" aria-label="기사 카테고리">
         <button class="tab" type="button" role="tab" id="tab-all" data-cat="all" aria-selected="true" aria-controls="articleGrid" tabindex="0">전체 <span class="tab__n" data-count="all">11</span></button>
         <button class="tab" type="button" role="tab" id="tab-column" data-cat="column" aria-selected="false" aria-controls="articleGrid" tabindex="-1">칼럼 <span class="tab__n" data-count="column">4</span></button>
@@ -63,129 +76,166 @@
         <a class="mapnav__link" href="subway-map/">지하철 1~9호선 문화공간 지도 <span class="mapnav__arrow" aria-hidden="true">↗</span></a>
       </div>
     </div>
-  </div>
-</nav>
+  </nav>
+</header>
 
 <main id="main">
-  <div class="wrap">
 
-    <section class="front" aria-labelledby="coverTitle">
-      <article class="front__lead">
-        <!-- 커버 아트: 마루까치. assets/maru-kkachi-cover.jpg (1600×1000, 8:5)
-             디자이너 최종본이 오면 같은 이름·같은 비율로 덮어쓰면 그대로 반영됩니다.
-             안내: 마루까치-캐릭터-의뢰-가이드.md -->
-        <figure class="front__figure front__figure--cover">
-          <div class="covershot">
-            <img src="assets/maru-kkachi-cover.jpg" alt="한지 벽과 마루 앞에 앉아 붉은 노트를 펴 든 까치 캐릭터 마루까치 — 둥근 안경을 쓰고 정면을 바라본다" width="1600" height="1000" fetchpriority="high">
-            <span class="covershot__tag">시선마루 캐릭터 · 마루까치</span>
-          </div>
-          <figcaption>
-            <span class="cap">마루 끝에 앉아 노트를 펴 든 마루까치. 좋은 소식을 물어다 주는 새, 까치입니다. 시선마루는 이 아이와 함께 학교와 도서관, 공연장에서 만난 이야기를 전합니다.</span>
-            <span class="credit">그림 · 시선마루 마루까치 (임시 시안)</span>
-          </figcaption>
-        </figure>
-        <p class="kicker">커버 스토리 · 창간사</p>
-        <h1 class="front__head" id="coverTitle">마루 끝에 앉아,<br>처음 인사를 드립니다</h1>
-        <div class="front__lede">
-          <p>정보가 쏟아지는 시대, 시선마루는 그 많은 정보 속에서 빛나는 것을 골라 전하는 예술 큐레이터가 되려 합니다. 1987년 《문화통신》, 2020년 《말뚝이》로 걸어 온 세 번째 걸음 — 창작자와 관객이 같은 높이에 앉는 평평한 마루를 이번 겨울 엽니다.</p>
-          <p>신발을 벗고 오르면 누구나 같은 높이에 앉는 평평한 마루처럼, 창작자와 관객이 한자리에 모여 시선을 나누는 것이 시선마루가 꿈꾸는 풍경입니다. 지면에는 화려한 소식보다 한 사람의 작업을 오래 들여다본 글을 싣겠습니다.</p>
-        </div>
-        <div class="front__foot">
-          <p class="front__byline">최하진 발행인 · 2026. 12. 14.</p>
-          <div class="front__actions">
-            <a class="btn btn--primary" href="#/article/changgan" data-article="changgan">창간사 전문 읽기</a>
-            <button class="btn btn--ghost" type="button" data-scroll="#reporter">문화시민 기자단 1기 모집</button>
-          </div>
-        </div>
-      </article>
-
-      <aside class="front__rail" aria-label="이번 호 주요 특집">
-        <h2 class="railhead">이번 호 주요 특집</h2>
-        <ol class="raillist" id="featureList"></ol>
-
-        <div class="railbox">
-          <h2 class="railhead railhead--boxed">12월 괄목할 공연</h2>
-          <ol class="picklist" id="pickList"></ol>
-          <a class="linkmore" href="#/article/stage-december-2026" data-article="stage-december-2026">12월 공연 캘린더 전체 보기</a>
-        </div>
-
-        <div class="railbox" id="maps">
-          <h2 class="railhead railhead--boxed">상설 코너 · 지도로 보기</h2>
-          <ol class="maplist">
-            <li class="maplist__item">
-              <a class="maplist__link" href="museum-map/">
-                <span class="maplist__cat">서울 산책</span>
-                <span class="maplist__name">서울 박물관 지도 <span class="maplist__arrow" aria-hidden="true">↗</span></span>
-                <span class="maplist__meta">사진 핀 열 곳 · 관람료·휴관일·가는 길</span>
-              </a>
-            </li>
-            <li class="maplist__item">
-              <a class="maplist__link" href="subway-map/">
-                <span class="maplist__cat">창간특집</span>
-                <span class="maplist__name">지하철 1~9호선 문화공간 지도 <span class="maplist__arrow" aria-hidden="true">↗</span></span>
-                <span class="maplist__meta">노선별 32곳 · 역·출구·도보 거리</span>
-              </a>
-            </li>
-          </ol>
-          <p class="maplist__note">로그인 없이 바로 열립니다. 휴대폰에서도 같은 지도입니다.</p>
-        </div>
-      </aside>
-    </section>
-
-    <section class="section" id="latest" aria-labelledby="latestTitle">
-      <div class="section__head">
-        <h2 id="latestTitle">이번 호 지면</h2>
-        <p class="section__note" id="filterStatus" aria-live="polite">전체 11편</p>
+  <!-- 검색·지면 필터 결과 — 검색창 바로 아래에 바로 나타납니다 -->
+  <section class="listview" id="listView" aria-labelledby="latestTitle" hidden>
+    <div class="wrap">
+      <div class="listview__head">
+        <h2 class="listview__title" id="latestTitle">이번 호 지면</h2>
+        <p class="listview__status" id="filterStatus" aria-live="polite">전체 11편</p>
       </div>
-      <p class="searchnote" id="searchNote" hidden>검색은 전체 지면에서 찾습니다. 검색어를 지우면 보던 지면으로 돌아갑니다.</p>
-      <div class="sheetgrid" id="articleGrid" role="tabpanel" aria-labelledby="tab-all"></div>
+      <div class="cardgrid" id="articleGrid" role="tabpanel" aria-labelledby="tab-all"></div>
       <p class="empty" id="emptyState" hidden>이 카테고리에 아직 발행된 기사가 없습니다.</p>
       <noscript>
         <p class="empty">기사 목록을 보려면 브라우저의 자바스크립트를 켜 주세요.</p>
       </noscript>
+    </div>
+  </section>
+
+  <div id="homeView">
+
+    <!-- 히어로 캐러셀: 슬라이드는 app.js 의 HERO 배열에서 그립니다.
+         커버 아트는 assets/maru-kkachi-cover.jpg (1600×1000, 8:5).
+         디자이너 최종본이 오면 같은 이름·같은 비율로 덮어쓰면 그대로 반영됩니다.
+         안내: 마루까치-캐릭터-의뢰-가이드.md -->
+    <section class="hero" aria-label="이번 호 주요 이야기" aria-roledescription="캐러셀">
+      <div class="wrap">
+        <div class="hero__stage" id="heroStage"></div>
+        <div class="hero__ctrls">
+          <button class="hero__arrow" type="button" id="heroPrev" aria-label="이전 이야기">
+            <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M11.5 3.5L6 9l5.5 5.5" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="hero__dots" id="heroDots" role="group" aria-label="이야기 고르기"></div>
+          <button class="hero__arrow" type="button" id="heroNext" aria-label="다음 이야기">
+            <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M6.5 3.5L12 9l-5.5 5.5" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <p class="visually-hidden" id="heroStatus" role="status" aria-live="polite"></p>
+        </div>
+      </div>
     </section>
 
-    <section class="calbox" id="stage-calendar" aria-labelledby="stageCalTitle">
-      <div class="calbox__head">
-        <h2 id="stageCalTitle">12월 공연 캘린더</h2>
-        <p class="calbox__note">2026. 12. 13 ~ 12. 31 · 서울</p>
-      </div>
-      <ol class="postergrid" id="stageList"></ol>
-      <div class="calbox__foot">
-        <a class="linkmore" href="#/article/stage-december-2026" data-article="stage-december-2026">특집 기사로 자세히 보기</a>
-        <p class="calbox__src">일정·장소·관람 연령·요금은 2026년 12월 12일 각 기관 공식 공연 안내 기준입니다. 포스터는 각 기관의 공식 공연 안내 페이지·공식 예매처에서 받았습니다.</p>
+    <!-- 칼럼 -->
+    <section class="block" id="block-column" aria-labelledby="blockColumnTitle">
+      <div class="wrap">
+        <div class="block__head">
+          <h2 class="block__title" id="blockColumnTitle">
+            <a href="#/category/column">칼럼</a>
+            <span class="block__chev" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 18 18"><path d="M6.5 3.5L12 9l-5.5 5.5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </h2>
+          <p class="block__sub">발행인의 시선 — 이번 호 칼럼 네 편</p>
+          <a class="block__more" href="#/category/column">전체 4편 <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="block__body" id="columnBlock"></div>
       </div>
     </section>
 
-    <section class="crew" id="reporter" aria-labelledby="crewTitle">
-      <div class="crew__inner">
-        <div>
-          <p class="kicker">시선마루 문화시민 기자단</p>
-          <h2 class="crew__lead" id="crewTitle">글을 잘 쓰는 사람보다,<br><em>오래 바라보는 사람</em>을 기다립니다</h2>
-          <p class="crew__text">
-            시선마루의 문화시민 기자단은 나이도, 전공도, 경력도 묻지 않습니다. 학생과 직장인, 창작자와 문화애호가가
-            같은 마루에 앉아 전시와 공연, 문학의 현장을 함께 기록합니다. 쓰는 일이 처음이어도 괜찮습니다.
-            취재부터 편집까지 함께합니다.
-          </p>
-          <div class="crew__actions">
-            <span class="chip">1기 모집 · 2027년 1월 예정</span>
-            <button class="btn btn--dark" type="button" data-open="apply">모집 요강 초안 보기</button>
+    <!-- 행사 -->
+    <section class="block block--tint" id="block-event" aria-labelledby="blockEventTitle">
+      <div class="wrap">
+        <div class="block__head">
+          <h2 class="block__title" id="blockEventTitle">
+            <a href="#/category/event">행사</a>
+            <span class="block__chev" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 18 18"><path d="M6.5 3.5L12 9l-5.5 5.5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </h2>
+          <p class="block__sub">이번 주에 볼 수 있는 무대 — 12월 공연 캘린더</p>
+          <a class="block__more" href="#/category/event">전체 2편 <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="block__body block__body--event" id="eventBlock"></div>
+        <div class="posterhead">
+          <h3 class="posterhead__title">12월 공연 캘린더</h3>
+          <p class="posterhead__note">2026. 12. 13 ~ 12. 31 · 서울</p>
+        </div>
+        <ol class="posterrail" id="stageList"></ol>
+        <p class="blocksrc">일정·장소·관람 연령·요금은 2026년 12월 12일 각 기관 공식 공연 안내 기준입니다. 포스터는 각 기관의 공식 공연 안내 페이지·공식 예매처에서 받았습니다.</p>
+      </div>
+    </section>
+
+    <!-- 여행 · 정보 -->
+    <section class="block" id="block-guide" aria-labelledby="blockGuideTitle">
+      <div class="wrap">
+        <div class="block__head">
+          <h2 class="block__title" id="blockGuideTitle">
+            <a href="#/category/travel">여행</a>
+            <span class="block__sep" aria-hidden="true">·</span>
+            <a href="#/category/info">정보</a>
+            <span class="block__chev" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 18 18"><path d="M6.5 3.5L12 9l-5.5 5.5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </h2>
+          <p class="block__sub">겨울에 떠나는 곳, 값 없이 즐기는 자리</p>
+          <div class="block__links">
+            <a class="block__more" href="#/category/travel">여행 2편 <span aria-hidden="true">→</span></a>
+            <a class="block__more" href="#/category/info">정보 3편 <span aria-hidden="true">→</span></a>
           </div>
         </div>
-        <dl class="crew__list">
-          <div class="crew__row">
-            <dt>누구나</dt>
-            <dd>나이·전공·경력과 상관없이, 문화예술 현장을 기록하고 싶은 사람이라면 누구나 지원할 수 있습니다.</dd>
+        <div class="block__body" id="guideBlock"></div>
+      </div>
+    </section>
+
+    <!-- 상설 지도 · 문화시민 기자단 -->
+    <section class="block block--tint" id="maps" aria-labelledby="blockMapsTitle">
+      <div class="wrap">
+        <div class="block__head">
+          <h2 class="block__title" id="blockMapsTitle">상설 지도 &amp; 문화시민 기자단</h2>
+          <p class="block__sub">로그인 없이 바로 열리는 지도, 함께 쓰는 지면</p>
+        </div>
+        <div class="banners">
+          <a class="banner" href="museum-map/">
+            <span class="banner__ico banner__ico--museum" aria-hidden="true">
+              <svg width="21" height="21" viewBox="0 0 22 22" fill="none"><path d="M11 2.6l7.4 4.1v1.1H3.6V6.7L11 2.6Z" fill="currentColor" opacity=".9"/><rect x="4.9" y="9.2" width="12.2" height="7.6" rx="1.2" fill="currentColor" opacity=".55"/><path d="M3 18.6h16" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            </span>
+            <span class="banner__kicker">서울 산책</span>
+            <span class="banner__title">서울 박물관 지도</span>
+            <span class="banner__desc">사진 핀 열 곳 · 관람료·휴관일·가는 길</span>
+            <span class="banner__cta">지도 열기 <span aria-hidden="true">↗</span></span>
+          </a>
+          <a class="banner" href="subway-map/">
+            <span class="banner__ico banner__ico--subway" aria-hidden="true">
+              <svg width="21" height="21" viewBox="0 0 22 22" fill="none"><rect x="2.4" y="3.2" width="17.2" height="12.6" rx="4" stroke="currentColor" stroke-width="1.8"/><circle cx="7.2" cy="9.4" r="1.5" fill="currentColor"/><circle cx="14.8" cy="9.4" r="1.5" fill="currentColor"/><path d="M6.4 18.8l2.2-3M15.6 18.8l-2.2-3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            </span>
+            <span class="banner__kicker">창간특집</span>
+            <span class="banner__title">지하철 1~9호선 문화공간 지도</span>
+            <span class="banner__desc">노선별 32곳 · 역·출구·도보 거리</span>
+            <span class="banner__cta">지도 열기 <span aria-hidden="true">↗</span></span>
+          </a>
+          <button class="banner banner--crew" type="button" data-open="apply">
+            <span class="banner__ico banner__ico--crew" aria-hidden="true">
+              <svg width="21" height="21" viewBox="0 0 22 22" fill="none"><path d="M14.9 18.4H4.6a1.2 1.2 0 0 1-1.2-1.2V4.4a1.2 1.2 0 0 1 1.2-1.2h10.3a1.2 1.2 0 0 1 1.2 1.2v9.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M7 7.6h5.4M7 11h7.2M7 14.4h3.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M16.4 14.2l1.6 1.6-3.5 3.5h-1.9v-1.9l3.8-3.2Z" fill="currentColor"/></svg>
+            </span>
+            <span class="banner__kicker">1기 모집 · 2027년 1월 예정</span>
+            <span class="banner__title">문화시민 기자단</span>
+            <span class="banner__desc">글을 잘 쓰는 사람보다, 오래 바라보는 사람</span>
+            <span class="banner__cta">모집 요강 보기 <span aria-hidden="true">→</span></span>
+          </button>
+        </div>
+
+        <section class="crew" id="reporter" aria-labelledby="crewTitle">
+          <div class="crew__text">
+            <p class="crew__kicker">시선마루 문화시민 기자단</p>
+            <h2 class="crew__lead" id="crewTitle">글을 잘 쓰는 사람보다,<br><em>오래 바라보는 사람</em>을 기다립니다</h2>
+            <p class="crew__desc">나이도, 전공도, 경력도 묻지 않습니다. 학생과 직장인, 창작자와 문화애호가가 같은 마루에 앉아 전시와 공연, 문학의 현장을 함께 기록합니다. 쓰는 일이 처음이어도 괜찮습니다. 취재부터 편집까지 함께합니다.</p>
+            <div class="crew__actions">
+              <button class="btn btn--primary" type="button" data-open="apply">모집 요강 초안 보기</button>
+              <span class="chip">1기 모집 · 2027년 1월 예정</span>
+            </div>
           </div>
-          <div class="crew__row">
-            <dt>무엇을</dt>
-            <dd>전시·공연 리뷰, 창작자 인터뷰, 책 이야기, 사진과 짧은 영상. 한 사람이 한 달에 한 편이면 충분합니다.</dd>
-          </div>
-          <div class="crew__row">
-            <dt>어떻게</dt>
-            <dd>온라인 편집회의에서 주제를 함께 정하고, 편집부 검수를 거쳐 최종 채택·발행된 원고(매주 1편 선정)에는 기자 이름과 함께 원고료 5만 원을 드립니다.</dd>
-          </div>
-        </dl>
+          <dl class="crew__list">
+            <div class="crew__row">
+              <dt>누구나</dt>
+              <dd>나이·전공·경력과 상관없이, 문화예술 현장을 기록하고 싶은 사람이라면 누구나 지원할 수 있습니다.</dd>
+            </div>
+            <div class="crew__row">
+              <dt>무엇을</dt>
+              <dd>전시·공연 리뷰, 창작자 인터뷰, 책 이야기, 사진과 짧은 영상. 한 사람이 한 달에 한 편이면 충분합니다.</dd>
+            </div>
+            <div class="crew__row">
+              <dt>어떻게</dt>
+              <dd>온라인 편집회의에서 주제를 함께 정하고, 편집부 검수를 거쳐 최종 채택·발행된 원고(매주 1편 선정)에는 기자 이름과 함께 원고료 5만 원을 드립니다.</dd>
+            </div>
+          </dl>
+        </section>
       </div>
     </section>
 
@@ -256,7 +306,7 @@
         <span class="reader__cat" id="readerCat">기사</span>
         <button class="reader__close" type="button" id="readerClose" aria-label="기사 닫기">
           <span aria-hidden="true">닫기</span>
-          <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M1 1l12 12M13 1L1 13" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>
+          <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M1 1l12 12M13 1L1 13" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>
         </button>
       </div>
       <div class="reader__tools">
@@ -284,7 +334,7 @@
     <span class="reader__cat">문화시민 기자단</span>
     <button class="reader__close" type="button" data-close="apply" aria-label="모집 요강 닫기">
       <span aria-hidden="true">닫기</span>
-      <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M1 1l12 12M13 1L1 13" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>
+      <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M1 1l12 12M13 1L1 13" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>
     </button>
   </div>
   <div class="sheet__body">
