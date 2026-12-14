@@ -749,25 +749,46 @@
     }).join(' · ') + '</p>';
   }
 
-  /* 기사 상단 대표 지면 — 이번 호 추천작 〈장수탕 선녀님〉의 포스터와 티켓 오픈 안내 */
-  function winterPosterHeroHTML() {
-    var pick = WINTER_SHOWS.filter(function (e) { return e.pick; })[0];
-    if (!pick) return '';
-    return '<figure class="article__figure article__figure--posterhero">' +
-      '<div class="posterhero">' +
-        '<div class="posterhero__shot">' +
-          '<img src="' + pick.poster + '" alt="' + pick.posterAlt + '" width="750" height="1000">' +
-        '</div>' +
-        '<div class="posterhero__text">' +
-          '<span class="posterhero__badge">시선마루 추천</span>' +
-          '<p class="posterhero__label">이번 호 추천 · 티켓 오픈 12. 15(화) 14:00</p>' +
-          '<p class="posterhero__title">뮤지컬 〈장수탕 선녀님〉<br>이틀, 하루 세 번뿐인 무대</p>' +
-          '<p class="posterhero__note">백희나 작가의 그림책을 옮긴 무대입니다. 낡은 목욕탕 냉탕에 나타난 선녀 할머니와 아이 덕지의 이야기로, 2024년 한국뮤지컬어워즈 아동가족뮤지컬상을 받았습니다. 12월 15일(화) 오전 11시 강동문화재단 선예매, 오후 2시 NOL 티켓 일반 예매가 열립니다.</p>' +
-          '<p class="posterhero__meta">2027. 1. 23(토)~24(일) · 강동아트센터 대극장 한강<br>만 24개월 이상 · R 66,000 / S 44,000원 · 60분</p>' +
-        '</div>' +
+  /* 기사 상단 — 일곱 편 포스터 콜라주 갤러리 */
+  function winterPosterCollageHTML() {
+    var items = WINTER_SHOWS.map(function (e, idx) {
+      return '<div class="poster-collage__item">' +
+        (e.pick ? '<span class="poster-collage__tag">추천</span>' : '') +
+        '<img src="' + e.poster + '" alt="' + e.posterAlt + '" width="750" height="1000" loading="lazy">' +
+        '<span class="poster-collage__cap">' + (idx + 1) + '. ' + e.title.replace(/〈|〉/g, '') + '</span>' +
+        '</div>';
+    }).join('');
+    return '<figure class="article__figure">' +
+      '<div class="poster-collage">' +
+      '<div class="poster-collage__grid">' + items + '</div>' +
       '</div>' +
-      '<figcaption><span class="cap">일곱 편 가운데 시선마루가 먼저 권하는 무대. 지면을 보고 계획을 세우는 사이에 날짜가 사라질 수 있어, 이번 호에서 한 줄 더 급하게 권합니다.</span> <span class="credit">' + pick.posterCredit + '</span></figcaption>' +
+      '<figcaption><span class="cap">겨울방학 어린이·가족 뮤지컬 일곱 편 포스터 — 12개월 아기상어부터 2시간 15분짜리 〈겨울왕국〉까지</span> <span class="credit">포스터 · 각 제작·주최 기관 제공</span></figcaption>' +
       '</figure>';
+  }
+
+  /* 개막일순 공연 일정 목록 */
+  function winterScheduleListHTML() {
+    var sorted = [
+      { date: '공연 중 ~ 3. 1', title: '뮤지컬 〈겨울왕국〉 한국 초연', place: '샤롯데씨어터', age: '8세 이상 (초등생 추천)', note: '2시간 15분 · 인터미션 포함' },
+      { date: '공연 중 ~ 3. 28', title: '〈아기상어 쿵짝쿵짝 뮤지컬 in 영등포〉', place: '영등포아트스퀘어', age: '12개월 이상', note: '이동형 참여 관람 · 60분' },
+      { date: '12. 24 ~ 3. 1', title: '가족뮤지컬 〈엄마가 유령이 되었어!〉', place: 'NOL 씨어터 합정', age: '전체 관람가', note: '296석 소극장 · 정가 35,900원' },
+      { date: '1. 6 ~ 2. 9', title: '어린이 가족 뮤지컬 〈나는 반딧불〉', place: '꿈의숲 아트센터', age: '24개월 이상', note: '그림책 원작 · 3인 가족 38,500원' },
+      { date: '1. 8 ~ 3. 1', title: '뮤지컬 〈넘버블록스 시즌2〉', place: '국립중앙박물관 극장 용', age: '24개월 이상', note: '박물관 전시와 하루 코스' },
+      { date: '1. 9 ~ 3. 1', title: '뮤지컬 〈사랑의 하츄핑: 고래보석의 전설〉', place: '올림픽공원 우리금융아트홀', age: '24개월 이상', note: '심해 모험 대형 세트' },
+      { date: '1. 23 ~ 1. 24', pick: true, title: '뮤지컬 〈장수탕 선녀님〉', place: '강동아트센터 대극장 한강', age: '만 24개월 이상', note: '이틀 6회 한정 · 12.15(화) 14:00 티켓 오픈' }
+    ];
+
+    var rows = sorted.map(function (s) {
+      return '<li class="schedule-list__item">' +
+        '<span class="schedule-list__date">' + s.date + '</span>' +
+        '<div class="schedule-list__main">' +
+          '<div class="schedule-list__title">' + (s.pick ? '<span class="pick-badge">시선마루 추천</span> ' : '') + s.title + '</div>' +
+          '<div class="schedule-list__meta">' + s.place + ' · ' + s.age + ' (' + s.note + ')</div>' +
+        '</div>' +
+        '</li>';
+    }).join('');
+
+    return '<ul class="schedule-list">' + rows + '</ul>';
   }
 
   /* 연령대별 한눈에 — 아이 나이로 먼저 고르는 네 갈래 */
@@ -806,8 +827,15 @@
   function winterArticleBody() {
     var parts = [];
 
-    parts.push('<p class="note">이 기사는 2026년 12월 13일, 일곱 작품의 공식 예매처(NOL 티켓) 상품 페이지와 공연장·제작사 안내 페이지를 직접 열어 확인한 내용입니다. 요금은 할인 전 정가를 먼저 적고, 그 아래에 지금 확인되는 할인을 적었습니다. 잔여석과 매진 여부는 적지 않았습니다. 포스터는 각 작품의 공식 예매처 상품 페이지에서 받았고, 이미지의 권리는 각 제작·주최 기관에 있습니다.</p>');
+    /* 1. 보기 좋게 포스터만 일단 처음에 쫘라락 콜라주 */
+    parts.push('<h3>일곱 편, 포스터 한눈에 보기</h3>');
+    parts.push(winterPosterCollageHTML());
 
+    /* 2. 날짜별로 공연 이름 나열 */
+    parts.push('<h3>개막일순 공연 일정</h3>');
+    parts.push(winterScheduleListHTML());
+
+    /* 3. 본문 도입과 나이별 고르기 */
     parts.push('<p>겨울방학 석 달, 서울의 어린이 무대는 크게 둘로 갈립니다. 아이가 이미 아는 얼굴이 나오는 무대 — 아기상어, 하츄핑, 넘버블록스, 겨울왕국 — 와, 그림책에서 출발해 처음 만나는 이야기를 하는 무대 — 나는 반딧불, 장수탕 선녀님, 엄마가 유령이 되었어! — 입니다.</p>');
 
     parts.push('<p>앞의 넷은 아이가 처음 극장 문을 여는 날에 어울립니다. 노래를 따라 부를 수 있고, 무엇이 나올지 아이가 이미 알고 있어서 낯설지 않습니다. 뒤의 셋은 아이와 어른이 나란히 앉아 무언가를 나눠 갖고 싶은 날에 어울립니다. 이별, 상실, 다른 세계에서 온 손님 같은 이야기를 무섭지 않게 데리고 갑니다.</p>');
@@ -824,14 +852,13 @@
 
     parts.push('<p><strong>다만 알아 둘 것.</strong> 공연이 <strong>1월 23일과 24일 이틀, 하루 세 회(11시·14시·16시)</strong>뿐입니다. 티켓은 <strong>12월 15일(화) 오전 11시 강동문화재단 홈페이지 선예매(베스티클럽), 오후 2시 NOL 티켓 일반 예매</strong>로 열립니다. 지면을 보고 계획을 세우는 사이에 날짜가 사라질 수 있는 무대입니다.</p>');
 
-    parts.push('<p class="note">예매처의 필수 확인 사항에 강동구 다둥이 행복카드 할인 안내가 올라와 있습니다. 다만 할인 금액은 아직 표기돼 있지 않습니다. 12월 15일 예매가 열리면 가격 전체 보기에서 권종을 확인하세요. 모든 할인은 중복 적용되지 않고, 예매 후 할인 변경은 되지 않습니다.</p>');
-
-    parts.push('<h3>한눈에 보기 — 아이 나이로 먼저 고르기</h3>');
+    parts.push('<h3>아이 나이로 먼저 고르는 네 갈래</h3>');
     parts.push(winterAgeGuideHTML());
     parts.push(winterTableHTML());
     parts.push('<p>표의 러닝타임은 작품이 안내한 값입니다. 〈겨울왕국〉의 135분에는 인터미션 20분이 들어 있습니다. 세 시간을 앉아 있기 어려운 아이에게는 60분 안팎의 네 편(아기상어·반딧불·장수탕·엄마가 유령)이, 영화를 여러 번 본 초등학생에게는 135분의 겨울왕국이 맞습니다.</p>');
 
-    parts.push('<h3>일곱 편, 포스터로 보기</h3>');
+    /* 4. 밑에 상세내용 */
+    parts.push('<h3>일곱 편 상세 안내</h3>');
 
     WINTER_SHOWS.forEach(function (e, i) {
       parts.push('<section class="evblock' + (e.pick ? ' evblock--pick' : '') + '">');
@@ -886,6 +913,9 @@
       '</ul>');
 
     parts.push('<p>겨울방학은 아이의 시간이 가장 길어지는 석 달입니다. 그 석 달에 한 번, 아이 손을 잡고 어두운 극장에 앉는 일을 권합니다. 무대 위에서 누군가 다른 삶을 살아 보는 것을 처음 본 아이는, 그날 밤 잠들기 전에 자기가 본 것을 오래 이야기합니다. 일곱 편 가운데 무엇을 고르든, 그 이야기가 아이 안에서 자라는 시간이 공연 시간보다 길 것입니다.</p>');
+
+    /* 5. 회색 출처·확인 안내 박스는 본문 맨 밑으로 배치 */
+    parts.push('<p class="note">이 기사는 2026년 12월 13일, 일곱 작품의 공식 예매처(NOL 티켓) 상품 페이지와 공연장·제작사 안내 페이지를 직접 열어 확인한 내용입니다. 요금은 할인 전 정가를 먼저 적고, 그 아래에 지금 확인되는 할인을 적었습니다. 잔여석과 매진 여부는 적지 않았습니다. 포스터는 각 작품의 공식 예매처 상품 페이지에서 받았고, 이미지의 권리는 각 제작·주최 기관에 있습니다.</p>');
 
     parts.push('<p class="sign">— 정리 · 시선마루 편집부 (AI 자료 지원 · 최하진 감수) · 2026. 12. 14.</p>');
 
@@ -2236,7 +2266,7 @@
       alt: '이번 겨울 어린이 무대의 양 끝 — 그림책에서 온 〈장수탕 선녀님〉 포스터와 한국 초연 〈겨울왕국〉 포스터를 나란히 놓은 지면',
       caption: '이번 겨울 어린이 무대의 양 끝. 그림책에서 온 〈장수탕 선녀님〉과 한국 초연 〈겨울왕국〉.',
       credit: '포스터 · 할리퀸크리에이션즈·강동문화재단 / 샤롯데씨어터',
-      figureHTML: winterPosterHeroHTML(),
+      figureHTML: winterPosterCollageHTML(),
       body: winterArticleBody()
     },
     {
