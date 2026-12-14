@@ -223,6 +223,7 @@
   .btn.visit{background:#fff;border-color:var(--line);color:var(--ink2)}
   .btn.visit[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff;font-weight:600}
   .btn .arw{font-size:11px;opacity:.9}
+  .btn.site .arw{font-size:12px;line-height:1;opacity:.9}
   .embedwrap{border:1px solid var(--line);background:var(--paper2);margin-bottom:8px}
   .embedwrap iframe{display:block;width:100%;height:230px;border:0}
   .src{font-size:10.5px;color:var(--ink3);line-height:1.55;margin:0}
@@ -423,7 +424,7 @@
 
 <footer>
   <p><b>좌표</b> 카카오맵 장소 정보(2026-12-13 조회). 지도는 서울특별시 경위도 범위(경도 126.79–127.18, 위도 37.69–37.43)에 실제 좌표를 투영한 개략 도해입니다. 노선 선은 그 노선에 실린 공간들의 좌표를 이은 것이지 실제 선로가 아닙니다.</p>
-  <p><b>관람 정보</b> 각 기관 공식 누리집과 서울시 공식 안내(2026-12-13 확인)를 옮겼습니다. 임시 휴관·야간 개장은 수시로 바뀌니 방문 전에 다시 확인하세요. 한때 5호선 자리에 있던 <b>돈의문박물관마을</b>은 2025년 8월 31일 운영이 종료되어, 이 지도에서는 같은 동네의 <b>서울역사박물관</b>으로 대신했습니다.</p>
+  <p><b>관람 정보</b> 각 기관 공식 누리집과 서울시 공식 안내(2026-12-13 확인)를 옮겼습니다. 상세 카드의 <b>공식 홈페이지 ↗</b> 버튼은 서른두 곳 모두 2026년 12월 14일에 접속해 주소를 다시 확인했습니다. 임시 휴관·야간 개장은 수시로 바뀌니 방문 전에 다시 확인하세요. 한때 5호선 자리에 있던 <b>돈의문박물관마을</b>은 2025년 8월 31일 운영이 종료되어, 이 지도에서는 같은 동네의 <b>서울역사박물관</b>으로 대신했습니다.</p>
 </footer>
 
 <script>
@@ -431,6 +432,7 @@
    시선마루 창간특집 「지하철 1~9호선 문화공간 지도」
    역·출구·도보·주소·관람료·휴관일·공식 URL:
      2026-12-13 각 기관 공식 누리집·서울시 안내 확인값
+     공식 홈페이지 URL: 2026-12-14 32곳 전부 직접 접속 재확인
    좌표·카카오맵 URL: maps places (카카오맵, 2026-12-13)
    ───────────────────────────────────────────── */
 const LINES = [
@@ -490,7 +492,7 @@ const PLACES = [
     station:'동대문역사문화공원역', lines:'2·4·5호선', exit:'1번 출구', walk:'37m',
     addr:'서울 중구 을지로 281', fee:'무료 (전시별 유료)', closed:'1월 1일·설·추석 당일',
     note:'10:00~20:00', desc:'자하 하디드가 그린 은빛 곡면. 건물 자체가 전시장이고, 밤이면 외벽이 스크린이 됩니다.',
-    url:'http://www.ddp.or.kr',
+    url:'https://ddp.or.kr',
     lat:37.56719512417004, lng:127.00992120255088, kakao:'http://place.map.kakao.com/25022134' },
   { id:'sangsang', no:7, line:'2', name:'KT&G 상상마당 홍대', short:'상상마당 홍대',
     station:'홍대입구역', lines:'2호선', exit:'9번 출구', walk:'',
@@ -553,14 +555,14 @@ const PLACES = [
     station:'삼각지역', lines:'4·6호선', exit:'', walk:'이태원로 방향',
     addr:'서울 용산구 이태원로 29', fee:'무료', closed:'월요일(연휴 다음 날), 1월 1일·설·추석 당일',
     note:'09:30~17:40 (입장 17:00)', desc:'전쟁의 기록을 모은 자리. 야외 전시장의 항공기와 탱크는 공원처럼 열려 있습니다.',
-    url:'https://www.warmemo.or.kr/Home/H10000/H10100/html',
+    url:'https://www.warmemo.or.kr',
     lat:37.53706844515933, lng:126.9770880207577, kakao:'http://place.map.kakao.com/8077761' },
 
   { id:'sejong', no:17, line:'5', name:'세종문화회관', short:'세종문화회관',
     station:'광화문역', lines:'5호선', exit:'1·8번 출구', walk:'200m',
     addr:'서울 종로구 세종대로 175', fee:'공연별 유료', closed:'공연 일정에 따름',
     note:'7번 출구 300m', desc:'광화문광장과 지하로 이어지는 대극장. 연말이면 서울시뮤지컬단과 발레가 이 무대에 오릅니다.',
-    url:'http://version.sejongpac.or.kr/v2/customer/direction.do',
+    url:'https://www.sejongpac.or.kr',
     lat:37.572594523923904, lng:126.97577874563281, kakao:'http://place.map.kakao.com/8373453' },
   { id:'much', no:18, line:'5', name:'대한민국역사박물관', short:'역사박물관',
     station:'광화문역', lines:'5호선', exit:'2번 출구', walk:'250m',
@@ -586,7 +588,7 @@ const PLACES = [
     station:'한강진역', lines:'6호선', exit:'1번 출구', walk:'도보 5분',
     addr:'서울 용산구 이태원로55길 60-16', fee:'고미술 상설전 무료 / 기획전 유료', closed:'월요일, 1월 1일·설·추석 당일',
     note:'2026년 12월 기획전 성인 18,000원', desc:'언덕 위에 세 개의 건물이 나란히. 고미술 상설전은 값 없이 열려 있고, 기획전은 예약하고 갑니다.',
-    url:'http://www.leeumhoam.org/leeum/info/visit',
+    url:'https://www.leeumhoam.org/leeum/info/visit',
     lat:37.53833657002706, lng:126.99911744955163, kakao:'http://place.map.kakao.com/10427225' },
   { id:'tank', no:22, line:'6', name:'문화비축기지', short:'문화비축기지',
     station:'월드컵경기장역', lines:'6호선', exit:'2·3번 출구', walk:'도보 10분',
@@ -1045,11 +1047,11 @@ function cardHTML(p){
     </dl>
     <div class="acts">
       <button class="btn visit wide" id="visitBtn" aria-pressed="${done}">${done ? '✓ 가봤어요' : '가봤어요'}</button>
-      <a class="btn primary" href="${p.url}" target="_blank" rel="noopener" aria-label="${p.name} 공식 안내 (새 창)">공식 안내<span class="arw" aria-hidden="true">↗</span></a>
+      <a class="btn primary site" href="${p.url}" target="_blank" rel="noopener" aria-label="${p.name} 공식 홈페이지 (새 창)">공식 홈페이지<span class="arw" aria-hidden="true">↗</span></a>
       <a class="btn map" href="${p.kakao}" target="_blank" rel="noopener">카카오맵 길찾기</a>
     </div>
     <div class="embedwrap"><iframe id="gmap" title="${p.name} 위치" loading="lazy"></iframe></div>
-    <p class="src">좌표 ${p.lat.toFixed(5)}, ${p.lng.toFixed(5)} · 출처 카카오맵 장소 정보, ${p.url.replace(/^https?:\/\//,'').split('/')[0]} (2026-12-13 확인)</p>`;
+    <p class="src">좌표 ${p.lat.toFixed(5)}, ${p.lng.toFixed(5)} · 카카오맵 장소 정보(2026-12-13) · 공식 홈페이지 ${p.url.replace(/^https?:\/\//,'').split('/')[0]} (2026-12-14 확인)</p>`;
 }
 
 function openCard(id){
