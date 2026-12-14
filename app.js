@@ -3119,7 +3119,7 @@
       '<aside class="feedback" aria-label="독자 한마디 · 제보">',
       '<p class="feedback__kicker">독자 한마디 · 제보</p>',
       '<p class="feedback__title">이 기사에 하고 싶은 말이 있으신가요?</p>',
-      '<p class="feedback__desc">오타나 잘못된 정보, 다녀온 이야기, 취재 제안 모두 편집부가 직접 읽습니다. 보내 주신 글은 지면과 정정에 반영합니다.</p>',
+      '<p class="feedback__desc">오타나 잘못된 정보, 다녀온 이야기, 취재 제안 모두 편집부가 직접 읽습니다. 보내 주신 글은 지면과 정정에 반영합니다.<br><span style="display:inline-block;margin-top:6px;color:var(--ink-4);font-size:.86em;">※ 일정·요금·운영시간은 기관 사정에 따라 바뀔 수 있으므로, 방문 전 해당 기관 공식 홈페이지나 전화로 한 번 더 확인하시기 바랍니다.</span></p>',
       '<div class="feedback__actions">',
       '<a class="btn btn--primary feedback__btn" href="', feedbackMailto(a), '">독자 한마디 · 제보 보내기</a>',
       '<span class="feedback__tel">전화 문의 <a href="tel:070-4290-5366">070-4290-5366</a></span>',
