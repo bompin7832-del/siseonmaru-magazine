@@ -16,7 +16,7 @@
   };
 
   /* 지면 순서 — 탭과 같은 차례를 씁니다 */
-  var CAT_ORDER = ['column', 'event', 'travel', 'info'];
+  var CAT_ORDER = ['info', 'travel', 'event', 'column'];
 
   /* 지난 주소(#/category/stage 등)로 들어온 독자를 새 지면으로 이어 줍니다 */
   var LEGACY_CAT = { cover: 'column', interview: 'column', stage: 'event', crew: 'info' };
@@ -1438,7 +1438,7 @@
       '</dl>' +
       '<p class="stopcard__foot">' +
         '<span class="stopcard__addr">' + p.addr + '</span>' +
-        '<a class="stopcard__link" href="' + p.url + '" target="_blank" rel="noopener noreferrer">공식 안내 ↗</a>' +
+        '<a class="stopcard__link" href="' + p.url + '" target="_blank" rel="noopener noreferrer">공식 홈페이지 ↗</a>' +
       '</p>' +
       '</li>';
   }
@@ -1483,7 +1483,7 @@
 
     parts.push(subwayJumpHTML());
 
-    parts.push('<p class="note">이 특집은 노선 순서대로 실었습니다. 각 노선의 첫 카드가 그 선에서 가장 먼저 만나는 자리이고, 마지막 카드가 선의 끝자락입니다. 카드 오른쪽 아래 <strong>공식 안내 ↗</strong>를 누르면 그 기관의 관람안내 페이지로 갑니다. 12월 14일 이후 일정이 바뀌는 곳은 카드의 ‘참고’에 그 사실을 적었습니다.</p>');
+    parts.push('<p class="note">이 특집은 노선 순서대로 실었습니다. 각 노선의 첫 카드가 그 선에서 가장 먼저 만나는 자리이고, 마지막 카드가 선의 끝자락입니다. 카드 오른쪽 아래 <strong>공식 홈페이지 ↗</strong>를 누르면 그 기관의 관람안내 페이지로 갑니다. 12월 14일 이후 일정이 바뀌는 곳은 카드의 ‘참고’에 그 사실을 적었습니다.</p>');
 
     parts.push(SUBWAY_LINES.map(subwayLineHTML).join(''));
 
@@ -2369,6 +2369,7 @@
   var HERO = [
     {
       id: 'changgan',
+      href: '#/article/changgan',
       label: '창간사 · 마루 끝에 앉아 처음 인사를 드립니다',
       kicker: '커버 스토리 · 창간사',
       titleHTML: '마루 끝에 앉아,<br>처음 인사를 드립니다',
@@ -2381,29 +2382,22 @@
       bg: '#fdf1ec', ink: '#b8432a'
     },
     {
-      id: 'stage-kid-with-bike',
-      label: '자전거 탄 소년 — 끝까지 놓지 않은 아이에게',
-      kicker: '칼럼 · 영화',
-      titleHTML: '자전거 하나를 끝까지 놓지 않은 아이에게, 어른이 한 일',
-      cta: '기사 읽기',
-      img: 'assets/card-stage-kid-with-bike.jpg',
-      alt: '영화 《자전거 탄 소년》의 한 장면 — 저녁 골목에서 자전거를 끌고 걷는 소년의 뒷모습',
-      badge: '창간 특집',
+      href: 'museum-map/',
+      map: true,
+      label: '서울 박물관 지도 — 열 곳을 한 장에',
+      kicker: '상설 코너 · 서울 박물관 지도 10곳',
+      titleHTML: '서울 박물관 열 곳을<br>한 장의 지도에 담았습니다',
+      dek: '관람료와 휴관일, 가는 길과 사진까지 한눈에 보는 사진 지도. 로그인 없이 바로 열리고, 휴대폰에서도 같은 지도입니다.',
+      by: '사진 핀 열 곳 · 관람료·휴관일·가는 길',
+      cta: '지도 열기',
+      img: 'museum-map/photos/01-nmk.jpg',
+      alt: '국립중앙박물관 전경 — 넓은 광장과 건물',
+      badge: '지도 · 10곳',
       bg: '#eef3fd', ink: '#2b5cb8'
     },
     {
-      id: 'column-ai-reading',
-      label: '요약은 결론을 주지만, 읽기는 질문을 남깁니다',
-      kicker: '칼럼 · 독서·글쓰기',
-      titleHTML: '요약은 결론을 주지만,<br>읽기는 질문을 남깁니다',
-      cta: '기사 읽기',
-      img: 'assets/card-column-ai-reading.jpg',
-      alt: '겨울 오후 창가에 놓인 펼친 책과 손 — 아이와 어른이 함께 읽는 장면',
-      badge: 'AI 시대의 독서',
-      bg: '#f3f0ff', ink: '#6b4bc4'
-    },
-    {
       id: 'stage-winter-hotsprings',
+      href: '#/article/stage-winter-hotsprings',
       label: '겨울 국내 온천 다섯 곳',
       kicker: '여행 · 겨울 온천 5선',
       titleHTML: '몸을 데우고 마음을 식히는 겨울 — 지금 가볼 만한 국내 온천 다섯 곳',
@@ -2412,6 +2406,18 @@
       alt: '눈 덮인 겨울 온천 — 김이 피어오르는 노천탕과 설경',
       badge: '겨울 특집',
       bg: '#ecf7f1', ink: '#2c7a5a'
+    },
+    {
+      id: 'stage-winter-musicals',
+      href: '#/article/stage-winter-musicals',
+      label: '겨울방학 어린이·가족 뮤지컬 7선',
+      kicker: '행사 · 겨울방학',
+      titleHTML: '겨울방학, 아이와 볼 무대<br>어린이·가족 뮤지컬 7선',
+      cta: '기사 읽기',
+      img: 'assets/card-stage-winter-musicals.jpg',
+      alt: '겨울방학 어린이·가족 뮤지컬 포스터 — 장수탕 선녀님과 겨울왕국',
+      badge: '겨울방학',
+      bg: '#f3f0ff', ink: '#5b46b8'
     }
   ];
 
@@ -2696,6 +2702,85 @@
       '</a></article>';
   }
 
+  /* ---------------------------------------------------------
+     첫 섹션 — 서울 문화 지도 두 장 + 무료·할인 특집
+     --------------------------------------------------------- */
+  var SPOTS = [
+    {
+      type: 'map',
+      href: 'museum-map/',
+      kicker: '상설 코너 · 서울 산책',
+      title: '서울 박물관 지도',
+      badge: '10곳',
+      desc: '사진 핀 열 곳 — 관람료와 휴관일, 가는 길까지 한 장에 담았습니다.',
+      meta: '서울 10곳 · 사진 · 관람료 · 휴관일',
+      img: 'museum-map/photos/01-nmk.jpg',
+      alt: '국립중앙박물관 전경 — 넓은 광장과 건물',
+      cta: '지도 열기'
+    },
+    {
+      type: 'map',
+      href: 'subway-map/',
+      kicker: '상설 코너 · 지하철',
+      title: '지하철 1~9호선 문화공간 지도',
+      badge: '1~9호선',
+      desc: '노선별 32곳 — 역과 출구, 도보 거리로 찾는 서울 문화공간.',
+      meta: '노선별 32곳 · 역 · 출구 · 도보 거리',
+      img: 'assets/thumb-subway-culture.svg',
+      alt: '아홉 개 노선 색으로 그린 서울 지하철 노선도 — 노선마다 문화공간 역이 점으로 표시되어 있다',
+      cta: '지도 열기',
+      article: 'guide-subway-culture'
+    },
+    { type: 'article', id: 'stage-free-benefits', badge: '12월 한정' }
+  ];
+
+  function spotHTML(s) {
+    if (s.type === 'article') {
+      var a = byId(s.id);
+      if (!a) return '';
+      var media = a.card || a.photo || '';
+      var flat = /\.svg$/.test(media) ? ' spot__media--flat' : '';
+      return '<article class="spot reveal">' +
+        '<figure class="spot__media' + flat + '">' +
+        '<img src="' + media + '" alt="' + a.alt + '" width="720" height="540" loading="lazy" decoding="async">' +
+        '<span class="spot__badge">' + s.badge + '</span></figure>' +
+        '<p class="spot__kicker">' + badgeText(a) + '</p>' +
+        '<h3 class="spot__title"><a href="#/article/' + a.id + '">' + a.title + '</a></h3>' +
+        '<p class="spot__desc">' + a.dek + '</p>' +
+        '<p class="spot__meta">' + a.dateLabel + ' · ' + shortBy(a) + ' · ' + a.readMin + '분</p>' +
+        '<div class="spot__ctas"><a class="spot__cta" href="#/article/' + a.id + '">기사 읽기 <span aria-hidden="true">→</span></a></div>' +
+        '</article>';
+    }
+    var href = s.map === false ? s.href : mapHref(s.href);
+    var flatMap = /\.svg$/.test(s.img) ? ' spot__media--flat' : '';
+    return '<article class="spot reveal">' +
+      '<figure class="spot__media' + flatMap + '">' +
+      '<img src="' + s.img + '" alt="' + s.alt + '" width="720" height="540" loading="lazy" decoding="async">' +
+      '<span class="spot__badge">' + s.badge + '</span></figure>' +
+      '<p class="spot__kicker">' + s.kicker + '</p>' +
+      '<h3 class="spot__title"><a href="' + href + '">' + s.title + '</a></h3>' +
+      '<p class="spot__desc">' + s.desc + '</p>' +
+      (s.meta ? '<p class="spot__meta">' + s.meta + '</p>' : '') +
+      '<div class="spot__ctas">' +
+      '<a class="spot__cta" href="' + href + '">' + s.cta + ' <span aria-hidden="true">↗</span></a>' +
+      (s.article ? '<a class="spot__cta spot__cta--ghost" href="#/article/' + s.article + '">기사로 보기</a>' : '') +
+      '</div></article>';
+  }
+
+  /* 여행 특집 — 큰 사진과 긴 요약의 와이드 카드 */
+  function wideHTML(a) {
+    return '<article class="wide reveal">' +
+      '<a class="wide__link" href="#/article/' + a.id + '">' +
+      '<figure class="wide__media"><img src="' + (a.card || a.photo) + '" alt="' + a.alt +
+      '" width="720" height="540" loading="lazy" decoding="async"></figure>' +
+      '<p class="card__cat card__cat--' + a.cat + '">' + badgeText(a) + '</p>' +
+      '<h3 class="wide__title">' + a.title + '</h3>' +
+      '<p class="wide__dek">' + a.dek + '</p>' +
+      '<p class="card__meta"><span class="card__date">' + a.dateLabel + '</span>' +
+      '<span class="card__author">' + shortBy(a) + ' · ' + a.readMin + '분</span></p>' +
+      '</a></article>';
+  }
+
   /* 지면을 다 본 자리의 안내 타일 */
   function moreTile(items) {
     return '<div class="moretile">' + items.map(function (it) {
@@ -2714,33 +2799,35 @@
      첫 화면 섹션 블록 — 칼럼 / 행사 / 여행·정보
      --------------------------------------------------------- */
   function renderHome() {
+    /* 1 · 바로 떠나는 문화 지도 · 무료 혜택 */
+    var spotEl = document.getElementById('spotBlock');
+    if (spotEl) spotEl.innerHTML = SPOTS.map(spotHTML).join('');
+
+    /* 2 · 겨울방학, 아이와 가볼 만한 곳 (행사 · 체험) */
+    var kidsEl = document.getElementById('kidsBlock');
+    if (kidsEl) {
+      kidsEl.innerHTML = ['stage-kids-indoor', 'stage-winter-musicals', 'stage-december-2026']
+        .map(byId).filter(Boolean).map(function (a) { return cardHTML(a, {}); }).join('');
+    }
+
+    /* 3 · 겨울 여행 특집 — 온천 · 기차여행 */
+    var travelEl = document.getElementById('travelBlock');
+    if (travelEl) {
+      travelEl.innerHTML = ['stage-winter-hotsprings', 'stage-winter-trains']
+        .map(byId).filter(Boolean).map(wideHTML).join('');
+    }
+
+    /* 4 · 시선마루 칼럼 — 창간사 큰 카드 + 칼럼 3편 */
     var cols = cardsOf('column');
-    var feat = byId('stage-kid-with-bike') || cols[0];
+    var feat = byId('changgan') || cols[0];
     var colEl = document.getElementById('columnBlock');
     if (colEl && feat) {
-      var rest = cols.filter(function (a) { return a !== feat; });
+      var rest = ['stage-kid-with-bike', 'column-doggy-poop', 'column-ai-reading']
+        .map(byId).filter(Boolean);
       var mini = rest.map(function (a) { return cardHTML(a, {}); }).join('');
       if (rest.length % 2 !== 0) mini += moreTile([{ cat: 'column', n: cols.length }]);
       colEl.innerHTML = '<div class="layout-column">' + featHTML(feat, []) +
         '<div class="minigrid">' + mini + '</div></div>';
-    }
-
-    var evEl = document.getElementById('eventBlock');
-    if (evEl) {
-      evEl.innerHTML = cardsOf('event').map(function (a) {
-        return cardHTML(a, { wide: true });
-      }).join('');
-    }
-
-    var gEl = document.getElementById('guideBlock');
-    if (gEl) {
-      var order = ['stage-winter-hotsprings', 'stage-winter-trains', 'stage-free-benefits',
-        'stage-kids-indoor', 'guide-subway-culture'];
-      var cards = order.map(byId).filter(Boolean);
-      gEl.innerHTML = '<div class="layout-guide">' +
-        cards.map(function (a) { return cardHTML(a, {}); }).join('') +
-        moreTile([{ cat: 'travel', n: cardsOf('travel').length }, { cat: 'info', n: cardsOf('info').length }]) +
-        '</div>';
     }
   }
 
@@ -2873,7 +2960,7 @@
         '<p class="hslide__dek">' + dek + '</p>' +
         '<p class="hslide__by">' + by + '</p>' +
         '<div class="hslide__actions">' +
-        '<a class="btn btn--primary" href="#/article/' + h.id + '">' + h.cta + '</a>' +
+        '<a class="btn btn--primary" href="' + (h.map ? mapHref(h.href) : h.href) + '">' + h.cta + '</a>' +
         (i === 0 ? '<button class="btn btn--soft" type="button" data-open="apply">문화시민 기자단 1기</button>' : '') +
         '</div></div>' +
         '<figure class="hslide__fig">' +

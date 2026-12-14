@@ -66,10 +66,10 @@
     <div class="wrap sitenav__row">
       <div class="tabs" role="tablist" aria-label="기사 카테고리">
         <button class="tab" type="button" role="tab" id="tab-all" data-cat="all" aria-selected="true" aria-controls="articleGrid" tabindex="0">전체 <span class="tab__n" data-count="all">11</span></button>
-        <button class="tab" type="button" role="tab" id="tab-column" data-cat="column" aria-selected="false" aria-controls="articleGrid" tabindex="-1">칼럼 <span class="tab__n" data-count="column">4</span></button>
-        <button class="tab" type="button" role="tab" id="tab-event" data-cat="event" aria-selected="false" aria-controls="articleGrid" tabindex="-1">행사 <span class="tab__n" data-count="event">2</span></button>
-        <button class="tab" type="button" role="tab" id="tab-travel" data-cat="travel" aria-selected="false" aria-controls="articleGrid" tabindex="-1">여행 <span class="tab__n" data-count="travel">2</span></button>
         <button class="tab" type="button" role="tab" id="tab-info" data-cat="info" aria-selected="false" aria-controls="articleGrid" tabindex="-1">정보 <span class="tab__n" data-count="info">3</span></button>
+        <button class="tab" type="button" role="tab" id="tab-travel" data-cat="travel" aria-selected="false" aria-controls="articleGrid" tabindex="-1">여행 <span class="tab__n" data-count="travel">2</span></button>
+        <button class="tab" type="button" role="tab" id="tab-event" data-cat="event" aria-selected="false" aria-controls="articleGrid" tabindex="-1">행사 <span class="tab__n" data-count="event">2</span></button>
+        <button class="tab" type="button" role="tab" id="tab-column" data-cat="column" aria-selected="false" aria-controls="articleGrid" tabindex="-1">칼럼 <span class="tab__n" data-count="column">4</span></button>
       </div>
       <div class="mapnav" role="group" aria-label="상설 코너 지도">
         <a class="mapnav__link" href="museum-map/">서울 박물관 지도 <span class="mapnav__arrow" aria-hidden="true">↗</span></a>
@@ -118,33 +118,32 @@
       </div>
     </section>
 
-    <!-- 칼럼 -->
-    <section class="block" id="block-column" aria-labelledby="blockColumnTitle">
+    <!-- 1 · 바로 떠나는 문화 지도 · 무료 혜택 -->
+    <section class="block block--tint" id="block-spot" aria-labelledby="blockSpotTitle">
       <div class="wrap">
         <div class="block__head">
-          <h2 class="block__title" id="blockColumnTitle">
-            <a href="#/category/column">칼럼</a>
-            <span class="block__chev" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 18 18"><path d="M6.5 3.5L12 9l-5.5 5.5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-          </h2>
-          <p class="block__sub">발행인의 시선 — 이번 호 칼럼 네 편</p>
-          <a class="block__more" href="#/category/column">전체 4편 <span aria-hidden="true">→</span></a>
+          <h2 class="block__title" id="blockSpotTitle">바로 떠나는 문화 지도 <span class="block__sep" aria-hidden="true">·</span> 무료 혜택</h2>
+          <p class="block__sub">시선마루 추천 — 오늘 바로 쓸 수 있는 세 가지</p>
         </div>
-        <div class="block__body" id="columnBlock"></div>
+        <div class="spots" id="spotBlock"></div>
       </div>
     </section>
 
-    <!-- 행사 -->
-    <section class="block block--tint" id="block-event" aria-labelledby="blockEventTitle">
+    <!-- 2 · 겨울방학, 아이와 가볼 만한 곳 (행사 · 체험) -->
+    <section class="block" id="block-kids" aria-labelledby="blockKidsTitle">
       <div class="wrap">
         <div class="block__head">
-          <h2 class="block__title" id="blockEventTitle">
-            <a href="#/category/event">행사</a>
+          <h2 class="block__title" id="blockKidsTitle">
+            <a href="#/category/event">겨울방학, 아이와 가볼 만한 곳</a>
             <span class="block__chev" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 18 18"><path d="M6.5 3.5L12 9l-5.5 5.5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
           </h2>
-          <p class="block__sub">이번 주에 볼 수 있는 무대 — 12월 공연 캘린더</p>
-          <a class="block__more" href="#/category/event">전체 2편 <span aria-hidden="true">→</span></a>
+          <p class="block__sub">행사 · 체험 — 이번 주에 볼 수 있는 무대와 방</p>
+          <div class="block__links">
+            <a class="block__more" href="#/category/event">행사 2편 <span aria-hidden="true">→</span></a>
+            <a class="block__more" href="#/category/info">정보 3편 <span aria-hidden="true">→</span></a>
+          </div>
         </div>
-        <div class="block__body block__body--event" id="eventBlock"></div>
+        <div class="block__body block__body--kids" id="kidsBlock"></div>
         <div class="posterhead">
           <h3 class="posterhead__title">12월 공연 캘린더</h3>
           <p class="posterhead__note">2026. 12. 13 ~ 12. 31 · 서울</p>
@@ -154,66 +153,42 @@
       </div>
     </section>
 
-    <!-- 여행 · 정보 -->
-    <section class="block" id="block-guide" aria-labelledby="blockGuideTitle">
+    <!-- 3 · 겨울 여행 특집 (온천 · 기차여행) -->
+    <section class="block block--tint" id="block-travel" aria-labelledby="blockTravelTitle">
       <div class="wrap">
         <div class="block__head">
-          <h2 class="block__title" id="blockGuideTitle">
-            <a href="#/category/travel">여행</a>
-            <span class="block__sep" aria-hidden="true">·</span>
-            <a href="#/category/info">정보</a>
+          <h2 class="block__title" id="blockTravelTitle">
+            <a href="#/category/travel">겨울 여행 특집</a>
             <span class="block__chev" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 18 18"><path d="M6.5 3.5L12 9l-5.5 5.5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
           </h2>
-          <p class="block__sub">겨울에 떠나는 곳, 값 없이 즐기는 자리</p>
-          <div class="block__links">
-            <a class="block__more" href="#/category/travel">여행 2편 <span aria-hidden="true">→</span></a>
-            <a class="block__more" href="#/category/info">정보 3편 <span aria-hidden="true">→</span></a>
-          </div>
+          <p class="block__sub">온천과 기차 — 발끝부터 데우는 겨울</p>
+          <a class="block__more" href="#/category/travel">여행 2편 <span aria-hidden="true">→</span></a>
         </div>
-        <div class="block__body" id="guideBlock"></div>
+        <div class="block__body block__body--travel" id="travelBlock"></div>
       </div>
     </section>
 
-    <!-- 상설 지도 · 문화시민 기자단 -->
-    <section class="block block--tint" id="maps" aria-labelledby="blockMapsTitle">
+    <!-- 4 · 시선마루 칼럼 -->
+    <section class="block" id="block-column" aria-labelledby="blockColumnTitle">
       <div class="wrap">
         <div class="block__head">
-          <h2 class="block__title" id="blockMapsTitle">상설 지도 &amp; 문화시민 기자단</h2>
-          <p class="block__sub">로그인 없이 바로 열리는 지도, 함께 쓰는 지면</p>
+          <h2 class="block__title" id="blockColumnTitle">
+            <a href="#/category/column">시선마루 칼럼</a>
+            <span class="block__chev" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 18 18"><path d="M6.5 3.5L12 9l-5.5 5.5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </h2>
+          <p class="block__sub">발행인의 시선 — 창간사와 이번 호 칼럼 네 편</p>
+          <a class="block__more" href="#/category/column">전체 4편 <span aria-hidden="true">→</span></a>
         </div>
-        <div class="banners">
-          <a class="banner" href="museum-map/">
-            <span class="banner__ico banner__ico--museum" aria-hidden="true">
-              <svg width="21" height="21" viewBox="0 0 22 22" fill="none"><path d="M11 2.6l7.4 4.1v1.1H3.6V6.7L11 2.6Z" fill="currentColor" opacity=".9"/><rect x="4.9" y="9.2" width="12.2" height="7.6" rx="1.2" fill="currentColor" opacity=".55"/><path d="M3 18.6h16" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
-            </span>
-            <span class="banner__kicker">서울 산책</span>
-            <span class="banner__title">서울 박물관 지도</span>
-            <span class="banner__desc">사진 핀 열 곳 · 관람료·휴관일·가는 길</span>
-            <span class="banner__cta">지도 열기 <span aria-hidden="true">↗</span></span>
-          </a>
-          <a class="banner" href="subway-map/">
-            <span class="banner__ico banner__ico--subway" aria-hidden="true">
-              <svg width="21" height="21" viewBox="0 0 22 22" fill="none"><rect x="2.4" y="3.2" width="17.2" height="12.6" rx="4" stroke="currentColor" stroke-width="1.8"/><circle cx="7.2" cy="9.4" r="1.5" fill="currentColor"/><circle cx="14.8" cy="9.4" r="1.5" fill="currentColor"/><path d="M6.4 18.8l2.2-3M15.6 18.8l-2.2-3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
-            </span>
-            <span class="banner__kicker">창간특집</span>
-            <span class="banner__title">지하철 1~9호선 문화공간 지도</span>
-            <span class="banner__desc">노선별 32곳 · 역·출구·도보 거리</span>
-            <span class="banner__cta">지도 열기 <span aria-hidden="true">↗</span></span>
-          </a>
-          <button class="banner banner--crew" type="button" data-open="apply">
-            <span class="banner__ico banner__ico--crew" aria-hidden="true">
-              <svg width="21" height="21" viewBox="0 0 22 22" fill="none"><path d="M14.9 18.4H4.6a1.2 1.2 0 0 1-1.2-1.2V4.4a1.2 1.2 0 0 1 1.2-1.2h10.3a1.2 1.2 0 0 1 1.2 1.2v9.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M7 7.6h5.4M7 11h7.2M7 14.4h3.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M16.4 14.2l1.6 1.6-3.5 3.5h-1.9v-1.9l3.8-3.2Z" fill="currentColor"/></svg>
-            </span>
-            <span class="banner__kicker">1기 모집 · 2027년 1월 예정</span>
-            <span class="banner__title">문화시민 기자단</span>
-            <span class="banner__desc">글을 잘 쓰는 사람보다, 오래 바라보는 사람</span>
-            <span class="banner__cta">모집 요강 보기 <span aria-hidden="true">→</span></span>
-          </button>
-        </div>
+        <div class="block__body" id="columnBlock"></div>
+      </div>
+    </section>
 
-        <section class="crew" id="reporter" aria-labelledby="crewTitle">
+    <!-- 5 · 문화시민 기자단 1기 -->
+    <section class="block block--tint" id="reporter" aria-labelledby="crewTitle">
+      <div class="wrap">
+        <section class="crew">
           <div class="crew__text">
-            <p class="crew__kicker">시선마루 문화시민 기자단</p>
+            <p class="crew__kicker">시선마루 문화시민 기자단 1기</p>
             <h2 class="crew__lead" id="crewTitle">글을 잘 쓰는 사람보다,<br><em>오래 바라보는 사람</em>을 기다립니다</h2>
             <p class="crew__desc">나이도, 전공도, 경력도 묻지 않습니다. 학생과 직장인, 창작자와 문화애호가가 같은 마루에 앉아 전시와 공연, 문학의 현장을 함께 기록합니다. 쓰는 일이 처음이어도 괜찮습니다. 취재부터 편집까지 함께합니다.</p>
             <div class="crew__actions">
@@ -252,10 +227,10 @@
       <div>
         <h3 class="footer__title">지면</h3>
         <ul class="footer__links">
-          <li><a href="#/category/column" data-cat-link="column">칼럼</a></li>
-          <li><a href="#/category/event" data-cat-link="event">행사</a></li>
-          <li><a href="#/category/travel" data-cat-link="travel">여행</a></li>
           <li><a href="#/category/info" data-cat-link="info">정보</a></li>
+          <li><a href="#/category/travel" data-cat-link="travel">여행</a></li>
+          <li><a href="#/category/event" data-cat-link="event">행사</a></li>
+          <li><a href="#/category/column" data-cat-link="column">칼럼</a></li>
           <li><a href="#reporter">문화시민 기자단</a></li>
         </ul>
       </div>
