@@ -9,12 +9,17 @@
 
   var CAT_LABEL = {
     all: '전체',
-    cover: '창간사',
-    interview: '창작자 인터뷰',
-    stage: '전시·공연',
-    column: '책 이야기',
-    crew: '문화시민 기자단'
+    column: '칼럼',
+    event: '행사',
+    travel: '여행',
+    info: '정보'
   };
+
+  /* 지면 순서 — 탭과 같은 차례를 씁니다 */
+  var CAT_ORDER = ['column', 'event', 'travel', 'info'];
+
+  /* 지난 주소(#/category/stage 등)로 들어온 독자를 새 지면으로 이어 줍니다 */
+  var LEGACY_CAT = { cover: 'column', interview: 'column', stage: 'event', crew: 'info' };
 
   /* ---------------------------------------------------------
      2026년 12월 남은 공연예술 행사 (12.13 ~ 12.31)
@@ -1949,8 +1954,9 @@
   var ARTICLES = [
     {
       id: 'changgan',
-      cat: 'cover',
-      catLabel: '창간사',
+      isCover: true,
+      cat: 'column',
+      catLabel: '칼럼',
       sample: false,
       title: '마루 끝에 앉아, 처음 인사를 드립니다',
       dek: '정보가 쏟아지는 시대, 예술 큐레이터로서 한 알의 포도를 손 안으로 배달하고자 합니다. 문화예술정보지 시선마루 발행인이 처음 인사를 드립니다.',
@@ -1997,8 +2003,8 @@
       id: 'stage-kid-with-bike',
       card: 'assets/card-stage-kid-with-bike.jpg',
       thumb: 'assets/rail-kid-with-bike.jpg',
-      cat: 'stage',
-      catLabel: '전시·공연',
+      cat: 'column',
+      catLabel: '칼럼',
       sample: false,
       title: '자전거 하나를 끝까지 놓지 않은 아이에게, 어른이 한 일',
       dek: '아빠를 찾아 매일 자전거를 달리는 열한 살 시릴과, 그 아이에게 주말마다 자기 집 문을 열어 준 미용사 사만다의 이야기. 《자전거 탄 소년》은 큰 사건 대신 한 사람이 계속 곁에 있어 주는 일이 아이를 어떻게 지탱하는지를 87분 동안 조용히 보여 줍니다.',
@@ -2058,7 +2064,7 @@
       card: 'assets/card-column-ai-reading.jpg',
       thumb: 'assets/rail-ai-reading.jpg',
       cat: 'column',
-      catLabel: '책 이야기',
+      catLabel: '칼럼',
       sample: false,
       title: '요약은 결론을 주지만, 읽기는 질문을 남깁니다',
       dek: 'AI가 줄거리를 정리해 주는 시대, 아이에게 남겨야 할 것은 요약이 아니라 질문입니다. AI를 읽기의 대신이 아니라 대화 상대로 쓰는 법과 하루 15분 루틴을 정리했습니다.',
@@ -2103,7 +2109,7 @@
       card: 'assets/card-column-doggy-poop.jpg',
       thumb: 'assets/rail-doggy-poop.jpg',
       cat: 'column',
-      catLabel: '책 이야기',
+      catLabel: '칼럼',
       sample: false,
       title: '아이는 쓸모를 배우고, 어른은 부활을 본다',
       dek: '유치부 아이도, 대학 강의실의 어른도 같은 책을 펼칩니다. 책 스스로는 자기 수준을 정하지 않습니다. 읽는 사람의 삶의 깊이와 시선만큼 책이 다가올 뿐입니다. 권정생의 《강아지똥》을 아이의 눈과 어른의 눈으로, 두 번 읽어 봅니다.',
@@ -2158,8 +2164,8 @@
     {
       id: 'stage-december-2026',
       card: 'assets/card-stage-december-2026.jpg',
-      cat: 'stage',
-      catLabel: '전시·공연',
+      cat: 'event',
+      catLabel: '행사',
       sample: false,
       title: '12월 남은 공연예술 행사 — 12월 13일부터 31일까지',
       dek: '크리스마스와 겨울방학을 앞두고 서울에서 실제로 열리는 공연 여덟 편을 골랐습니다. 값이 없는 구립 무대부터 연말 발레와 교향악까지, 아이와 어른이 함께 앉을 자리.',
@@ -2181,8 +2187,8 @@
     },
     {
       id: 'stage-free-benefits',
-      cat: 'stage',
-      catLabel: '전시·공연',
+      cat: 'info',
+      catLabel: '정보',
       sample: false,
       title: '지갑 가볍게 즐기는 12월 — 값 없이 열리는 문, 값을 낮춘 자리',
       dek: '12월 14일부터 31일까지 서울에서 값을 내지 않고 앉을 수 있는 자리와, 값을 낮춰 들어가는 문을 모았습니다. 영화관이 1만 원이 되는 날, 밤 9시까지 열리는 박물관, 전석 무료 송년음악회까지. 기관 공식 안내로 확인한 것만 적었습니다.',
@@ -2208,8 +2214,8 @@
     {
       id: 'stage-winter-musicals',
       card: 'assets/card-stage-winter-musicals.jpg',
-      cat: 'stage',
-      catLabel: '전시·공연',
+      cat: 'event',
+      catLabel: '행사',
       sample: false,
       title: '겨울방학 어린이·가족 뮤지컬 7선 — 아기상어부터 겨울왕국까지',
       dek: '12월 하순부터 3월 1일까지 서울에서 열리는 겨울방학 어린이·가족 뮤지컬 일곱 편을 공식 예매처로 확인했습니다. 12개월부터 들어갈 수 있는 이동형 참여 관람부터 2시간 15분짜리 〈겨울왕국〉까지, 아이 나이로 먼저 고르는 순서.',
@@ -2231,8 +2237,8 @@
     },
     {
       id: 'guide-subway-culture',
-      cat: 'stage',
-      catLabel: '전시·공연',
+      cat: 'info',
+      catLabel: '정보',
       sample: false,
       title: '지하철 1~9호선 타고 만나는 서울의 문화공간',
       dek: '노선마다 세 곳에서 네 곳, 모두 서른두 곳. 미술관과 박물관, 도서관과 공연장, 강 위의 섬까지 지하철 한 장으로 닿는 자리를 모았습니다. 모든 카드에 역과 출구, 도보 거리, 주소, 관람료, 휴관일을 함께 적었습니다.',
@@ -2258,8 +2264,8 @@
     {
       id: 'stage-winter-hotsprings',
       card: 'assets/card-stage-winter-hotsprings.jpg',
-      cat: 'stage',
-      catLabel: '전시·공연',
+      cat: 'travel',
+      catLabel: '여행',
       sample: false,
       title: '몸을 데우고 마음을 식히는 겨울 — 지금 가볼 만한 국내 온천 다섯 곳',
       dek: '아산 도고의 유황온천에서 울진 덕구의 원탕, 부산 동래의 도심 온천까지. 2026년 12월 현재 실제로 문을 연 다섯 곳의 물과 값, 운영시간, 그리고 그 곁에 걸어 볼 만한 문화공간 한 곳씩을 공식 안내로 확인해 정리했습니다.',
@@ -2282,8 +2288,8 @@
     {
       id: 'stage-winter-trains',
       card: 'assets/card-stage-winter-trains.jpg',
-      cat: 'stage',
-      catLabel: '전시·공연',
+      cat: 'travel',
+      catLabel: '여행',
       sample: false,
       title: '창밖의 겨울을 건너며 발끝부터 데우는 시간 — 족욕 기차여행 1박 2일',
       dek: '서해금빛열차 온돌마루에서 태백산눈축제 유황족욕, 가평 꽃차 족욕, 분천 산타마을까지. 2026년 12월 현재 실제 운행 시각과 예약 가능한 상품, 확인해야 할 점까지 한 지면에 정리했습니다.',
@@ -2330,8 +2336,8 @@
     {
       id: 'stage-kids-indoor',
       card: 'assets/card-stage-kids-indoor.jpg',
-      cat: 'stage',
-      catLabel: '전시·공연',
+      cat: 'info',
+      catLabel: '정보',
       sample: false,
       title: '추운 날, 아이 손 잡고 들어가기 좋은 방 — 서울 실내 체험관 다섯 곳',
       dek: '36개월부터 열 살까지의 서울상상나라에서, 취학 전만 받는 송파책박물관 북키움까지. 2026년 12월 현재 문을 연 다섯 곳의 나이 기준과 예약이 열리는 시각, 값과 휴관일을 기관 공식 안내로 확인해 정리했습니다.',
@@ -2366,6 +2372,11 @@
   var readerBody = document.getElementById('readerBody');
   var readerFoot = document.getElementById('readerFoot');
   var readerCat = document.getElementById('readerCat');
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var searchClear = document.getElementById('searchClear');
+  var searchNoteEl = document.getElementById('searchNote');
+  var latestTitle = document.getElementById('latestTitle');
   var readerProgress = document.getElementById('readerProgress');
   var readerClose = document.getElementById('readerClose');
   var copyBtn = document.getElementById('copyLink');
@@ -2389,7 +2400,7 @@
     }
   );
 
-  var state = { filter: 'all', current: null };
+  var state = { filter: 'all', query: '', current: null };
   var openedFromPage = false;
   var landedOnArticle = false;
 
@@ -2490,14 +2501,81 @@
     return '<span>' + a.reporter + '</span><span class="dot"></span><span>' + a.readMin + '분</span>';
   }
 
+  function catBadgeHTML(a, extra) {
+    return '<span class="cat cat--' + a.cat + '">' + a.catLabel + extra + '</span>';
+  }
+
   function kickerHTML(a) {
-    return '<p class="kicker">' + a.catLabel + (a.sample ? ' · 샘플' : '') +
-      '<span class="kicker__sep" aria-hidden="true">|</span>' +
+    return '<p class="kicker">' + catBadgeHTML(a, a.sample ? ' · 샘플' : '') +
+      '<span class="kicker__sep" aria-hidden="true">·</span>' +
       '<time datetime="' + a.date + '">' + a.dateLabel + '</time></p>';
   }
 
+  /* ---------------------------------------------------------
+     검색 — 제목·부제·본문·카테고리·소개 문장을 한꺼번에 훑습니다
+     --------------------------------------------------------- */
+  var SEARCH_DEBOUNCE = 120;
+
+  function stripTags(html) {
+    return String(html || '').replace(/<[^>]*>/g, ' ');
+  }
+
+  /* 기사 하나에서 검색에 쓸 글을 미리 한 덩어리로 모아 둡니다. */
+  function searchIndex(a) {
+    if (a._idx) return a._idx;
+    var parts = [a.title, a.dek, a.catLabel, a.alt, a.caption];
+    if (a.summary) parts = parts.concat(a.summary);
+    parts.push(stripTags(a.body));
+    a._idx = parts.join(' ').replace(/\s+/g, ' ').toLowerCase();
+    return a._idx;
+  }
+
+  function normalizeQuery(q) {
+    return String(q || '').replace(/^\s+|\s+$/g, '').toLowerCase();
+  }
+
+  /* 검색어를 낱말 단위로 나눠 모두 들어 있는 기사만 남깁니다 (띄어쓰기 = 그리고). */
+  function matchArticle(a, terms) {
+    var hay = searchIndex(a);
+    for (var i = 0; i < terms.length; i++) {
+      if (hay.indexOf(terms[i]) < 0) return false;
+    }
+    return true;
+  }
+
+  function escapeRe(s) {
+    return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  }
+
+  function escapeHTML(s) {
+    return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  }
+
+  /* 결과 카드에서 검색어를 형광 표시 — 처음 나오는 한 곳만 */
+  function markHTML(text, terms) {
+    if (!terms || !terms.length || !text) return text;
+    var lower = text.toLowerCase();
+    var hitAt = -1, hitLen = 0;
+    for (var i = 0; i < terms.length; i++) {
+      var at = lower.indexOf(terms[i]);
+      if (at >= 0 && (hitAt < 0 || at < hitAt)) { hitAt = at; hitLen = terms[i].length; }
+    }
+    if (hitAt < 0) return text;
+    return escapeHTML(text.slice(0, hitAt)) + '<mark class="hit">' +
+      escapeHTML(text.substr(hitAt, hitLen)) + '</mark>' +
+      escapeHTML(text.slice(hitAt + hitLen));
+  }
+
+  /* 리드 기사에는 '한눈에 보기'의 앞 두 줄을 함께 걸어 지면을 채웁니다. */
+  function leadPointsHTML(a) {
+    if (!a.summary || !a.summary.length) return '';
+    return '<ul class="lead__points">' + a.summary.slice(0, 2).map(function (t) {
+      return '<li>' + t + '</li>';
+    }).join('') + '</ul>';
+  }
+
   /* 이번 호 지면의 첫 기사 — 사진과 텍스트를 나란히 놓는 2단 리드 */
-  function leadHTML(a) {
+  function leadHTML(a, terms) {
     return [
       '<article class="lead reveal">',
       '<a class="lead__link" href="#/article/', a.id, '">',
@@ -2507,8 +2585,9 @@
       '</figure>',
       '<div class="lead__text">',
       kickerHTML(a),
-      '<h3 class="lead__title">', a.title, '</h3>',
-      '<p class="lead__dek">', a.dek, '</p>',
+      '<h3 class="lead__title">', markHTML(a.title, terms), '</h3>',
+      '<p class="lead__dek">', markHTML(a.dek, terms), '</p>',
+      leadPointsHTML(a),
       '<p class="lead__by">', bylineHTML(a), '</p>',
       '</div>',
       '</a>',
@@ -2516,38 +2595,76 @@
     ].join('');
   }
 
-  function storyHTML(a, i) {
+  function storyHTML(a, i, terms) {
     return [
       '<article class="story reveal" style="transition-delay:', (i * 40), 'ms">',
       '<a class="story__link" href="#/article/', a.id, '">',
       '<figure class="story__figure">',
       '<img src="', (a.card || a.photo), '" alt="', a.alt, '" width="720" height="540" loading="lazy">',
+      a.isCover ? '<span class="story__badge story__badge--cover">표지 기사</span>' : '',
       a.sample ? '<span class="story__badge">샘플</span>' : '',
       '</figure>',
       kickerHTML(a),
-      '<h3 class="story__title">', a.title, '</h3>',
-      '<p class="story__dek">', a.dek, '</p>',
+      '<h3 class="story__title">', markHTML(a.title, terms), '</h3>',
+      '<p class="story__dek">', markHTML(a.dek, terms), '</p>',
       '<p class="story__by">', bylineHTML(a), '</p>',
       '</a>',
       '</article>'
     ].join('');
   }
 
-  function renderList() {
-    var list = ARTICLES.filter(function (a) {
-      /* 표지 기사(창간사)는 히어로에만 놓고, 목록은 지면 기사로 채웁니다. */
-      if (a.cat === 'cover') return false;
-      return state.filter === 'all' || a.cat === state.filter;
+  /* 탭 옆 편수 — 기사 데이터에서 바로 세어 늘 정확하게 */
+  function renderCounts() {
+    var counts = { all: ARTICLES.length };
+    CAT_ORDER.forEach(function (c) { counts[c] = 0; });
+    ARTICLES.forEach(function (a) {
+      if (counts[a.cat] === undefined) counts[a.cat] = 0;
+      counts[a.cat] += 1;
     });
+    Array.prototype.forEach.call(document.querySelectorAll('[data-count]'), function (el) {
+      var c = el.getAttribute('data-count');
+      el.textContent = String(counts[c] || 0);
+    });
+  }
 
-    /* 첫 기사는 사진 + 텍스트 2단 리드로, 나머지는 3단 지면으로 */
-    var rest = list.slice(1).map(storyHTML).join('');
-    grid.innerHTML = (list.length ? leadHTML(list[0]) : '') +
-      (rest ? '<div class="grid3">' + rest + '</div>' : '');
+  function renderList() {
+    var q = normalizeQuery(state.query);
+    var terms = q ? q.split(/\s+/) : [];
+
+    var list;
+    if (terms.length) {
+      /* 검색은 지금 보고 있는 탭과 상관없이 전체 지면에서 찾습니다. */
+      list = ARTICLES.filter(function (a) { return matchArticle(a, terms); });
+    } else {
+      list = ARTICLES.filter(function (a) {
+        return state.filter === 'all' || a.cat === state.filter;
+      });
+    }
+
+    /* 표지 기사(창간사)는 위쪽 커버 스토리와 겹치므로 리드 자리에는 놓지 않습니다. */
+    var lead = null, rest = [];
+    list.forEach(function (a) {
+      if (!lead && !a.isCover) lead = a;
+      else rest.push(a);
+    });
+    if (!lead && list.length) { lead = list[0]; rest = list.slice(1); }
+
+    var restHTML = rest.map(function (a, i) { return storyHTML(a, i, terms); }).join('');
+    grid.innerHTML = (lead ? leadHTML(lead, terms) : '') +
+      (restHTML ? '<div class="grid3">' + restHTML + '</div>' : '');
     grid.setAttribute('aria-labelledby', 'tab-' + (CAT_LABEL[state.filter] ? state.filter : 'all'));
 
-    statusEl.textContent = CAT_LABEL[state.filter] + ' ' + list.length + '편';
+    if (latestTitle) latestTitle.textContent = terms.length ? '검색 결과' : '이번 호 지면';
+
+    if (terms.length) {
+      statusEl.textContent = '‘' + state.query.trim() + '’ 검색 결과 ' + list.length + '편';
+      emptyEl.textContent = '‘' + state.query.trim() + '’에 해당하는 기사를 찾지 못했습니다. 다른 낱말로 찾아보세요.';
+    } else {
+      statusEl.textContent = CAT_LABEL[state.filter] + ' ' + list.length + '편';
+      emptyEl.textContent = '이 카테고리에 아직 발행된 기사가 없습니다.';
+    }
     emptyEl.hidden = list.length !== 0;
+    if (searchNoteEl) searchNoteEl.hidden = !terms.length;
 
     var cards = grid.querySelectorAll('.reveal');
     if ('IntersectionObserver' in window) {
@@ -2634,9 +2751,27 @@
     }
   }
 
+  /* 검색창 비우기 — 보던 지면 목록으로 돌아갑니다 */
+  function resetSearchInput() {
+    state.query = '';
+    if (searchInput) searchInput.value = '';
+    if (searchClear) searchClear.hidden = true;
+  }
+
+  function clearSearch() {
+    resetSearchInput();
+    renderList();
+  }
+
+  function syncSearchClear() {
+    if (!searchClear) return;
+    searchClear.hidden = !normalizeQuery(searchInput ? searchInput.value : state.query);
+  }
+
   function setFilter(cat, updateHash) {
     if (!CAT_LABEL[cat]) cat = 'all';
     state.filter = cat;
+    if (state.query) resetSearchInput();
     var activeTab = null;
     tabs.forEach(function (t) {
       var on = t.getAttribute('data-cat') === cat;
@@ -2689,7 +2824,7 @@
   function articleHTML(a) {
     return [
       articleFigureHTML(a),
-      '<p class="article__cat">', a.catLabel, a.sample ? ' · 샘플 원고' : '', '</p>',
+      '<p class="article__cat">', catBadgeHTML(a, a.sample ? ' · 샘플 원고' : ''), '</p>',
       '<h1 class="article__title" id="readerTitle">', a.title, '</h1>',
       '<p class="article__dek">', a.dek, '</p>',
       '<div class="article__byline">',
@@ -2748,6 +2883,7 @@
     if (!a) return;
 
     state.current = id;
+    readerCat.className = 'reader__cat cat cat--' + a.cat;
     readerCat.textContent = a.catLabel + (a.sample ? ' · 샘플' : '');
     readerBody.innerHTML = articleHTML(a);
     readerBody.insertAdjacentHTML('beforeend', feedbackHTML(a));
@@ -2826,8 +2962,10 @@
 
     if (reader.open) closeArticle();
 
-    var cat = r.seg === 'category' && CAT_LABEL[r.val] ? r.val : 'all';
+    var val = LEGACY_CAT[r.val] || r.val;
+    var cat = r.seg === 'category' && CAT_LABEL[val] ? val : 'all';
     if (cat !== state.filter) setFilter(cat, false);
+    if (state.query) { resetSearchInput(); renderList(); }
   }
 
   /* ---------------------------------------------------------
@@ -2850,6 +2988,57 @@
       }
     });
   });
+
+  /* ---------------------------------------------------------
+     검색창 — 입력하는 대로 결과를 바로 갈아 끼웁니다
+     --------------------------------------------------------- */
+  var searchTimer = null;
+
+  function runSearch() {
+    var q = searchInput ? searchInput.value : '';
+    state.query = q;
+    syncSearchClear();
+    renderList();
+  }
+
+  if (searchInput) {
+    searchInput.addEventListener('input', function () {
+      clearTimeout(searchTimer);
+      searchTimer = setTimeout(runSearch, SEARCH_DEBOUNCE);
+    });
+    /* 한글 조합 중에는 기다렸다가, 조합이 끝나면 바로 */
+    searchInput.addEventListener('compositionend', function () {
+      clearTimeout(searchTimer);
+      runSearch();
+    });
+    searchInput.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') {
+        e.preventDefault();
+        clearTimeout(searchTimer);
+        resetSearchInput();
+        renderList();
+      }
+    });
+  }
+
+  if (searchForm) {
+    searchForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      clearTimeout(searchTimer);
+      runSearch();
+      var latest = document.getElementById('latest');
+      if (latest && state.query) latest.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  }
+
+  if (searchClear) {
+    searchClear.addEventListener('click', function () {
+      clearTimeout(searchTimer);
+      resetSearchInput();
+      renderList();
+      if (searchInput) searchInput.focus();
+    });
+  }
 
   readerClose.addEventListener('click', requestClose);
 
@@ -2923,7 +3112,18 @@
   var yearEl = document.getElementById('year');
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());
 
+  /* 좁은 화면에서는 검색창 안내말을 짧게 (입력칸이 잘리지 않도록) */
+  var SEARCH_HINT_FULL = '검색어를 입력하세요 — 예: 온천, 뮤지컬, 박물관';
+  var SEARCH_HINT_SHORT = '검색어 — 온천, 뮤지컬, 박물관';
+  function syncSearchHint() {
+    if (!searchInput) return;
+    searchInput.setAttribute('placeholder', window.innerWidth <= 560 ? SEARCH_HINT_SHORT : SEARCH_HINT_FULL);
+  }
+  syncSearchHint();
+  window.addEventListener('resize', syncSearchHint);
+
   /* 시작 */
+  renderCounts();
   renderFrontRail();
   renderStageList();
   renderList();

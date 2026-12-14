@@ -3,11 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#f6f1e7">
+<meta name="theme-color" content="#ffffff">
 <title>서울 박물관 지도</title>
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;700&display=swap">
 <style>
   :root{
-    --paper:#f6f1e7; --paper2:#efe6d6; --paper3:#e6dcc7;
+    --paper:#ffffff; --paper2:#f5f7f9; --paper3:#eef1f3;
     --ink:#1d1b18; --ink2:#5b5348; --ink3:#8a7c66;
     --terra:#b84a2f; --terra-soft:#d9a08c;
     --water:#c7d9dd; --water2:#dcebee;
@@ -24,7 +27,7 @@
     -webkit-font-smoothing:antialiased;
     padding-bottom:calc(24px + env(safe-area-inset-bottom));
   }
-  h1,h2,h3,.serif{font-family:'Hahmlet','Nanum Myeongjo',serif;font-weight:600;letter-spacing:-.01em}
+  h1,h2,h3,.serif{font-family:'Noto Serif KR','Hahmlet','Nanum Myeongjo',serif;font-weight:600;letter-spacing:-.01em}
 
   /* ── 머리글 ───────────────────────────── */
   .mast{padding:calc(18px + env(safe-area-inset-top)) var(--pad) 0;}
@@ -43,7 +46,7 @@
   /* ── 필터 칩 ───────────────────────────── */
   .chips{
     position:sticky; top:0; z-index:30;
-    background:linear-gradient(var(--paper) 72%, rgba(246,241,231,0));
+    background:linear-gradient(var(--paper) 72%, rgba(255,255,255,0));
     padding:12px var(--pad) 10px;
     display:flex; gap:8px; overflow-x:auto; -webkit-overflow-scrolling:touch;
     scrollbar-width:none;
@@ -127,14 +130,14 @@
   .mapctl{position:absolute;top:10px;right:10px;display:flex;gap:6px;z-index:12}
   .mapbtn{
     appearance:none;cursor:pointer;font-family:inherit;font-size:12px;
-    background:rgba(246,241,231,.94);color:var(--ink);
+    background:rgba(255,255,255,.94);color:var(--ink);
     border:1px solid var(--line);border-radius:999px;padding:7px 12px;
     box-shadow:0 2px 6px -3px rgba(29,27,24,.4);
   }
   .mapbtn[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
   .legend{
     position:absolute;left:10px;bottom:8px;margin:0;font-size:10.5px;color:var(--ink3);
-    background:rgba(246,241,231,.86);padding:3px 8px;border-radius:2px;line-height:1.35;
+    background:rgba(255,255,255,.86);padding:3px 8px;border-radius:2px;line-height:1.35;
   }
   .legend i{display:inline-block;width:7px;height:7px;border-radius:50%;border:1.5px solid var(--terra);margin-right:4px;vertical-align:1px}
 
@@ -173,7 +176,7 @@
     padding:9px 0;border-bottom:1px solid var(--line2);font-size:13px}
   .facts dt{color:var(--ink3);font-size:12px;letter-spacing:.02em;margin:0;padding-top:1px}
   .facts dd{margin:0;color:var(--ink)}
-  .note{margin:0 0 12px;padding:9px 11px;background:#fbf3ea;border-left:2px solid var(--terra-soft);
+  .note{margin:0 0 12px;padding:9px 11px;background:#f7f8fa;border-left:2px solid var(--terra-soft);
     font-size:12px;color:var(--ink2)}
   .intro{margin:0 0 16px;font-size:14px;color:var(--ink2);line-height:1.6}
   .acts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:14px}
@@ -196,7 +199,7 @@
   .src{font-size:11px;color:var(--ink3);line-height:1.5;margin:0}
   .close{
     position:absolute;right:10px;top:12px;width:34px;height:34px;border-radius:50%;
-    border:1px solid var(--line);background:rgba(246,241,231,.95);color:var(--ink);
+    border:1px solid var(--line);background:rgba(255,255,255,.95);color:var(--ink);
     font-size:16px;line-height:1;cursor:pointer;z-index:2;
   }
   .sheet[data-empty="true"] .close{display:none}
@@ -584,7 +587,7 @@ SPOTS.forEach(s => {
 
   const ring = document.createElementNS('http://www.w3.org/2000/svg','circle');
   ring.setAttribute('r','5');
-  ring.setAttribute('fill','#f6f1e7');
+  ring.setAttribute('fill','#ffffff');
   ring.setAttribute('stroke','#b84a2f');
   ring.setAttribute('stroke-width','2.2');
   mapg.appendChild(ring);
