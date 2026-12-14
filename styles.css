@@ -1238,6 +1238,23 @@ mark.hit { background: #ffe1b8; color: var(--ink); border-radius: 3px; padding: 
   margin: 22px 0 0; padding: 18px 20px 19px;
   background: var(--paper-2); border: 0; border-radius: var(--r-md);
 }
+.summary--highlight {
+  background: #fffdf2;
+  border-left: 4px solid #f4d03f;
+  border-radius: 0 var(--r-md) var(--r-md) 0;
+  box-shadow: 0 2px 10px rgba(244, 208, 63, .12);
+}
+.summary--highlight .summary__kicker { color: #8a5b00; }
+.summary--highlight .summary__list li::before { color: #d4a017; }
+mark.hl {
+  background: linear-gradient(180deg, transparent 42%, rgba(254, 240, 138, .92) 42%, rgba(254, 240, 138, .92) 92%, transparent 92%);
+  color: inherit;
+  padding: 0 3px;
+  border-radius: 2px;
+  font-weight: 600;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
 .summary__kicker { color: var(--accent-ink); letter-spacing: .06em; }
 .summary__list { gap: 6px; }
 .summary__list li::before { color: var(--accent); content: "·"; font-weight: 700; left: 2px; }
