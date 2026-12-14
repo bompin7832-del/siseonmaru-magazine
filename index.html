@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;700;800;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&family=Noto+Serif+KR:wght@900&display=swap">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -36,8 +36,20 @@
   </div>
 </header>
 
-<nav class="sections" aria-label="기사 카테고리와 상설 코너">
+<nav class="sections" aria-label="기사 검색과 카테고리">
   <div class="wrap">
+    <div class="searchrow">
+      <form class="search" id="searchForm" role="search" autocomplete="off" action="#" onsubmit="return false">
+        <label class="visually-hidden" for="searchInput">기사 검색</label>
+        <span class="search__icon" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="6.8" cy="6.8" r="4.8" stroke="currentColor" stroke-width="1.7"/><path d="M10.4 10.4L14.4 14.4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        </span>
+        <input class="search__input" id="searchInput" type="search" name="q" placeholder="검색어를 입력하세요 — 예: 온천, 뮤지컬, 박물관, 강아지똥" aria-controls="articleGrid" enterkeyhint="search">
+        <button class="search__clear" type="button" id="searchClear" aria-label="검색어 지우기" hidden>
+          <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 1l10 10M11 1L1 11" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>
+        </button>
+      </form>
+    </div>
     <div class="sections__row">
       <div class="tabs" role="tablist" aria-label="기사 카테고리">
         <button class="tab" type="button" role="tab" id="tab-all" data-cat="all" aria-selected="true" aria-controls="articleGrid" tabindex="0">전체 <span class="tab__n" data-count="all">11</span></button>
@@ -46,16 +58,6 @@
         <button class="tab" type="button" role="tab" id="tab-travel" data-cat="travel" aria-selected="false" aria-controls="articleGrid" tabindex="-1">여행 <span class="tab__n" data-count="travel">2</span></button>
         <button class="tab" type="button" role="tab" id="tab-info" data-cat="info" aria-selected="false" aria-controls="articleGrid" tabindex="-1">정보 <span class="tab__n" data-count="info">3</span></button>
       </div>
-      <form class="search" id="searchForm" role="search" autocomplete="off" action="#" onsubmit="return false">
-        <label class="visually-hidden" for="searchInput">기사 검색</label>
-        <span class="search__icon" aria-hidden="true">
-          <svg width="15" height="15" viewBox="0 0 16 16" fill="none"><circle cx="6.8" cy="6.8" r="4.8" stroke="currentColor" stroke-width="1.6"/><path d="M10.4 10.4L14.4 14.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-        </span>
-        <input class="search__input" id="searchInput" type="search" name="q" placeholder="검색어를 입력하세요 — 예: 온천, 뮤지컬, 박물관" aria-controls="articleGrid" enterkeyhint="search">
-        <button class="search__clear" type="button" id="searchClear" aria-label="검색어 지우기" hidden>
-          <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 1l10 10M11 1L1 11" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>
-        </button>
-      </form>
       <div class="mapnav" role="group" aria-label="상설 코너 지도">
         <a class="mapnav__link" href="museum-map/">서울 박물관 지도 <span class="mapnav__arrow" aria-hidden="true">↗</span></a>
         <a class="mapnav__link" href="subway-map/">지하철 1~9호선 문화공간 지도 <span class="mapnav__arrow" aria-hidden="true">↗</span></a>

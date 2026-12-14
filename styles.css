@@ -24,9 +24,10 @@
   --cat-travel: #1f6144;
   --cat-info: #87570a;
 
-  --display: "Noto Serif KR", "Nanum Myeongjo", "Apple SD Gothic Neo", serif;
-  --read: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
-  --sans: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Noto Sans CJK KR", "Malgun Gothic", "Segoe UI", sans-serif;
+  --masthead: "Noto Serif KR", "Nanum Myeongjo", serif;
+  --display: "Pretendard", "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --read: "Pretendard", "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --sans: "Pretendard", "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans CJK KR", "Malgun Gothic", "Segoe UI", sans-serif;
 
   --wrap: 1180px;
   --pad: clamp(18px, 2.4vw, 34px);
@@ -90,7 +91,7 @@ ul, ol { padding: 0; list-style: none; }
 }
 .mast__name {
   display: block;
-  font-family: var(--display); font-weight: 900;
+  font-family: var(--masthead); font-weight: 900;
   font-size: clamp(2.8rem, 1.3rem + 4.9vw, 4.8rem);
   line-height: 1.02; letter-spacing: .07em; text-indent: .07em;
   color: var(--ink);
@@ -130,13 +131,16 @@ ul, ol { padding: 0; list-style: none; }
 .tab[aria-selected="true"] { color: var(--ink); font-weight: 800; border-bottom-color: var(--ink); }
 .tab[aria-selected="true"] .tab__n { color: var(--accent); }
 
-/* 검색창 — 내비 가운데, 입력하는 대로 기사가 걸러집니다 */
+/* 검색창 — 내비 최상단 전용 줄, 입력하는 대로 기사가 걸러집니다 */
+.searchrow {
+  padding: 10px 0 9px;
+  border-bottom: 1px solid var(--hair-soft);
+}
 .search {
-  position: relative; display: flex; align-items: center; gap: 7px;
-  flex: 0 1 336px; min-width: 190px;
-  padding: 0 clamp(9px, 1vw, 12px);
-  margin: 6px 0 7px;
-  border: 1px solid var(--ink); background: var(--paper);
+  position: relative; display: flex; align-items: center; gap: 9px;
+  width: 100%; max-width: 640px; margin: 0 auto;
+  padding: 0 14px;
+  border: 1.5px solid var(--ink); background: var(--paper);
   transition: box-shadow .18s var(--ease), border-color .18s var(--ease);
 }
 .search:focus-within { box-shadow: 0 0 0 3px rgba(14, 16, 18, .13); }
@@ -1154,8 +1158,6 @@ mark.hit { background: #ffe9a9; color: inherit; padding: 0 .06em; }
 .article__figure--subway img { aspect-ratio: 4 / 3; object-fit: cover; background: var(--paper-2); }
 
 @media (max-width: 1120px) {
-  /* 좁아지면 검색창이 다음 줄로 내려옵니다 */
-  .search { flex: 1 1 100%; order: 3; margin-top: 0; margin-bottom: 9px; }
   .sections__row { padding-bottom: 2px; }
 }
 
@@ -1191,11 +1193,11 @@ mark.hit { background: #ffe9a9; color: inherit; padding: 0 .06em; }
 
 @media (max-width: 760px) {
   .sections__row { gap: 0; }
+  .searchrow { padding: 8px 0; }
   .tabs { flex: 1 1 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
   .tabs::-webkit-scrollbar { display: none; }
-  .search { order: 2; flex: 1 1 100%; margin: 2px 0 10px; }
   .mapnav {
-    order: 3; flex: 1 1 100%; gap: 0 14px;
+    flex: 1 1 100%; gap: 0 14px;
     padding-top: 2px; border-top: 1px solid var(--hair-soft);
   }
   .mapnav__link { padding: 8px 0 8px; margin-bottom: 0; font-size: .72rem; }
