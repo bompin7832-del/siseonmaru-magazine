@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>시선마루 · 문화예술정보지</title>
+<meta name="description" content="문화예술정보지 시선마루는 학교와 도서관에서 창작자와 관객을 잇는 문화예술기획 브랜드 시선마루의 인터넷신문입니다. 창작자 인터뷰, 전시·공연, 책 이야기, 문화시민 기자단.">
+<meta name="theme-color" content="#F7F2E8">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="시선마루">
+<meta property="og:title" content="시선마루 · 문화예술정보지">
+<meta property="og:description" content="마루 끝에 앉아 처음 인사를 드립니다. 창간사와 《강아지똥》·《자전거 탄 소년》, AI 시대의 자녀 독서, 12월 공연과 무료·할인 혜택, 겨울 온천과 기차여행, 어린이 실내체험관, 겨울방학 뮤지컬, 지하철 1~9호선 문화공간, 상설 박물관·지하철 지도까지 11편. 문화예술정보지 시선마루 창간호.">
+<meta property="og:url" content="https://siseonmaru.com/">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Nanum+Myeongjo:wght@400;700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">본문 바로가기</a>
+
+<header class="mast">
+  <div class="wrap">
+    <div class="mast__top">
+      <p class="mast__issue">창간호 · 제1호 <span class="mast__sep" aria-hidden="true">|</span> 2026년 12월 14일 월요일</p>
+      <p class="mast__staff">발행·편집 최하진 <span class="mast__sep" aria-hidden="true">|</span> 문화시민 기자단</p>
+    </div>
+    <div class="mast__name-wrap">
+      <a class="mast__name" href="#/" aria-label="시선마루 홈">시선마루</a>
+      <p class="mast__tag">문화예술정보지</p>
+    </div>
+  </div>
+</header>
+
+<nav class="sections" aria-label="기사 카테고리와 상설 코너">
+  <div class="wrap">
+    <div class="tabs" role="tablist" aria-label="기사 카테고리">
+      <button class="tab" type="button" role="tab" id="tab-all" data-cat="all" aria-selected="true" aria-controls="articleGrid" tabindex="0">전체</button>
+      <button class="tab" type="button" role="tab" id="tab-interview" data-cat="interview" aria-selected="false" aria-controls="articleGrid" tabindex="-1">창작자 인터뷰</button>
+      <button class="tab" type="button" role="tab" id="tab-stage" data-cat="stage" aria-selected="false" aria-controls="articleGrid" tabindex="-1">전시·공연</button>
+      <button class="tab" type="button" role="tab" id="tab-column" data-cat="column" aria-selected="false" aria-controls="articleGrid" tabindex="-1">책 이야기</button>
+      <button class="tab" type="button" role="tab" id="tab-crew" data-cat="crew" aria-selected="false" aria-controls="articleGrid" tabindex="-1">문화시민 기자단</button>
+    </div>
+    <div class="mapnav" role="group" aria-label="상설 코너 지도">
+      <a class="mapnav__link" href="museum-map/">서울 박물관 지도 <span class="mapnav__arrow" aria-hidden="true">↗</span></a>
+      <a class="mapnav__link" href="subway-map/">지하철 1~9호선 문화공간 지도 <span class="mapnav__arrow" aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</nav>
+
+<main id="main">
+  <div class="wrap">
+
+    <section class="front" aria-labelledby="coverTitle">
+      <article class="front__lead">
+        <figure class="front__figure front__figure--archive">
+          <div class="archive">
+            <div class="archive__plate">
+              <img src="assets/archive-both.jpg" alt="《말뚝이》 발행본 여러 부와 그 아래에 나란히 놓인 1987년 창간 《문화통신》 실물" width="420" height="560">
+              <p class="archive__label">《말뚝이》·《문화통신》</p>
+            </div>
+            <div class="archive__plate">
+              <img src="assets/archive-munhwa-inside.jpg" alt="《문화통신》 펼친 내지" width="420" height="560">
+              <p class="archive__label">《문화통신》 내지</p>
+            </div>
+            <div class="archive__plate">
+              <img src="assets/archive-malttugi-inside.jpg" alt="《말뚝이》 펼친 내지 — 〈빌리 엘리어트〉, 〈 1일 연극 체험학교〉" width="420" height="315">
+              <p class="archive__label">《말뚝이》 내지</p>
+            </div>
+          </div>
+          <figcaption>
+            <span class="cap">1987년 부산에서 창간한 《문화통신》과, 그 뒤를 이은 《말뚝이》의 실물 발행본과 펼친 내지. 시선마루는 이 두 지면의 세 번째 걸음입니다.</span>
+            <span class="credit">사진 · 최하진 제공</span>
+          </figcaption>
+        </figure>
+        <p class="kicker">커버 스토리 · 창간사</p>
+        <h1 class="front__head" id="coverTitle">마루 끝에 앉아,<br>처음 인사를 드립니다</h1>
+        <div class="front__lede">
+          <p>정보가 쏟아지는 시대, 시선마루는 그 많은 정보 속에서 빛나는 것을 골라 전하는 예술 큐레이터가 되려 합니다. 1987년 《문화통신》, 2020년 《말뚝이》로 걸어 온 세 번째 걸음 — 창작자와 관객이 같은 높이에 앉는 평평한 마루를 이번 겨울 엽니다.</p>
+          <p>신발을 벗고 오르면 누구나 같은 높이에 앉는 평평한 마루처럼, 창작자와 관객이 한자리에 모여 시선을 나누는 것이 시선마루가 꿈꾸는 풍경입니다. 지면에는 화려한 소식보다 한 사람의 작업을 오래 들여다본 글을 싣겠습니다.</p>
+        </div>
+        <div class="front__foot">
+          <p class="front__byline">최하진 발행인 · 2026. 12. 14.</p>
+          <div class="front__actions">
+            <a class="btn btn--primary" href="#/article/changgan" data-article="changgan">창간사 전문 읽기</a>
+            <button class="btn btn--ghost" type="button" data-scroll="#reporter">문화시민 기자단 1기 모집</button>
+          </div>
+        </div>
+      </article>
+
+      <aside class="front__rail" aria-label="이번 호 주요 특집">
+        <h2 class="railhead">이번 호 주요 특집</h2>
+        <ol class="raillist" id="featureList"></ol>
+
+        <div class="railbox">
+          <h2 class="railhead railhead--boxed">12월 괄목할 공연</h2>
+          <ol class="picklist" id="pickList"></ol>
+          <a class="linkmore" href="#/article/stage-december-2026" data-article="stage-december-2026">12월 공연 캘린더 전체 보기</a>
+        </div>
+
+        <div class="railbox" id="maps">
+          <h2 class="railhead railhead--boxed">상설 코너 · 지도로 보기</h2>
+          <ol class="maplist">
+            <li class="maplist__item">
+              <a class="maplist__link" href="museum-map/">
+                <span class="maplist__cat">서울 산책</span>
+                <span class="maplist__name">서울 박물관 지도 <span class="maplist__arrow" aria-hidden="true">↗</span></span>
+                <span class="maplist__meta">사진 핀 열 곳 · 관람료·휴관일·가는 길</span>
+              </a>
+            </li>
+            <li class="maplist__item">
+              <a class="maplist__link" href="subway-map/">
+                <span class="maplist__cat">창간특집</span>
+                <span class="maplist__name">지하철 1~9호선 문화공간 지도 <span class="maplist__arrow" aria-hidden="true">↗</span></span>
+                <span class="maplist__meta">노선별 32곳 · 역·출구·도보 거리</span>
+              </a>
+            </li>
+          </ol>
+          <p class="maplist__note">로그인 없이 바로 열립니다. 휴대폰에서도 같은 지도입니다.</p>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section" id="latest" aria-labelledby="latestTitle">
+      <div class="section__head">
+        <h2 id="latestTitle">이번 호 지면</h2>
+        <p class="section__note" id="filterStatus" aria-live="polite">전체 10편</p>
+      </div>
+      <div class="sheetgrid" id="articleGrid" role="tabpanel" aria-labelledby="tab-all"></div>
+      <p class="empty" id="emptyState" hidden>이 카테고리에 아직 발행된 기사가 없습니다.</p>
+      <noscript>
+        <p class="empty">기사 목록을 보려면 브라우저의 자바스크립트를 켜 주세요.</p>
+      </noscript>
+    </section>
+
+    <section class="calbox" id="stage-calendar" aria-labelledby="stageCalTitle">
+      <div class="calbox__head">
+        <h2 id="stageCalTitle">12월 공연 캘린더</h2>
+        <p class="calbox__note">2026. 12. 13 ~ 12. 31 · 서울</p>
+      </div>
+      <ol class="postergrid" id="stageList"></ol>
+      <div class="calbox__foot">
+        <a class="linkmore" href="#/article/stage-december-2026" data-article="stage-december-2026">특집 기사로 자세히 보기</a>
+        <p class="calbox__src">일정·장소·관람 연령·요금은 2026년 12월 12일 각 기관 공식 공연 안내 기준입니다. 포스터는 각 기관의 공식 공연 안내 페이지·공식 예매처에서 받았습니다.</p>
+      </div>
+    </section>
+
+    <section class="crew" id="reporter" aria-labelledby="crewTitle">
+      <div class="crew__inner">
+        <div>
+          <p class="kicker">시선마루 문화시민 기자단</p>
+          <h2 class="crew__lead" id="crewTitle">글을 잘 쓰는 사람보다,<br><em>오래 바라보는 사람</em>을 기다립니다</h2>
+          <p class="crew__text">
+            시선마루의 문화시민 기자단은 나이도, 전공도, 경력도 묻지 않습니다. 학생과 직장인, 창작자와 문화애호가가
+            같은 마루에 앉아 전시와 공연, 문학의 현장을 함께 기록합니다. 쓰는 일이 처음이어도 괜찮습니다.
+            취재부터 편집까지 함께합니다.
+          </p>
+          <div class="crew__actions">
+            <span class="chip">1기 모집 · 2027년 1월 예정</span>
+            <button class="btn btn--dark" type="button" data-open="apply">모집 요강 초안 보기</button>
+          </div>
+        </div>
+        <dl class="crew__list">
+          <div class="crew__row">
+            <dt>누구나</dt>
+            <dd>나이·전공·경력과 상관없이, 문화예술 현장을 기록하고 싶은 사람이라면 누구나 지원할 수 있습니다.</dd>
+          </div>
+          <div class="crew__row">
+            <dt>무엇을</dt>
+            <dd>전시·공연 리뷰, 창작자 인터뷰, 책 이야기, 사진과 짧은 영상. 한 사람이 한 달에 한 편이면 충분합니다.</dd>
+          </div>
+          <div class="crew__row">
+            <dt>어떻게</dt>
+            <dd>온라인 편집회의에서 주제를 함께 정하고, 편집부 검수를 거쳐 최종 채택·발행된 원고(매주 1편 선정)에는 기자 이름과 함께 원고료 5만 원을 드립니다.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="bizbox" id="partners" aria-labelledby="bizTitle">
+      <div class="bizbox__head">
+        <p class="kicker">함께 여는 문화와 무대</p>
+        <h2 class="bizbox__title" id="bizTitle">사계절 예술관 · 공간21 프로덕션 안내</h2>
+      </div>
+      <div class="bizbox__grid">
+        <article class="bizcard">
+          <p class="bizcard__tag">시선마루 · 문화예술기획</p>
+          <h3 class="bizcard__name">사계절 예술관</h3>
+          <p class="bizcard__desc">관공서·학교·기관을 찾아가는 문화예술 프로그램 기획부터 운영, 현장 진행까지 함께 맡아 엽니다.</p>
+          <dl class="bizcard__meta">
+            <div><dt>주요 분야</dt><dd>관공서·학교·기관 문화예술 프로그램 기획·운영·진행</dd></div>
+            <div><dt>기획 문의</dt><dd><a href="mailto:bompin@naver.com">bompin@naver.com</a> · <a href="tel:070-4290-5366">070-4290-5366</a></dd></div>
+          </dl>
+        </article>
+        <article class="bizcard">
+          <p class="bizcard__tag">현장·영상 기술</p>
+          <h3 class="bizcard__name">공간21 프로덕션</h3>
+          <p class="bizcard__desc">LED VJ 연출과 현장중계, 유튜브 생중계부터 각종 행사·컨퍼런스 전반의 현장 운영까지 함께 맡습니다.</p>
+          <dl class="bizcard__meta">
+            <div><dt>주요 분야</dt><dd>LED VJ · 현장중계 · 유튜브 생중계 · 각종 행사·컨퍼런스 운영</dd></div>
+            <div><dt>제작 문의</dt><dd>이한솔 총괄실장 <a href="mailto:hslee@21space.co.kr">hslee@21space.co.kr</a> · <a href="https://21space.co.kr/" target="_blank" rel="noopener">21space.co.kr ↗</a></dd></div>
+          </dl>
+        </article>
+      </div>
+    </section>
+
+    <section class="adbox" id="benefit" aria-labelledby="adTitle">
+      <div class="adbox__inner">
+        <div class="adbox__head">
+          <span class="adbox__badge">시선마루 독자 혜택 · 10% 할인</span>
+          <h2 class="adbox__title" id="adTitle">부산 ‘광안리노란집’</h2>
+          <p class="adbox__sub">광안리 바닷가 카페거리 뒷골목, 해변 도보 1~2분 · 주차 1일 1대 무료</p>
+          <div class="adbox__photos">
+            <img src="assets/noranzip-sign.jpg" alt="노란 벽과 창틀 위 여행자의 집 광안리 노란집 나무 팻말" class="adbox__photo adbox__photo--main" loading="lazy">
+            <img src="assets/noranzip-exterior.jpg" alt="광안리노란집 2층 외관과 옥상 전경" class="adbox__photo" loading="lazy">
+            <img src="assets/noranzip-flowers.jpg" alt="노란 벽 앞 초록 화분과 튤립·수국" class="adbox__photo" loading="lazy">
+          </div>
+        </div>
+        <div class="adbox__body">
+          <p class="adbox__desc">
+            발행인이 직접 운영하는 부산 광안리 숙소 <strong>광안리노란집</strong>에서 시선마루 독자분들께 <strong>숙박 10% 할인</strong>을 드립니다.
+            지금은 회원가입 없이 창간호 오픈 기념으로 바로 적용해 드리며(추후 회원가입 시 회원 혜택으로 이어집니다), 문의하실 때 <strong>“시선마루 보고 연락했어요”</strong>라고 꼭 말씀해 주세요.
+          </p>
+          <dl class="adbox__meta">
+            <div><dt>위치</dt><dd>부산광역시 수영구 광안로61번가길 18 (광안리 해변·카페거리 도보 1~2분)</dd></div>
+            <div><dt>혜택</dt><dd>시선마루 보고 연락 시 <strong>10% 할인</strong> · <strong>주차 1일 1대 무료</strong></dd></div>
+            <div><dt>예약·문의</dt><dd><a href="https://pf.kakao.com/_jxndxkG" target="_blank" rel="noopener">카카오채널 광안리노란집 ↗</a> · <a href="https://www.airbnb.co.kr/rooms/1190454375665624976" target="_blank" rel="noopener">에어비앤비 ↗</a> · <a href="https://map.naver.com/p/entry/place/1501571007" target="_blank" rel="noopener">네이버 정보 ↗</a> · <a href="tel:0507-1373-7861">0507-1373-7861</a></dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div>
+        <p class="footer__brand">시선마루</p>
+        <p class="footer__desc">문화예술정보지 시선마루<br>공간21 프로덕션 문화예술기획</p>
+      </div>
+      <div>
+        <h3 class="footer__title">지면</h3>
+        <ul class="footer__links">
+          <li><a href="#/category/interview" data-cat-link="interview">창작자 인터뷰</a></li>
+          <li><a href="#/category/stage" data-cat-link="stage">전시·공연</a></li>
+          <li><a href="#/category/column" data-cat-link="column">책 이야기</a></li>
+          <li><a href="#/category/crew" data-cat-link="crew">문화시민 기자단</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer__title">발행</h3>
+        <ul class="footer__info">
+          <li>시선마루 · 문화예술정보지</li>
+          <li>공간21 프로덕션</li>
+          <li>대표 최하진</li>
+          <li>사업자등록번호 692-31-00822</li>
+          <li><a href="https://siseonmaru.com">siseonmaru.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <section class="legal" aria-labelledby="legalTitle">
+      <div class="legal__head">
+        <h3 class="legal__title" id="legalTitle">발행·등록 정보</h3>
+        <span class="legal__badge">인터넷신문 등록 신청 중</span>
+      </div>
+      <dl class="legal__list">
+        <div><dt>제호</dt><dd>시선마루</dd></div>
+        <div><dt>운영</dt><dd>공간21 프로덕션</dd></div>
+        <div><dt>발행인</dt><dd>최하진</dd></div>
+        <div><dt>편집인</dt><dd>최하진</dd></div>
+        <div><dt>청소년보호책임자</dt><dd>최하진</dd></div>
+        <div><dt>등록번호</dt><dd class="is-pending">인터넷신문 등록 신청 중</dd></div>
+        <div><dt>등록연월일</dt><dd class="is-pending">인터넷신문 등록 신청 중 (2026. 12. 14. 서울시 신청)</dd></div>
+        <div><dt>발행소</dt><dd>서울특별시 강남구 강남대로 464, 524호</dd></div>
+        <div class="is-wide"><dt>전화번호</dt><dd>070-4290-5366</dd></div>
+      </dl>
+      <p class="legal__note">
+        시선마루는 2026년 12월 14일 서울특별시에 인터넷신문 등록을 신청했습니다. 등록번호와 등록연월일은
+        등록이 완료되는 대로 이 자리에 표시하며, 그때까지는 등록 신청 사실과 발행인 정보를 함께 밝힙니다.
+      </p>
+    </section>
+
+    <div class="footer__bottom">
+      <p>© <span id="year">2026</span> 시선마루 · 문화예술정보지 제1호 · 2026년 12월 14일 발행</p>
+      <p>외부 광고 없이 발행합니다 · 무료로 읽는 인터넷신문</p>
+    </div>
+  </div>
+</footer>
+
+<dialog class="reader" id="reader" aria-labelledby="readerTitle">
+  <div class="reader__scroll" id="readerScroll">
+    <div class="reader__head">
+      <div class="reader__bar">
+        <span class="reader__cat" id="readerCat">기사</span>
+        <button class="reader__close" type="button" id="readerClose" aria-label="기사 닫기">
+          <span aria-hidden="true">닫기</span>
+          <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M1 1l12 12M13 1L1 13" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>
+        </button>
+      </div>
+      <div class="reader__tools">
+        <div class="fontctl" role="group" aria-label="본문 글자 크기">
+          <span class="fontctl__label" aria-hidden="true">글자 크기</span>
+          <button class="fontctl__btn" type="button" data-font-btn="normal" aria-pressed="true">보통</button>
+          <button class="fontctl__btn" type="button" data-font-btn="large" aria-pressed="false">크게</button>
+          <button class="fontctl__btn" type="button" data-font-btn="xlarge" aria-pressed="false">더 크게</button>
+        </div>
+        <button class="toolbtn" type="button" id="copyLink">
+          <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M6.5 9.5a3 3 0 0 0 4.2 0l2.3-2.3a3 3 0 0 0-4.2-4.2l-1 1M9.5 6.5a3 3 0 0 0-4.2 0L3 8.8a3 3 0 0 0 4.2 4.2l1-1" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round"/></svg>
+          <span id="copyLinkText">링크 복사</span>
+        </button>
+      </div>
+      <span class="reader__progress" id="readerProgress" aria-hidden="true"></span>
+    </div>
+    <article class="article" id="readerBody"></article>
+    <div class="reader__foot" id="readerFoot"></div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</dialog>
+
+<dialog class="sheet" id="applyDialog" aria-labelledby="applyTitle">
+  <div class="reader__bar">
+    <span class="reader__cat">문화시민 기자단</span>
+    <button class="reader__close" type="button" data-close="apply" aria-label="모집 요강 닫기">
+      <span aria-hidden="true">닫기</span>
+      <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M1 1l12 12M13 1L1 13" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>
+    </button>
+  </div>
+  <div class="sheet__body">
+    <p class="article__cat">시선마루 문화시민 기자단 1기 · 초안</p>
+    <h2 id="applyTitle">모집 요강 (초안)</h2>
+    <p class="note">이 요강은 아직 확정 전 초안입니다. 모집 일정과 세부 조건은 확정되는 대로 이 페이지에 공지합니다. 아래 내용은 지면 구성을 보여 드리기 위한 예시입니다.</p>
+    <dl class="spec">
+      <div><dt>모집 대상</dt><dd>문화예술 현장을 기록하고 싶은 사람 누구나 (나이·전공·경력 무관)</dd></div>
+      <div><dt>활동 기간</dt><dd>2027년 1월 ~ 6월 (6개월, 예정)</dd></div>
+      <div><dt>활동 내용</dt><dd>전시·공연 리뷰, 창작자 인터뷰, 문화·독서 칼럼 (1,200~1,500자 내외 + 직접 촬영한 현장 사진 2장 이상, 매주 1편 선정·발행)</dd></div>
+      <div><dt>원고료 및 혜택</dt><dd>편집부 검수 후 최종 채택·발행된 기사에 한해 원고료 5만 원 지급 · 기자증 및 활동증명서 발급 · 공연·전시 초대권 · 기자명 표기</dd></div>
+      <div><dt>지원 방법</dt><dd>지원서와 글 한 편(자유 주제) 접수 — 접수 창구는 모집 시작과 함께 안내합니다</dd></div>
+    </dl>
+    <p class="sheet__foot">문의 · 시선마루 편집부 (siseonmaru.com)</p>
+  </div>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+# ─────────────────────────────────────────────────────────────
+# 시선마루 웹진 배포 제외 목록
+# 실제로 지면에 쓰는 파일(index.html · styles.css · app.js · assets/ ·
+# museum-map/ · subway-map/)만 GitHub에 올라갑니다.
+# ─────────────────────────────────────────────────────────────
+
+# 개인정보가 담긴 공식 서류(인터넷신문 등록신청서 등) — 절대 배포하지 않습니다.
+서류/
+
+# 기획·조사 문서, 상표 사전조사 자료, 포스터 사용 허락 문안 (사이트 구성 파일 아님)
+*.md
+kipris-자료/
+포스터-사용허락/
+
+# 화면 점검용 캡처, 캐릭터 시안, 예전 보관 이미지, 홍보 영상
+# (siseonmaru-magazine-originals/_unused-2026-12-14/ 로 옮겨 두었습니다)
+preview-*.png
+char-*.png
+assets/photo-*.png
+assets/cover.svg
+assets/thumb-bike.svg
+assets/thumb-bookshop.svg
+assets/thumb-crew.svg
+assets/thumb-dandelion.svg
+assets/thumb-december.svg
+assets/thumb-gallery.svg
+assets/thumb-interview.svg
+assets/thumb-poetry.svg
+assets/thumb-reading.svg
+assets/thumb-stage.svg
+assets/siseonmaru-promo-reels.mp4
+assets/siseonmaru-promo-reels-end.jpg
+assets/siseonmaru-promo-reels-poster.jpg
+
+# 운영체제·편집기 부산물
+.DS_Store
+Thumbs.db

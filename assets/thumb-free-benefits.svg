@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="12월 달력과 무료 관람권 두 장을 추상적으로 그린 그림">
+  <defs>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.055"/></feComponentTransfer>
+    </filter>
+    <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E2B45A" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#E2B45A" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="900" fill="#EDE2CE"/>
+
+  <!-- 달력 -->
+  <g stroke="#D8CDB9" stroke-width="1.4">
+    <line x1="110" y1="250" x2="560" y2="250"/>
+    <line x1="110" y1="366" x2="560" y2="366"/>
+    <line x1="110" y1="482" x2="560" y2="482"/>
+    <line x1="110" y1="598" x2="560" y2="598"/>
+    <line x1="110" y1="250" x2="110" y2="598"/>
+    <line x1="222" y1="250" x2="222" y2="598"/>
+    <line x1="334" y1="250" x2="334" y2="598"/>
+    <line x1="446" y1="250" x2="446" y2="598"/>
+    <line x1="558" y1="250" x2="558" y2="598"/>
+  </g>
+
+  <!-- 마지막 수요일 자리 -->
+  <rect x="447" y="483" width="111" height="114" fill="#B4472B" opacity="0.9"/>
+  <!-- 무료로 여는 날 자리 -->
+  <rect x="335" y="367" width="110" height="114" fill="none" stroke="#2E3A33" stroke-width="3"/>
+
+  <!-- 무료 관람권 두 장 -->
+  <g transform="rotate(-6 860 410)">
+    <rect x="612" y="300" width="480" height="220" rx="16" fill="#F7F2E8" stroke="#2E3A33" stroke-width="3"/>
+    <line x1="892" y1="316" x2="892" y2="504" stroke="#2E3A33" stroke-width="2.4" stroke-dasharray="10 10"/>
+    <circle cx="892" cy="300" r="13" fill="#EDE2CE"/>
+    <circle cx="892" cy="520" r="13" fill="#EDE2CE"/>
+    <rect x="640" y="338" width="180" height="16" fill="#2E3A33" opacity="0.75"/>
+    <rect x="640" y="374" width="132" height="9" fill="#B4472B" opacity="0.7"/>
+    <rect x="640" y="398" width="150" height="9" fill="#2E3A33" opacity="0.32"/>
+    <rect x="924" y="354" width="94" height="26" fill="none" stroke="#B4472B" stroke-width="3"/>
+    <rect x="924" y="404" width="64" height="8" fill="#2E3A33" opacity="0.3"/>
+  </g>
+
+  <!-- 두 번째 관람권 -->
+  <g transform="rotate(5 880 590)">
+    <rect x="700" y="500" width="420" height="150" rx="14" fill="#F7F2E8" stroke="#2E3A33" stroke-width="2.4" opacity="0.96"/>
+    <line x1="960" y1="512" x2="960" y2="638" stroke="#2E3A33" stroke-width="2" stroke-dasharray="8 8"/>
+    <rect x="726" y="532" width="150" height="12" fill="#2E3A33" opacity="0.6"/>
+    <rect x="726" y="560" width="110" height="8" fill="#B4472B" opacity="0.6"/>
+    <circle cx="1000" cy="575" r="26" fill="none" stroke="#B4472B" stroke-width="3"/>
+  </g>
+
+  <!-- 빛 -->
+  <polygon points="620,120 700,120 600,660 520,660" fill="url(#glow)"/>
+
+  <!-- 무대 바닥 -->
+  <rect x="0" y="660" width="1200" height="240" fill="#2E3A33"/>
+  <line x1="0" y1="660" x2="1200" y2="660" stroke="#2A251E" stroke-width="2.5"/>
+  <ellipse cx="820" cy="662" rx="230" ry="30" fill="#E2B45A" opacity="0.26"/>
+
+  <!-- 눈 -->
+  <g fill="#F7F2E8" opacity="0.9">
+    <circle cx="180" cy="180" r="3.4"/>
+    <circle cx="300" cy="150" r="2.6"/>
+    <circle cx="430" cy="196" r="2.2"/>
+    <circle cx="600" cy="170" r="3"/>
+    <circle cx="760" cy="210" r="2.4"/>
+    <circle cx="980" cy="180" r="3.2"/>
+    <circle cx="1090" cy="240" r="2.4"/>
+    <circle cx="120" cy="330" r="2.2"/>
+    <circle cx="640" cy="700" r="3"/>
+    <circle cx="1030" cy="720" r="2.6"/>
+  </g>
+
+  <rect width="1200" height="900" filter="url(#grain)"/>
+</svg>
