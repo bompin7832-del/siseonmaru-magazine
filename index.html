@@ -9,7 +9,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="시선마루">
 <meta property="og:title" content="시선마루 · 문화예술정보지">
-<meta property="og:description" content="마루 끝에 앉아 처음 인사를 드립니다. 창간사와 《강아지똥》·《자전거 탄 소년》, AI 시대의 자녀 독서, 12월 공연과 무료·할인 혜택, 겨울 온천과 기차여행, 어린이 실내체험관, 겨울방학 뮤지컬, 지하철 1~9호선 문화공간, 상설 박물관·지하철 지도까지 11편. 문화예술정보지 시선마루 창간호.">
+<meta property="og:description" content="마루 끝에 앉아 처음 인사를 드립니다. 창간사와 《강아지똥》·《자전거 탄 소년》, AI 시대의 자녀 독서, 12월 공연과 무료·할인 혜택, 겨울 온천과 기차여행, 어린이 실내체험관, 겨울방학 뮤지컬, 지하철 1~9호선 문화공간, 상설 박물관·지하철 지도까지 12편. 문화예술정보지 시선마루 창간호.">
 <meta property="og:url" content="http://siseonmaru.com/">
 <meta property="og:image" content="http://siseonmaru.com/assets/maru-kkachi-cover.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -65,10 +65,10 @@
   <nav class="sitenav" aria-label="지면과 상설 지도">
     <div class="wrap sitenav__row">
       <div class="tabs" role="tablist" aria-label="기사 카테고리">
-        <button class="tab" type="button" role="tab" id="tab-all" data-cat="all" aria-selected="true" aria-controls="articleGrid" tabindex="0">전체 <span class="tab__n" data-count="all">11</span></button>
+        <button class="tab" type="button" role="tab" id="tab-all" data-cat="all" aria-selected="true" aria-controls="articleGrid" tabindex="0">전체 <span class="tab__n" data-count="all">12</span></button>
         <button class="tab" type="button" role="tab" id="tab-info" data-cat="info" aria-selected="false" aria-controls="articleGrid" tabindex="-1">정보 <span class="tab__n" data-count="info">3</span></button>
         <button class="tab" type="button" role="tab" id="tab-travel" data-cat="travel" aria-selected="false" aria-controls="articleGrid" tabindex="-1">여행 <span class="tab__n" data-count="travel">2</span></button>
-        <button class="tab" type="button" role="tab" id="tab-event" data-cat="event" aria-selected="false" aria-controls="articleGrid" tabindex="-1">행사 <span class="tab__n" data-count="event">2</span></button>
+        <button class="tab" type="button" role="tab" id="tab-event" data-cat="event" aria-selected="false" aria-controls="articleGrid" tabindex="-1">행사 <span class="tab__n" data-count="event">3</span></button>
         <button class="tab" type="button" role="tab" id="tab-column" data-cat="column" aria-selected="false" aria-controls="articleGrid" tabindex="-1">칼럼 <span class="tab__n" data-count="column">4</span></button>
       </div>
       <div class="mapnav" role="group" aria-label="상설 코너 지도">
@@ -86,7 +86,7 @@
     <div class="wrap">
       <div class="listview__head">
         <h2 class="listview__title" id="latestTitle">이번 호 지면</h2>
-        <p class="listview__status" id="filterStatus" aria-live="polite">전체 11편</p>
+        <p class="listview__status" id="filterStatus" aria-live="polite">전체 12편</p>
       </div>
       <div class="cardgrid" id="articleGrid" role="tabpanel" aria-labelledby="tab-all"></div>
       <p class="empty" id="emptyState" hidden>이 카테고리에 아직 발행된 기사가 없습니다.</p>
@@ -129,6 +129,14 @@
       </div>
     </section>
 
+    <!-- 1-2 · 이번 호 특집 — 2026 서초 송년음악회 (specialBlock 은 app.js 가 그림) -->
+    <section class="block" id="block-special" aria-labelledby="blockSpecialTitle">
+      <div class="wrap">
+        <h2 class="visually-hidden" id="blockSpecialTitle">이번 호 특집 — 2026 서초 송년음악회</h2>
+        <div id="specialBlock"></div>
+      </div>
+    </section>
+
     <!-- 2 · 겨울방학, 아이와 가볼 만한 곳 (행사 · 체험) -->
     <section class="block" id="block-kids" aria-labelledby="blockKidsTitle">
       <div class="wrap">
@@ -139,7 +147,7 @@
           </h2>
           <p class="block__sub">행사 · 체험 — 이번 주에 볼 수 있는 무대와 방</p>
           <div class="block__links">
-            <a class="block__more" href="#/category/event">행사 2편 <span aria-hidden="true">→</span></a>
+            <a class="block__more" href="#/category/event">행사 3편 <span aria-hidden="true">→</span></a>
             <a class="block__more" href="#/category/info">정보 3편 <span aria-hidden="true">→</span></a>
           </div>
         </div>

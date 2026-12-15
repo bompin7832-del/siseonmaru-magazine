@@ -331,6 +331,63 @@ ul, ol { padding: 0; list-style: none; }
 .block__more:hover { background: #fff; border-color: var(--line); color: var(--ink); box-shadow: var(--shadow-sm); }
 .block--tint .block__more:hover { background: #fff; }
 
+/* ---------- 1면 특집 띠 — 2026 서초 송년음악회 ---------- */
+.special {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .78fr);
+  gap: clamp(18px, 2.6vw, 34px); align-items: center;
+  padding: clamp(18px, 2.4vw, 30px) clamp(18px, 2.6vw, 34px);
+  border-radius: var(--r-xl);
+  background:
+    radial-gradient(120% 140% at 88% 8%, rgba(255, 217, 168, .18) 0%, rgba(255, 217, 168, 0) 55%),
+    linear-gradient(118deg, #0c2138 0%, #133152 55%, #1b4a72 100%);
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+}
+.special__text { min-width: 0; }
+.special__kicker { font-size: .74rem; font-weight: 700; letter-spacing: .04em; color: #f0c88c; }
+.special__title {
+  margin-top: 9px;
+  font-size: clamp(1.34rem, 1.06rem + 1.1vw, 1.92rem); font-weight: 800;
+  line-height: 1.36; letter-spacing: -.045em; word-break: keep-all;
+}
+.special__title a { color: #fff; transition: color .18s; }
+.special__title a:hover { color: #ffd9a8; }
+.special__dek {
+  margin: 10px 0 0; max-width: 34em;
+  font-size: .93rem; line-height: 1.85; color: rgba(255, 255, 255, .82); word-break: keep-all;
+}
+.special__meta { margin: 12px 0 0; font-size: .78rem; letter-spacing: .01em; color: rgba(255, 255, 255, .68); }
+.special__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 16px; }
+.special__cta {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 10px 17px; border-radius: 999px; background: #fff; color: #12304f;
+  font-size: .84rem; font-weight: 700; transition: background .18s, transform .18s;
+}
+.special__cta:hover { background: #ffd9a8; transform: translateY(-1px); }
+.special__tag {
+  display: inline-flex; align-items: center; padding: 6px 11px;
+  border-radius: 999px; border: 1px solid rgba(255, 255, 255, .32);
+  font-size: .73rem; font-weight: 600; color: #ffd9a8;
+}
+.special__fig { margin: 0; min-width: 0; }
+.special__fig img {
+  display: block; width: 100%; aspect-ratio: 16 / 11; object-fit: cover;
+  border-radius: var(--r-md); box-shadow: 0 20px 44px -24px rgba(0, 0, 0, .7);
+  transition: transform .6s var(--ease);
+}
+.special__fig a:hover img { transform: scale(1.02); }
+.special__fig figcaption {
+  margin-top: 8px; text-align: right;
+  font-size: .68rem; letter-spacing: .03em; color: rgba(255, 255, 255, .55);
+}
+@media (max-width: 860px) {
+  .special { grid-template-columns: 1fr; }
+  .special__fig figcaption { text-align: left; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .special__fig a:hover img { transform: none; }
+}
+
 /* ---------- 카드 (사진 + 제목 + 요약 + 날짜/작성자) ---------- */
 .cardgrid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(20px, 2.4vw, 30px) clamp(16px, 2vw, 26px); }
 
