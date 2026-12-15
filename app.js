@@ -1164,7 +1164,7 @@
           fee: '무료',
           closed: '월요일(연휴 다음 날), 1월 1일·설·추석 당일',
           addr: '서울 용산구 이태원로 29',
-          url: 'https://www.warmemo.or.kr/Home/H10000/H10100/html',
+          url: 'https://www.warmemo.or.kr:8443/Home/H10000/H10100/html',
           note: '09:30~17:40 (입장 17:00)'
         }
       ]
