@@ -1061,7 +1061,7 @@ function openCard(id){
   sheetBody.innerHTML = cardHTML(p);
 
   const f = document.getElementById('gmap');
-  if (f) f.src = `embed/googlemap/${p.lat.toFixed(6)},${p.lng.toFixed(6)},15`;
+  if (f) f.src = `https://maps.google.com/maps?q=${p.lat.toFixed(6)},${p.lng.toFixed(6)}&z=15&output=embed`;
 
   document.getElementById('visitBtn').addEventListener('click', ev => {
     const now = !store.get(id);

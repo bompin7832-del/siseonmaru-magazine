@@ -699,7 +699,7 @@ function openCard(id){
 
   // 지도 삽입은 이 카드를 열 때 한 번만
   const f = document.getElementById('gmap');
-  f.src = `embed/googlemap/${s.lat.toFixed(6)},${s.lng.toFixed(6)},15`;
+  f.src = `https://maps.google.com/maps?q=${s.lat.toFixed(6)},${s.lng.toFixed(6)}&z=15&output=embed`;
 
   document.getElementById('visitBtn').addEventListener('click', ev => {
     const now = !store.get(id);
