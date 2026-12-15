@@ -3562,11 +3562,12 @@
 
   window.addEventListener('hashchange', function () { route(false); });
 
-  document.querySelectorAll('[data-open="apply"]').forEach(function (b) {
-    b.addEventListener('click', function () {
+  document.addEventListener('click', function (e) {
+    var openApply = e.target.closest ? e.target.closest('[data-open="apply"]') : null;
+    if (openApply) {
       if (typeof applyDialog.showModal === 'function') applyDialog.showModal();
       else applyDialog.setAttribute('open', '');
-    });
+    }
   });
 
   document.querySelectorAll('[data-close="apply"]').forEach(function (b) {
