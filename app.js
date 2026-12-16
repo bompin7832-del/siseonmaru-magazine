@@ -2053,11 +2053,11 @@
 
   function womenBizGalaSpeechHTML() {
     return '<figure class="figure figure--video">' +
-      '<video controls playsinline preload="metadata" poster="assets/poster-women-biz-gala-03.jpg" width="720" height="1280" style="width:100%; border-radius:12px;" aria-label="김영순 서울지회장 인사말 — 현장 영상">' +
+      '<video controls playsinline preload="metadata" poster="assets/poster-women-biz-gala-03.jpg" width="720" height="1280" style="width:100%; border-radius:12px;" aria-label="김영순 회장 인사말 — 현장 영상">' +
       '<source src="assets/video-women-biz-gala-03.mp4" type="video/mp4">' +
       '브라우저가 동영상 재생을 지원하지 않습니다.' +
       '</video>' +
-      '<figcaption><span class="cap">김영순 서울지회장 인사말 — ‘2026년 송년밤’ 무대에서 한 해를 마무리하는 말이 이어졌다.</span> <span class="credit">영상 · 현장 영상</span></figcaption>' +
+      '<figcaption><span class="cap">김영순 회장 인사말 — ‘2026년 송년밤’ 무대에서 한 해를 마무리하는 말이 이어졌다.</span> <span class="credit">영상 · 현장 영상</span></figcaption>' +
       '</figure>';
   }
 
@@ -2085,7 +2085,7 @@
 
     parts.push('<p>2026년 12월 15일 오후 5시, 마포 서울가든호텔 그랜드볼룸에 한국여성경제인협회 서울지회 회원 280여 명이 한자리에 모였다. ‘열심히 달려온 우리, 새해에는 더 많이 웃고 행복하기를!!’이라는 현수막 아래, 한 해를 각자의 자리에서 치열하게 건너온 여성 기업인들이 서로의 노고를 다독이는 저녁이었다.</p>');
 
-    parts.push('<p>한국여성경제인협회 서울지회(지회장 김영순)는 올해 창립 27주년을 맞았다. 전국지회를 둔 유일한 여성경제인 법정단체로 여성기업인들의 동반성장을 도모하는 곳이며, 여성기업인들에게 의지와 용기가 되는 곳이다. 신념과 신뢰가 모여 어디서도 만날 수 없는 동행이 되어 있다.</p>');
+    parts.push('<p>한국여성경제인협회 서울지회(회장 김영순)는 올해 창립 27주년을 맞았다. 전국지회를 둔 유일한 여성경제인 법정단체로 여성기업인들의 동반성장을 도모하는 곳이며, 여성기업인들에게 의지와 용기가 되는 곳이다. 신념과 신뢰가 모여 어디서도 만날 수 없는 동행이 되어 있다.</p>');
 
     parts.push(womenBizGalaSpeechHTML());
 
@@ -2121,7 +2121,7 @@
     parts.push(stageSpecHTML([
       ['일시', '2026년 12월 15일(화) 오후 5시'],
       ['장소', '서울가든호텔 그랜드볼룸 (서울 마포구)'],
-      ['주최·규모', '한국여성경제인협회 서울지회(지회장 김영순) · 회원 약 280여 명 참석'],
+      ['주최·규모', '한국여성경제인협회 서울지회(회장 김영순) · 회원 약 280여 명 참석'],
       ['출연', '리플리히청소년오케스트라 · 리플리히필하모닉오케스트라 교수진 · 원더랜드 지부(피아노 주재련 대표·클라리넷 이지안 대표) · 리플리히오페라단 남성 4중창'],
       ['프로그램', '1부 축하공연(앙상블: 차르다시 바이올린 독주 · 축배의 노래 · 캐롤송 메들리 / 4중창: 일 몬도 · 오 해피 데이 / 앵콜: 댄싱 퀸) · 2부 유철 씨 사회 화합의 한마당']
     ]));
