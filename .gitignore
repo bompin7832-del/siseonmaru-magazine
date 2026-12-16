@@ -35,3 +35,6 @@ assets/siseonmaru-promo-reels-poster.jpg
 # 운영체제·편집기 부산물
 .DS_Store
 Thumbs.db
+
+# 비공개 대기 기사 원고·백업 (사이트에 배포하지 않음 — 2026-12-16 추가)
+drafts/
