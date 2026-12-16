@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /review-gala-2026-8f3k/
 
 Sitemap: https://siseonmaru.com/sitemap.xml
