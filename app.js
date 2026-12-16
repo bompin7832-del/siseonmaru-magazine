@@ -919,7 +919,7 @@
   }
 
   /* ---------------------------------------------------------
-     지하철 1~9호선 문화공간 (창간특집)
+     서울 지하철 1~9호선 문화공간 (창간특집)
      ※ 2026-12-13 각 기관 공식 누리집·서울시 공식 안내와 maps places로
        역명·출구·주소·휴관일·관람료를 확인한 값만 적었습니다.
        자료가 서로 다른 출구 번호는 비워 두고 역명과 방향만 적었습니다.
@@ -1493,7 +1493,7 @@
       '<p class="mapcta__title">서른두 곳을 한 장의 지도 위에서</p>',
       '<p class="mapcta__desc">노선 색을 따라 점을 누르면 관람 정보와 가는 길이 열립니다. 로그인 없이 바로 보실 수 있습니다.</p>',
       '</div>',
-      '<a class="btn btn--primary mapcta__btn" href="' + mapHref('subway-map/') + '">지하철 1~9호선 문화공간 지도 바로 보기 ↗</a>',
+      '<a class="btn btn--primary mapcta__btn" href="' + mapHref('subway-map/') + '">서울 지하철 1~9호선 문화공간 지도 바로 보기 ↗</a>',
       '</aside>'
     ].join('');
   }
@@ -1518,7 +1518,7 @@
 
     parts.push(subwayMapCTA());
 
-    parts.push('<p class="note">이 특집은 노선 순서대로 실었습니다. 각 노선의 첫 카드가 그 선에서 가장 먼저 만나는 자리이고, 마지막 카드가 선의 끝자락입니다. 카드 오른쪽 아래 <strong>공식 홈페이지 ↗</strong>를 누르면 그 기관의 관람안내 페이지로 갑니다. 12월 14일 이후 일정이 바뀌는 곳은 카드의 ‘참고’에 그 사실을 적었습니다.</p>');
+    parts.push('<p class="note">이 특집은 노선 순서대로 실었습니다. 각 노선의 첫 카드가 그 선에서 가장 먼저 만나는 자리이고, 마지막 카드가 선의 끝자락입니다. 카드 오른쪽 아래 <strong>공식 홈페이지 ↗</strong>를 누르면 그 기관의 관람안내 페이지로 갑니다. 12월 14일 이후 일정이 바뀌는 곳은 카드의 ‘참고’에 그 사실을 적었습니다. 관람 정보와 값은 2026년 12월 13일 각 기관 공식 누리집과 서울시 안내로 확인했고, 서른두 곳의 공식 홈페이지 주소는 2026년 12월 14일에 모두 다시 접속해 확인했습니다. 지도에서 바로 보실 수 있습니다.</p>');
 
     parts.push('<p class="sign">— 정리 · 시선마루 편집부 (AI 자료 지원 · 최하진 감수) · 2026. 12. 14.</p>');
 
@@ -2034,6 +2034,8 @@
 
     parts.push('<p class="note">이 기사는 2026년 12월 15일 서초구청 보도자료(12. 3.)와 행사예약 안내, 서초구 누리집의 금요음악회 안내, 공식 포스터와 프로그램지로 확인해 썼습니다. 프로그램은 당일 사정에 따라 바뀔 수 있습니다. 요금은 전석 5,000원, 서초구민 2,500원 등이며, 표는 이미 매진되어 현장에서 팔지 않습니다.</p>');
 
+    parts.push('<p class="src">확인한 페이지 · <a href="https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?bcIdx=413033&amp;cbIdx=61" target="_blank" rel="noopener noreferrer">서초구청 보도자료 「크리스마스 in 서초 개최」 (2026. 12. 3.)</a> · <a href="https://www.seocho.go.kr/site/seocho/ex/reservation/re00403.do?riIdx=04021600" target="_blank" rel="noopener noreferrer">서초구 행사예약 「2026 서초 송년음악회: 크리스마스 in 서초」 (전석 매진 안내)</a></p>');
+
     parts.push('<p class="sign">— 시선마루 편집부 (AI 자료 지원 · 최하진 감수) · 2026. 12. 15.</p>');
 
     return parts.join('');
@@ -2425,6 +2427,7 @@
         '<h3>끝까지 읽지 않아도 괜찮다</h3>',
         '<p>아이가 책을 중간에 덮는 일은 흔하다. 재미없으면 덮는 게 자연스럽다. 그만둔 책 대신 다른 책을 건네면 된다. 그림책도, 만화도, 오디오북도 다 읽기다. 이야기를 붙잡고 있으면 그것이 독서다.</p>',
         '<p>이번 겨울 방학, 한 권과 하루 15분, 질문 하나만 정해 보자. 시선마루도 아이와 함께 읽고 본 이야기를 나눌 <strong>문화시민 기자단</strong>의 자리를 열어 두고 기다린다.</p>',
+        '<p class="src">자료 · <a href="https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=22278" target="_blank" rel="noopener noreferrer">문화체육관광부 「2025년 국민 독서실태 조사 결과 발표」 (2026. 3. 6.)</a> — 성인 종이책 독서율 28.8%(역대 최저) 수치의 출처입니다. 인용한 전문가의 책과 발언은 기사 본문에 이름을 밝혀 적었습니다.</p>',
         '<p class="sign">— 발행인 최하진 (초안 정리 AI 지원)</p>'
       ].join('')
     },
@@ -2483,6 +2486,7 @@
         '<div class="qa"><p class="q">이원수, 「쑥」 — 《꼬마 옥이》(창작과비평사, 1977)</p><p class="a">이원수 선생(1911~1981)은 1926년 《어린이》에 동요 「고향의 봄」이 뽑히며 문단에 나왔습니다. 그리고 평생 가난하고 이름 없는 아이들의 삶을 외면하지 않은 작가입니다. 《꼬마 옥이》에 실린 「쑥」은 지난봄 아기 쑥들과 헤어진 엄마 쑥의 그리움에서 시작하는 이야기입니다. 엄마는 떠난 아이들이 보고 싶어 슬퍼하지만, 한 아이 쑥은 가난한 집의 쑥국이 되어 허기를 채웠고, 다른 한 아이 쑥은 쑥뜸이 되어 할아버지의 아픈 다리를 낫게 하며 그 몸속에서 함께 살아가고 있었습니다. 두 아이 쑥은 각자 제 쓸모를 찾아, 다른 사람의 몸과 삶 속으로 들어가 이어졌습니다. 강아지똥이 민들레꽃으로 다시 피어났듯, 아기 쑥들도 사라진 것이 아니라 누군가를 살리는 자리에서 살아가고 있었습니다.</p></div>',
         '<div class="qa"><p class="q">윤기현, 《서울로 간 허수아비》 — 산하, 1990년 초판 · 2014년 개정판</p><p class="a">표제작의 주인공은 논일이 끝나 버려진 허수아비입니다. 서울로 가는 승용차에 탄 소년을 따라 도시로 갔지만, 부잣집 정원에서는 더럽다는 말만 듣고 쓰레기통으로 밀려납니다. 그를 주운 것은 가난한 돌이. 허수아비는 돌이네 집에서 저녁밥을 짓는 불쏘시개로 쓰이고, “마음 착한 돌이네를 도울 수 있어서 다행이다” 하고 사라집니다. 강아지똥이 민들레꽃을 피웠다면, 이 허수아비는 남의 저녁밥 한 그릇을 피웠습니다. 작가 스스로 이 작품을 “허수아비로 그려 본 뿌리뽑힌 농민의 삶”이라고 적었습니다. 사라지는 일이 늘 아름다운 것만은 아니라는 사실도, 이 책은 숨기지 않습니다. ※이 책에는 노래 〈개똥벌레〉의 원작 동화 「사랑의 빛」도 함께 실려 있습니다.</p></div>',
         '<p>세 권을 나란히 놓고 보면 같은 질문이 남습니다. 쓸모란 무엇이고, 사라진 뒤에 무엇이 남는가. 답을 정해 두지 않고 아이와 어른이 각자의 자리에서 말해 보기 좋은 질문입니다.</p>',
+        '<p class="src">서지 확인 · <a href="https://product.kyobobook.co.kr/detail/S000001365196" target="_blank" rel="noopener noreferrer">교보문고 《강아지똥》 (권정생 글·정승각 그림, 길벗어린이, 1996년 초판)</a> · <a href="https://gilbutkid.co.kr/216993336/?idx=659" target="_blank" rel="noopener noreferrer">길벗어린이 《강아지똥》 소개</a></p>',
         '<p class="sign">— 발행인 최하진 (편집 정리 AI 지원)</p>'
       ].join('')
     },
@@ -2658,6 +2662,8 @@
         '<h3>4. 족욕 대신 눈을 담그는 여행 — 분천 산타마을</h3>' +
         '<figure class="figure--inline"><img src="assets/photo-santa-train.jpg" alt="파란 겨울 하늘 아래 커다란 크리스마스 트리가 서 있는 산타마을과 하얀 눈밭 위를 달리는 빨간 관광열차" width="1400" height="933"><figcaption><span class="cap">맑은 겨울 낮, 크리스마스 트리가 서 있는 산타마을 옆으로 하얀 눈 위를 달리는 관광열차.</span> <span class="credit">사진 · 시선마루 편집부 (이미지 생성)</span></figcaption></figure>' +
         '<p>강릉에서 바다를 끼고 백두대간으로 들어가는 동해산타열차(목~일)와, 영주~철암 협곡을 달리는 백두대간협곡열차(목~월, 열차 내 화장실 없음)를 타면 경북 봉화 분천 산타마을에 닿습니다. 산타마을 겨울 축제 기간은 2026년 12월 19일부터 27일까지입니다. 한편 제천 한방족욕(12.25·26 출발)은 현재 회차가 모두 마감되어 다음 편성을 기다려야 합니다.</p>' +
+        '<p class="note">이 기사는 2026년 12월 14일 코레일·코레일네트웍스 기차여행·태백산눈축제·봉화축제관광재단의 공식 안내를 확인해 썼습니다. 운행 시각과 상품 구성, 출발 인원 조건은 바뀔 수 있으니 예약 전에 한 번 더 확인하시기 바랍니다.</p>' +
+        '<p class="src">확인한 페이지 · <a href="https://www.korailtravel.com/web/goods_view/index.asp?page_nm=goods_day&amp;strApart=K&amp;strBpart=Q&amp;strCpart=08&amp;goodsNum=21174" target="_blank" rel="noopener noreferrer">코레일네트웍스 기차여행 「태백산눈축제+가곡 유황족욕」 (상품코드 KQ08121174)</a> · <a href="https://www.korailtravel.com/web/goods_view/index.asp?page_nm=goods_day&amp;strApart=K&amp;strBpart=Q&amp;strCpart=03&amp;goodsNum=21489" target="_blank" rel="noopener noreferrer">코레일네트웍스 기차여행 「가평 베고니아새정원+족욕·꽃차」 (상품코드 KQ03121489)</a> · <a href="https://www.korail.com/tour/touristIntor/tourBeltIntor/seohae" target="_blank" rel="noopener noreferrer">코레일 관광열차 안내 — 서해금빛열차</a> · <a href="https://www.korail.com/tour/touristIntor/tourBeltIntor/donghae" target="_blank" rel="noopener noreferrer">코레일 관광열차 안내 — 동해산타열차</a> · <a href="https://taebaeksnow.com/" target="_blank" rel="noopener noreferrer">제34회 태백산눈축제 공식 누리집</a> · <a href="https://bhftf.or.kr/bbs/content.php?co_id=bhf3_m1" target="_blank" rel="noopener noreferrer">봉화축제관광재단 축제 소개(분천 산타마을)</a></p>' +
         '<p class="sign">— 정리 · 시선마루 편집부 (AI 자료 지원 · 최하진 감수)</p>'
     },
     {
@@ -3089,7 +3095,7 @@
       type: 'map',
       href: 'subway-map/',
       kicker: '상설 코너 · 지하철',
-      title: '지하철 1~9호선 문화공간 지도',
+      title: '서울 지하철 1~9호선 문화공간 지도',
       badge: '1~9호선',
       desc: '노선별 32곳 — 역과 출구, 도보 거리로 찾는 서울 문화공간.',
       meta: '노선별 32곳 · 역 · 출구 · 도보 거리',

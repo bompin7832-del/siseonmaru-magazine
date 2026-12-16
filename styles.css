@@ -1102,7 +1102,7 @@ mark.hit { background: #ffe1b8; color: var(--ink); border-radius: 3px; padding: 
 .article__body .src a { color: var(--accent-ink); text-decoration: underline; text-underline-offset: 2px; }
 
 /* ---------- 반응형 ---------- */
-/* ---------- 지하철 1~9호선 문화공간 특집 ---------- */
+/* ---------- 서울 지하철 1~9호선 문화공간 특집 ---------- */
 .article__body .linejump {
   margin: 1.9em 0 1.6em;
   padding: 15px clamp(12px, 2.4vw, 18px) 14px;
