@@ -2646,6 +2646,7 @@
         '국립국악원·돈화문·남산국악당에 전석 무료 공연이, 각 구와 문화원에 전석 무료 송년음악회가 남아 있습니다. 무료라도 예약이 먼저 닫힙니다.'
       ],
       photo: 'assets/thumb-free-benefits.svg',
+      ogImage: 'assets/og-free-benefits.jpg',
       alt: '12월 달력과 무료 관람권 두 장을 추상적으로 그린 그림 — 마지막 수요일 자리와 무료로 여는 날 자리가 표시되어 있다',
       caption: '값이 없는 자리는 대개 조용히 열리고 조용히 닫힌다. 12월의 남은 18일, 그 문 앞에 서 볼 수 있는 곳들을 모았다.',
       credit: '그림 · 시선마루 편집부',
@@ -2696,6 +2697,7 @@
         '값과 문을 여는 날은 2026년 12월 13일 각 기관 공식 안내와 서울시 안내로 확인했습니다. 상설전시관 휴실·재개관처럼 12월 중 일정이 바뀌는 곳은 카드에 따로 적었습니다.'
       ],
       photo: 'assets/thumb-subway-culture.svg',
+      ogImage: 'assets/og-subway-culture.png',
       alt: '9개 노선 색으로 그린 서울 지하철 노선도 — 노선마다 문화공간 역이 점으로 표시되어 있다',
       caption: '아홉 개의 색, 아홉 개의 길. 같은 서울이라도 어느 선을 타느냐에 따라 다른 동네가 열린다.',
       credit: '그림 · 시선마루 편집부',
@@ -3016,8 +3018,24 @@
     toastTimer = setTimeout(function () { toast.classList.remove('is-on'); }, 2800);
   }
 
+  /* 사이트 주소 — 미리보기(OG) 카드가 붙는 기사별 공유 주소를 만드는 기준 */
+  var SHARE_ORIGIN = 'https://siseonmaru.com';
+
+  /*
+    기사 공유 주소: https://siseonmaru.com/article/<id>/
+    - 카톡·SNS에 붙이면 그 기사의 제목·부제·사진이 미리보기로 뜨는 정적 페이지입니다.
+      (article/<id>/index.html — scripts/generate-article-share-pages.py 가 ARTICLES 로 만듭니다)
+    - 시선마루 도메인으로 열려 있으면 언제나 siseonmaru.com 기준,
+      github.io 미리보기나 file:// 로 열었을 때는 지금 주소 기준으로 만듭니다.
+  */
+  function shareBase() {
+    if (/(^|\.)siseonmaru\.com$/.test(location.hostname)) return SHARE_ORIGIN + '/';
+    var here = location.href.split('#')[0].split('?')[0];
+    return here.replace(/[^\/]*$/, '');
+  }
+
   function articleURL(id) {
-    return location.href.split('#')[0] + '#/article/' + id;
+    return shareBase() + 'article/' + id + '/';
   }
 
   /* file:// 처럼 클립보드 API를 쓸 수 없는 곳을 위한 예비 방법 */
