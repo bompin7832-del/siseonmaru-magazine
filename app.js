@@ -2040,6 +2040,100 @@
   }
 
   /* ---------------------------------------------------------
+     한국여성경제인협회 서울지회 2026 송년모임 · 축하무대 (12.15)
+     ※ 2026-12-16 현장 사진 3장과 영상 4편, 행사 안내문으로 정리했습니다.
+       사진·영상은 모두 행사 당일 현장에서 촬영한 것입니다.
+     --------------------------------------------------------- */
+  function womenBizGalaFigureHTML() {
+    return '<figure class="article__figure">' +
+      '<img src="assets/photo-women-biz-gala-01-ensemble.jpg" alt="하얀 그랜드피아노를 가운데 두고 바이올린·첼로·클라리넷 연주자와 피아니스트가 함께한 리플리히청소년오케스트라 앙상블의 무대" width="1600" height="1200">' +
+      '<figcaption><span class="cap">무대 위 하얀 그랜드피아노. 리플리히청소년오케스트라의 앙상블이 축하무대의 문을 열었다.</span> <span class="credit">사진 · 현장 사진</span></figcaption>' +
+      '</figure>';
+  }
+
+  function womenBizGalaSpeechHTML() {
+    return '<figure class="figure figure--video">' +
+      '<video controls playsinline preload="metadata" poster="assets/poster-women-biz-gala-03.jpg" width="720" height="1280" style="width:100%; border-radius:12px;" aria-label="한국여성경제인협회 서울지회 회장의 인사말 — 현장 영상">' +
+      '<source src="assets/video-women-biz-gala-03.mp4" type="video/mp4">' +
+      '브라우저가 동영상 재생을 지원하지 않습니다.' +
+      '</video>' +
+      '<figcaption><span class="cap">회장 인사말 — ‘2026년 송년밤’ 무대에서 한 해를 마무리하는 말이 이어졌다.</span> <span class="credit">영상 · 현장 영상</span></figcaption>' +
+      '</figure>';
+  }
+
+  function womenBizGalaVideoHTML() {
+    return '<div class="videopair">' +
+      '<figure class="videopair__item">' +
+        '<video controls playsinline preload="metadata" poster="assets/poster-women-biz-gala-01.jpg" width="720" height="1280" style="width:100%; border-radius:12px;" aria-label="리플리히오페라단 남성 4중창의 무대와 휴대전화 불빛으로 화답하는 객석 — 현장 영상">' +
+        '<source src="assets/video-women-biz-gala-01.mp4" type="video/mp4">' +
+        '브라우저가 동영상 재생을 지원하지 않습니다.' +
+        '</video>' +
+        '<figcaption><span class="cap">리플리히오페라단 남성 4중창의 무대. 노래가 이어지자 객석 곳곳에서 휴대전화 불빛이 켜졌다.</span> <span class="credit">영상 · 현장 영상</span></figcaption>' +
+      '</figure>' +
+      '<figure class="videopair__item">' +
+        '<video controls playsinline preload="metadata" poster="assets/poster-women-biz-gala-02.jpg" width="720" height="1280" style="width:100%; border-radius:12px;" aria-label="휴대전화 불빛을 흔들며 무대에 화답하는 객석 — 현장 영상">' +
+        '<source src="assets/video-women-biz-gala-02.mp4" type="video/mp4">' +
+        '브라우저가 동영상 재생을 지원하지 않습니다.' +
+        '</video>' +
+        '<figcaption><span class="cap">4중창의 노래에 맞춰 휴대전화 불빛을 흔들며 함께 호응하는 객석.</span> <span class="credit">영상 · 현장 영상</span></figcaption>' +
+      '</figure>' +
+      '</div>';
+  }
+
+  function womenBizGalaArticleBody() {
+    var parts = [];
+
+    parts.push('<p>2026년 12월 15일 오후 5시, 마포 서울가든호텔 그랜드볼룸에 한국여성경제인협회 서울지회 회원 280여 명이 한자리에 모였다. ‘열심히 달려온 우리, 새해에는 더 많이 웃고 행복하기를!!’이라는 현수막 아래, 한 해를 각자의 자리에서 치열하게 건너온 여성 기업인들이 서로의 노고를 다독이는 저녁이었다.</p>');
+
+    parts.push('<p>한국여성경제인협회 서울지회는 올해 창립 27주년을 맞았다. 전국지회를 둔 유일한 여성경제인 법정단체로 여성기업인들의 동반성장을 도모하는 곳이며, 여성기업인들에게 의지와 용기가 되는 곳이다. 신념과 신뢰가 모여 어디서도 만날 수 없는 동행이 되어 있다.</p>');
+
+    parts.push(womenBizGalaSpeechHTML());
+
+    parts.push('<p>이날의 공기를 한층 따뜻하게 채운 것은 1부 축하공연이었다. 리플리히청소년오케스트라와 리플리히오페라단이 무대를 꾸몄다. 리플리히청소년오케스트라는 지난 20여 년간 차상위계층과 한부모·다문화 가정, 장애 예술인 등 음악 교육의 기회가 닿기 어려웠던 이웃들에게 무상으로 악기를 나누고, 전공 교수와 전문 음악인의 재능기부로 무대를 이어 온 단체다.</p>');
+
+    parts.push('<p>무대 위 하얀 그랜드피아노에는 원더랜드 지부 주재련 대표가, 클라리넷에는 이지안 대표가 섰고, 평소 청소년들을 이끌어 온 리플리히필하모닉오케스트라의 바이올린·첼로 교수진이 함께 호흡을 맞췄다. 바이올린 독주 〈차르다시〉로 포문을 연 앙상블은 〈축배의 노래〉와 〈캐롤송 메들리〉로 연말의 온기를 전했다.</p>');
+
+    parts.push('<figure class="figure figure--inline">' +
+      '<img src="assets/photo-women-biz-gala-02-trio.jpg" alt="무대 위에서 왼쪽부터 바이올린과 첼로, 클라리넷을 연주하는 리플리히청소년오케스트라 앙상블 3인" width="1200" height="1274" loading="lazy">' +
+      '<figcaption><span class="cap">왼쪽부터 바이올린·첼로·클라리넷. 리플리히필하모닉오케스트라 교수진과 원더랜드 지부 이지안 대표가 호흡을 맞췄다.</span> <span class="credit">사진 · 현장 사진</span></figcaption>' +
+      '</figure>');
+
+    parts.push('<p>이어진 리플리히오페라단 남성 4중창은 〈일 몬도(Il Mondo)〉와 〈오 해피 데이(Oh Happy Day)〉를 힘 있게 들려주었고, 객석의 환호 속에 앵콜곡 〈댄싱 퀸〉이 울려 퍼지며 1부 축하공연의 대미를 장식했다.</p>');
+
+    parts.push('<p>이어 2부는 유철 씨의 재치 있는 사회로 진행된 유쾌한 화합의 한마당이었다. 축하공연의 여운 위에 웃음과 정이 더해지며, 음악이 단순한 여흥을 넘어 나눔의 가치를 나누는 다리가 된 밤이었다.</p>');
+
+    parts.push('<figure class="figure figure--video">' +
+      '<video controls playsinline preload="metadata" poster="assets/poster-women-biz-gala-04-part2.jpg" width="720" height="1280" style="width:100%; border-radius:12px;" aria-label="2부 화합의 한마당에서 회원들이 자리에서 손을 들어 호응하는 현장 영상">' +
+      '<source src="assets/video-women-biz-gala-04-part2.mp4" type="video/mp4">' +
+      '브라우저가 동영상 재생을 지원하지 않습니다.' +
+      '</video>' +
+      '<figcaption><span class="cap">2부 화합의 한마당 — 무대 스크린에 ‘화합의 시간’이 걸린 가운데 회원들이 자리에서 손을 들어 호응했다.</span> <span class="credit">영상 · 현장 영상</span></figcaption>' +
+      '</figure>');
+
+    parts.push(womenBizGalaVideoHTML());
+
+    parts.push('<figure class="figure figure--photo">' +
+      '<img src="assets/photo-women-biz-gala-03-group.jpg" alt="서울가든호텔 그랜드볼룸에 자리한 한국여성경제인협회 서울지회 회원 280여 명의 단체사진 — 앞줄 현수막에 ‘열심히 달려온 우리, 새해에는 더 많이 웃고 행복하기를!!’이라고 적혀 있다" width="1600" height="782" loading="lazy">' +
+      '<figcaption><span class="cap">‘열심히 달려온 우리, 새해에는 더 많이 웃고 행복하기를!!’ 그랜드볼룸을 가득 채운 280여 명의 단체사진.</span> <span class="credit">사진 · 현장 사진</span></figcaption>' +
+      '</figure>');
+
+    parts.push('<h3>행사 개요</h3>');
+    parts.push(stageSpecHTML([
+      ['일시', '2026년 12월 15일(화) 오후 5시'],
+      ['장소', '서울가든호텔 그랜드볼룸 (서울 마포구)'],
+      ['주최·규모', '한국여성경제인협회 서울지회 · 회원 약 280여 명 참석'],
+      ['출연', '리플리히청소년오케스트라 · 리플리히필하모닉오케스트라 교수진 · 원더랜드 지부(피아노 주재련 대표·클라리넷 이지안 대표) · 리플리히오페라단 남성 4중창'],
+      ['프로그램', '1부 축하공연(앙상블: 차르다시 바이올린 독주 · 축배의 노래 · 캐롤송 메들리 / 4중창: 일 몬도 · 오 해피 데이 / 앵콜: 댄싱 퀸) · 2부 유철 씨 사회 화합의 한마당']
+    ]));
+
+    parts.push('<p class="note">이 기사는 2026년 12월 15일 한국여성경제인협회 서울지회 2026 송년모임 현장의 사진·영상과 행사 안내문으로 정리했습니다.</p>');
+
+    parts.push('<p class="sign">— 정리 · 시선마루 편집부 · 2026. 12. 16.</p>');
+
+    return parts.join('');
+  }
+
+  /* ---------------------------------------------------------
      특집 · 비 오는 날이 예쁜 서울 카페 다섯 곳 (2026년 12월)
      ※ 2026-12-16 확인한 조사 노트(영업시간·값·교통)를 바탕으로 정리했습니다.
        그림은 실제 촬영 사진이 아니라 각 공간의 분위기를 살려 새로 만든 이미지입니다.
@@ -2247,6 +2341,31 @@
       credit: '그림 · 시선마루 편집부 (이미지 생성)',
       figureHTML: rainyCafeHeroHTML(),
       body: rainyCafeArticleBody()
+    },
+    {
+      id: 'event-women-biz-gala-2026',
+      card: 'assets/card-women-biz-gala-2026.jpg',
+      cat: 'event',
+      catLabel: '행사',
+      subtag: '송년모임 · 축하무대',
+      sample: false,
+      title: '열심히 달려온 280명의 밤, 음악으로 채운 나눔의 송년회',
+      dek: '한국여성경제인협회 서울지회 2026 송년모임 · 리플리히청소년오케스트라와 리플리히오페라단 축하무대',
+      reporter: '정리 · 시선마루 편집부',
+      date: '2026-12-16',
+      dateLabel: '2026. 12. 16.',
+      readMin: 4,
+      summary: [
+        '12월 15일 오후 5시, 마포 서울가든호텔 그랜드볼룸에 한국여성경제인협회 서울지회 회원 280여 명이 한자리에 모였습니다.',
+        '올해 창립 27주년을 맞은 서울지회는 전국지회를 둔 유일한 여성경제인 법정단체로, 여성기업인들의 동반성장을 도모하는 곳입니다.',
+        '리플리히청소년오케스트라의 앙상블과 리플리히오페라단 남성 4중창이 1부 축하공연을 꾸미고, 2부는 유철 씨의 사회로 진행된 유쾌한 화합의 한마당으로 이어졌습니다.'
+      ],
+      photo: 'assets/photo-women-biz-gala-01-ensemble.jpg',
+      alt: '하얀 그랜드피아노를 가운데 두고 바이올린·첼로·클라리넷 연주자와 피아니스트가 함께한 리플리히청소년오케스트라 앙상블의 무대',
+      caption: '무대 위 하얀 그랜드피아노. 리플리히청소년오케스트라의 앙상블이 축하무대의 문을 열었다.',
+      credit: '사진 · 현장 사진',
+      figureHTML: womenBizGalaFigureHTML(),
+      body: womenBizGalaArticleBody()
     },
     {
       id: 'changgan',
@@ -2701,6 +2820,20 @@
       alt: '비 오는 서울의 한옥 기와지붕과 안개 낀 산을 카페 창가에 기대어 바라보는 수채화 — 창턱에는 김이 오르는 차 한 잔과 화분이 놓여 있다',
       badge: '여행 · 비 오는 날 특집',
       bg: '#e9eef4', ink: '#2f4a63'
+    },
+    {
+      id: 'event-women-biz-gala-2026',
+      href: '#/article/event-women-biz-gala-2026',
+      label: '한국여성경제인협회 서울지회 2026 송년모임 — 음악으로 채운 나눔의 송년회',
+      kicker: '행사 · 송년모임 · 축하무대',
+      titleHTML: '열심히 달려온 280명의 밤,<br>음악으로 채운 나눔의 송년회',
+      dek: '한국여성경제인협회 서울지회 2026 송년모임. 리플리히청소년오케스트라와 리플리히오페라단의 축하무대가 그랜드볼룸을 채웠습니다.',
+      by: '2026. 12. 16. · 시선마루 편집부',
+      cta: '기사 읽기',
+      img: 'assets/photo-women-biz-gala-01-ensemble.jpg',
+      alt: '하얀 그랜드피아노를 가운데 두고 바이올린·첼로·클라리넷 연주자와 피아니스트가 함께한 리플리히청소년오케스트라 앙상블의 무대',
+      badge: '12. 15 · 송년모임',
+      bg: '#f6eff3', ink: '#7d3150'
     },
     {
       id: 'stage-seocho-christmas',
@@ -3185,7 +3318,7 @@
     /* 2 · 겨울방학, 아이와 가볼 만한 곳 (행사 · 체험) */
     var kidsEl = document.getElementById('kidsBlock');
     if (kidsEl) {
-      kidsEl.innerHTML = ['stage-kids-indoor', 'stage-winter-musicals', 'stage-december-2026']
+      kidsEl.innerHTML = ['event-women-biz-gala-2026', 'stage-kids-indoor', 'stage-winter-musicals', 'stage-december-2026']
         .map(byId).filter(Boolean).map(function (a) { return cardHTML(a, {}); }).join('');
     }
 
