@@ -1805,3 +1805,12 @@ mark.hl {
     padding: 11px 2px;
   }
 }
+
+/* 2026-12-18 · 부모님과 가는 온천 4곳 — 번호 붙은 소제목, 자르지 않는 수채 삽화, 좁은 화면의 비교표 */
+.article__body h3 .num { color: var(--accent-ink); margin-right: .45em; font-variant-numeric: tabular-nums; }
+.article__figure--illust img { aspect-ratio: auto; object-fit: contain; }
+@media (max-width: 640px) {
+  .article__body .tablewrap--stack { overflow: visible; border: 0; border-radius: 0; }
+  .article__body .tablewrap--stack table.overview { min-width: 0; }
+  .article__body .tablewrap--stack table.overview caption { padding: 0 0 10px; }
+}
