@@ -943,6 +943,33 @@ mark.hit { background: #ffe1b8; color: var(--ink); border-radius: 3px; padding: 
 .article__body table.overview tbody th { color: var(--ink); font-weight: 700; }
 .article__body table.overview tr:last-child th,
 .article__body table.overview tr:last-child td { border-bottom: none; }
+/* 여섯 칸짜리 비교표(서울근교 펜션 7곳, 2026-12-18) — 칸 폭을 정해 두어 마지막 칸이 밀려나지 않게 */
+.article__body table.overview--pension { table-layout: fixed; min-width: 0; }
+.article__body table.overview--pension th,
+.article__body table.overview--pension td { padding: 10px 9px; }
+.article__body table.overview--pension thead th { white-space: normal; }
+@media (min-width: 641px) {
+  .article__body table.overview--pension > * > tr > :nth-child(1) { width: 21%; }
+  .article__body table.overview--pension > * > tr > :nth-child(2) { width: 12%; }
+  .article__body table.overview--pension > * > tr > :nth-child(3) { width: 14%; }
+  .article__body table.overview--pension > * > tr > :nth-child(4) { width: 17%; }
+  .article__body table.overview--pension > * > tr > :nth-child(5) { width: 17%; }
+  .article__body table.overview--pension > * > tr > :nth-child(6) { width: 19%; }
+}
+@media (max-width: 640px) {
+  /* 좌우로 넘기지 않고, 숙소마다 카드 한 장으로 읽히게 */
+  .article__body table.overview--pension tbody th {
+    display: block; width: auto; margin: 0 0 8px; padding: 0 0 7px;
+    border-bottom: 1px solid var(--line-soft); font-size: .95rem;
+  }
+  .article__body table.overview--pension tbody tr { padding: 12px 0 10px; }
+  .article__body table.overview--pension tbody td {
+    display: flex; justify-content: space-between; gap: 14px;
+    padding: 3px 0; border: 0; text-align: right;
+  }
+  .article__body table.overview--pension tbody td::before { flex: 0 0 auto; text-align: left; }
+  .article__body table.overview--pension tbody td:nth-child(4) { font-weight: 700; color: var(--ink); }
+}
 
 /* 날씨 출처 · 출처 목록 */
 .article__body .wxcredit { display: block; margin: -.9em 0 1.3em; font-size: .72rem; color: var(--ink-3); }
