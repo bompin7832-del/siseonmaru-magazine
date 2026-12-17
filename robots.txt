@@ -2,6 +2,7 @@ User-agent: *
 Allow: /
 Disallow: /review-gala-2026-8f3k/
 Disallow: /review-weekend-20261219/
+Disallow: /review-pension-family-20261218/
 Disallow: /review-hotspring-parents-20261218/
 
 Sitemap: https://siseonmaru.com/sitemap.xml
