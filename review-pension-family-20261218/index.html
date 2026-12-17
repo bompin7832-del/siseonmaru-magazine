@@ -337,7 +337,73 @@
     }
 
     @media (max-width: 600px) {
-      .tablehint { display: block; }
+      .tablehint { display: none; }
+
+      .tablewrap {
+        border: none;
+        border-radius: 0;
+        overflow: visible;
+        margin-bottom: 8px;
+      }
+
+      table.overview {
+        display: block;
+        min-width: 0;
+        width: 100%;
+        font-size: 14px;
+      }
+
+      table.overview caption { padding: 0 0 10px; }
+
+      table.overview thead { display: none; }
+
+      table.overview tbody,
+      table.overview tr,
+      table.overview th,
+      table.overview td { display: block; width: auto; }
+
+      table.overview tr {
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 12px 14px;
+        margin-bottom: 10px;
+        background: var(--paper-2);
+      }
+
+      table.overview tbody th {
+        font-size: 15px;
+        margin: 0 0 8px;
+        padding: 0;
+        border: none;
+      }
+
+      table.overview td {
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 3px 0;
+        border: none;
+        font-size: 13.5px;
+        text-align: right;
+      }
+
+      table.overview td:nth-child(5) { white-space: normal; }
+
+      table.overview td::before {
+        color: var(--ink-3);
+        font-weight: 600;
+        font-size: 12.5px;
+        text-align: left;
+        flex: 0 0 auto;
+      }
+
+      table.overview td:nth-child(2)::before { content: "지역"; }
+      table.overview td:nth-child(3)::before { content: "기준 / 최대"; }
+      table.overview td:nth-child(4)::before { content: "토요일 1박"; }
+      table.overview td:nth-child(5)::before { content: "예약(12/19·1/9)"; }
+      table.overview td:nth-child(6)::before { content: "겨울의 무기"; }
+
+      table.overview td:nth-child(4) { font-weight: 700; color: var(--ink); }
     }
 
     .tblnote {
@@ -524,7 +590,7 @@
         </table>
       </div>
       <span class="tablehint">표는 옆으로 넘겨서 보실 수 있습니다. →</span>
-      <span class="tblnote">값은 기준 인원으로 잡은 1박 요금이고, 온수·바비큐·인원 추가는 현장 결제로 따로 붙는다. 마감인 곳의 값은 예약 화면에 표시된 판매가다.</span>
+<span class="tblnote">값은 기준 인원으로 잡은 1박 요금이고, 온수·바비큐·인원 추가는 현장 결제로 따로 붙는다. 마감인 곳의 값은 예약 화면에 표시된 판매가다.</span>
 
       <h3>가평 · 미라몬티 — 한 지붕에 서른 명</h3>
       <div class="spec">
