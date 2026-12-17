@@ -593,7 +593,7 @@ ul, ol { padding: 0; list-style: none; }
 .spot__cta--ghost { background: var(--paper-2); color: var(--ink-2); border: 1px solid var(--line); }
 .spot__cta--ghost:hover { background: #fff; color: var(--ink); border-color: #d3d9e2; }
 
-/* 기자단 안내 판 */
+/* 독자 투고 안내 판 */
 .crew {
   display: grid; grid-template-columns: minmax(0, 1.02fr) minmax(0, .98fr);
   gap: clamp(20px, 3vw, 44px);
@@ -619,10 +619,12 @@ ul, ol { padding: 0; list-style: none; }
 .crew__row:first-child { border-top: 0; padding-top: 2px; }
 .crew__row dt { font-size: .82rem; font-weight: 700; color: var(--accent-ink); }
 .crew__row dd { font-size: .84rem; line-height: 1.78; color: var(--ink-2); word-break: keep-all; }
+.crew__row dd a { color: var(--accent-ink); border-bottom: 1px solid rgba(224, 85, 63, .3); transition: border-color .18s; }
+.crew__row dd a:hover { border-bottom-color: var(--accent-ink); }
 
 .crew, #reporter, #press { scroll-margin-top: 78px; }
 
-/* 기자단 아래 편집부 안내 판 — 보도자료 · 행사 제보 */
+/* 투고 안내 아래 편집부 안내 판 — 보도자료 · 행사 제보 */
 .pressbox {
   display: grid; grid-template-columns: minmax(0, 1fr) auto;
   gap: clamp(16px, 2.4vw, 30px); align-items: center;
@@ -1180,7 +1182,7 @@ mark.hit { background: #ffe1b8; color: var(--ink); border-radius: 3px; padding: 
 .navbtn__title { font-family: var(--display); font-size: .86rem; font-weight: 400; line-height: 1.5; color: var(--ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 100%; }
 .navbtn[disabled] { opacity: .35; pointer-events: none; }
 
-/* ---------- 모집 요강 시트 ---------- */
+/* ---------- 투고 안내 시트 ---------- */
 .sheet { width: min(620px, 100% - 32px); max-height: min(86vh, 820px); overflow-y: auto; }
 .sheet__body { padding: clamp(20px, 3vw, 32px) clamp(18px, 3.4vw, 40px) 34px; }
 .sheet__body h2 { font-family: var(--display); font-weight: 700; font-size: clamp(1.3rem, 1.08rem + 1vw, 1.62rem); letter-spacing: -.025em; margin-bottom: 16px; }
@@ -1494,7 +1496,7 @@ mark.hl {
 .feedback__desc { color: var(--ink-2); }
 .feedback__tel a { border-bottom-color: var(--line); }
 
-/* 모집 요강 시트 */
+/* 투고 안내 시트 */
 .sheet { max-height: min(86vh, 820px); }
 .sheet__body h2 { letter-spacing: -.035em; }
 .spec > div { border-top: 1px solid var(--line-soft); }
