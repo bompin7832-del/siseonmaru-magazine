@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <meta name="referrer" content="no-referrer" />
+  <title>한 해를 닫는 다섯 개의 무대 · 시선마루 사전 검토용</title>
+  <meta name="description" content="시선마루 사전 검토용 원고 — 이번 주말(12월 19~20일) 서울에서 만나는 공연 5선." />
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap" />
+  <style>
+    :root {
+      --paper: #fffefc;
+      --paper-2: #f8f6f2;
+      --paper-3: #f3efe8;
+      --line: #e7e2d9;
+      --ink: #14161a;
+      --ink-2: #3f454d;
+      --ink-3: #6f7681;
+      --accent: #e0553f;
+      --accent-ink: #c2412c;
+      --accent-soft: #fdeeea;
+      --band-bg: #fbf4ee;
+      --band-ink: #8a4a35;
+      --band-line: #efdccf;
+      --font: "Pretendard", "Pretendard Variable", "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Segoe UI", sans-serif;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #151513;
+        --paper-2: #1d1c19;
+        --paper-3: #24221d;
+        --line: #302e28;
+        --ink: #f0efe9;
+        --ink-2: #c9c7bd;
+        --ink-3: #9a978d;
+        --accent: #e97460;
+        --accent-ink: #f08a76;
+        --accent-soft: #33201c;
+        --band-bg: #221b16;
+        --band-ink: #dcae97;
+        --band-line: #3a2c23;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--font);
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+      -webkit-text-size-adjust: 100%;
+      word-break: keep-all;
+      overflow-wrap: anywhere;
+    }
+
+    ::selection { background: #ffe1d6; color: #14161a; }
+
+    .reviewband {
+      border-bottom: 1px solid var(--band-line);
+      background: var(--band-bg);
+      color: var(--band-ink);
+      padding: 8px 16px calc(8px + env(safe-area-inset-top, 0px));
+      padding-top: calc(8px + env(safe-area-inset-top, 0px));
+      text-align: center;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: .04em;
+      line-height: 1.5;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+    }
+
+    .reviewband__dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 999px;
+      background: var(--accent);
+      flex: 0 0 auto;
+    }
+
+    .masthead {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 22px 20px 0;
+      display: flex;
+      align-items: baseline;
+      gap: 9px;
+    }
+
+    .masthead__word {
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: -.04em;
+      color: var(--ink);
+      line-height: 1;
+    }
+
+    .masthead__tag {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .02em;
+      color: var(--ink-3);
+    }
+
+    .masthead__rule {
+      flex: 1 1 auto;
+      height: 1px;
+      background: var(--line);
+      align-self: center;
+    }
+
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 22px 20px calc(44px + env(safe-area-inset-bottom, 0px));
+    }
+
+    .kicker {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .01em;
+      color: var(--accent-ink);
+      background: var(--accent-soft);
+      padding: 4px 11px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: clamp(25px, 5.4vw, 36px);
+      line-height: 1.3;
+      letter-spacing: -.03em;
+      margin: 0 0 12px;
+      font-weight: 800;
+      color: var(--ink);
+    }
+
+    .dek {
+      font-size: clamp(15px, 2.2vw, 17px);
+      line-height: 1.55;
+      color: var(--ink-2);
+      margin: 0 0 16px;
+      font-weight: 500;
+    }
+
+    .byline {
+      font-size: 13px;
+      color: var(--ink-3);
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 22px;
+    }
+
+    .byline .dot { margin: 0 .45em; color: var(--ink-3); opacity: .6; }
+
+    .summary-box {
+      background: var(--paper-2);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin: 0 0 26px;
+    }
+
+    .summary-box__title {
+      font-size: 12.5px;
+      font-weight: 800;
+      letter-spacing: .04em;
+      color: var(--accent-ink);
+      margin: 0 0 8px;
+    }
+
+    .summary-box ul {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 14.5px;
+      line-height: 1.62;
+      color: var(--ink-2);
+    }
+
+    .summary-box li + li { margin-top: 6px; }
+    .summary-box li::marker { color: var(--accent); }
+
+    article p {
+      font-size: 16.5px;
+      line-height: 1.82;
+      margin: 0 0 20px;
+      color: var(--ink);
+      letter-spacing: -.005em;
+    }
+
+    figure {
+      margin: 26px 0;
+    }
+
+    figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+      background: var(--paper-3);
+    }
+
+    figcaption {
+      margin-top: 9px;
+      font-size: 12.5px;
+      line-height: 1.55;
+      color: var(--ink-3);
+    }
+
+    figcaption .cap { color: var(--ink-2); }
+    figcaption .credit { opacity: .78; margin-left: .15em; }
+
+    .figure--lead {
+      margin-top: 0;
+    }
+
+    .figure--inline {
+      margin: 26px auto;
+      max-width: 560px;
+    }
+
+    h3 {
+      font-size: 16.5px;
+      font-weight: 800;
+      letter-spacing: -.01em;
+      margin: 34px 0 14px;
+      padding-top: 22px;
+      border-top: 1px solid var(--line);
+      color: var(--ink);
+    }
+
+    .spec {
+      background: var(--paper-2);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 6px 18px;
+      margin: 0 0 22px;
+    }
+
+    .spec__row {
+      display: grid;
+      grid-template-columns: 92px minmax(0, 1fr);
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 14.5px;
+      line-height: 1.58;
+      color: var(--ink);
+    }
+
+    .spec__row:last-child { border-bottom: none; }
+
+    .spec__key {
+      font-weight: 700;
+      color: var(--ink-3);
+      font-size: 13.5px;
+      padding-top: 1px;
+    }
+
+    @media (max-width: 480px) {
+      .spec__row {
+        grid-template-columns: 78px minmax(0, 1fr);
+        gap: 10px;
+        font-size: 14px;
+      }
+    }
+
+    .tablewrap {
+      margin: 0 0 26px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    table.overview {
+      width: 100%;
+      min-width: 620px;
+      border-collapse: collapse;
+      font-size: 13.5px;
+      line-height: 1.5;
+    }
+
+    table.overview caption {
+      caption-side: top;
+      text-align: left;
+      font-size: 12.5px;
+      font-weight: 800;
+      letter-spacing: .04em;
+      color: var(--accent-ink);
+      padding: 13px 16px 0;
+    }
+
+    table.overview th,
+    table.overview td {
+      padding: 11px 14px;
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+      color: var(--ink-2);
+    }
+
+    table.overview thead th {
+      background: var(--paper-2);
+      color: var(--ink-3);
+      font-size: 12.5px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    table.overview tbody th {
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    table.overview tr:last-child th,
+    table.overview tr:last-child td { border-bottom: none; }
+
+    .wxcredit {
+      display: block;
+      margin: -12px 0 22px;
+      font-size: 11.5px;
+      color: var(--ink-3);
+    }
+
+    .wxcredit a { color: inherit; }
+
+    .note {
+      font-size: 13.5px !important;
+      line-height: 1.65 !important;
+      color: var(--ink-3) !important;
+      background: var(--paper-2);
+      border: 1px solid var(--line);
+      padding: 13px 16px;
+      border-radius: 12px;
+      margin-top: 22px;
+    }
+
+    .sign {
+      font-size: 13.5px !important;
+      color: var(--ink-3) !important;
+      text-align: right;
+      margin-top: 14px;
+      margin-bottom: 0 !important;
+    }
+
+    .sources {
+      margin: 10px 0 0;
+      padding: 0;
+      list-style: none;
+      font-size: 12.5px;
+      line-height: 1.7;
+      color: var(--ink-3);
+    }
+
+    .sources li { margin-bottom: 4px; }
+    .sources a { color: var(--accent-ink); text-decoration: none; word-break: break-all; }
+    .sources a:hover { text-decoration: underline; }
+
+    .editnote {
+      margin-top: 30px;
+      border: 1px dashed var(--band-line);
+      background: var(--band-bg);
+      color: var(--band-ink);
+      border-radius: 14px;
+      padding: 16px 18px;
+      font-size: 13px;
+      line-height: 1.7;
+    }
+
+    .editnote h4 {
+      margin: 0 0 8px;
+      font-size: 12.5px;
+      font-weight: 800;
+      letter-spacing: .04em;
+    }
+
+    .editnote ul { margin: 0; padding-left: 17px; }
+    .editnote li + li { margin-top: 5px; }
+
+    footer.reviewfoot {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0 20px calc(36px + env(safe-area-inset-bottom, 0px));
+      font-size: 12px;
+      color: var(--ink-3);
+      text-align: center;
+      letter-spacing: .02em;
+    }
+  </style>
+</head>
+<body>
+  <div class="reviewband" role="note">
+    <span class="reviewband__dot" aria-hidden="true"></span>
+    <span>시선마루 · 사전 검토용 원고 (발행 전 비공개)</span>
+  </div>
+
+  <header class="masthead">
+    <span class="masthead__word">시선마루</span>
+    <span class="masthead__tag">문화예술정보지</span>
+    <span class="masthead__rule" aria-hidden="true"></span>
+  </header>
+
+  <main class="wrap">
+    <span class="kicker">행사 · 주말 공연</span>
+    <h1>한 해를 닫는 다섯 개의 무대</h1>
+    <p class="dek">이번 주말(12월 19~20일) 서울에서 만나는 공연 5선 — 장엄 미사의 무게부터 50석 살롱 오페라까지</p>
+    <div class="byline">글 · 시선마루 편집부<span class="dot">·</span>2026. 12. 17.<span class="dot">·</span>정보 확인 12. 17. 17시<span class="dot">·</span>읽는 시간 7분</div>
+
+    <section class="summary-box" aria-label="한눈에 보기">
+      <div class="summary-box__title">한눈에 보기</div>
+      <ul>
+        <li>12월 셋째 주말 서울은 영하로 내려간다. 토요일 낮 최고 0도, 일요일 3도에 눈발 예보. 서초와 남산, 대학로와 구의동에서 다섯 편이 기다린다.</li>
+        <li>개막 주간 할인이 붙은 무대가 둘이다. 〈바닷마을 다이어리〉와 〈하트셉수트〉는 프리뷰 40%로 R석이 5만 원대와 4만 원대가 된다.</li>
+        <li>표가 가장 급한 곳은 국립무용단 〈향연〉(A석만 남음)이고, 살롱오페라 〈사랑의 묘약〉은 이번 주말 두 회차가 이미 매진이다.</li>
+      </ul>
+    </section>
+
+    <figure class="figure--lead">
+      <img src="../assets/weekend-stage-lead.png" alt="눈이 내린 겨울 저녁, 불이 켜진 공연장 유리 파사드로 사람들이 계단을 올라 들어가는 수채화 일러스트" width="1344" height="756" />
+      <figcaption><span class="cap">해가 진 뒤에 문이 열리는 방들. 이번 주말 서울의 다섯 무대를 수채 일러스트로 그렸다.</span> <span class="credit">일러스트 · 시선마루</span></figcaption>
+    </figure>
+
+    <article>
+      <p>12월 셋째 주말, 서울은 영하로 내려간다. 토요일 낮 최고 0도, 일요일은 3도에 눈발이 섞인다는 예보다. 바깥에 오래 서 있기 어려운 날, 문을 여는 방들이 있다. 서초의 콘서트홀, 남산 자락의 해오름극장, 대학로 소극장, 구의동 골목의 50석 살롱. 이번 주말 이 다섯 무대에서 무엇을 볼 수 있는지, 값과 남은 자리까지 12월 17일 오후에 다시 확인했다.</p>
+      <span class="wxcredit"><a href="https://developer.apple.com/weatherkit/data-source-attribution/" rel="nofollow noopener">&#xF8FF; Weather</a></span>
+
+      <p>표는 하루 사이에도 움직인다. 확인한 시각을 함께 적어 두었으니 예매 직전에 한 번 더 보시길.</p>
+
+      <div class="tablewrap">
+        <table class="overview">
+          <caption>한눈에 보기 · 12월 19~20일</caption>
+          <thead>
+            <tr>
+              <th scope="col">공연</th>
+              <th scope="col">회차</th>
+              <th scope="col">값</th>
+              <th scope="col">예매 현황 (12/17 오후)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">예술의전당 토요콘서트 〈프리뷰 베토벤 — 장엄 미사〉</th>
+              <td>19일 17:00</td>
+              <td>40,000 / 20,000</td>
+              <td>예매 진행 중, 좌석 수는 로그인 후 확인</td>
+            </tr>
+            <tr>
+              <th scope="row">연극 〈바닷마을 다이어리〉</th>
+              <td>19일 15:00·19:30<br />20일 14:00·18:30</td>
+              <td>R 88,000 / S 77,000 / A 55,000<br />프리뷰 40% → R 52,800 · A 33,000</td>
+              <td>19일 19:30 R110·S20·A2<br />20일 14:00 R15·S19·A3</td>
+            </tr>
+            <tr>
+              <th scope="row">뮤지컬 〈하트셉수트〉</th>
+              <td>19일 19:00(개막)<br />20일 18:00</td>
+              <td>R 70,000 / S 50,000<br />프리뷰 40% → R 42,000 · S 30,000</td>
+              <td>19일 R15·S13<br />20일 R32·S16</td>
+            </tr>
+            <tr>
+              <th scope="row">국립무용단 〈향연〉</th>
+              <td>19일·20일 15:00</td>
+              <td>VIP 70,000 / R 50,000 / S 30,000 / A 20,000</td>
+              <td>19일 A석 12석<br />20일 A석 29석</td>
+            </tr>
+            <tr>
+              <th scope="row">살롱오페라 〈사랑의 묘약〉</th>
+              <td>19일 19:30<br />20일 17:30(폐막)</td>
+              <td>전석 30,000</td>
+              <td>두 회차 매진<br />(18일 19:30 · 14석)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>베토벤, 한 해의 끝에서</h3>
+      <div class="spec">
+        <div class="spec__row"><div class="spec__key">일시</div><div>12월 19일(토) 오후 5시 · 90분</div></div>
+        <div class="spec__row"><div class="spec__key">장소</div><div>예술의전당 콘서트홀 — 서울 서초구 남부순환로 2406</div></div>
+        <div class="spec__row"><div class="spec__key">값</div><div>일반석 40,000원 · 3층석 20,000원 (관람석 2,505석)</div></div>
+        <div class="spec__row"><div class="spec__key">출연</div><div>지휘·해설 장윤성 · 소프라노 박재은 · 메조소프라노 신성희 · 테너 김정훈 · 베이스 송일도 · 노이오페라코러스 · 경기필하모닉오케스트라</div></div>
+        <div class="spec__row"><div class="spec__key">프로그램</div><div>베토벤 〈장엄 미사〉 D장조 Op.123</div></div>
+        <div class="spec__row"><div class="spec__key">예매·문의</div><div>예술의전당 홈페이지(sac.or.kr) · 1668-1352 · NOL 티켓. 좌석 잔여는 예매 화면에서 확인(로그인 필요)</div></div>
+        <div class="spec__row"><div class="spec__key">관람</div><div>초등학생 이상 · 지연 관객은 중간 입장 없음</div></div>
+        <div class="spec__row"><div class="spec__key">가는 길</div><div>3호선 남부터미널(예술의전당)역 5번 출구에서 걸어 5~10분, 또는 마을버스 서초22</div></div>
+      </div>
+
+      <p>2월부터 이어온 ‘2026 프리뷰 베토벤’의 마지막 무대다. 2027년 서거 200주년을 앞두고 교향곡과 협주곡을 차례로 세워 온 여정을, 독창 네 사람과 대규모 합창으로 닫는다. 지휘자 장윤성이 해설을 곁들이니 이 곡을 처음 듣는 사람도 흐름을 놓치지 않는다. 『장엄 미사』는 베토벤이 삶의 후반기에 완성한 작품이다. 신앙의 언어로 쓰였지만, 끝까지 남는 것은 인간을 향한 간절함이다.</p>
+
+      <p>올해부터 토요콘서트는 오전 11시에서 오후 5시로 시간을 옮겼다. 해가 진 뒤 시작하는 음악회라 귀가 시간을 생각해야 하고, 늦으면 중간에 들여보내 주지 않는다. 넉넉히 20분은 일찍 도착하는 편이 좋다. 3층석이 2만 원이니, 서초에서 한 해를 정리하는 마음으로 앉아 있기 좋은 값이다.</p>
+
+      <h3>바다가 보이는 집, 세 번째 겨울</h3>
+      <div class="spec">
+        <div class="spec__row"><div class="spec__key">일시</div><div>12월 19일(토) 15:00·19:30 / 12월 20일(일) 14:00·18:30 · 110분, 인터미션 없음</div></div>
+        <div class="spec__row"><div class="spec__key">장소</div><div>예술의전당 자유소극장 (같은 캠퍼스 안)</div></div>
+        <div class="spec__row"><div class="spec__key">값</div><div>R석 88,000원 · S석 77,000원(2층 발코니 시야제한석, ‘시야제한 50%’ 권종 38,500원) · A석 55,000원</div></div>
+        <div class="spec__row"><div class="spec__key">할인</div><div>프리뷰 40% — R석 52,800원 · A석 33,000원 (1인 4매). 같은 40%의 타임세일도 12월 20일까지 예매분에 적용</div></div>
+        <div class="spec__row"><div class="spec__key">출연</div><div>사치 역 박효주·장희진·전소민 / 요시노 역 김재경·서예화·김려은 / 치카 역 류이재·소주연·이사계 / 스즈 역 유나·임하윤·김소율 · 연출 이준우 · 각색 황정은</div></div>
+        <div class="spec__row"><div class="spec__key">예매 가능 좌석</div><div>12/17 오후 NOL 기준 — 19일 15:00 R48·S20·A1 / 19:30 R110·S20·A2 · 20일 14:00 R15·S19·A3 / 18:30 R125·S20·A8</div></div>
+        <div class="spec__row"><div class="spec__key">예매·문의</div><div>NOL 티켓 1644-2620 · 예술의전당</div></div>
+        <div class="spec__row"><div class="spec__key">관람</div><div>초등학생 이상</div></div>
+      </div>
+
+      <p>12월 17일 개막한 세 번째 시즌이다. 2023년 초연, 2025년 재연을 거쳐 다시 올린 무대에 황정은이 각색으로, 이준우가 연출로 이름을 얹었다. 바다가 보이는 가마쿠라 집에 네 자매가 살고, 막내가 들어오면서 생기는 일을 담담하게 따라간다. 사건을 크게 만들지 않고 사람 사이의 온도로 가는 작품이라, 문장의 결을 보는 사람에게 오래 남는다.</p>
+
+      <p>이번 주말에 개막 할인이 붙는다. 예매 화면에서 프리뷰할인 40%를 고르면 R석이 5만2,800원, A석이 3만3,000원이 된다. 2층 발코니 S석은 시야제한 50% 권종을 고를 때 3만8,500원이다. 일요일 오후 2시가 가장 빠듯하니 그 회차를 노린다면 서둘러야 한다. 반대로 일요일 저녁 6시 30분은 아직 백 석 넘게 남아 있다.</p>
+
+      <h3>왕좌를 둘러싼 두 여자</h3>
+      <div class="spec">
+        <div class="spec__row"><div class="spec__key">일시</div><div>12월 19일(토) 19:00 개막 / 12월 20일(일) 18:00 — 개막 주말은 정규 시간표(토 15시·19시, 일 14시·18시)와 다르다</div></div>
+        <div class="spec__row"><div class="spec__key">장소</div><div>예스24아트원 2관 — 서울 종로구 대학로12길 83</div></div>
+        <div class="spec__row"><div class="spec__key">값</div><div>R석 70,000원 · S석 50,000원 · 프리뷰 40%(12월 19~23일 공연 예매 시) → R 42,000원 · S 30,000원</div></div>
+        <div class="spec__row"><div class="spec__key">출연</div><div>19일 신의정(하트셉수트)·최수현(아문) / 20일 전성민·박소은</div></div>
+        <div class="spec__row"><div class="spec__key">예매 가능 좌석</div><div>12/17 오후 티켓링크 기준 — 19일 R15·S13 / 20일 R32·S16</div></div>
+        <div class="spec__row"><div class="spec__key">예매·문의</div><div>티켓링크(ticketlink.co.kr/product/67091) · 클립서비스 1577-3363</div></div>
+        <div class="spec__row"><div class="spec__key">관람</div><div>90분, 인터미션 없음, 만 14세 이상</div></div>
+        <div class="spec__row"><div class="spec__key">가는 길</div><div>4호선 혜화역 2번 출구에서 286m, 걸어 5분. 건물 주차 없음</div></div>
+      </div>
+
+      <p>고대 이집트의 여성 파라오 하트셉수트와, 복수를 꿈꾸는 여인을 맞세운 창작뮤지컬이 12월 19일 개막한다. 2025년 초연에 이은 두 번째 시즌이다. 왕좌를 둘러싼 두 여자의 자리 다툼은, 권한과 이름을 오래 다뤄 온 사람에게 곱씹을 대목을 남긴다. 초연 배우 일곱 명에 새 얼굴 넷이 합류한 열한 사람의 무대다.</p>
+
+      <p>90분이면 저녁 7시에 앉아 9시 전에 나올 수 있다. 개막 주간에는 40% 할인이 붙어 S석이 3만 원, R석이 4만2,000원이 된다. 남은 자리는 많지 않다. 19일은 R석 15석, S석 13석뿐이다.</p>
+
+      <h3>사계절로 풀어낸 한국춤</h3>
+      <div class="spec">
+        <div class="spec__row"><div class="spec__key">일시</div><div>12월 19일(토)·20일(일) 오후 3시 · 100분, 휴식 없음</div></div>
+        <div class="spec__row"><div class="spec__key">장소</div><div>국립극장 해오름극장 — 서울 중구 장충단로 59</div></div>
+        <div class="spec__row"><div class="spec__key">값</div><div>VIP 70,000 / R 50,000 / S 30,000 / A 20,000원</div></div>
+        <div class="spec__row"><div class="spec__key">연출</div><div>총예술감독 조흥동 · 연출·시노그라피 정구호 · 안무 이매방·조흥동·김영숙·양성옥</div></div>
+        <div class="spec__row"><div class="spec__key">예매 가능 좌석</div><div>12/17 오후 국립극장 기준 — 19일 A석 12석 / 20일 A석 29석. VIP·R·S는 매진</div></div>
+        <div class="spec__row"><div class="spec__key">예매·문의</div><div>국립극장 홈페이지(ntok.go.kr) · 02-2280-4114 · NOL 티켓</div></div>
+        <div class="spec__row"><div class="spec__key">관람</div><div>초등학생 이상(2019년 12월 31일 이전 출생)</div></div>
+        <div class="spec__row"><div class="spec__key">가는 길</div><div>3호선 동대입구역 6번 출구에서 걸어 10~15분(오르막). 공연 1시간 전부터 20분 전까지 역 앞에서 셔틀버스</div></div>
+      </div>
+
+      <p>2015년 초연 뒤 연일 매진으로 ‘한국춤 신드롬’을 일으킨 작품이 개막 주말을 맞는다. 종묘제례의 궁중무용과 바라춤 같은 의식무, 장구춤을 봄여름가을겨울로 풀어낸다. 무용을 잘 모르더라도 사계절이라는 뼈대가 있어 따라가기 쉽다.</p>
+
+      <p>다만 개막 회차라 좋은 자리는 이미 나갔다. 19일은 A석 12석, 20일도 A석 29석이 남은 전부다. A석 2만 원으로도 괜찮다면 20일 오후 3시가 19일보다 여유가 있다. 남산 오르막이 부담스러우면 역 앞에서 서는 셔틀을 타면 된다.</p>
+
+      <figure class="figure--inline">
+        <img src="../assets/weekend-stage-salon.png" alt="따뜻한 조명 아래 그랜드피아노와 나무 의자 몇 개가 놓인 작은 살롱 음악방, 창밖은 눈 내리는 겨울 저녁인 수채화 일러스트" width="1152" height="864" loading="lazy" />
+        <figcaption><span class="cap">50석 방을 객석으로 바꾼 살롱 오페라. 무대와 객석 사이의 거리가 몇 걸음도 되지 않는다.</span> <span class="credit">일러스트 · 시선마루</span></figcaption>
+      </figure>
+
+      <h3>50석 방에서 울리는 사랑의 묘약</h3>
+      <div class="spec">
+        <div class="spec__row"><div class="spec__key">일시</div><div>12월 19일(토) 19:30(A팀) / 12월 20일(일) 17:30(B팀·폐막) · 90분</div></div>
+        <div class="spec__row"><div class="spec__key">장소</div><div>자양스테이션(파리뮤직포럼) — 서울 광진구 자양로11길 18, 지하 1층</div></div>
+        <div class="spec__row"><div class="spec__key">값</div><div>전석 30,000원 (객석 50석)</div></div>
+        <div class="spec__row"><div class="spec__key">출연</div><div>아디나 박은영·정예진 / 네모리노 김은교·오광석 / 벨꼬레 김대은·홍승범 / 돌까마라 백진호·박범 / 잔넷타 최윤서·정민승 · 음악감독 김은교 · 음악코치 홍성미·윤여진</div></div>
+        <div class="spec__row"><div class="spec__key">예매 현황</div><div>12/17 오후 네이버 예약 기준 — 19일·20일 모두 매진. 12월 18일(금) 19:30 회차에 14석</div></div>
+        <div class="spec__row"><div class="spec__key">예매·문의</div><div>네이버 예약(booking.naver.com/booking/5/bizes/1750713) · 02-458-4840</div></div>
+        <div class="spec__row"><div class="spec__key">관람</div><div>만 7세 이상</div></div>
+        <div class="spec__row"><div class="spec__key">가는 길</div><div>2호선 구의역 4번 출구에서 404m. 주차 불가</div></div>
+      </div>
+
+      <p>대극장에서는 들을 수 없는 가수의 떨림과 숨결까지 들리는 살롱 오페라다. 2024 시즌 〈카르멘 튜즈데이〉에 이은 2026 시즌 작품으로, 순박한 시골 청년 네모리노와 지주 아디나, 약장수 둘까마라가 엮는 도니체티의 희극오페라를 피아노 반주로 올린다. 50석 방에서는 무대와 객석 사이가 몇 걸음도 되지 않는다.</p>
+
+      <p>문제는 표다. 12월 17일 오후 네이버 예약 화면에서 이번 주말 두 회차는 이미 매진으로 잠겨 있었다. 일요일 5시 30분은 이 공연의 마지막 무대다. 취소표를 기다리거나, 하루 앞선 18일(금) 저녁 7시 30분 회차로 날을 옮기는 수밖에 없다. 3만 원, 90분, 지하철로 닿는 거리니 금요일 저녁을 내줄 수 있다면 이 편이 낫다.</p>
+
+      <h3>이번 주말, 어떻게 앉을까</h3>
+      <p>토요일 하루에 두 편을 보려면 예술의전당이 편하다. 오후 5시 토요콘서트가 90분 만에 끝나고, 같은 캠퍼스 자유소극장에서 7시 30분에 연극이 시작한다. 두 건물 사이는 걸어 5분, 저녁을 먹을 시간이 한 시간 남는다. 다만 연극 3시 회차와 콘서트는 10분 차이라 겹친다.</p>
+
+      <p>일요일은 2시 연극으로 문을 열고, 4시 무렵 나와 늦은 점심을 먹은 뒤 저녁을 고르면 된다. 대학로 6시 〈하트셉수트〉나 구의동 5시 30분 〈사랑의 묘약〉. 후자는 표가 있을 때의 이야기다.</p>
+
+      <p>표가 남은 순서대로 잡는 게 먼저다. 〈향연〉은 A석뿐이고, 〈하트셉수트〉도 19일은 서른 석을 넘지 않는다. 서초와 대학로는 지하철로 이어지지만 이동에 시간이 걸리니, 같은 날 두 편을 볼 때는 사이를 넉넉히 두는 편이 좋다.</p>
+
+      <h3>출처와 확인</h3>
+      <ul class="sources">
+        <li>예술의전당 토요콘서트 – 프리뷰 베토벤(12월) 상세 · <a href="https://www.sac.or.kr/site/main/show/show_view?SN=80174" rel="nofollow noopener" target="_blank">sac.or.kr/site/main/show/show_view?SN=80174</a></li>
+        <li>예술의전당 보도자료 「베토벤의 명작을 만나는 시간, 예술의전당 토요콘서트」(2026. 11. 11.) · <a href="https://www.sac.or.kr/site/main/board/pressrelease/319465" rel="nofollow noopener" target="_blank">sac.or.kr/site/main/board/pressrelease/319465</a></li>
+        <li>예술의전당 오시는 길 · <a href="https://app.sac.or.kr/my/cs/directions" rel="nofollow noopener" target="_blank">app.sac.or.kr/my/cs/directions</a></li>
+        <li>NOL 티켓 연극 〈바닷마을 다이어리〉 · <a href="https://nol.yanolja.com/ticket/products/26017001" rel="nofollow noopener" target="_blank">nol.yanolja.com/ticket/products/26017001</a></li>
+        <li>티켓링크 뮤지컬 〈하트셉수트〉 · <a href="https://www.ticketlink.co.kr/product/67091" rel="nofollow noopener" target="_blank">ticketlink.co.kr/product/67091</a></li>
+        <li>국립극장 국립무용단 〈향연〉 공연안내 · <a href="https://www.ntok.go.kr/dance/pm/prfmng/performanceDetail.do?mi=21205&amp;perfId=267178" rel="nofollow noopener" target="_blank">ntok.go.kr (perfId=267178)</a></li>
+        <li>국립극장 오시는 길 · <a href="https://www.ntok.go.kr/ntok/lm/location/locationMapView.do?mi=21040" rel="nofollow noopener" target="_blank">ntok.go.kr/ntok/lm/location/locationMapView.do?mi=21040</a></li>
+        <li>네이버 예약 〈도니제티의 사랑의 묘약〉 · <a href="https://booking.naver.com/booking/5/bizes/1750713" rel="nofollow noopener" target="_blank">booking.naver.com/booking/5/bizes/1750713</a></li>
+        <li>서울문화포털 예스24아트원 공연장 안내(교통) · <a href="https://culture.seoul.go.kr/culture/culture/cultureSpace/view.do?facCode=102381&amp;menuNo=200119" rel="nofollow noopener" target="_blank">culture.seoul.go.kr (facCode=102381)</a></li>
+        <li>공연예술통합전산망(KOPIS) 공연·공연장 정보(자양스테이션 객석 50석) · <a href="https://kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&amp;mt20Id=PF303103" rel="nofollow noopener" target="_blank">kopis.or.kr (PF303103)</a></li>
+      </ul>
+
+      <p class="note">이 기사는 2026년 12월 17일 오후 각 공연장과 예매처의 공식 페이지에서 확인한 내용으로 썼습니다. 회차·가격·남은 좌석은 하루 사이에도 달라지니 예매 전에 한 번 더 확인하시기 바랍니다. 대표 이미지와 본문 일러스트는 기사용으로 새로 그린 것이며, 공연 포스터는 쓰지 않았습니다.</p>
+
+      <p class="sign">— 글 · 시선마루 편집부 · 2026. 12. 17.</p>
+
+      <div class="editnote">
+        <h4>편집인 확인 요청 (검토용 메모 · 발행 시 삭제)</h4>
+        <ul>
+          <li>조사 문서와 달라진 곳: 〈사랑의 묘약〉 이번 주말 두 회차는 12/17 오후 네이버 예약에서 <strong>매진</strong>입니다(문서는 코피스 예매 건수로 ‘자리 있음’으로 적었습니다). 기사는 매진 사실과 18일 회차 14석을 함께 적었습니다.</li>
+          <li>연락처 정정: 자양스테이션 02-458-4840(네이버 예약·공연 안내문). 〈하트셉수트〉는 예매처 클립서비스 1577-3363, 예스24아트원 건물 번호는 02-762-0010입니다.</li>
+          <li>끝까지 확인하지 못한 것: 토요콘서트의 회차별 잔여 좌석(예술의전당 예매는 로그인 필요). ‘예매 진행 중’은 예술의전당 11월 11일 보도자료와 현행 예매 버튼으로 확인했습니다.</li>
+          <li>포스터는 쓰지 않고 수채 일러스트 2장을 새로 만들어 넣었습니다. 발행 시 정식 지면(app.js)과 개별 기사 URL이 함께 필요합니다.</li>
+        </ul>
+      </div>
+    </article>
+  </main>
+
+  <footer class="reviewfoot">시선마루 · 사전 검토용 원고 (발행 전 비공개)</footer>
+</body>
+</html>
