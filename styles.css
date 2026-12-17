@@ -11,10 +11,11 @@
   --paper: #ffffff;
   --paper-2: #f7f8fa;   /* 섹션 띠·카드 바탕 */
   --paper-3: #eff1f5;   /* 살짝 더 진한 회색 */
-  --ink: #111317;
-  --ink-2: #4a5058;
-  --ink-3: #7b838d;
-  --ink-4: #9aa1ab;
+  /* 먹색 — 2026. 12. 18. 가독성 개선: 연한 회색을 걷어내고 짙게 */
+  --ink: #0a0b0d;
+  --ink-2: #1e2228;
+  --ink-3: #3f454f;
+  --ink-4: #5f6672;
   --line: #e6e9ee;
   --line-soft: #eff1f5;
 
@@ -59,8 +60,8 @@ body {
   font-size: 16px;
   line-height: 1.62;
   letter-spacing: -.01em;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  /* antialiased는 고해상도 화면에서 글씨를 더 가늘게 보이게 해 되돌립니다 */
+  -webkit-font-smoothing: auto;
 }
 
 img { display: block; max-width: 100%; height: auto; }
@@ -134,7 +135,7 @@ ul, ol { padding: 0; list-style: none; }
   font-family: inherit; font-size: .95rem; letter-spacing: -.01em; color: var(--ink);
 }
 .search__input:focus { outline: none; }
-.search__input::placeholder { color: #9ba2ac; letter-spacing: -.01em; }
+.search__input::placeholder { color: #6a7078; letter-spacing: -.01em; }
 .search__input::-webkit-search-cancel-button,
 .search__input::-webkit-search-decoration { -webkit-appearance: none; appearance: none; }
 .search__clear {
@@ -873,7 +874,7 @@ mark.hit { background: #ffe1b8; color: var(--ink); border-radius: 3px; padding: 
 .article__body {
   margin-top: 26px;
   font-family: var(--read); font-size: calc(clamp(1.01rem, .97rem + .14vw, 1.08rem) * var(--reader-fs));
-  line-height: 1.95; color: var(--ink-2);
+  line-height: 1.95; color: var(--ink-2); font-weight: 450;
   word-break: keep-all; letter-spacing: -.008em;
 }
 .article__body > p { margin: 0 0 1.35em; }
@@ -963,12 +964,9 @@ mark.hit { background: #ffe1b8; color: var(--ink); border-radius: 3px; padding: 
     border-bottom: 1px solid var(--line-soft); font-size: .95rem;
   }
   .article__body table.overview--pension tbody tr { padding: 12px 0 10px; }
-  .article__body table.overview--pension tbody td {
-    display: flex; justify-content: space-between; gap: 14px;
-    padding: 3px 0; border: 0; text-align: right;
-  }
-  .article__body table.overview--pension tbody td::before { flex: 0 0 auto; text-align: left; }
+  .article__body table.overview--pension tbody td { border: 0; padding-top: 3px; padding-bottom: 3px; }
   .article__body table.overview--pension tbody td:nth-child(4) { font-weight: 700; color: var(--ink); }
+  .article__body table.overview--pension tbody td:nth-child(4)::before { font-weight: 700; color: var(--ink-2); }
 }
 
 /* 날씨 출처 · 출처 목록 */
@@ -1638,17 +1636,35 @@ mark.hl {
   .ageguide__works { font-size: .86rem; }
   /* 좁은 화면에서는 표를 항목별로 펼쳐 읽습니다 */
   .table-wrap { overflow: visible; }
-  .article__body table { min-width: 0; table-layout: auto; font-size: calc(.84rem * var(--reader-fs)); }
+  .article__body table.overview { font-size: calc(.86rem * var(--reader-fs)); }
+  .article__body table { min-width: 0; table-layout: auto; }
   .article__body thead { display: none; }
+  /* 표 제목(caption)이 좁은 첫 칸에 갇혀 세로로 쪼개지지 않도록 */
+  .article__body table caption {
+    display: block; width: auto; max-width: 100%; caption-side: top;
+    margin: 0; padding: 13px 14px 10px;
+    white-space: normal; text-align: left; word-break: keep-all;
+    font-size: .8rem; line-height: 1.55; letter-spacing: .02em;
+  }
   .article__body table, .article__body tbody, .article__body tr, .article__body td,
   .article__body tbody td:nth-child(n) { display: block; width: 100%; }
   .article__body tr { border-top: 1px solid var(--line-soft); padding: 13px 0 7px; }
   .article__body tr:last-child { border-bottom: 1px solid var(--line); }
   .article__body tbody tr:last-child td { border-bottom: 0; }
-  .article__body tbody td { border: 0; padding: 0 0 5px; }
+  .article__body tbody td { border: 0; padding: 0 0 6px; }
   .article__body thead th:first-child, .article__body tbody td:first-child { padding-left: 0; }
   .article__body tbody td:first-child { line-height: 1.55; padding-bottom: 8px; color: var(--ink); }
-  .article__body tbody td::before { content: attr(data-label) " · "; font-size: .69rem; letter-spacing: .04em; color: var(--ink-4); }
+  /* 항목 이름은 왼쪽에 짙게, 값은 같은 줄 오른쪽에 — 좁은 화면의 표 카드 */
+  .article__body tbody td[data-label]:not(:first-child) {
+    padding-left: 112px; text-align: right; color: var(--ink-2);
+    overflow-wrap: anywhere;
+  }
+  .article__body tbody td[data-label]:not(:first-child)::before {
+    content: attr(data-label);
+    float: left; width: 112px; margin-left: -112px; padding-right: 10px;
+    text-align: left; line-height: 1.8;
+    font-size: .72rem; font-weight: 600; letter-spacing: .015em; color: var(--ink-3);
+  }
   .article__body tbody td:first-child::before { content: none; }
   .spec > div { grid-template-columns: 76px minmax(0, 1fr); gap: 12px; }
   .spec dt { font-size: .73rem; }
