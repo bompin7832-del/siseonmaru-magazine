@@ -1812,5 +1812,5 @@ mark.hl {
 @media (max-width: 640px) {
   .article__body .tablewrap--stack { overflow: visible; border: 0; border-radius: 0; }
   .article__body .tablewrap--stack table.overview { min-width: 0; }
-  .article__body .tablewrap--stack table.overview caption { padding: 0 0 10px; }
+  .article__body .tablewrap--stack table.overview caption { display: block; width: 100%; padding: 0 0 10px; }
 }
