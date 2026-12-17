@@ -963,7 +963,7 @@ mark.hit { background: #ffe1b8; color: var(--ink); border-radius: 3px; padding: 
     display: block; width: auto; margin: 0 0 8px; padding: 0 0 7px;
     border-bottom: 1px solid var(--line-soft); font-size: .95rem;
   }
-  .article__body table.overview--pension tbody tr { padding: 12px 0 10px; }
+  .article__body table.overview--pension tbody tr { padding: 12px 6px 10px; }
   .article__body table.overview--pension tbody td { border: 0; padding-top: 3px; padding-bottom: 3px; }
   .article__body table.overview--pension tbody td:nth-child(4) { font-weight: 700; color: var(--ink); }
   .article__body table.overview--pension tbody td:nth-child(4)::before { font-weight: 700; color: var(--ink-2); }
@@ -1640,7 +1640,7 @@ mark.hl {
   .article__body table { min-width: 0; table-layout: auto; }
   .article__body thead { display: none; }
   /* 표 제목(caption)이 좁은 첫 칸에 갇혀 세로로 쪼개지지 않도록 */
-  .article__body table caption {
+  .article__body table.overview caption {
     display: block; width: auto; max-width: 100%; caption-side: top;
     margin: 0; padding: 13px 8px 10px;
     white-space: normal; text-align: left; word-break: keep-all;
@@ -1648,7 +1648,7 @@ mark.hl {
   }
   .article__body table, .article__body tbody, .article__body tr, .article__body td,
   .article__body tbody td:nth-child(n) { display: block; width: 100%; }
-  .article__body tr { border-top: 1px solid var(--line-soft); padding: 13px 6px 7px; }
+  .article__body table.overview tr { border-top: 1px solid var(--line-soft); padding: 13px 6px 7px; }
   .article__body tr:last-child { border-bottom: 1px solid var(--line); }
   .article__body tbody tr:last-child td { border-bottom: 0; }
   .article__body tbody td { border: 0; padding: 0 0 6px; }
