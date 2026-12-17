@@ -576,7 +576,9 @@ def build_jsonld(article: dict, site: str, images: list[str], sources: list[str]
     aid = article["id"]
     share_url = f"{site}/article/{aid}/"
     date = (article.get("date") or "").strip()
+    updated = (article.get("updated") or "").strip()
     published = f"{date}T09:00:00+09:00" if date else ""
+    modified = f"{updated}T09:00:00+09:00" if updated else published
     body_text = plain(as_str(article.get("body")))
     keywords = [plain(article.get("catLabel")), plain(article.get("subtag"))]
     keywords += [k.strip() for k in re.split(r"[·,]", plain(article.get("title"))) if k.strip()]
@@ -590,7 +592,7 @@ def build_jsonld(article: dict, site: str, images: list[str], sources: list[str]
         "description": desc,
         "image": [to_url(p, site) for p in images[:6]],
         "datePublished": published,
-        "dateModified": published,
+        "dateModified": modified,
         "inLanguage": "ko-KR",
         "articleSection": plain(article.get("catLabel")),
         "keywords": [k for k in dict.fromkeys(keywords) if k],
@@ -668,7 +670,7 @@ def build_sitemap(articles: list[dict], site: str) -> str:
     latest = max(dates) if dates else "2026-12-14"
     rows = [(f"{site}/", latest, "1.0", "daily")]
     for a in articles:
-        rows.append((f"{site}/article/{a['id']}/", a.get("date") or latest, "0.7", "monthly"))
+        rows.append((f"{site}/article/{a['id']}/", a.get("updated") or a.get("date") or latest, "0.7", "monthly"))
     for path, lastmod in MAP_PAGES:
         rows.append((f"{site}/{path}", lastmod, "0.8", "monthly"))
     out = [SITEMAP_HEAD]
