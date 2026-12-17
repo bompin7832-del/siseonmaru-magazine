@@ -1642,13 +1642,13 @@ mark.hl {
   /* 표 제목(caption)이 좁은 첫 칸에 갇혀 세로로 쪼개지지 않도록 */
   .article__body table caption {
     display: block; width: auto; max-width: 100%; caption-side: top;
-    margin: 0; padding: 13px 14px 10px;
+    margin: 0; padding: 13px 8px 10px;
     white-space: normal; text-align: left; word-break: keep-all;
     font-size: .8rem; line-height: 1.55; letter-spacing: .02em;
   }
   .article__body table, .article__body tbody, .article__body tr, .article__body td,
   .article__body tbody td:nth-child(n) { display: block; width: 100%; }
-  .article__body tr { border-top: 1px solid var(--line-soft); padding: 13px 0 7px; }
+  .article__body tr { border-top: 1px solid var(--line-soft); padding: 13px 6px 7px; }
   .article__body tr:last-child { border-bottom: 1px solid var(--line); }
   .article__body tbody tr:last-child td { border-bottom: 0; }
   .article__body tbody td { border: 0; padding: 0 0 6px; }
