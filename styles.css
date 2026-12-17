@@ -1656,14 +1656,15 @@ mark.hl {
   .article__body tbody td:first-child { line-height: 1.55; padding-bottom: 8px; color: var(--ink); }
   /* 항목 이름은 왼쪽에 짙게, 값은 같은 줄 오른쪽에 — 좁은 화면의 표 카드 */
   .article__body tbody td[data-label]:not(:first-child) {
-    padding-left: 112px; text-align: right; color: var(--ink-2);
+    padding-left: 118px; text-align: right; color: var(--ink-2);
     overflow-wrap: anywhere;
   }
   .article__body tbody td[data-label]:not(:first-child)::before {
     content: attr(data-label);
-    float: left; width: 112px; margin-left: -112px; padding-right: 10px;
+    float: left; width: 118px; margin-left: -118px; padding-right: 10px;
     text-align: left; line-height: 1.8;
-    font-size: .72rem; font-weight: 600; letter-spacing: .015em; color: var(--ink-3);
+    font-size: calc(.72rem * (1 + (var(--reader-fs) - 1) * .5));
+    font-weight: 600; letter-spacing: .015em; color: var(--ink-3);
   }
   .article__body tbody td:first-child::before { content: none; }
   .spec > div { grid-template-columns: 76px minmax(0, 1fr); gap: 12px; }
