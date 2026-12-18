@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>화면 확인용 프레임 · 시선마루 인물 인터뷰 미리보기</title>
+<style>
+  html, body { margin: 0; background: #dfe3e9; font: 12px/1.4 system-ui, sans-serif; }
+  .frame { display: inline-block; background: #fff; }
+  iframe { display: block; border: 0; background: #fff; }
+</style>
+</head>
+<body>
+<div class="frame"><iframe id="f" title="미리보기"></iframe></div>
+<script>
+  var q = new URLSearchParams(location.search);
+  var w = parseInt(q.get('w'), 10) || 1280;
+  var h = parseInt(q.get('h'), 10) || 800;
+  var src = q.get('src') || 'index.html';
+  var f = document.getElementById('f');
+  f.style.width = w + 'px';
+  f.style.height = h + 'px';
+  f.src = src;
+</script>
+</body>
+</html>
