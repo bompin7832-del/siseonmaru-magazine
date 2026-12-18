@@ -3814,7 +3814,10 @@
       var clone = h.cloneNode(true);
       var drop = clone.querySelector('.h3-sub');
       if (drop) drop.parentNode.removeChild(drop);
-      var main = clone.textContent.replace(/\s+/g, ' ').trim();
+      /* 본문이 소제목 앞에 붙인 번호(.num 또는 '1.')는 목차 번호와 겹치므로 걷아냅니다 */
+      var dropNum = clone.querySelector('.num');
+      if (dropNum) dropNum.parentNode.removeChild(dropNum);
+      var main = clone.textContent.replace(/\s+/g, ' ').trim().replace(/^\d+\s*[.)]\s*/, '');
       return { id: id, main: main, sub: subText };
     });
 
