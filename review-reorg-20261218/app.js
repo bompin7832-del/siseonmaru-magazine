@@ -3577,6 +3577,8 @@
 
     if (grid) {
       grid.innerHTML = list.map(function (a) { return cardHTML(a, { terms: terms }); }).join('');
+      /* 인물 섹션 — 첫 인터뷰 전에는 빈 화면 대신 들어올 자리를 보여 줍니다 */
+      if (!list.length && !terms.length && state.filter === 'people') grid.innerHTML = soonHTML();
       grid.setAttribute('aria-labelledby', 'tab-' + (CAT_LABEL[state.filter] ? state.filter : 'all'));
     }
 
@@ -3598,7 +3600,7 @@
       emptyEl.textContent = terms.length
         ? '‘' + state.query.replace(/^\s+|\s+$/g, '') + '’에 해당하는 기사를 찾지 못했습니다. 다른 낱말로 찾아보세요.'
         : '이 카테고리에 아직 발행된 기사가 없습니다.';
-      emptyEl.hidden = list.length !== 0;
+      emptyEl.hidden = list.length !== 0 || (!terms.length && state.filter === 'people');
     }
 
     /* 검색어가 있거나 카테고리를 고르면 히어로·섹션 대신 목록만 보여 줍니다. */
