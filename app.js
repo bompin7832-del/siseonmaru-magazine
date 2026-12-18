@@ -7,19 +7,24 @@
 (function () {
   'use strict';
 
+  /* 5개 섹션 체계 (2026-12-18 개편) */
   var CAT_LABEL = {
     all: '전체',
-    column: '칼럼',
-    event: '행사',
-    travel: '여행',
-    info: '정보'
+    stage: '공연·전시',
+    space: '공간·체험',
+    travel: '여행·일상',
+    people: '인물',
+    column: '칼럼'
   };
 
   /* 지면 순서 — 탭과 같은 차례를 씁니다 */
-  var CAT_ORDER = ['info', 'travel', 'event', 'column'];
+  var CAT_ORDER = ['stage', 'space', 'travel', 'people', 'column'];
 
-  /* 지난 주소(#/category/stage 등)로 들어온 독자를 새 지면으로 이어 줍니다 */
-  var LEGACY_CAT = { cover: 'column', interview: 'column', stage: 'event', crew: 'info' };
+  /* 지난 주소(#/category/info·event 등)로 들어온 독자를 새 섹션으로 이어 줍니다 */
+  var LEGACY_CAT = {
+    cover: 'column', interview: 'people', stage: 'stage', crew: 'space',
+    info: 'space', travel: 'travel', event: 'stage', column: 'column'
+  };
 
   /* ---------------------------------------------------------
      2026년 12월 남은 공연예술 행사 (12.13 ~ 12.31)
@@ -2942,6 +2947,66 @@
     }
   ];
 
+  /* ---------------------------------------------------------
+     5개 섹션 배치 — 2026-12-18 개편
+     공연·전시 / 공간·체험 / 여행·일상 / 인물 / 칼럼
+     (특집 기사는 1면 상단 특집 배너로 따로 유지합니다)
+     --------------------------------------------------------- */
+  var SECTION_INFO = [
+    { key: 'stage', label: '공연·전시', desc: '이번 주에 볼 무대와 전시' },
+    { key: 'space', label: '공간·체험', desc: '머물고 만져 보는 곳 — 체험관·문화공간' },
+    { key: 'travel', label: '여행·일상', desc: '서울 밖으로, 비 오는 날 창가까지 — 온천·숙소·기차여행·카페' },
+    { key: 'people', label: '인물', desc: '사람을 만나다 — 매주 문화예술인 인터뷰' },
+    { key: 'column', label: '칼럼', desc: '발행인의 시선 — 창간사와 책·영화 이야기' }
+  ];
+
+  var SECTION_OF = {
+    'stage-weekend-2026-12-19': 'stage',
+    'stage-seocho-christmas': 'stage',
+    'stage-december-2026': 'stage',
+    'stage-winter-musicals': 'stage',
+    'stage-free-benefits': 'stage',
+    'stage-kids-indoor': 'space',
+    'guide-subway-culture': 'space',
+    'travel-rainy-cafe-seoul': 'travel',
+    'travel-hotspring-parents-2026-12-18': 'travel',
+    'travel-pension-family-2026-12-18': 'travel',
+    'stage-winter-hotsprings': 'travel',
+    'stage-winter-trains': 'travel',
+    'changgan': 'column',
+    'stage-kid-with-bike': 'column',
+    'column-ai-reading': 'column',
+    'column-doggy-poop': 'column'
+  };
+
+  ARTICLES.forEach(function (a) {
+    var sec = SECTION_OF[a.id] || 'stage';
+    a.sec = sec;
+    a.cat = sec;            /* 탭·필터·주소·배지가 모두 섹션을 씁니다 */
+    a.catLabel = CAT_LABEL[sec];
+  });
+
+  function sectionCards(key) {
+    return ARTICLES.filter(function (a) { return a.sec === key; });
+  }
+
+  /* 인물 섹션 — 첫 인터뷰가 들어올 자리 */
+  var PEOPLE_SOON = {
+    kicker: '이번 호 인물',
+    title: '레드클래식 안희정 대표 — 〈화이트 라이 크리스마스〉를 만든 사람',
+    desc: '매주 문화예술인 한 분을 만나 작업과 관객, 다음 계획을 묻습니다. 첫 인터뷰 원고를 준비하고 있습니다. 발행되면 이 자리에 그대로 올라갑니다.',
+    meta: '인터뷰 · 시선마루 편집부 · 2026. 12. 18. 발행 예정'
+  };
+
+  function soonHTML() {
+    return '<div class="soon">' +
+      '<p class="soon__kicker">' + PEOPLE_SOON.kicker + '</p>' +
+      '<h3 class="soon__title">' + PEOPLE_SOON.title + '</h3>' +
+      '<p class="soon__desc">' + PEOPLE_SOON.desc + '</p>' +
+      '<p class="soon__meta">' + PEOPLE_SOON.meta + '</p>' +
+      '</div>';
+  }
+
   function byId(id) {
     return ARTICLES.filter(function (a) { return a.id === id; })[0] || null;
   }
@@ -2968,6 +3033,9 @@
      --------------------------------------------------------- */
   var homeView = document.getElementById('homeView');
   var listView = document.getElementById('listView');
+  var sectionsView = document.getElementById('sectionsView');
+  var sectionsIndex = document.getElementById('sectionsIndex');
+  var tocBlock = document.getElementById('tocBlock');
   var grid = document.getElementById('articleGrid');
   var stageList = document.getElementById('stageList');
   var heroStage = document.getElementById('heroStage');
@@ -3010,7 +3078,7 @@
     }
   );
 
-  var state = { filter: 'all', query: '', current: null };
+  var state = { filter: 'all', query: '', current: null, sections: false };
   var openedFromPage = false;
   var landedOnArticle = false;
 
@@ -3363,39 +3431,112 @@
       '</article>';
   }
 
+  /* ---------------------------------------------------------
+     1면 지면 목차 — 이번 호 전체 기사를 섹션별로 훑고 바로 이동
+     --------------------------------------------------------- */
+  function tocHTML() {
+    var total = ARTICLES.length;
+    var cols = SECTION_INFO.map(function (s) {
+      var list = sectionCards(s.key);
+      var items;
+      if (list.length) {
+        items = list.map(function (a, i) {
+          return '<li><a class="toc__link" href="#/article/' + a.id + '">' +
+            '<span class="toc__n">' + (i + 1) + '</span>' +
+            '<span class="toc__t">' + a.title +
+            (a.subtag ? ' <span class="toc__sub">' + a.subtag + '</span>' : '') +
+            '</span></a></li>';
+        }).join('');
+      } else {
+        items = '<li class="toc__soon"><span class="toc__n">1</span>' +
+          '<span class="toc__t">레드클래식 안희정 대표 인터뷰 <span class="toc__badge">준비 중</span></span></li>';
+      }
+      return '<div class="toc__col toc__col--' + s.key + '">' +
+        '<p class="toc__head"><a href="#/category/' + s.key + '">' + s.label +
+        '<span class="toc__count">' + (list.length ? list.length + '편' : '준비 중') + '</span></a></p>' +
+        '<ul class="toc__list">' + items + '</ul></div>';
+    }).join('');
+
+    return '<div class="tocblock">' +
+      '<div class="tocblock__head">' +
+        '<p class="tocblock__kicker">이번 호 한눈에</p>' +
+        '<h2 class="tocblock__title" id="tocTitle">지면 목차</h2>' +
+        '<p class="tocblock__sub">5개 섹션 ' + total + '편 — 제목을 누르면 그 기사로 바로 갑니다.</p>' +
+        '<a class="tocblock__all" href="#/sections">섹션별 전체 목록 <span aria-hidden="true">→</span></a>' +
+      '</div>' +
+      '<div class="toc">' + cols + '</div>' +
+      '<p class="tocblock__foot">특집은 1면 위 특집 배너에 따로 모았습니다. ' +
+        '<a href="#/article/stage-seocho-christmas">이번 호 특집 — 서초 송년음악회 〈크리스마스 in 서초〉</a></p>' +
+      '</div>';
+  }
+
+  /* 섹션 블록 — 목차의 숫자와 같은 차례(latest 먼저)로 깔립니다 */
+  function renderSectionBlocks() {
+    SECTION_INFO.forEach(function (s) {
+      var el = document.getElementById('sec-' + s.key);
+      if (!el) return;
+      var list = sectionCards(s.key);
+      if (!list.length) { el.innerHTML = soonHTML(); return; }
+      var feat = list[0];
+      var rest = list.slice(1);
+      var mini = rest.map(function (a) { return cardHTML(a, {}); }).join('');
+      el.innerHTML = '<div class="layout-column">' + featHTML(feat, []) +
+        '<div class="minigrid">' + mini + '</div></div>';
+    });
+  }
+
+  /* ---------------------------------------------------------
+     섹션별 전체 기사 목록 — 상단 내비의 「섹션 전체 목록」
+     --------------------------------------------------------- */
+  function sectionsIndexHTML() {
+    return SECTION_INFO.map(function (s) {
+      var list = sectionCards(s.key);
+      var rows = list.length
+        ? list.map(function (a, i) {
+            return '<li class="secindex__item"><a class="secindex__link" href="#/article/' + a.id + '">' +
+              '<span class="secindex__n">' + (i + 1) + '</span>' +
+              '<span class="secindex__body">' +
+                '<span class="secindex__title">' + a.title + '</span>' +
+                '<span class="secindex__dek">' + a.dek + '</span>' +
+              '</span>' +
+              '<span class="secindex__meta">' +
+                (a.subtag ? '<span class="secindex__sub">' + a.subtag + '</span>' : '') +
+                '<span>' + a.dateLabel + '</span>' +
+                '<span>' + a.readMin + '분</span>' +
+              '</span></a></li>';
+          }).join('')
+        : '<li class="secindex__soon"><strong>' + PEOPLE_SOON.title + '</strong><span>' + PEOPLE_SOON.desc + '</span></li>';
+      return '<section class="secindex__sec" id="secindex-' + s.key + '" aria-labelledby="secindex-' + s.key + '-t">' +
+        '<header class="secindex__head">' +
+          '<h2 class="secindex__name" id="secindex-' + s.key + '-t">' + s.label + '</h2>' +
+          '<p class="secindex__desc">' + s.desc + '</p>' +
+          '<span class="secindex__count">' + (list.length ? list.length + '편' : '0편 · 준비 중') + '</span>' +
+        '</header>' +
+        '<ol class="secindex__list">' + rows + '</ol></section>';
+    }).join('');
+  }
+
+  function showSectionsIndex() {
+    state.sections = true;
+    state.filter = 'all';
+    if (state.query) resetSearchInput();
+    if (sectionsIndex) sectionsIndex.innerHTML = sectionsIndexHTML();
+    if (homeView) homeView.hidden = true;
+    if (listView) listView.hidden = true;
+    if (sectionsView) sectionsView.hidden = false;
+    window.scrollTo({ top: 0, left: 0, behavior: 'auto' });
+  }
+
   function renderHome() {
-    /* 00 · 1면 특집 띠 — 2026 서초 송년음악회 */
+    /* 00 · 1면 특집 배너 — 2026 서초 송년음악회 (특집은 섹션 대신 배너로 유지) */
     renderSpecial();
-    /* 1 · 바로 떠나는 문화 지도 · 무료 혜택 */
+    /* 01 · 지면 목차 — 이번 호 전체 기사 */
+    if (tocBlock) tocBlock.innerHTML = tocHTML();
+    /* 02 · 바로 떠나는 문화 지도 · 무료 혜택 */
     var spotEl = document.getElementById('spotBlock');
     if (spotEl) spotEl.innerHTML = SPOTS.map(spotHTML).join('');
-
-    /* 2 · 겨울방학, 아이와 가볼 만한 곳 (행사 · 체험) */
-    var kidsEl = document.getElementById('kidsBlock');
-    if (kidsEl) {
-      kidsEl.innerHTML = ['stage-kids-indoor', 'stage-winter-musicals', 'stage-december-2026']
-        .map(byId).filter(Boolean).map(function (a) { return cardHTML(a, {}); }).join('');
-    }
-
-    /* 3 · 겨울 여행 특집 — 온천 · 기차여행 */
-    var travelEl = document.getElementById('travelBlock');
-    if (travelEl) {
-      travelEl.innerHTML = ['travel-hotspring-parents-2026-12-18', 'travel-pension-family-2026-12-18', 'travel-rainy-cafe-seoul', 'stage-winter-hotsprings', 'stage-winter-trains']
-        .map(byId).filter(Boolean).map(wideHTML).join('');
-    }
-
-    /* 4 · 시선마루 칼럼 — 창간사 큰 카드 + 칼럼 3편 */
-    var cols = cardsOf('column');
-    var feat = byId('changgan') || cols[0];
-    var colEl = document.getElementById('columnBlock');
-    if (colEl && feat) {
-      var rest = ['stage-kid-with-bike', 'column-doggy-poop', 'column-ai-reading']
-        .map(byId).filter(Boolean);
-      var mini = rest.map(function (a) { return cardHTML(a, {}); }).join('');
-      if (rest.length % 2 !== 0) mini += moreTile([{ cat: 'column', n: cols.length }]);
-      colEl.innerHTML = '<div class="layout-column">' + featHTML(feat, []) +
-        '<div class="minigrid">' + mini + '</div></div>';
-    }
+    /* 03 · 5개 섹션 지면 */
+    renderSectionBlocks();
   }
 
   /* 화면에 들어오면 카드가 살짝 떠오릅니다 */
@@ -3436,6 +3577,8 @@
 
     if (grid) {
       grid.innerHTML = list.map(function (a) { return cardHTML(a, { terms: terms }); }).join('');
+      /* 인물 섹션 — 첫 인터뷰 전에는 빈 화면 대신 들어올 자리를 보여 줍니다 */
+      if (!list.length && !terms.length && state.filter === 'people') grid.innerHTML = soonHTML();
       grid.setAttribute('aria-labelledby', 'tab-' + (CAT_LABEL[state.filter] ? state.filter : 'all'));
     }
 
@@ -3457,13 +3600,15 @@
       emptyEl.textContent = terms.length
         ? '‘' + state.query.replace(/^\s+|\s+$/g, '') + '’에 해당하는 기사를 찾지 못했습니다. 다른 낱말로 찾아보세요.'
         : '이 카테고리에 아직 발행된 기사가 없습니다.';
-      emptyEl.hidden = list.length !== 0;
+      emptyEl.hidden = list.length !== 0 || (!terms.length && state.filter === 'people');
     }
 
     /* 검색어가 있거나 카테고리를 고르면 히어로·섹션 대신 목록만 보여 줍니다. */
+    state.sections = false;
     var showHome = !terms.length && state.filter === 'all';
     if (homeView) homeView.hidden = !showHome;
     if (listView) listView.hidden = showHome;
+    if (sectionsView) sectionsView.hidden = true;
     revealIn(grid);
   }
 
@@ -3654,6 +3799,49 @@
     ].join('');
   }
 
+  /* ---------------------------------------------------------
+     기사 내 목차 — 본문 소제목(h3)이 셋 이상인 긴 기사의 상단에 붙습니다
+     --------------------------------------------------------- */
+  function buildArticleTOC() {
+    var body = readerBody.querySelector('.article__body');
+    if (!body) return;
+    var heads = Array.prototype.slice.call(body.querySelectorAll('h3'));
+    if (heads.length < 3) return;
+
+    var items = heads.map(function (h, i) {
+      var id = 'art-sec-' + (i + 1);
+      h.id = id;
+      var subEl = h.querySelector('.h3-sub');
+      var subText = subEl ? subEl.textContent.replace(/\s+/g, ' ').trim() : '';
+      var clone = h.cloneNode(true);
+      var drop = clone.querySelector('.h3-sub');
+      if (drop) drop.parentNode.removeChild(drop);
+      /* 본문이 소제목 앞에 붙인 번호(.num 또는 '1.')는 목차 번호와 겹치므로 걷아냅니다 */
+      var dropNum = clone.querySelector('.num');
+      if (dropNum) dropNum.parentNode.removeChild(dropNum);
+      var main = clone.textContent.replace(/\s+/g, ' ').trim().replace(/^\d+\s*[.)]\s*/, '');
+      return { id: id, main: main, sub: subText };
+    });
+
+    var nav = document.createElement('nav');
+    nav.className = 'arttoc';
+    nav.setAttribute('aria-label', '이 기사 목차');
+    nav.innerHTML =
+      '<p class="arttoc__kicker">이 기사 목차 <span class="arttoc__n">' + items.length + '개 대목</span></p>' +
+      '<' + (items.length >= 7 ? 'div' : 'ol') + ' class="arttoc__list' + (items.length >= 7 ? ' arttoc__list--two' : '') + '">' +
+      items.map(function (it, i) {
+        return '<a class="arttoc__item" href="#' + it.id + '" data-toc-jump="' + it.id + '">' +
+          '<span class="arttoc__num">' + (i + 1) + '</span>' +
+          '<span class="arttoc__text">' + escapeHTML(it.main) +
+          (it.sub ? ' <span class="arttoc__sub">' + escapeHTML(it.sub) + '</span>' : '') +
+          '</span></a>';
+      }).join('') + '</' + (items.length >= 7 ? 'div' : 'ol') + '>';
+
+    var anchor = readerBody.querySelector('.summary');
+    if (anchor && anchor.parentNode) anchor.parentNode.insertBefore(nav, anchor.nextSibling);
+    else body.parentNode.insertBefore(nav, body);
+  }
+
   function navHTML(a) {
     var i = ARTICLES.indexOf(a);
     var prev = ARTICLES[i - 1];
@@ -3703,6 +3891,7 @@
     readerCat.className = 'reader__cat cat cat--' + a.cat;
     readerCat.textContent = badgeText(a);
     readerBody.innerHTML = articleHTML(a);
+    buildArticleTOC();
     readerBody.insertAdjacentHTML('beforeend', feedbackHTML(a));
     readerFoot.innerHTML = navHTML(a);
     readerScroll.scrollTop = 0;
@@ -3778,6 +3967,9 @@
     }
 
     if (reader.open) closeArticle();
+
+    /* 섹션별 전체 목록 */
+    if (r.seg === 'sections') { showSectionsIndex(); return; }
 
     var val = LEGACY_CAT[r.val] || r.val;
     var cat = r.seg === 'category' && CAT_LABEL[val] ? val : 'all';
@@ -3929,6 +4121,21 @@
 
   reader.addEventListener('click', function (e) {
     if (e.target === reader) { requestClose(); return; }
+
+    /* 기사 내 목차 — 누른 소제목으로 스크롤 */
+    var tocJump = e.target.closest('[data-toc-jump]');
+    if (tocJump) {
+      e.preventDefault();
+      var tocTarget = document.getElementById(tocJump.getAttribute('data-toc-jump'));
+      if (tocTarget) {
+        var reduceToc = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        var headEl = readerScroll.querySelector('.reader__head');
+        var off = (headEl ? headEl.getBoundingClientRect().height : 0) + 14;
+        var top = tocTarget.getBoundingClientRect().top - readerScroll.getBoundingClientRect().top + readerScroll.scrollTop - off;
+        readerScroll.scrollTo({ top: Math.max(0, top), behavior: reduceToc ? 'auto' : 'smooth' });
+      }
+      return;
+    }
 
     /* 지하철 특집 — 노선 점프 버튼과 '맨 위로' */
     var jumpBtn = e.target.closest('[data-subway-jump]');

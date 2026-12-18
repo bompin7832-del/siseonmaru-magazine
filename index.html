@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>시선마루 · 문화예술정보지</title>
 <meta name="naver-site-verification" content="7eb4ed76ecca128b3edd7b0bc48f676e7303caca" />
-<meta name="description" content="문화예술정보지 시선마루는 학교와 도서관에서 창작자와 관객을 잇는 문화예술기획 브랜드 시선마루가 발행하는 문화예술정보지입니다. 칼럼, 행사, 여행, 정보 네 지면으로 이번 호를 엽니다.">
+<meta name="description" content="문화예술정보지 시선마루는 학교와 도서관에서 창작자와 관객을 잇는 문화예술기획 브랜드 시선마루가 발행하는 문화예술정보지입니다. 공연·전시, 공간·체험, 여행·일상, 인물, 칼럼 다섯 섹션으로 이번 호를 엽니다.">
 <meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="시선마루">
@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap">
-<link rel="stylesheet" href="styles.css?v=20261218-10">
+<link rel="stylesheet" href="styles.css?v=20261218-11">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -100,14 +100,16 @@
 
   <nav class="sitenav" aria-label="지면과 상설 지도">
     <div class="wrap sitenav__row">
-      <div class="tabs" role="tablist" aria-label="기사 카테고리">
-        <button class="tab" type="button" role="tab" id="tab-all" data-cat="all" aria-selected="true" aria-controls="articleGrid" tabindex="0">전체 <span class="tab__n" data-count="all">14</span></button>
-        <button class="tab" type="button" role="tab" id="tab-info" data-cat="info" aria-selected="false" aria-controls="articleGrid" tabindex="-1">정보 <span class="tab__n" data-count="info">3</span></button>
-        <button class="tab" type="button" role="tab" id="tab-travel" data-cat="travel" aria-selected="false" aria-controls="articleGrid" tabindex="-1">여행 <span class="tab__n" data-count="travel">3</span></button>
-        <button class="tab" type="button" role="tab" id="tab-event" data-cat="event" aria-selected="false" aria-controls="articleGrid" tabindex="-1">행사 <span class="tab__n" data-count="event">4</span></button>
+      <div class="tabs" role="tablist" aria-label="기사 섹션">
+        <button class="tab" type="button" role="tab" id="tab-all" data-cat="all" aria-selected="true" aria-controls="articleGrid" tabindex="0">전체 <span class="tab__n" data-count="all">16</span></button>
+        <button class="tab" type="button" role="tab" id="tab-stage" data-cat="stage" aria-selected="false" aria-controls="articleGrid" tabindex="-1">공연·전시 <span class="tab__n" data-count="stage">5</span></button>
+        <button class="tab" type="button" role="tab" id="tab-space" data-cat="space" aria-selected="false" aria-controls="articleGrid" tabindex="-1">공간·체험 <span class="tab__n" data-count="space">2</span></button>
+        <button class="tab" type="button" role="tab" id="tab-travel" data-cat="travel" aria-selected="false" aria-controls="articleGrid" tabindex="-1">여행·일상 <span class="tab__n" data-count="travel">5</span></button>
+        <button class="tab" type="button" role="tab" id="tab-people" data-cat="people" aria-selected="false" aria-controls="articleGrid" tabindex="-1">인물 <span class="tab__n" data-count="people">0</span></button>
         <button class="tab" type="button" role="tab" id="tab-column" data-cat="column" aria-selected="false" aria-controls="articleGrid" tabindex="-1">칼럼 <span class="tab__n" data-count="column">4</span></button>
       </div>
-      <div class="mapnav" role="group" aria-label="상설 코너 지도">
+      <div class="mapnav" role="group" aria-label="상설 코너 지도와 섹션 목록">
+        <a class="mapnav__link mapnav__link--index" href="#/sections">섹션 전체 목록 <span class="mapnav__arrow" aria-hidden="true">☰</span></a>
         <a class="mapnav__link" href="museum-map/">서울 박물관 지도 <span class="mapnav__arrow" aria-hidden="true">↗</span></a>
         <a class="mapnav__link" href="subway-map/">서울 지하철 1~9호선 문화공간 지도 <span class="mapnav__arrow" aria-hidden="true">↗</span></a>
       </div>
@@ -129,6 +131,18 @@
       <noscript>
         <p class="empty">기사 목록을 보려면 브라우저의 자바스크립트를 켜 주세요.</p>
       </noscript>
+    </div>
+  </section>
+
+  <!-- 섹션별 전체 기사 목록 — 상단 「섹션 전체 목록」·지면 목차의 「섹션별 전체 목록 →」 -->
+  <section class="listview listview--sections" id="sectionsView" aria-labelledby="sectionsTitle" hidden>
+    <div class="wrap">
+      <div class="listview__head">
+        <h2 class="listview__title" id="sectionsTitle">섹션별 전체 목록</h2>
+        <p class="listview__status">5개 섹션 · 전체 16편 — 섹션 이름을 누르면 그 지면만 모아 봅니다.</p>
+      </div>
+      <div id="sectionsIndex"></div>
+      <p class="secindex__back"><a href="#/">1면으로 돌아가기</a></p>
     </div>
   </section>
 
@@ -162,21 +176,25 @@
       </div>
     </section>
 
-    <!-- 2 · 겨울방학, 아이와 가볼 만한 곳 (행사 · 체험) -->
-    <section class="block block--tint" id="block-kids" aria-labelledby="blockKidsTitle">
+    <!-- 2 · 지면 목차 — 이번 호 전체 기사 (app.js 가 그림) -->
+    <section class="block block--toc" id="block-toc" aria-labelledby="tocTitle">
+      <div class="wrap">
+        <div id="tocBlock"></div>
+      </div>
+    </section>
+
+    <!-- 3 · 공연·전시 -->
+    <section class="block block--tint" id="block-stage" aria-labelledby="blockStageTitle">
       <div class="wrap">
         <div class="block__head">
-          <h2 class="block__title" id="blockKidsTitle">
-            <a href="#/category/event">겨울방학, 아이와 가볼 만한 곳</a>
+          <h2 class="block__title" id="blockStageTitle">
+            <a href="#/category/stage">공연·전시</a>
             <span class="block__chev" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 18 18"><path d="M6.5 3.5L12 9l-5.5 5.5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
           </h2>
-          <p class="block__sub">행사 · 체험 — 이번 주에 만나는 공연과 전시</p>
-          <div class="block__links">
-            <a class="block__more" href="#/category/event">행사 4편 <span aria-hidden="true">→</span></a>
-            <a class="block__more" href="#/category/info">정보 3편 <span aria-hidden="true">→</span></a>
-          </div>
+          <p class="block__sub">이번 주에 볼 무대와 전시</p>
+          <a class="block__more" href="#/category/stage">공연·전시 5편 <span aria-hidden="true">→</span></a>
         </div>
-        <div class="block__body block__body--kids" id="kidsBlock"></div>
+        <div class="block__body" id="sec-stage"></div>
         <div class="posterhead">
           <h3 class="posterhead__title">12월 공연 캘린더</h3>
           <p class="posterhead__note">2026. 12. 13 ~ 12. 31 · 서울</p>
@@ -186,33 +204,63 @@
       </div>
     </section>
 
-    <!-- 3 · 겨울 여행 특집 (온천 · 기차여행) -->
-    <section class="block" id="block-travel" aria-labelledby="blockTravelTitle">
+    <!-- 4 · 공간·체험 -->
+    <section class="block" id="block-space" aria-labelledby="blockSpaceTitle">
       <div class="wrap">
         <div class="block__head">
-          <h2 class="block__title" id="blockTravelTitle">
-            <a href="#/category/travel">겨울 여행 특집</a>
+          <h2 class="block__title" id="blockSpaceTitle">
+            <a href="#/category/space">공간·체험</a>
             <span class="block__chev" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 18 18"><path d="M6.5 3.5L12 9l-5.5 5.5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
           </h2>
-          <p class="block__sub">비 오는 날 카페, 온천과 기차 — 겨울에 걷는 서울</p>
-          <a class="block__more" href="#/category/travel">여행 5편 <span aria-hidden="true">→</span></a>
+          <p class="block__sub">머물고 만져 보는 곳 — 체험관·문화공간</p>
+          <a class="block__more" href="#/category/space">공간·체험 2편 <span aria-hidden="true">→</span></a>
         </div>
-        <div class="block__body block__body--travel" id="travelBlock"></div>
+        <div class="block__body" id="sec-space"></div>
       </div>
     </section>
 
-    <!-- 4 · 시선마루 칼럼 -->
+    <!-- 5 · 여행·일상 (온천 · 숙소 · 기차여행 · 비 오는 날 카페) -->
+    <section class="block block--tint" id="block-travel" aria-labelledby="blockTravelTitle">
+      <div class="wrap">
+        <div class="block__head">
+          <h2 class="block__title" id="blockTravelTitle">
+            <a href="#/category/travel">여행·일상</a>
+            <span class="block__chev" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 18 18"><path d="M6.5 3.5L12 9l-5.5 5.5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </h2>
+          <p class="block__sub">서울 밖으로, 비 오는 날 창가까지 — 온천·숙소·기차여행·카페</p>
+          <a class="block__more" href="#/category/travel">여행·일상 5편 <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="block__body" id="sec-travel"></div>
+      </div>
+    </section>
+
+    <!-- 6 · 인물 — 첫 인터뷰가 들어올 자리 -->
+    <section class="block" id="block-people" aria-labelledby="blockPeopleTitle">
+      <div class="wrap">
+        <div class="block__head">
+          <h2 class="block__title" id="blockPeopleTitle">
+            <a href="#/category/people">인물</a>
+            <span class="block__chev" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 18 18"><path d="M6.5 3.5L12 9l-5.5 5.5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </h2>
+          <p class="block__sub">사람을 만나다 — 매주 문화예술인 인터뷰</p>
+          <a class="block__more" href="#/sections">섹션 소개 <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="block__body" id="sec-people"></div>
+      </div>
+    </section>
+
+    <!-- 7 · 시선마루 칼럼 -->
     <section class="block block--tint" id="block-column" aria-labelledby="blockColumnTitle">
       <div class="wrap">
         <div class="block__head">
           <h2 class="block__title" id="blockColumnTitle">
-            <a href="#/category/column">시선마루 칼럼</a>
+            <a href="#/category/column">칼럼</a>
             <span class="block__chev" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 18 18"><path d="M6.5 3.5L12 9l-5.5 5.5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
           </h2>
-          <p class="block__sub">발행인의 시선 — 창간사와 이번 호 칼럼 네 편</p>
-          <a class="block__more" href="#/category/column">전체 4편 <span aria-hidden="true">→</span></a>
+          <p class="block__sub">발행인의 시선 — 창간사와 책·영화 이야기</p>
+          <a class="block__more" href="#/category/column">칼럼 4편 <span aria-hidden="true">→</span></a>
         </div>
-        <div class="block__body" id="columnBlock"></div>
+        <div class="block__body" id="sec-column"></div>
       </div>
     </section>
 
@@ -283,6 +331,42 @@
       </div>
     </section>
 
+    <!-- 8 · 광고 — 공간21 프로덕션 (광고 영역) -->
+    <section class="block block--ad" id="ad-slot" aria-labelledby="adSlotTitle">
+      <div class="wrap">
+        <div class="adslot">
+          <div class="adslot__label">
+            <span class="adslot__tag">AD</span>
+            <span class="adslot__labeltext">스폰서 · 공간21 프로덕션</span>
+            <span class="adslot__labelnote">시선마루 하단 광고 자리</span>
+          </div>
+          <div class="adslot__body">
+            <div class="adslot__text">
+              <p class="adslot__kicker">문화예술 현장을 아는 제작사</p>
+              <h2 class="adslot__title" id="adSlotTitle">공간21 프로덕션</h2>
+              <p class="adslot__desc">영상 제작 · 현장 중계 · 무대 VJ · LED 비주얼 콘텐츠. 문화예술 행사의 기획부터 현장 운영까지 한 팀이 맡습니다.</p>
+              <ul class="adslot__points">
+                <li>영상 제작</li>
+                <li>현장 중계</li>
+                <li>무대 VJ</li>
+                <li>LED 비주얼</li>
+                <li>행사 기획·운영</li>
+              </ul>
+              <div class="adslot__actions">
+                <a class="adslot__cta" href="https://21space.co.kr" target="_blank" rel="noopener noreferrer">홈페이지 바로가기 <span class="adslot__url">21space.co.kr</span> <span aria-hidden="true">↗</span></a>
+                <a class="adslot__tel" href="tel:07042905366">전화 <strong>070-4290-5366</strong></a>
+              </div>
+            </div>
+            <div class="adslot__panel" aria-hidden="true">
+              <span class="adslot__mark">21</span>
+              <span class="adslot__paneltext">SPACE 21<br>PRODUCTION</span>
+            </div>
+          </div>
+          <p class="adslot__note">이 자리는 광고입니다. 시선마루는 광고와 기사를 구분해 표시하며, 광고 내용과 링크는 광고주가 제공합니다.</p>
+        </div>
+      </div>
+    </section>
+
   </div>
 </main>
 
@@ -296,10 +380,12 @@
       <div>
         <h3 class="footer__title">지면</h3>
         <ul class="footer__links">
-          <li><a href="#/category/info" data-cat-link="info">정보</a></li>
-          <li><a href="#/category/travel" data-cat-link="travel">여행</a></li>
-          <li><a href="#/category/event" data-cat-link="event">행사</a></li>
+          <li><a href="#/category/stage" data-cat-link="stage">공연·전시</a></li>
+          <li><a href="#/category/space" data-cat-link="space">공간·체험</a></li>
+          <li><a href="#/category/travel" data-cat-link="travel">여행·일상</a></li>
+          <li><a href="#/category/people" data-cat-link="people">인물</a></li>
           <li><a href="#/category/column" data-cat-link="column">칼럼</a></li>
+          <li><a href="#/sections">섹션 전체 목록</a></li>
           <li><a href="#reporter">독자 투고</a></li>
         </ul>
       </div>
@@ -399,6 +485,6 @@
   </div>
 </dialog>
 
-<script src="app.js?v=20261218-8"></script>
+<script src="app.js?v=20261218-9"></script>
 </body>
 </html>
