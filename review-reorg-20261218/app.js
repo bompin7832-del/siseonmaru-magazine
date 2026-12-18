@@ -4124,7 +4124,9 @@
       var tocTarget = document.getElementById(tocJump.getAttribute('data-toc-jump'));
       if (tocTarget) {
         var reduceToc = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-        var top = tocTarget.getBoundingClientRect().top - readerScroll.getBoundingClientRect().top + readerScroll.scrollTop - 20;
+        var headEl = readerScroll.querySelector('.reader__head');
+        var off = (headEl ? headEl.getBoundingClientRect().height : 0) + 14;
+        var top = tocTarget.getBoundingClientRect().top - readerScroll.getBoundingClientRect().top + readerScroll.scrollTop - off;
         readerScroll.scrollTo({ top: Math.max(0, top), behavior: reduceToc ? 'auto' : 'smooth' });
       }
       return;
