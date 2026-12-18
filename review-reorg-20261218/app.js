@@ -3443,9 +3443,9 @@
         items = list.map(function (a, i) {
           return '<li><a class="toc__link" href="#/article/' + a.id + '">' +
             '<span class="toc__n">' + (i + 1) + '</span>' +
-            '<span class="toc__t">' + a.title + '</span>' +
-            (a.subtag ? '<span class="toc__sub">' + a.subtag + '</span>' : '') +
-            '</a></li>';
+            '<span class="toc__t">' + a.title +
+            (a.subtag ? ' <span class="toc__sub">' + a.subtag + '</span>' : '') +
+            '</span></a></li>';
         }).join('');
       } else {
         items = '<li class="toc__soon"><span class="toc__n">1</span>' +

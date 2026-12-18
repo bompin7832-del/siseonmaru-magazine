@@ -1893,7 +1893,8 @@ mark.hl {
 .toc__link:hover { color: var(--accent-ink); }
 .toc__link:hover .toc__t { text-decoration: underline; text-underline-offset: 2px; }
 .toc__n { font-size: .68rem; font-weight: 800; color: var(--accent); line-height: 1.85; }
-.toc__sub { display: block; margin-top: 2px; font-size: .68rem; font-weight: 600; color: var(--ink-4); }
+.toc__sub { font-size: .68rem; font-weight: 600; color: var(--ink-4); white-space: nowrap; }
+.toc__t { min-width: 0; }
 .toc__soon { display: grid; grid-template-columns: 15px minmax(0, 1fr); gap: 3px; padding: 5px 0; font-size: .81rem; line-height: 1.5; color: var(--ink-3); word-break: keep-all; }
 .toc__badge {
   display: inline-block; margin-left: 3px; padding: 1px 6px; border-radius: 999px;
