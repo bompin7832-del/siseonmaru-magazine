@@ -1,1140 +1,181 @@
 <!doctype html>
-<html lang="ko" data-wide>
+<html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>시선마루 — 창간 준비 중</title>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="googlebot" content="noindex, nofollow, noarchive">
+<meta name="description" content="문화예술정보지 시선마루가 정식 창간을 준비하고 있습니다.">
+<meta name="naver-site-verification" content="7eb4ed76ecca128b3edd7b0bc48f676e7303caca" />
 <meta name="theme-color" content="#ffffff">
-<title>서울 지하철 1~9호선 문화공간 지도 · 시선마루</title>
-<meta name="description" content="서울 지하철 1~9호선으로 닿는 문화공간 서른두 곳을 한 장에 담았습니다. 노선마다 미술관·박물관·도서관·공연장을 역과 출구, 도보 거리, 관람료, 휴관일과 함께 정리했습니다.">
-<link rel="canonical" href="https://siseonmaru.com/subway-map/"/>
-<meta property="og:type" content="website"/>
-<meta property="og:site_name" content="시선마루 · 문화예술정보지"/>
-<meta property="og:locale" content="ko_KR"/>
-<meta property="og:title" content="서울 지하철 1~9호선 문화공간 지도"/>
-<meta property="og:description" content="노선마다 세 곳에서 네 곳, 모두 서른두 곳. 미술관과 박물관, 도서관과 공연장, 강 위의 섬까지 지하철 한 장으로 닿는 자리를 모았습니다."/>
-<meta property="og:url" content="https://siseonmaru.com/subway-map/"/>
-<meta property="og:image" content="https://siseonmaru.com/assets/og-subway-culture.png"/>
-<meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:title" content="서울 지하철 1~9호선 문화공간 지도"/>
-<meta name="twitter:description" content="서울 지하철 1~9호선으로 닿는 문화공간 서른두 곳 — 역·출구·도보 거리·관람료·휴관일."/>
-<meta name="twitter:image" content="https://siseonmaru.com/assets/og-subway-culture.png"/>
-<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml"/>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebPage",
-  "name": "서울 지하철 1~9호선 문화공간 지도",
-  "url": "https://siseonmaru.com/subway-map/",
-  "inLanguage": "ko-KR",
-  "dateModified": "2026-12-15",
-  "isPartOf": { "@id": "https://siseonmaru.com/#website" },
-  "publisher": { "@id": "https://siseonmaru.com/#organization" }
-}
-</script>
-<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="시선마루">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="시선마루 — 창간 준비 중">
+<meta property="og:description" content="문화예술정보지 시선마루가 정식 창간을 준비하고 있습니다.">
+<meta property="og:url" content="https://siseonmaru.com/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23B4472B'/%3E%3Cpath d='M12 46 Q32 16 52 46' fill='none' stroke='%23F1E7D6' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='12' y1='52' x2='52' y2='52' stroke='%23F1E7D6' stroke-width='3' opacity='0.7'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;600;700&display=swap">
 <style>
   :root{
-    --paper:#ffffff; --paper2:#f5f7f9; --paper3:#eef1f3;
-    --ink:#1d1b18; --ink2:#5b5348; --ink3:#8a7c66;
-    --terra:#b84a2f; --terra-deep:#a63f26; --terra-soft:#d9a08c;
-    --water:#c7d9dd; --water2:#dcebee;
-    --line:#cbbda4; --line2:#ded2ba;
-    --pd:24px;
-    --pad:16px;
+    --ink:#111;
+    --ink-soft:#3b3833;
+    --muted:#6f6a62;
+    --line:#dcd7cf;
+    --accent:#c84b31;
+    --paper:#ffffff;
+    --serif:"Noto Serif KR","Noto Serif CJK KR","Nanum Myeongjo","AppleMyungjo","Batang",serif;
+    --sans:"Pretendard Variable","Pretendard","Noto Sans KR","Noto Sans CJK KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
   }
-  *{box-sizing:border-box}
-  :root{color-scheme:light}
-  html,body{margin:0;padding:0}
+  *,*::before,*::after{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;color-scheme:light}
   body{
-    background:var(--paper); color:var(--ink);
-    font-family:'Pretendard',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
-    font-size:15px; line-height:1.55;
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:var(--sans);
     -webkit-font-smoothing:antialiased;
-    -webkit-text-size-adjust:100%;
-    padding-bottom:calc(26px + env(safe-area-inset-bottom));
-    overflow-x:hidden;
+    text-rendering:optimizeLegibility;
+    word-break:keep-all;
+    overflow-wrap:break-word;
   }
-  h1,h2,h3,.serif{font-family:'Noto Serif KR','Hahmlet','Nanum Myeongjo',serif;font-weight:600;letter-spacing:-.01em}
-  button{font-family:inherit}
-
-  /* ── 머리글 ───────────────────────────── */
-  .mast{padding:calc(16px + env(safe-area-inset-top)) var(--pad) 0}
-  .mast .inner{max-width:1320px;margin:0 auto;border-bottom:3px double var(--ink);padding-bottom:11px}
-  .kicker{margin:0 0 7px;font-size:11px;letter-spacing:.22em;color:var(--terra);font-weight:600}
-  h1{margin:0;font-size:clamp(25px,6vw,38px);line-height:1.14}
-  h1 .sub{display:block;font-size:.44em;letter-spacing:.02em;color:var(--ink2);margin-top:5px;font-weight:500}
-  .dek{margin:8px 0 0;font-size:13.5px;color:var(--ink2);max-width:64ch}
-  .meta{margin:9px 0 0;font-size:12px;color:var(--ink3);display:flex;gap:8px;flex-wrap:wrap;align-items:center}
-  .meta b{color:var(--terra);font-weight:600}
-  .meta .backlink{color:var(--terra);font-weight:600;text-decoration:none;border-bottom:1px solid var(--terra-soft);padding-bottom:1px}
-  .meta .backlink:hover{border-bottom-color:var(--terra)}
-
-  /* 노선 띠 — 이 지도에만 있는 표식 */
-  .belt{display:flex;gap:2px;height:5px;margin:11px 0 0;border-radius:2px;overflow:hidden}
-  .belt span{display:block;height:100%}
-
-  /* ── 노선 필터 칩 ───────────────────────── */
-  .chips{
-    position:sticky;top:0;z-index:30;
-    background:linear-gradient(var(--paper) 76%,rgba(246,241,231,0));
-    padding:11px var(--pad) 9px;
-    display:flex;gap:7px;overflow-x:auto;-webkit-overflow-scrolling:touch;
-    scrollbar-width:none;
+  .page{
+    min-height:100vh;
+    min-height:100svh;
+    display:flex;
+    flex-direction:column;
+    padding:clamp(30px,6vh,60px) clamp(22px,5vw,48px) clamp(24px,4.5vh,44px);
   }
-  .chips::-webkit-scrollbar{display:none}
-  .chip{
-    flex:0 0 auto;appearance:none;cursor:pointer;
-    display:inline-flex;align-items:center;gap:6px;
-    background:transparent;color:var(--ink2);
-    border:1px solid var(--line);border-radius:999px;
-    padding:6px 12px 6px 9px;font-size:13px;
-    transition:background .15s,color .15s,border-color .15s;
+  .frame{
+    width:100%;
+    max-width:760px;
+    margin:0 auto;
+    flex:1;
+    display:flex;
+    flex-direction:column;
   }
-  .chip .dot{width:13px;height:13px;border-radius:50%;flex:0 0 auto;display:grid;place-items:center;
-    font-size:8px;font-weight:700;letter-spacing:0;line-height:1}
-  .chip small{font-size:10.5px;opacity:.72}
-  .chip[data-filter="all"] .dot{background:var(--ink);color:var(--paper);font-size:8px}
-  .chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
-  .chip[aria-pressed="true"] small{opacity:.8}
-
-  /* ── 본문 배치 ───────────────────────────── */
-  main{max-width:1320px;margin:0 auto;padding:0 var(--pad)}
-  @media(min-width:920px){
-    main{display:grid;grid-template-columns:minmax(0,1fr) 370px;gap:20px;align-items:start}
+  .masthead{text-align:center}
+  .emblem{
+    display:block;
+    width:42px;
+    height:42px;
+    margin:0 auto 18px;
   }
-
-  /* ── 지도 ───────────────────────────────── */
-  .mapcard{
-    position:relative;border:1px solid var(--line);background:var(--paper);
-    box-shadow:0 1px 0 #fff inset,0 10px 24px -18px rgba(29,27,24,.5);
-    border-radius:2px;overflow:hidden;min-width:0;
+  .kicker{
+    margin:0;
+    font-size:clamp(11px,1.55vw,13px);
+    font-weight:600;
+    letter-spacing:.2em;
+    line-height:1.6;
+    color:var(--ink);
   }
-  .maphead{
-    display:flex;align-items:baseline;gap:9px;flex-wrap:wrap;
-    padding:10px 12px 9px;border-bottom:1px solid var(--line2);
-    background:linear-gradient(#fbf7ef,rgba(251,247,239,0));
+  .kicker .dot{color:var(--accent);margin:0 .15em}
+  .rule-double{
+    margin:20px 0 0;
+    height:5px;
+    border-top:2px solid var(--ink);
+    border-bottom:1px solid var(--ink);
   }
-  .maphead .lbdot{width:11px;height:11px;border-radius:50%;flex:0 0 auto;align-self:center;box-shadow:0 0 0 2px var(--paper)}
-  .maphead .lbname{font-family:'Hahmlet',serif;font-weight:600;font-size:14px;letter-spacing:-.01em}
-  .maphead .lbroute{font-size:11.5px;color:var(--ink3);min-width:0}
-  .maphead .lbnote{font-size:11.5px;color:var(--ink2);flex:1 1 220px;min-width:0}
-
-  .stage{
-    position:relative;width:100%;aspect-ratio:1000 / 840;
-    overflow:hidden;background:var(--paper);
-    touch-action:manipulation;
+  .hero{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    padding:clamp(46px,10vh,96px) 0;
+    text-align:center;
   }
-  .basemap,.leaders{position:absolute;inset:0;width:100%;height:100%;display:block}
-  .leaders{pointer-events:none;z-index:3}
-  .leaders line{fill:none;stroke-linecap:round;vector-effect:non-scaling-stroke}
-  .leaders line.halo{stroke:var(--paper);stroke-width:4.2;stroke-opacity:.96}
-  .leaders line.dash{stroke:var(--ink3);stroke-width:1.25;stroke-dasharray:3.5 4;stroke-opacity:.85}
-  .leaders line.dash.terra{stroke:var(--terra);stroke-opacity:.9}
-  .leaders line.hide{display:none}
-  .streets{opacity:0;transition:opacity .3s}
-  #mapg.zoomed .streets{opacity:1}
-  #mapg.zoomed .rlab,#mapg.zoomed .mtn,#mapg.zoomed .cityhi{opacity:0}
-  .rlab,.mtn,.cityhi{transition:opacity .3s}
-  .ribbon-casing{fill:none;stroke:var(--paper);stroke-linecap:round;stroke-linejoin:round}
-  .ribbon{fill:none;stroke-linecap:round;stroke-linejoin:round;transition:opacity .25s}
-
-  .pins{position:absolute;inset:0;z-index:4}
-  .pin{
-    position:absolute;width:var(--pd);height:var(--pd);
-    margin-left:calc(var(--pd) / -2);margin-top:calc(var(--pd) / -2);
-    padding:0;border:0;background:none;cursor:pointer;
-    transition:opacity .25s,filter .2s;
-    -webkit-tap-highlight-color:transparent;
+  .accent-rule{
+    display:block;
+    width:36px;
+    height:3px;
+    background:var(--accent);
+    margin:0 0 clamp(22px,3.6vh,34px);
   }
-  .pin .dot{
-    position:absolute;inset:0;border-radius:50%;
-    background:var(--lc);color:var(--lct);
-    display:grid;place-items:center;
-    font-size:9.5px;font-weight:700;letter-spacing:-.02em;
-    box-shadow:0 0 0 2px var(--paper),0 0 0 2.9px rgba(29,27,24,.14),0 4px 10px -4px rgba(29,27,24,.5);
-    transition:transform .15s;
+  h1{
+    margin:0;
+    font-family:var(--serif);
+    font-weight:700;
+    font-size:clamp(28px,4.5vw,44px);
+    line-height:1.44;
+    letter-spacing:-.02em;
+    color:var(--ink);
+    text-wrap:balance;
   }
-  .pin .nm{
-    position:absolute;left:50%;top:calc(100% + 4px);transform:translateX(-50%);
-    font-size:10.5px;line-height:1.15;letter-spacing:-.01em;color:var(--ink);
-    white-space:nowrap;font-weight:600;display:none;pointer-events:none;
-    text-shadow:0 0 3px var(--paper),0 0 3px var(--paper),0 0 2px var(--paper),0 1px 0 var(--paper);
+  .lead{
+    margin:clamp(24px,3.8vh,34px) auto 0;
+    max-width:31em;
+    font-size:clamp(15px,1.55vw,17px);
+    line-height:1.95;
+    font-weight:400;
+    letter-spacing:-.005em;
+    color:var(--ink-soft);
+    text-wrap:balance;
   }
-  .pin[data-side="t"] .nm{top:auto;bottom:calc(100% + 4px)}
-  .pin[data-side="l"] .nm{left:auto;right:calc(100% + 7px);top:50%;transform:translateY(-50%)}
-  .pin[data-side="r"] .nm{left:calc(100% + 7px);top:50%;transform:translateY(-50%)}
-  .pin.lab .nm{display:block}
-  .pin .tick{
-    position:absolute;right:-3px;bottom:-3px;width:13px;height:13px;border-radius:50%;
-    background:var(--terra);color:#fff;font-size:8px;line-height:13px;text-align:center;
-    display:none;box-shadow:0 0 0 2px var(--paper);
+  .foot{
+    border-top:1px solid var(--line);
+    padding-top:18px;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    align-items:baseline;
+    column-gap:.55em;
+    row-gap:.2em;
+    text-align:center;
+    font-size:clamp(12px,1.35vw,13px);
+    line-height:1.85;
+    letter-spacing:.01em;
+    color:var(--muted);
   }
-  .pin[data-visited="1"] .tick{display:block}
-  .pin[data-visited="1"] .dot{box-shadow:0 0 0 2px var(--paper),0 0 0 4px var(--terra),0 4px 10px -4px rgba(29,27,24,.6)}
-  .pin[aria-current="true"] .dot{transform:scale(1.32);box-shadow:0 0 0 2px var(--paper),0 0 0 3.4px var(--ink),0 6px 12px -4px rgba(29,27,24,.7)}
-  .pin[aria-current="true"] .nm{color:var(--terra-deep);font-weight:700}
-  .pin.off{opacity:0;pointer-events:none}
-  .pin.dim{opacity:.2}
-  .pin.closed .dot{background:var(--paper);color:var(--ink3);border:1.4px dashed var(--ink3);font-weight:600}
-  .pin:focus-visible{outline:2px solid var(--terra);outline-offset:3px;border-radius:50%}
-  @media (hover:hover){
-    .pin:hover{z-index:6}
-    .pin:hover .nm{display:block}
-    .pin:hover .dot{transform:scale(1.1)}
+  .foot .bar{color:var(--line)}
+  .foot a{
+    color:var(--muted);
+    text-decoration:none;
+    border-bottom:1px solid var(--line);
+    padding-bottom:1px;
+    transition:color .15s ease, border-color .15s ease;
   }
-
-  .mapctl{position:absolute;top:9px;right:9px;display:flex;gap:6px;z-index:12}
-  .mapbtn{
-    appearance:none;cursor:pointer;font-size:12px;
-    background:rgba(255,255,255,.95);color:var(--ink);
-    border:1px solid var(--line);border-radius:999px;padding:6px 11px;
-    box-shadow:0 2px 6px -3px rgba(29,27,24,.4);
+  .foot a:hover,.foot a:focus-visible{color:var(--ink);border-color:var(--ink)}
+  .foot a:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:1px}
+  @media (max-width:600px){
+    .foot{flex-direction:column;align-items:center;row-gap:2px}
+    .kicker{letter-spacing:.14em}
+    .foot .bar{display:none}
+    .emblem{width:38px;height:38px;margin-bottom:16px}
+    .hero{padding:clamp(40px,8vh,72px) 0}
   }
-  .mapbtn[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
-  .legend{
-    position:absolute;left:9px;bottom:7px;margin:0;font-size:10.5px;color:var(--ink3);
-    background:rgba(246,241,231,.88);padding:3px 8px;border-radius:2px;line-height:1.35;
-    max-width:calc(100% - 18px);z-index:5;
-  }
-  .legend i{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--terra);margin-right:4px;vertical-align:1px}
-
-  /* ── 상세 카드 (모바일: 하단 시트 / PC: 오른쪽 패널) ── */
-  .backdrop{position:fixed;inset:0;background:rgba(29,27,24,.32);opacity:0;pointer-events:none;
-    transition:opacity .22s;z-index:40}
-  body.card-open .backdrop{opacity:1;pointer-events:auto}
-  .sheet{
-    position:fixed;left:0;right:0;bottom:0;z-index:50;
-    background:var(--paper);border-top:3px solid var(--terra);
-    border-radius:10px 10px 0 0;
-    max-height:86vh;overflow-y:auto;-webkit-overflow-scrolling:touch;
-    padding:0 0 calc(16px + env(safe-area-inset-bottom));
-    transform:translateY(102%);transition:transform .28s cubic-bezier(.2,.7,.3,1);
-    box-shadow:0 -12px 40px -20px rgba(29,27,24,.8);
-  }
-  body.card-open .sheet{transform:translateY(0)}
-  .sheet-grab{width:44px;height:4px;border-radius:99px;background:var(--line);margin:9px auto 0}
-  .sheet-in{padding:10px var(--pad) 0}
-  .sheet h2{margin:0 0 3px;font-size:23px;line-height:1.24}
-  .badges{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:0 0 9px}
-  .lbadge{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:600;
-    color:var(--lct);background:var(--lc);border-radius:999px;padding:3px 9px 3px 7px;line-height:1.4}
-  .lbadge b{font-size:10px;background:rgba(255,255,255,.28);border-radius:50%;width:15px;height:15px;
-    display:grid;place-items:center;line-height:1}
-  .lbadge[data-light="1"] b{background:rgba(0,0,0,.14)}
-  .stationline{font-size:12.5px;color:var(--ink2);align-self:center}
-  .stationline b{color:var(--ink);font-weight:600}
-  .addr{margin:0 0 12px;font-size:12.5px;color:var(--ink3)}
-  .intro{margin:0 0 14px;font-size:14px;color:var(--ink2);line-height:1.62}
-  .facts{margin:0 0 12px;border-top:1px solid var(--line2)}
-  .facts div{display:grid;grid-template-columns:66px minmax(0,1fr);gap:10px;padding:8px 0;
-    border-bottom:1px solid var(--line2);font-size:13px}
-  .facts dt{color:var(--ink3);font-size:11.5px;letter-spacing:.02em;margin:0;padding-top:2px}
-  .facts dd{margin:0;color:var(--ink)}
-  .note{margin:0 0 12px;padding:9px 11px;background:#f7f8fa;border-left:2px solid var(--terra-soft);
-    font-size:12px;color:var(--ink2)}
-  .warn{margin:0 0 12px;padding:10px 12px;background:#fbeae3;border-left:3px solid var(--terra);
-    font-size:12.5px;color:#8a2f18;line-height:1.55}
-  .warn b{font-weight:700}
-  .acts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
-  .btn{appearance:none;font-family:inherit;font-size:13.5px;cursor:pointer;
-    padding:11px 12px;border-radius:2px;border:1px solid var(--line);
-    background:#fff;color:var(--ink);text-decoration:none;display:flex;align-items:center;
-    justify-content:center;text-align:center;line-height:1.25;gap:3px;min-width:0}
-  .btn:focus-visible{outline:2px solid var(--terra);outline-offset:2px}
-  .btn.primary{background:var(--terra);border-color:var(--terra);color:#fff;font-weight:600}
-  .btn.primary:hover{background:var(--terra-deep);border-color:var(--terra-deep)}
-  .acts .wide{grid-column:1 / -1}
-  .btn.visit{background:#fff;border-color:var(--line);color:var(--ink2)}
-  .btn.visit[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff;font-weight:600}
-  .btn .arw{font-size:11px;opacity:.9}
-  .btn.site .arw{font-size:12px;line-height:1;opacity:.9}
-  .embedwrap{border:1px solid var(--line);background:var(--paper2);margin-bottom:8px}
-  .embedwrap iframe{display:block;width:100%;height:230px;border:0}
-  .src{font-size:10.5px;color:var(--ink3);line-height:1.55;margin:0}
-  .close{position:absolute;right:10px;top:11px;width:33px;height:33px;border-radius:50%;
-    border:1px solid var(--line);background:rgba(246,241,231,.96);color:var(--ink);
-    font-size:15px;line-height:1;cursor:pointer;z-index:2}
-  .sheet[data-empty="true"] .close{display:none}
-  .empty{padding:20px var(--pad);color:var(--ink3);font-size:13.5px;text-align:center}
-
-  @media(min-width:920px){
-    .backdrop{display:none}
-    .sheet{position:sticky;top:22px;transform:none;border-radius:2px;
-      border:1px solid var(--line);border-top:3px solid var(--terra);
-      max-height:none;overflow:visible;box-shadow:0 10px 24px -22px rgba(29,27,24,.6);
-      padding-bottom:16px}
-    .sheet-grab{display:none}
-  }
-
-  footer{max-width:1320px;margin:20px auto 0;padding:13px var(--pad) 0;border-top:1px solid var(--line);
-    font-size:11.5px;color:var(--ink3);line-height:1.65}
-  footer p{margin:0 0 5px}
-  footer b{color:var(--ink2);font-weight:600}
-
-  @media(max-width:919px){
-    main{padding:0}
-    .mapcard{border-left:0;border-right:0;border-radius:0}
-    .sheet{max-width:520px;margin:0 auto}
-  }
-  @media(max-width:520px){
-    :root{--pd:21px;--pad:13px}
-    .pin .dot{font-size:9px}
-    .pin .nm{font-size:10px}
-    .sheet h2{font-size:21px}
-    .facts div{grid-template-columns:60px minmax(0,1fr);font-size:12.5px}
-    .acts .btn{font-size:13px;padding:11px 6px}
-    .chip{padding:6px 10px 6px 8px;font-size:12.5px}
-    .chips{gap:6px}
-    .maphead{padding:8px 11px 8px}
-  }
-  @media(max-width:390px){
-    :root{--pd:20px}
-    .pin .nm{font-size:9.5px}
-  }
-  @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
-
-<header class="mast">
-  <div class="inner">
-    <p class="kicker">시선마루 · 창간특집</p>
-    <h1>서울 지하철 1~9호선 문화공간 지도<span class="sub">아홉 개의 선, 서른두 개의 문</span></h1>
-    <p class="dek">노선 색을 따라가면 서울의 문화공간이 한눈에 들어옵니다. 점을 누르면 관람 정보와 길이 열립니다.</p>
-    <p class="meta"><span id="visited">가봤어요 0 / 32</span><span>·</span><span>2026년 12월 13일 기준</span><span>·</span><a class="backlink" href="../index.html">← 시선마루 지면</a></p>
-    <div class="belt" id="belt" aria-hidden="true"></div>
-  </div>
-</header>
-
-<nav class="chips" id="chips" aria-label="노선 필터">
-  <button class="chip" data-filter="all" aria-pressed="true"><span class="dot">◎</span>전체 <small>32</small></button>
-</nav>
-
-<main>
-  <section class="mapcard" aria-label="서울 지하철 1~9호선 문화공간 지도">
-    <div class="maphead" id="maphead">
-      <span class="lbdot" id="lbdot" style="background:#1d1b18"></span>
-      <span class="lbname" id="lbname">1~9호선</span>
-      <span class="lbroute" id="lbroute">서울역에서 강동까지, 서른두 곳</span>
-      <span class="lbnote" id="lbnote"></span>
-    </div>
-
-    <div class="stage" id="stage">
-      <svg class="basemap" viewBox="0 0 1000 840" preserveAspectRatio="none" aria-hidden="true">
-        <defs>
-          <filter id="grain" x="0" y="0" width="100%" height="100%">
-            <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/>
-            <feColorMatrix type="saturate" values="0"/>
-          </filter>
-        </defs>
-        <g id="mapg">
-          <!-- 서울 경계(개략) -->
-          <path class="city" d="M12.8 274.6C15.4 266.0 33.7 195.7 41.0 180.9C48.3 166.1 80.6 121.4 92.3 113.1C104.1 104.8 155.6 90.2 169.2 90.5C182.9 90.8 228.3 114.8 241.0 116.3C253.7 117.8 295.0 105.7 307.7 106.6C320.4 107.5 369.1 129.3 379.5 126.0C389.8 122.7 412.1 80.8 420.5 71.1C429.0 61.3 461.9 23.2 471.8 19.4C481.7 15.5 518.3 29.7 528.2 29.1C538.1 28.5 569.6 13.8 579.5 12.9C589.4 12.0 626.0 19.4 635.9 19.4C645.8 19.4 677.8 9.1 687.2 12.9C696.6 16.8 730.0 51.6 738.5 61.4C746.9 71.2 772.4 109.2 779.5 119.5C786.5 129.9 808.8 165.3 815.4 174.5C822.0 183.6 846.1 208.4 851.3 219.7C856.5 230.9 865.7 286.6 871.8 297.2C877.9 307.9 910.4 327.1 917.9 336.0C925.5 344.9 947.7 390.6 953.8 394.2C960.0 397.7 981.3 370.0 984.6 374.8C987.9 379.5 994.9 434.6 989.7 445.8C984.6 457.1 939.0 487.5 928.2 497.5C917.4 507.6 880.7 543.8 871.8 555.7C862.9 567.5 838.8 613.7 830.8 626.8C822.8 639.8 794.5 689.0 784.6 697.8C774.7 706.7 733.9 717.8 723.1 723.7C712.3 729.6 677.0 760.1 666.7 762.5C656.3 764.8 620.1 747.8 610.3 749.5C600.4 751.3 568.8 775.9 559.0 781.8C549.1 787.8 512.9 811.8 502.6 814.2C492.2 816.5 455.6 810.7 446.2 807.7C436.8 804.7 408.5 787.2 400.0 781.8C391.5 776.5 362.3 757.2 353.8 749.5C345.4 741.8 316.6 705.0 307.7 697.8C298.8 690.7 266.3 677.9 256.4 672.0C246.5 666.1 209.4 640.9 200.0 633.2C190.6 625.5 161.8 598.1 153.8 588.0C145.9 577.9 120.8 534.0 112.8 523.4C104.8 512.7 74.2 483.5 66.7 471.7C59.1 459.8 35.7 412.2 30.8 394.2C25.8 376.1 14.5 285.6 12.8 274.6C11.2 263.7 10.2 283.2 12.8 274.6Z"
-                fill="#efe6d6" stroke="#bfb098" stroke-width="1.3"/>
-
-          <!-- 지류 -->
-          <g fill="none" stroke="#d3e2e4" stroke-width="3.4" stroke-linecap="round">
-            <path d="M246.2 710.8C242.7 694.6 227.4 646.2 225.6 613.8C223.9 581.5 230.8 542.8 235.9 516.9C241.0 491.1 253.0 468.5 256.4 458.8"/>
-            <path d="M692.3 84.0C695.7 113.1 712.0 207.8 712.8 258.5C713.7 309.1 703.0 345.7 697.4 387.7C691.9 429.7 682.5 490.0 679.5 510.5"/>
-            <path d="M656.4 736.6C653.8 721.5 644.4 674.2 641.0 646.2C637.6 618.2 636.8 581.5 635.9 568.6"/>
-            <path d="M379.5 290.8C377.4 305.8 366.7 353.2 366.7 381.2C366.7 409.2 377.4 445.8 379.5 458.8"/>
-          </g>
-
-          <!-- 한강 -->
-          <path d="M-15.4 297.2C-3.4 302.6 30.3 318.8 56.4 329.5C82.5 340.3 116.2 350.0 141.0 361.8C165.8 373.7 185.0 385.5 205.1 400.6C225.2 415.7 246.6 437.8 261.5 452.3C276.5 466.8 278.6 478.7 294.9 487.8C311.1 497.0 338.9 503.5 359.0 507.2C379.1 511.0 400.0 509.4 415.4 510.5C430.8 511.5 439.3 511.5 451.3 513.7C463.2 515.8 474.8 519.1 487.2 523.4C499.6 527.7 512.8 535.8 525.6 539.5C538.5 543.3 549.1 546.0 564.1 546.0C579.1 546.0 599.1 541.7 615.4 539.5C631.6 537.4 646.6 532.5 661.5 533.1C676.5 533.6 690.6 540.1 705.1 542.8C719.7 545.5 734.6 547.1 748.7 549.2C762.8 551.4 776.5 558.4 789.7 555.7C803.0 553.0 815.4 543.8 828.2 533.1C841.0 522.3 853.0 505.6 866.7 491.1C880.3 476.5 895.3 460.9 910.3 445.8C925.2 430.8 943.2 418.4 956.4 400.6C969.7 382.8 984.2 349.5 989.7 339.2"
-                fill="none" stroke="#c7d9dd" stroke-width="23" stroke-linecap="round"/>
-          <path d="M-15.4 297.2C-3.4 302.6 30.3 318.8 56.4 329.5C82.5 340.3 116.2 350.0 141.0 361.8C165.8 373.7 185.0 385.5 205.1 400.6C225.2 415.7 246.6 437.8 261.5 452.3C276.5 466.8 278.6 478.7 294.9 487.8C311.1 497.0 338.9 503.5 359.0 507.2C379.1 511.0 400.0 509.4 415.4 510.5C430.8 511.5 439.3 511.5 451.3 513.7C463.2 515.8 474.8 519.1 487.2 523.4C499.6 527.7 512.8 535.8 525.6 539.5C538.5 543.3 549.1 546.0 564.1 546.0C579.1 546.0 599.1 541.7 615.4 539.5C631.6 537.4 646.6 532.5 661.5 533.1C676.5 533.6 690.6 540.1 705.1 542.8C719.7 545.5 734.6 547.1 748.7 549.2C762.8 551.4 776.5 558.4 789.7 555.7C803.0 553.0 815.4 543.8 828.2 533.1C841.0 522.3 853.0 505.6 866.7 491.1C880.3 476.5 895.3 460.9 910.3 445.8C925.2 430.8 943.2 418.4 956.4 400.6C969.7 382.8 984.2 349.5 989.7 339.2"
-                fill="none" stroke="#dcebee" stroke-width="8" stroke-linecap="round"/>
-          <!-- 여의도 물길 -->
-          <path d="M287.2 481.4C290.6 489.5 299.1 516.9 307.7 529.8C316.2 542.8 326.5 553.5 338.5 558.9C350.4 564.3 367.5 564.8 379.5 562.2C391.5 559.5 401.7 551.4 410.3 542.8C418.8 534.2 427.4 515.8 430.8 510.5"
-                fill="none" stroke="#c7d9dd" stroke-width="7" stroke-linecap="round"/>
-
-          <!-- 산 -->
-          <g class="mtn" fill="none" stroke="#c0b096" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-            <path d="M466 105 l9 -12 l6 6 l8 -15 l7 9 l10 -6"/>
-            <path d="M510 442 l7 -9 l5 4 l6 -10 l5 6 l7 -4"/>
-            <path d="M422 797 l8 -11 l6 5 l7 -12 l6 8 l8 -5"/>
-            <path d="M424 353 l7 -9 l5 4 l5 -8 l5 5 l6 -3"/>
-            <path d="M786 384 l7 -8 l5 4 l6 -8 l5 4"/>
-          </g>
-          <g class="mtn" fill="#b3a289" font-family="'Pretendard',sans-serif" font-size="8.5" letter-spacing="0.6" text-anchor="middle">
-            <text x="482" y="122">북한산</text>
-            <text x="524" y="466">남산</text>
-            <text x="437" y="816">관악산</text>
-          </g>
-
-          <!-- 도심 거리(확대할 때만) -->
-          <g id="streets" class="streets">
-            <g fill="#e9dfca">
-              <rect x="473.3" y="359.0" width="22.6" height="25.9"/>
-              <rect x="469.2" y="400.0" width="7.7" height="8.1"/>
-              <rect x="436.0" y="393.0" width="13.0" height="9.0" fill="#e2dcc4"/>
-            </g>
-            <g fill="#eae0ca">
-              <rect x="455" y="392" width="12" height="7"/>
-              <rect x="469" y="393" width="9" height="6"/>
-              <rect x="490" y="379" width="8" height="6"/>
-              <rect x="477" y="356" width="10" height="7"/>
-              <rect x="455" y="364" width="13" height="6"/>
-              <rect x="505" y="392" width="9" height="6"/>
-              <rect x="490" y="410" width="11" height="8"/>
-              <rect x="466" y="419" width="8" height="7"/>
-              <rect x="456" y="430" width="10" height="7"/>
-              <rect x="498" y="345" width="8" height="6"/>
-              <rect x="469" y="339" width="10" height="7"/>
-              <rect x="506" y="408" width="9" height="7"/>
-            </g>
-            <g fill="none" stroke="#d6c8ae" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M479.0 367.0 L480.0 401.6 L473.8 413.5 L468.2 437.2"/>
-              <path d="M479.5 370.8 L500.5 387.7 L517.2 386.4 L541.5 384.8"/>
-              <path d="M482.6 400.6 L516.7 400.0 L532.3 399.3"/>
-              <path d="M481.0 368.9 L487.2 362.5 L492.8 355.4 L493.8 344.1"/>
-              <path d="M480.5 362.5 L495.9 368.3 L512.8 373.2"/>
-              <path d="M443.6 384.5 L462.8 386.2 L476.9 387.7"/>
-              <path d="M480.0 401.6 L482.1 419.7 L480.8 432.6"/>
-              <path d="M517.2 386.4 L520.5 355.4"/>
-            </g>
-          </g>
-
-          <!-- 노선 -->
-          <g id="ribbons" aria-hidden="true"></g>
-
-          <!-- 도심 묶음 -->
-          <g class="cityhi">
-            <circle cx="487" cy="392" r="64" fill="#b84a2f" opacity=".04"/>
-            <circle cx="487" cy="392" r="64" fill="none" stroke="#b84a2f" stroke-width="1" stroke-dasharray="2 5" opacity=".3"/>
-          </g>
-
-          <!-- 권역 이름 -->
-          <g class="rlab" fill="#8a7c66" font-family="'Pretendard',sans-serif" font-size="15" letter-spacing="1.6" text-anchor="middle" opacity=".42">
-            <text x="497" y="332">광화문·종로</text>
-            <text x="392" y="336">서대문</text>
-            <text x="333" y="244">은평</text>
-            <text x="700" y="134">노원</text>
-            <text x="620" y="288">성북</text>
-            <text x="884" y="430">강동</text>
-            <text x="470" y="508">용산</text>
-            <text x="760" y="590">송파·잠실</text>
-            <text x="618" y="644">강남·서초</text>
-          </g>
-
-          <!-- 한강 -->
-          <text x="626" y="545" fill="#8fb4bb" font-family="'Hahmlet',serif" font-size="13" letter-spacing="7" text-anchor="middle" opacity=".9">한강</text>
-
-          <rect x="0" y="0" width="1000" height="840" filter="url(#grain)" opacity=".05" style="mix-blend-mode:multiply"/>
-        </g>
+<div class="page">
+  <div class="frame">
+    <header class="masthead">
+      <svg class="emblem" viewBox="0 0 64 64" role="img" aria-label="시선마루">
+        <rect width="64" height="64" rx="10" fill="#B4472B"/>
+        <path d="M12 46 Q32 16 52 46" fill="none" stroke="#F1E7D6" stroke-width="5" stroke-linecap="round"/>
+        <line x1="12" y1="52" x2="52" y2="52" stroke="#F1E7D6" stroke-width="3" opacity="0.7"/>
       </svg>
+      <p class="kicker">문화예술정보지 <span class="dot">·</span> 시선마루 (SISEONMARU)</p>
+      <div class="rule-double" aria-hidden="true"></div>
+    </header>
 
-      <svg class="leaders" id="leaders" viewBox="0 0 1000 840" preserveAspectRatio="none" aria-hidden="true"></svg>
-      <div class="pins" id="pins"></div>
+    <main class="hero">
+      <span class="accent-rule" aria-hidden="true"></span>
+      <h1>정식 창간을 준비하고 있습니다.</h1>
+      <p class="lead">현재 인터넷신문 정식 등록 절차를 진행하고 있습니다. 등록을 마치는 대로 더욱 알찬 문화예술 기사와 함께 정식으로 찾아뵙겠습니다.</p>
+    </main>
 
-      <div class="mapctl">
-        <button class="mapbtn" id="zoomBtn" aria-pressed="false">도심 확대</button>
-      </div>
-      <p class="legend" id="legend"><i></i>점 = 문화공간 · 점선은 실제 자리와 이어진 리더선</p>
-    </div>
-  </section>
-
-  <aside class="sheet" id="sheet" data-empty="true" aria-label="문화공간 상세">
-    <div class="sheet-grab"></div>
-    <button class="close" id="closeBtn" aria-label="상세 닫기">✕</button>
-    <div class="sheet-in" id="sheetBody">
-      <p class="empty">지도에서 노선 색 점을 눌러 보세요.<br>관람료·휴관일·가는 길이 열립니다.</p>
-    </div>
-  </aside>
-</main>
-
-<div class="backdrop" id="backdrop"></div>
-
-<footer>
-  <p><b>좌표</b> 카카오맵 장소 정보(2026-12-13 조회). 지도는 서울특별시 경위도 범위(경도 126.79–127.18, 위도 37.69–37.43)에 실제 좌표를 투영한 개략 도해입니다. 노선 선은 그 노선에 실린 공간들의 좌표를 이은 것이지 실제 선로가 아닙니다.</p>
-  <p><b>관람 정보</b> 각 기관 공식 누리집과 서울시 공식 안내(2026-12-13 확인)를 옮겼습니다. 상세 카드의 <b>공식 홈페이지 ↗</b> 버튼은 서른두 곳 모두 2026년 12월 14일에 접속해 주소를 다시 확인했습니다. 임시 휴관·야간 개장은 수시로 바뀌니 방문 전에 다시 확인하세요. 한때 5호선 자리에 있던 <b>돈의문박물관마을</b>은 2025년 8월 31일 운영이 종료되어, 이 지도에서는 같은 동네의 <b>서울역사박물관</b>으로 대신했습니다.</p>
-</footer>
-
-<script>
-/* ─────────────────────────────────────────────
-   시선마루 창간특집 「서울 지하철 1~9호선 문화공간 지도」
-   역·출구·도보·주소·관람료·휴관일·공식 URL:
-     2026-12-13 각 기관 공식 누리집·서울시 안내 확인값
-     공식 홈페이지 URL: 2026-12-14 32곳 전부 직접 접속 재확인
-   좌표·카카오맵 URL: maps places (카카오맵, 2026-12-13)
-   ───────────────────────────────────────────── */
-const LINES = [
-  { no:'1', color:'#0052A4', name:'1호선', route:'서울역 · 시청 · 종로3가',
-    intro:'서울역의 옛 역사에서 종로의 오래된 공원까지. 도심의 시간이 가장 촘촘하게 겹쳐 있는 구간입니다.' },
-  { no:'2', color:'#00A84D', name:'2호선', route:'뚝섬 · 동대문역사문화공원 · 홍대입구 · 을지로입구',
-    intro:'서울을 한 바퀴 도는 순환선입니다. 숲과 디자인, 홍대 골목의 문화가 한 줄에 고르게 놓여 있습니다.' },
-  { no:'3', color:'#EF7C1C', name:'3호선', route:'안국 · 경복궁 · 남부터미널 · 독립문',
-    intro:'궁궐 담장을 따라 걷다가 강남의 극장에 닿는 선입니다. 미술관과 박물관이 앞뒤로 마주 서 있습니다.' },
-  { no:'4', color:'#00A5DE', name:'4호선', route:'혜화 · 충무로 · 이촌 · 삼각지',
-    intro:'대학로의 극장과 용산의 박물관, 두 개의 다른 서울을 한 줄로 잇습니다.' },
-  { no:'5', color:'#996CAC', name:'5호선', route:'서대문 · 광화문 · 고덕',
-    intro:'광화문에서 강동까지, 강을 따라 동쪽으로 길게 뻗은 선입니다.' },
-  { no:'6', color:'#CD7C2F', name:'6호선', route:'한강진 · 월드컵경기장 · 효창공원앞',
-    intro:'한남동 언덕의 미술관에서 마포의 옛 탱크까지, 서울의 옆구리를 지나는 선입니다.' },
-  { no:'7', color:'#747F00', name:'7호선', route:'하계 · 어린이대공원 · 건대입구',
-    intro:'노원의 미술관과 건대의 컨테이너. 서울 동북권의 생활 문화가 역마다 줄지어 있습니다.' },
-  { no:'8', color:'#E6186C', name:'8호선', route:'몽촌토성 · 암사',
-    intro:'몽촌토성과 암사. 백제의 시간이 역 이름에 남아 있는 선입니다.' },
-  { no:'9', color:'#BDB092', name:'9호선', route:'선유도 · 노들 · 봉은사',
-    intro:'한강을 따라 서에서 동으로. 강 위의 섬과 강변의 공원이 역마다 이어집니다.' }
-];
-
-const PLACES = [
-  { id:'s284', no:1, line:'1', name:'문화역서울284', short:'문화역서울284',
-    station:'서울역', lines:'1·4호선', exit:'2번 출구', walk:'도보 5분',
-    addr:'서울 중구 통일로 1', fee:'무료', closed:'월요일(공휴일이면 다음 날)',
-    note:'전시·행사가 없는 날은 휴관', desc:'1925년 지은 옛 서울역사. 기차가 떠난 자리에 전시와 공연이 들어왔고, 1층 홀의 천장 높이는 그대로입니다.',
-    url:'https://www.seoul284.org/cms/content/view/250',
-    lat:37.55587561333548, lng:126.97162727684287, kakao:'http://place.map.kakao.com/27299118' },
-  { id:'seoullib', no:2, line:'1', name:'서울도서관', short:'서울도서관',
-    station:'시청역', lines:'1·2호선', exit:'5번 출구', walk:'',
-    addr:'서울 중구 세종대로 110', fee:'무료', closed:'월요일·공휴일',
-    note:'화~금 09:00~21:00 · 토·일 09:00~18:00', desc:'옛 서울시청사가 도서관이 되었습니다. 1~2층 열람실은 누구나 무료로 들어가 앉을 수 있습니다.',
-    url:'https://lib.seoul.go.kr/rwww/html/ko/map.jsp',
-    lat:37.56625644205766, lng:126.97792800671849, kakao:'http://place.map.kakao.com/18411998' },
-  { id:'sema', no:3, line:'1', name:'서울시립미술관 서소문본관', short:'시립미술관',
-    station:'시청역', lines:'1호선', exit:'1번 출구', walk:'도보 6분',
-    addr:'서울 중구 덕수궁길 61', fee:'무료 (특별전 유료)', closed:'월요일, 1월 1일',
-    note:'금요일은 21:00까지', desc:'덕수궁 돌담길 건너편, 옛 대법원 자리. 상설전과 기획전을 한 동에서 봅니다.',
-    url:'https://sema.seoul.go.kr/kr/visit/seosomun',
-    lat:37.56410579887691, lng:126.9736988634857, kakao:'http://place.map.kakao.com/10507051' },
-  { id:'tapgol', no:4, line:'1', name:'탑골공원', short:'탑골공원',
-    station:'종로3가역', lines:'1·3·5호선', exit:'1번 출구', walk:'도보 7분',
-    addr:'서울 종로구 종로 99', fee:'무료', closed:'연중무휴',
-    note:'동절기 09:00~17:00', desc:'사적 제354호. 국보 원각사지 10층 석탑 곁에서 1919년 3월 1일의 함성이 처음 울렸습니다.',
-    url:'https://parks.seoul.go.kr/park/detailView.do?key=2604070019&pIdx=60',
-    lat:37.5711665541042, lng:126.988345222457, kakao:'http://place.map.kakao.com/8625328' },
-
-  { id:'seoulforest', no:5, line:'2', name:'서울숲', short:'서울숲',
-    station:'뚝섬역', lines:'2호선', exit:'8번 출구', walk:'537m',
-    addr:'서울 성동구 뚝섬로 273', fee:'무료', closed:'연중무휴',
-    note:'24시간 · 일부 시설은 월요일 휴관', desc:'문화예술공원·체험학습원·생태숲·습지생태원 네 구역. 한강과 맞닿은 서울의 큰 마당입니다.',
-    url:'https://seoulforest.or.kr/info/park-info',
-    lat:37.5443222301513, lng:127.037617759165, kakao:'http://place.map.kakao.com/11331488' },
-  { id:'ddp', no:6, line:'2', name:'동대문디자인플라자(DDP)', short:'DDP',
-    station:'동대문역사문화공원역', lines:'2·4·5호선', exit:'1번 출구', walk:'37m',
-    addr:'서울 중구 을지로 281', fee:'무료 (전시별 유료)', closed:'1월 1일·설·추석 당일',
-    note:'10:00~20:00', desc:'자하 하디드가 그린 은빛 곡면. 건물 자체가 전시장이고, 밤이면 외벽이 스크린이 됩니다.',
-    url:'https://ddp.or.kr',
-    lat:37.56719512417004, lng:127.00992120255088, kakao:'http://place.map.kakao.com/25022134' },
-  { id:'sangsang', no:7, line:'2', name:'KT&G 상상마당 홍대', short:'상상마당 홍대',
-    station:'홍대입구역', lines:'2호선', exit:'9번 출구', walk:'',
-    addr:'서울 마포구 어울마당로 65', fee:'전시·영화·공연별 요금', closed:'갤러리 월요일 휴관',
-    note:'건물 11:00~21:00', desc:'갤러리·시네마·라이브홀이 한 건물에 쌓여 있습니다. 신진 작가의 전시는 대개 값 없이 열립니다.',
-    url:'https://www.sangsangmadang.com/main/HD',
-    lat:37.5510088755674, lng:126.921068533254, kakao:'http://place.map.kakao.com/8016441' },
-  { id:'bkmoney', no:8, line:'2', name:'한국은행 화폐박물관', short:'화폐박물관',
-    station:'을지로입구역', lines:'2호선', exit:'7번 출구', walk:'롯데백화점 방향',
-    addr:'서울 중구 남대문로 39', fee:'무료', closed:'월요일, 설·추석 연휴, 12월 29일~1월 2일',
-    note:'화~일 10:00~17:00', desc:'한국은행 본점 안의 박물관. 옛 화폐와 경제사 자료가 조용히 쌓여 있습니다.',
-    url:'https://www.bok.or.kr/museum/main/contents.do?menuNo=700112',
-    lat:37.5620978998462, lng:126.980523397494, kakao:'http://place.map.kakao.com/8691199' },
-
-  { id:'mmca', no:9, line:'3', name:'국립현대미술관 서울', short:'현대미술관',
-    station:'안국역', lines:'3호선', exit:'1번 출구', walk:'광화문 방향',
-    addr:'서울 종로구 삼청로 30', fee:'전시별 개별권 / 통합권 10,000원', closed:'1월 1일·설·추석 당일',
-    note:'수·토 18:00~21:00 무료', desc:'경복궁 옆 옛 국군기무사령부 자리. 다른 국립관과 달리 월요일에도 문을 엽니다.',
-    url:'https://mmca.go.kr/visitingInfo/seoulInfo.do',
-    lat:37.578627489574416, lng:126.9800979573524, kakao:'http://place.map.kakao.com/17952661' },
-  { id:'nfm', no:10, line:'3', name:'국립민속박물관', short:'민속박물관',
-    station:'안국역·경복궁역', lines:'3호선', exit:'안국 1번 / 경복궁 5번 출구', walk:'도보 14~15분',
-    addr:'서울 종로구 삼청로 37', fee:'무료 (경복궁 관람은 유료)', closed:'1월 1일·설·추석 당일',
-    note:'동절기 09:00~17:00', desc:'경복궁 안, 겨울 한복 소매 끝까지 살피는 전시. 상설전은 값 없이 열려 있습니다.',
-    url:'https://www.nfm.go.kr/home/subIndex/1239.do',
-    lat:37.581699691218866, lng:126.9790159546164, kakao:'http://place.map.kakao.com/8191467' },
-  { id:'sac', no:11, line:'3', name:'예술의전당', short:'예술의전당',
-    station:'남부터미널역', lines:'3호선', exit:'5번 출구', walk:'도보 5~10분',
-    addr:'서울 서초구 남부순환로 2406', fee:'공연·전시별 유료', closed:'공연 일정에 따름',
-    note:'마을버스 서초22번 두 정거장', desc:'오페라하우스·음악당·한가람미술관이 한 언덕에 모여 있습니다. 겨울밤의 연말 공연이 이 자리에서 열립니다.',
-    url:'https://www.sac.or.kr',
-    lat:37.479446101344905, lng:127.01375358339827, kakao:'http://place.map.kakao.com/17344023' },
-  { id:'sphh', no:12, line:'3', name:'서대문형무소역사관', short:'형무소역사관',
-    station:'독립문역', lines:'3호선', exit:'5번 출구', walk:'독립공원 방향',
-    addr:'서울 서대문구 통일로 251', fee:'성인 3,000원 / 청소년·군인 1,500원 / 어린이 1,000원',
-    closed:'월요일(공휴일이면 다음 날), 1월 1일·설·추석',
-    note:'동절기 09:30~17:00', desc:'일제강점기의 감옥이 그대로 남았습니다. 돌벽보다 오래 남은 것은 그 안에 갇혔던 사람들의 이름입니다.',
-    url:'https://sphh.sscmc.or.kr/',
-    lat:37.574608694202475, lng:126.95561222756633, kakao:'http://place.map.kakao.com/7936297' },
-
-  { id:'arko', no:13, line:'4', name:'아르코예술극장', short:'아르코극장',
-    station:'혜화역', lines:'4호선', exit:'2번 출구', walk:'100m',
-    addr:'서울 종로구 대학로8길 7', fee:'공연별 유료', closed:'공연 일정에 따름',
-    note:'대극장·소극장·스튜디오 다락', desc:'1981년 개관한 대학로의 오래된 극장. 마로니에공원을 등지고 서 있습니다.',
-    url:'https://theater.arko.or.kr/theaterguide/location/arko',
-    lat:37.5811825460218, lng:127.002993333291, kakao:'http://place.map.kakao.com/10593353' },
-  { id:'nmk', no:14, line:'4', name:'국립중앙박물관', short:'중앙박물관',
-    station:'이촌역', lines:'4호선·경의중앙선', exit:'2번 출구', walk:'도보 10분',
-    addr:'서울 용산구 서빙고로 137', fee:'상설전시 무료 (특별전 유료)', closed:'1월 1일·설·추석 당일',
-    note:'12월 7일 상설전시관 휴실', desc:'이촌역 2번 출구의 ‘박물관 나들길’ 지하 통로가 거울못 앞으로 이어집니다. 상설전시는 값이 없습니다.',
-    url:'https://www.museum.go.kr/MUSEUM/contents/M0101000000.do?menuId=facilities',
-    lat:37.52392249364415, lng:126.98018716127058, kakao:'http://place.map.kakao.com/8830150' },
-  { id:'hanok', no:15, line:'4', name:'남산골한옥마을', short:'남산골한옥마을',
-    station:'충무로역', lines:'3·4호선', exit:'4번 출구', walk:'',
-    addr:'서울 중구 퇴계로34길 28', fee:'무료', closed:'월요일(공휴일이면 개관)',
-    note:'전통가옥 동절기 09:00~20:00', desc:'도심 한가운데 옮겨 온 한옥 다섯 채와 전통정원. 겨울 저녁에도 정원은 닫지 않습니다.',
-    url:'https://hanokmaeul.co.kr/guide',
-    lat:37.55954236008625, lng:126.99473828260912, kakao:'http://place.map.kakao.com/8246127' },
-  { id:'warmemo', no:16, line:'4', name:'전쟁기념관', short:'전쟁기념관',
-    station:'삼각지역', lines:'4·6호선', exit:'', walk:'이태원로 방향',
-    addr:'서울 용산구 이태원로 29', fee:'무료', closed:'월요일(연휴 다음 날), 1월 1일·설·추석 당일',
-    note:'09:30~17:40 (입장 17:00)', desc:'전쟁의 기록을 모은 자리. 야외 전시장의 항공기와 탱크는 공원처럼 열려 있습니다.',
-    url:'https://www.warmemo.or.kr:8443/',
-    lat:37.53706844515933, lng:126.9770880207577, kakao:'http://place.map.kakao.com/8077761' },
-
-  { id:'sejong', no:17, line:'5', name:'세종문화회관', short:'세종문화회관',
-    station:'광화문역', lines:'5호선', exit:'1·8번 출구', walk:'200m',
-    addr:'서울 종로구 세종대로 175', fee:'공연별 유료', closed:'공연 일정에 따름',
-    note:'7번 출구 300m', desc:'광화문광장과 지하로 이어지는 대극장. 연말이면 서울시뮤지컬단과 발레가 이 무대에 오릅니다.',
-    url:'https://www.sejongpac.or.kr',
-    lat:37.572594523923904, lng:126.97577874563281, kakao:'http://place.map.kakao.com/8373453' },
-  { id:'much', no:18, line:'5', name:'대한민국역사박물관', short:'역사박물관',
-    station:'광화문역', lines:'5호선', exit:'2번 출구', walk:'250m',
-    addr:'서울 종로구 세종대로 198', fee:'무료', closed:'1월 1일·설·추석 당일',
-    note:'수·토 21:00까지', desc:'해방 이후 오늘까지의 시간을 층별로 쌓았습니다. 8~9층 전망 쉼터에서는 광화문이 한눈에 들어옵니다.',
-    url:'https://www.much.go.kr/MUCH/contents/M01020100000.do',
-    lat:37.573986969296435, lng:126.97785780450153, kakao:'http://place.map.kakao.com/15104327' },
-  { id:'seoulmuseum', no:19, line:'5', name:'서울역사박물관', short:'서울역사박물관',
-    station:'서대문역', lines:'5호선', exit:'4번 출구', walk:'도보 9분(640m)',
-    addr:'서울 종로구 새문안로 55', fee:'무료', closed:'월요일(공휴일이면 개관), 1월 1일',
-    note:'화~일 09:00~18:00(입장 17:30) · 광화문역 7번 출구 460m',
-    desc:'경희궁 담장 아래, 조선의 도읍부터 오늘의 서울까지를 한 동에 담은 도시사 박물관. 3층 상설전시장은 값이 없습니다.',
-    url:'https://museum.seoul.go.kr/www/guide/vis/infomation.jsp',
-    lat:37.5705003227005, lng:126.970546366796, kakao:'http://place.map.kakao.com/7934135' },
-  { id:'gangdong', no:20, line:'5', name:'강동아트센터', short:'강동아트센터',
-    station:'고덕역', lines:'5호선', exit:'4번 출구', walk:'도보 7분',
-    addr:'서울 강동구 동남로 870', fee:'공연별 유료', closed:'공연 일정에 따름',
-    note:'강동경희대병원 옆', desc:'대극장 한강(850석)과 소극장 드림. 서울 동쪽 끝에서 열리는 공연이 이 자리에서 시작됩니다.',
-    url:'https://gdfac.or.kr/',
-    lat:37.55129593645218, lng:127.15756247589407, kakao:'http://place.map.kakao.com/13115285' },
-
-  { id:'leeum', no:21, line:'6', name:'리움미술관', short:'리움미술관',
-    station:'한강진역', lines:'6호선', exit:'1번 출구', walk:'도보 5분',
-    addr:'서울 용산구 이태원로55길 60-16', fee:'고미술 상설전 무료 / 기획전 유료', closed:'월요일, 1월 1일·설·추석 당일',
-    note:'2026년 12월 기획전 성인 18,000원', desc:'언덕 위에 세 개의 건물이 나란히. 고미술 상설전은 값 없이 열려 있고, 기획전은 예약하고 갑니다.',
-    url:'https://www.leeumhoam.org/leeum/info/visit',
-    lat:37.53833657002706, lng:126.99911744955163, kakao:'http://place.map.kakao.com/10427225' },
-  { id:'tank', no:22, line:'6', name:'문화비축기지', short:'문화비축기지',
-    station:'월드컵경기장역', lines:'6호선', exit:'2·3번 출구', walk:'도보 10분',
-    addr:'서울 마포구 증산로 87', fee:'무료', closed:'야외 연중무휴 · 탱크 내부 월요일',
-    note:'탱크 내부는 유료 프로그램 운영 시 출입', desc:'석유를 넣어 두던 탱크 다섯 기가 공연장과 전시장이 되었습니다. 야외공원은 밤에도 열려 있습니다.',
-    url:'https://parks.seoul.go.kr/content.do?key=2604300014',
-    lat:37.57107560511949, lng:126.89423666008835, kakao:'http://place.map.kakao.com/27459153' },
-  { id:'kimkoo', no:23, line:'6', name:'백범김구기념관', short:'백범김구기념관',
-    station:'효창공원앞역', lines:'6호선·경의중앙선', exit:'1번 출구', walk:'872m',
-    addr:'서울 용산구 임정로 26', fee:'무료', closed:'월요일, 1월 1일·5월 1일·설·추석',
-    note:'동절기 10:00~17:00', desc:'효창공원 안, 김구 선생 묘소와 나란히 선 기념관. 서른 해의 기록이 연표 하나로 이어집니다.',
-    url:'https://www.kimkoomuseum.org/main/',
-    lat:37.5444798383171, lng:126.959458190692, kakao:'http://place.map.kakao.com/11893490' },
-
-  { id:'bukseoul', no:24, line:'7', name:'서울시립 북서울미술관', short:'북서울미술관',
-    station:'하계역·중계역', lines:'7호선', exit:'하계 1번 / 중계 3번 출구', walk:'도보 5분',
-    addr:'서울 노원구 동일로 1238', fee:'무료 (특별전 유료)', closed:'월요일, 1월 1일',
-    note:'금요일은 21:00까지', desc:'등나무공원 안의 낮은 미술관. 상설전과 대부분의 기획전이 값 없이 열립니다.',
-    url:'https://sema.seoul.go.kr/kr/visit/bukseoul',
-    lat:37.64066135905104, lng:127.06685980156716, kakao:'http://place.map.kakao.com/21748070' },
-  { id:'childpark', no:25, line:'7', name:'서울어린이대공원', short:'어린이대공원',
-    station:'어린이대공원역', lines:'7호선', exit:'1번 출구', walk:'106m',
-    addr:'서울 광진구 능동로 216', fee:'무료', closed:'연중무휴',
-    note:'05:00~22:00 · 동물원 10:00~17:00', desc:'문을 나서면 바로 정문. 입장이 없고, 동물원은 열 시에 문을 엽니다.',
-    url:'https://sisul.or.kr/open_content/childrenpark/introduce/use.jsp',
-    lat:37.5499772549675, lng:127.080235171998, kakao:'http://place.map.kakao.com/1512054004' },
-  { id:'commonground', no:26, line:'7', name:'커먼그라운드', short:'커먼그라운드',
-    station:'건대입구역', lines:'2·7호선', exit:'6번 출구', walk:'196m',
-    addr:'서울 광진구 아차산로 200', fee:'무료 입장', closed:'연중무휴(매장별 상이)',
-    note:'11:00~22:00', desc:'컨테이너 200개를 쌓아 올린 복합문화공간. 광장에서 주말마다 마켓과 공연이 열립니다.',
-    url:'https://www.common-ground.co.kr/',
-    lat:37.54105555235208, lng:127.0656686600397, kakao:'http://place.map.kakao.com/26611217' },
-
-  { id:'baekje', no:27, line:'8', name:'한성백제박물관', short:'한성백제박물관',
-    station:'몽촌토성역', lines:'8호선', exit:'1번 출구', walk:'남2문 방향 650m',
-    addr:'서울 송파구 위례성대로 71', fee:'상설전시 무료 (특별전 유료)', closed:'월요일(공휴일이면 개관), 1월 1일',
-    note:'상설전시실 12월 22일 재개관 예정', desc:'몽촌토성이 내려다보이는 자리. 2,000년 전 한성의 도시를 층층이 복원해 두었습니다.',
-    url:'https://baekjemuseum.seoul.go.kr/contents.jsp?mpid=SBM0101000000',
-    lat:37.5154126785182, lng:127.120895017165, kakao:'http://place.map.kakao.com/20560529' },
-  { id:'soma', no:28, line:'8', name:'소마미술관', short:'소마미술관',
-    station:'몽촌토성역·한성백제역', lines:'8호선 / 9호선', exit:'몽촌토성 1번 / 한성백제 2번 출구', walk:'200m / 지하 연결',
-    addr:'서울 송파구 올림픽로 424', fee:'1관 성인 5,000원 / 청소년 4,000원 / 어린이 3,000원', closed:'월요일, 1월 1일·설·추석 당일',
-    note:'10:00~18:00 (입장 17:00)', desc:'올림픽공원 조각공원 안. 1관은 지상, 2관은 지하철과 지하로 바로 이어집니다.',
-    url:'https://soma.kspo.or.kr/ucms/contents/600013',
-    lat:37.51688595123324, lng:127.1180921409908, kakao:'http://place.map.kakao.com/12443890' },
-  { id:'amsa', no:29, line:'8', name:'서울암사동유적', short:'암사동유적',
-    station:'암사역', lines:'8호선', exit:'4번 출구', walk:'도보 15분 (1번 출구 마을버스 02번)',
-    addr:'서울 강동구 올림픽로 875', fee:'어른 500원 / 어린이 300원', closed:'월요일(공휴일이면 다음 평일), 1월 1일',
-    note:'09:30~18:00', desc:'신석기 사람들이 살던 움집이 그 자리에 복원되어 있습니다. 빗살무늬토기의 곡선을 눈으로 확인하는 자리.',
-    url:'https://sunsa.gangdong.go.kr/site/main/content/viewing_guide',
-    lat:37.5605464139303, lng:127.130257802123, kakao:'http://place.map.kakao.com/698862734' },
-
-  { id:'seonyudo', no:30, line:'9', name:'선유도공원', short:'선유도공원',
-    station:'선유도역', lines:'9호선', exit:'2번 출구', walk:'782m',
-    addr:'서울 영등포구 선유로 343', fee:'무료', closed:'공원 연중무휴(이야기관 월요일)',
-    note:'06:00~24:00', desc:'옛 정수장 건물을 그대로 살린 환경재생 공원. 양화대교 중간에서 한강을 가장 가까이 봅니다.',
-    url:'https://parks.seoul.go.kr/content.do?key=2604300019',
-    lat:37.543673079231255, lng:126.89985734444757, kakao:'http://place.map.kakao.com/17163566' },
-  { id:'nodeul', no:31, line:'9', name:'노들섬', short:'노들섬',
-    station:'노들역', lines:'9호선', exit:'2번 출구', walk:'한강대교 방면 600~700m',
-    addr:'서울 용산구 양녕로 445', fee:'무료 (공연·프로그램 별도)', closed:'월요일, 1월 1일·설·추석(야외는 24시간)',
-    note:'동절기 화~일 10:00~20:00', desc:'한강 한가운데의 섬. 라이브하우스와 갤러리, 서가가 모여 있고 야외 광장은 밤에도 열려 있습니다.',
-    url:'https://nodeul.org/guide/',
-    lat:37.51766013568054, lng:126.95803386590158, kakao:'http://place.map.kakao.com/8252248' },
-  { id:'starfield', no:32, line:'9', name:'별마당도서관', short:'별마당도서관',
-    station:'봉은사역', lines:'9호선', exit:'7번 출구', walk:'328m',
-    addr:'서울 강남구 영동대로 513 (스타필드 코엑스몰 B1~1F)', fee:'무료 (관내 열람)', closed:'연중무휴(몰 영업일 기준)',
-    note:'10:30~22:00', desc:'13m 서가와 7만 권. 값도 예약도 없이 코엑스몰 한가운데 앉아 책을 펼 수 있습니다.',
-    url:'https://www.starfield.co.kr/coexmall/starfieldLibrary/library.do',
-    lat:37.510192859355016, lng:127.06015941426635, kakao:'http://place.map.kakao.com/2104663194' }
-];
-
-/* 노선 선의 진행 순서 — 실제 노선 방향대로 공간을 이어 그립니다 */
-const ROUTE = {
-  '1': ['s284','sema','seoullib','tapgol'],
-  '2': ['sangsang','bkmoney','ddp','seoulforest'],
-  '3': ['sphh','nfm','mmca','sac'],
-  '4': ['nmk','warmemo','hanok','arko'],
-  '5': ['seoulmuseum','sejong','much','gangdong'],
-  '6': ['tank','kimkoo','leeum'],
-  '7': ['bukseoul','childpark','commonground'],
-  '8': ['baekje','soma','amsa'],
-  '9': ['seonyudo','nodeul','starfield']
-};
-
-/* 화면 좌표계: 1000 × 840 (지도 viewBox) */
-const W = 1000, H = 840;
-const proj = (lat, lng) => [ (lng - 126.79) / 0.39 * W, (37.69 - lat) / 0.26 * H ];
-const C = { x: 492, y: 392 };     // 도심 확대의 중심
-const ZK = 2.2;                   // 도심 확대 배율
-
-const lineOf = no => LINES.find(l => l.no === no);
-const inkOn = hex => {
-  const r = parseInt(hex.slice(1,3),16), g = parseInt(hex.slice(3,5),16), b = parseInt(hex.slice(5,7),16);
-  return ((0.299*r + 0.587*g + 0.114*b) / 255) > 0.62 ? '#16130f' : '#ffffff';
-};
-
-const stage = document.getElementById('stage');
-const mapg = document.getElementById('mapg');
-const ribbonsEl = document.getElementById('ribbons');
-const pinsEl = document.getElementById('pins');
-const leadersEl = document.getElementById('leaders');
-const sheet = document.getElementById('sheet');
-const sheetBody = document.getElementById('sheetBody');
-const zoomBtn = document.getElementById('zoomBtn');
-const visitedEl = document.getElementById('visited');
-const chipsEl = document.getElementById('chips');
-const legendEl = document.getElementById('legend');
-
-let filter = 'all', zoomT = 0, current = null, animId = null;
-
-/* ── 저장 ─────────────────────────────── */
-const store = {
-  get(id){ try { return localStorage.getItem('subway_visited_' + id) === '1'; } catch(e){ return false; } },
-  set(id, v){ try {
-      if (v) localStorage.setItem('subway_visited_' + id, '1');
-      else localStorage.removeItem('subway_visited_' + id);
-    } catch(e){} }
-};
-
-/* ── 노선 띠 · 필터 칩 ──────────────────── */
-const belt = document.getElementById('belt');
-belt.innerHTML = LINES.map(l =>
-  `<span style="background:${l.color};flex:${PLACES.filter(p => p.line === l.no).length}"></span>`
-).join('');
-
-chipsEl.insertAdjacentHTML('beforeend', LINES.map(l => {
-  const n = PLACES.filter(p => p.line === l.no).length;
-  return `<button class="chip" data-filter="${l.no}" aria-pressed="false">` +
-    `<span class="dot" style="background:${l.color};color:${inkOn(l.color)}">${l.no}</span>` +
-    `${l.name} <small>${n}</small></button>`;
-}).join(''));
-
-/* ── 노선 선 ───────────────────────────── */
-function smooth(pts){
-  if (pts.length < 2) return '';
-  if (pts.length === 2) return `M${pts[0][0]} ${pts[0][1]}L${pts[1][0]} ${pts[1][1]}`;
-  let d = `M${pts[0][0].toFixed(1)} ${pts[0][1].toFixed(1)}`;
-  for (let i = 0; i < pts.length - 1; i++){
-    const p0 = pts[i-1] || pts[i], p1 = pts[i], p2 = pts[i+1], p3 = pts[i+2] || pts[i+1];
-    const t = 0.2;
-    const c1x = p1[0] + (p2[0]-p0[0])*t, c1y = p1[1] + (p2[1]-p0[1])*t;
-    const c2x = p2[0] - (p3[0]-p1[0])*t, c2y = p2[1] - (p3[1]-p1[1])*t;
-    d += `C${c1x.toFixed(1)} ${c1y.toFixed(1)} ${c2x.toFixed(1)} ${c2y.toFixed(1)} ${p2[0].toFixed(1)} ${p2[1].toFixed(1)}`;
-  }
-  return d;
-}
-
-const ribbons = {};
-LINES.forEach(l => {
-  const pts = ROUTE[l.no].map(id => {
-    const p = PLACES.find(q => q.id === id);
-    return proj(p.lat, p.lng);
-  });
-  const d = smooth(pts);
-  const casing = document.createElementNS('http://www.w3.org/2000/svg','path');
-  casing.setAttribute('class','ribbon-casing'); casing.setAttribute('d', d);
-  const ink = document.createElementNS('http://www.w3.org/2000/svg','path');
-  ink.setAttribute('class','ribbon'); ink.setAttribute('d', d);
-  ink.setAttribute('stroke', l.color);
-  ribbonsEl.appendChild(casing); ribbonsEl.appendChild(ink);
-  ribbons[l.no] = { casing, ink };
-});
-
-/* ── 핀 ───────────────────────────────── */
-PLACES.forEach(p => {
-  const l = lineOf(p.line);
-  const [x, y] = proj(p.lat, p.lng);
-  p.px = x; p.py = y;
-  const b = document.createElement('button');
-  b.type = 'button';
-  b.className = 'pin' + (p.status === 'closed' ? ' closed' : '');
-  b.dataset.id = p.id;
-  b.dataset.side = 'b';
-  b.style.setProperty('--lc', l.color);
-  b.style.setProperty('--lct', inkOn(l.color));
-  b.setAttribute('aria-label', String(p.no).padStart(2,'0') + ' ' + p.name + ', ' + l.name + ' ' + p.station + (p.status === 'closed' ? ' (운영 종료)' : ''));
-  b.innerHTML = `<span class="dot">${String(p.no).padStart(2,'0')}</span>` +
-                `<span class="tick" aria-hidden="true">✓</span>` +
-                `<span class="nm">${p.short}</span>`;
-  b.addEventListener('click', () => openCard(p.id));
-  pinsEl.appendChild(b);
-  p.el = b;
-
-  const halo = document.createElementNS('http://www.w3.org/2000/svg','line');
-  halo.setAttribute('class','halo'); halo.setAttribute('x1',x); halo.setAttribute('y1',y);
-  halo.setAttribute('x2',x); halo.setAttribute('y2',y);
-  const dash = document.createElementNS('http://www.w3.org/2000/svg','line');
-  dash.setAttribute('class','dash' + (p.status === 'closed' ? ' terra' : ''));
-  dash.setAttribute('x1',x); dash.setAttribute('y1',y);
-  dash.setAttribute('x2',x); dash.setAttribute('y2',y);
-  leadersEl.appendChild(halo); leadersEl.appendChild(dash);
-  p.halo = halo; p.lineEl = dash;
-
-  const ring = document.createElementNS('http://www.w3.org/2000/svg','circle');
-  ring.setAttribute('cx', x); ring.setAttribute('cy', y);
-  ring.setAttribute('fill','#ffffff');
-  ring.setAttribute('stroke', p.status === 'closed' ? '#8a7c66' : l.color);
-  ring.setAttribute('stroke-width','2');
-  mapg.appendChild(ring);
-  p.ring = ring;
-});
-
-/* ── 배치 ─────────────────────────────── */
-const isFocus = p => filter === 'all' ? true : p.line === filter;
-function pinSize(){
-  const v = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--pd'));
-  return isFinite(v) && v > 0 ? v : 24;
-}
-
-function layout(){
-  const u = stage.clientWidth / W;          // 1 map unit = u px
-  const k = 1 + (ZK - 1) * zoomT;
-  const pd = pinSize();
-  const sepFocus = pd * 1.5;
-  const sepAll = pd * 1.3;
-  const sepPx = (a, b) => {
-    if (filter !== 'all') return (isFocus(a) || isFocus(b)) ? sepFocus : pd * 0.6;
-    return zoomT > 0.35 ? sepFocus : sepAll;
-  };
-  mapg.setAttribute('transform',
-    `translate(${C.x} ${C.y}) scale(${k}) translate(${-C.x} ${-C.y})`);
-  mapg.classList.toggle('zoomed', zoomT > 0.35);
-
-  // 노선 굵기 (화면 픽셀 기준)
-  const inkPx = Math.min(9.5, Math.max(4.6, stage.clientWidth * 0.013));
-  const inkW  = inkPx / (u * k);
-  LINES.forEach(l => {
-    const on = filter === 'all' || filter === l.no;
-    ribbons[l.no].ink.style.opacity = on ? '1' : '.13';
-    ribbons[l.no].casing.style.opacity = on ? '1' : '.13';
-    ribbons[l.no].ink.setAttribute('stroke-width', inkW.toFixed(2));
-    ribbons[l.no].casing.setAttribute('stroke-width', (inkW * 2.05).toFixed(2));
-  });
-
-  // 핀 자리
-  const nodes = [];
-  PLACES.forEach(p => {
-    const ax = C.x + (p.px - C.x) * k;
-    const ay = C.y + (p.py - C.y) * k;
-    const vis = ax > -6 && ax < W + 6 && ay > -6 && ay < H + 6;
-    p.vis = vis;
-    if (vis) nodes.push({ p, ax, ay, x: ax, y: ay });
-  });
-
-  for (let it = 0; it < 300; it++){
-    for (let i = 0; i < nodes.length; i++){
-      for (let j = i + 1; j < nodes.length; j++){
-        const a = nodes[i], b = nodes[j];
-        let dx = b.x - a.x, dy = b.y - a.y;
-        let d = Math.hypot(dx, dy);
-        if (d < 0.01){ dx = (i - j) * 0.1 + 0.05; dy = 0.07; d = Math.hypot(dx, dy); }
-        const minD = sepPx(a.p, b.p) / u;   // 핀 좌표는 이미 확대된 지도 단위 — 화면 px은 u로만 나눈다
-        if (d < minD){
-          const push = (minD - d) / 2;
-          dx /= d; dy /= d;
-          a.x -= dx * push; a.y -= dy * push;
-          b.x += dx * push; b.y += dy * push;
-        }
-      }
-    }
-    for (const q of nodes){
-      const rate = isFocus(q.p) ? 0.042 : 0.11;
-      q.x += (q.ax - q.x) * rate;
-      q.y += (q.ay - q.y) * rate;
-      q.x = Math.min(W - 20, Math.max(20, q.x));
-      q.y = Math.min(H - 14, Math.max(16, q.y));
-    }
-  }
-
-  // 마지막 정리 — 최소 간격을 확실히 벌리고 끝냅니다
-  for (let it = 0; it < 45; it++){
-    for (let i = 0; i < nodes.length; i++){
-      for (let j = i + 1; j < nodes.length; j++){
-        const a = nodes[i], b = nodes[j];
-        let dx = b.x - a.x, dy = b.y - a.y;
-        let d = Math.hypot(dx, dy);
-        if (d < 0.01){ dx = (i - j) * 0.1 + 0.05; dy = 0.07; d = Math.hypot(dx, dy); }
-        const minD = sepPx(a.p, b.p) / u;   // 핀 좌표는 이미 확대된 지도 단위 — 화면 px은 u로만 나눈다
-        if (d < minD){
-          const push = (minD - d) / 2 + 0.05;
-          dx /= d; dy /= d;
-          a.x -= dx * push; a.y -= dy * push;
-          b.x += dx * push; b.y += dy * push;
-        }
-      }
-    }
-  }
-
-  // 적용
-  const ringR = 3.1 / (u * k);
-  nodes.forEach(n => {
-    const p = n.p;
-    p.cx = n.x; p.cy = n.y;
-    p.el.style.left = (n.x / W * 100) + '%';
-    p.el.style.top  = (n.y / H * 100) + '%';
-    p.el.classList.remove('off');
-    p.el.classList.toggle('dim', !isFocus(p) && filter !== 'all');
-
-    const dxp = (n.x - n.ax) * u, dyp = (n.y - n.ay) * u;
-    const far = Math.hypot(dxp, dyp) > 7;
-    const strong = filter !== 'all' || zoomT > 0.35 || p.id === current;
-    p.lineEl.classList.toggle('hide', !far);
-    p.halo.classList.toggle('hide', !far || !strong);
-    p.lineEl.setAttribute('x2', n.x); p.lineEl.setAttribute('y2', n.y);
-    p.halo.setAttribute('x2', n.x); p.halo.setAttribute('y2', n.y);
-    p.lineEl.style.opacity = !isFocus(p) ? '.12' : (strong ? '' : '.5');
-    p.halo.style.opacity = !isFocus(p) ? '.12' : (strong ? '' : '.7');
-
-    p.ring.setAttribute('cx', n.ax); p.ring.setAttribute('cy', n.ay);
-    p.ring.setAttribute('r', ringR.toFixed(2));
-    p.ring.setAttribute('stroke-width', (1.7 / (u * k)).toFixed(2));
-    p.ring.style.opacity = far ? '' : '0';
-  });
-
-  PLACES.filter(p => !p.vis).forEach(p => {
-    p.el.classList.add('off');
-    p.lineEl.classList.add('hide');
-    p.halo.classList.add('hide');
-    p.ring.style.opacity = '0';
-  });
-
-  // 라벨: 필터에 걸린 곳 · 눈에 띄게 떨어진 곳 · 고른 곳
-  const dpx = (a, b) => Math.hypot(a.cx - b.cx, a.cy - b.cy) * u * k;
-  const thr = Math.max(30, stage.clientWidth * 0.055);
-  const shown = PLACES.filter(p => p.vis);
-
-  shown.forEach(p => {
-    let near = Infinity;
-    shown.forEach(q => {
-      if (q === p) return;
-      const d = dpx(p, q);
-      if (d < near) near = d;
-    });
-    let lab = false;
-    if (filter !== 'all') lab = isFocus(p);
-    else lab = zoomT > 0.35 ? near > 42 : near > thr;
-    if (p.id === current) lab = true;
-    p.near = near;
-    p.lab = lab;
-    p.el.classList.toggle('lab', lab);
-  });
-
-  // 라벨 자리 — 다른 핀·다른 라벨과 가장 덜 부대끼는 쪽에 앉히고, 자리가 없으면 생략(중요한 라벨 제외)
-  const rankOf = p => p.id === current ? 0 : (filter !== 'all' && isFocus(p) ? 1 : 2);
-  const boxAt = (p, s) => {
-    const px = p.cx * u, py = p.cy * u, gap = pd / 2 + 4, w = p.lw, h = p.lh;
-    if (s === 'r') return { x: px + gap, y: py - h / 2, w, h };
-    if (s === 'l') return { x: px - gap - w, y: py - h / 2, w, h };
-    if (s === 't') return { x: px - w / 2, y: py - gap - h, w, h };
-    return { x: px - w / 2, y: py + gap, w, h };
-  };
-  const overlap = (a, b) => {
-    const w = Math.min(a.x + a.w, b.x + b.w) - Math.max(a.x, b.x);
-    const h = Math.min(a.y + a.h, b.y + b.h) - Math.max(a.y, b.y);
-    return (w > 0 && h > 0) ? w * h : 0;
-  };
-  const pinBox = p => ({ x: p.cx * u - pd / 2, y: p.cy * u - pd / 2, w: pd, h: pd });
-
-  shown.forEach(p => {
-    const nm = p.el.querySelector('.nm');
-    p.lw = nm.offsetWidth || p.short.length * 10.5;
-    p.lh = nm.offsetHeight || 13;
-  });
-
-  const SW = stage.clientWidth, SH = stage.clientHeight;
-  const placedBoxes = [];
-  shown.filter(p => p.lab)
-    .sort((a, b) => rankOf(a) - rankOf(b) || b.near - a.near)
-    .forEach(p => {
-      let best = null;
-      ['r', 'l', 'b', 't'].forEach(s => {
-        const r = boxAt(p, s);
-        let cost = 0;
-        if (r.x < 2) cost += (2 - r.x) * 4;
-        if (r.x + r.w > SW - 2) cost += (r.x + r.w - SW + 2) * 4;
-        if (r.y < 2) cost += (2 - r.y) * 3;
-        if (r.y + r.h > SH - 2) cost += (r.y + r.h - SH + 2) * 3;
-        shown.forEach(q => { if (q === p) return; cost += overlap(r, pinBox(q)) / 55; });
-        placedBoxes.forEach(b => { cost += overlap(r, b) / 30; });
-        if (!best || cost < best.cost) best = { s, r, cost };
-      });
-      const keep = rankOf(p) < 2 || best.cost < 5;
-      if (keep){ p.el.dataset.side = best.s; placedBoxes.push(best.r); }
-      else { p.el.classList.remove('lab'); p.lab = false; }
-    });
-}
-
-/* ── 확대 / 축소 ───────────────────────── */
-function animateTo(target){
-  if (animId) cancelAnimationFrame(animId);
-  const from = zoomT, t0 = performance.now(), dur = 480;
-  const step = now => {
-    const pr = Math.min(1, (now - t0) / dur);
-    const e = pr < .5 ? 2*pr*pr : 1 - Math.pow(-2*pr + 2, 2) / 2;
-    zoomT = from + (target - from) * e;
-    layout();
-    if (pr < 1) animId = requestAnimationFrame(step);
-    else { zoomT = target; layout(); }
-  };
-  animId = requestAnimationFrame(step);
-}
-
-zoomBtn.addEventListener('click', () => {
-  const go = zoomT < .5;
-  zoomBtn.setAttribute('aria-pressed', String(go));
-  zoomBtn.textContent = go ? '전체 보기' : '도심 확대';
-  legendEl.innerHTML = go
-    ? '<i></i>도심 확대 · 점선은 실제 자리와 이어진 리더선'
-    : '<i></i>점 = 문화공간 · 점선은 실제 자리와 이어진 리더선';
-  animateTo(go ? 1 : 0);
-});
-
-/* ── 필터 ─────────────────────────────── */
-chipsEl.addEventListener('click', e => {
-  const btn = e.target.closest('.chip'); if (!btn) return;
-  filter = btn.dataset.filter;
-  [...chipsEl.querySelectorAll('.chip')].forEach(c => c.setAttribute('aria-pressed', String(c === btn)));
-  const head = document.getElementById('maphead');
-  if (filter === 'all'){
-    document.getElementById('lbdot').style.background = '#1d1b18';
-    document.getElementById('lbname').textContent = '1~9호선';
-    document.getElementById('lbroute').textContent = '서울역에서 강동까지, 서른두 곳';
-    document.getElementById('lbnote').textContent = '';
-  } else {
-    const l = lineOf(filter);
-    document.getElementById('lbdot').style.background = l.color;
-    document.getElementById('lbname').textContent = l.name;
-    document.getElementById('lbroute').textContent = l.route;
-    document.getElementById('lbnote').textContent = l.intro;
-  }
-  head.dataset.filter = filter;
-  layout();
-});
-
-/* ── 상세 카드 ─────────────────────────── */
-function cardHTML(p){
-  const l = lineOf(p.line);
-  const done = store.get(p.id);
-  const exitText = [p.exit, p.walk].filter(Boolean).join(' · ');
-  return `
-    <div class="badges">
-      <span class="lbadge" data-light="${inkOn(l.color) === '#16130f' ? 1 : 0}"
-            style="--lc:${l.color};--lct:${inkOn(l.color)}"><b>${l.no}</b>${l.name}</span>
-      <span class="stationline"><b>${p.station}</b>${exitText ? ' · ' + exitText : ''}
-        ${p.lines ? '<span style="color:var(--ink3)">(' + p.lines + ')</span>' : ''}</span>
-    </div>
-    <h2>${p.name}</h2>
-    <p class="addr">${p.addr}</p>
-    ${p.status === 'closed' ? `<div class="warn"><b>지금은 갈 수 없습니다.</b><br>${p.closedNote}</div>` : ''}
-    <p class="intro">${p.desc}</p>
-    <dl class="facts">
-      <div><dt>관람료</dt><dd>${p.fee}</dd></div>
-      <div><dt>휴관일</dt><dd>${p.closed}</dd></div>
-      <div><dt>참고</dt><dd>${p.note}</dd></div>
-    </dl>
-    <div class="acts">
-      <button class="btn visit wide" id="visitBtn" aria-pressed="${done}">${done ? '✓ 가봤어요' : '가봤어요'}</button>
-      <a class="btn primary site" href="${p.url}" target="_blank" rel="noopener" aria-label="${p.name} 공식 홈페이지 (새 창)">공식 홈페이지<span class="arw" aria-hidden="true">↗</span></a>
-      <a class="btn map" href="${p.kakao}" target="_blank" rel="noopener">카카오맵 길찾기</a>
-    </div>
-    <div class="embedwrap"><iframe id="gmap" title="${p.name} 위치" loading="lazy"></iframe></div>
-    <p class="src">좌표 ${p.lat.toFixed(5)}, ${p.lng.toFixed(5)} · 카카오맵 장소 정보(2026-12-13) · 공식 홈페이지 ${p.url.replace(/^https?:\/\//,'').split('/')[0]} (2026-12-14 확인)</p>`;
-}
-
-function openCard(id){
-  const p = PLACES.find(v => v.id === id); if (!p) return;
-  current = id;
-  sheet.dataset.empty = 'false';
-  sheetBody.innerHTML = cardHTML(p);
-
-  const f = document.getElementById('gmap');
-  if (f) f.src = `https://maps.google.com/maps?q=${p.lat.toFixed(6)},${p.lng.toFixed(6)}&z=15&output=embed`;
-
-  document.getElementById('visitBtn').addEventListener('click', ev => {
-    const now = !store.get(id);
-    store.set(id, now);
-    ev.currentTarget.setAttribute('aria-pressed', String(now));
-    ev.currentTarget.textContent = now ? '✓ 가봤어요' : '가봤어요';
-    syncVisited();
-  });
-
-  PLACES.forEach(v => v.el.setAttribute('aria-current', String(v.id === id)));
-  document.body.classList.add('card-open');
-  sheet.scrollTop = 0;
-  layout();
-}
-
-function closeCard(){
-  document.body.classList.remove('card-open');
-  current = null;
-  if (window.matchMedia('(min-width: 920px)').matches){
-    sheet.dataset.empty = 'true';
-    sheetBody.innerHTML = '<p class="empty">지도에서 노선 색 점을 눌러 보세요.<br>관람료·휴관일·가는 길이 열립니다.</p>';
-  }
-  PLACES.forEach(v => v.el.removeAttribute('aria-current'));
-  const f = document.getElementById('gmap');
-  if (f) f.src = 'about:blank';
-  layout();
-}
-
-document.getElementById('closeBtn').addEventListener('click', closeCard);
-document.getElementById('backdrop').addEventListener('click', closeCard);
-document.addEventListener('keydown', e => { if (e.key === 'Escape') closeCard(); });
-
-function syncVisited(){
-  let n = 0;
-  PLACES.forEach(p => {
-    const v = store.get(p.id);
-    if (v) n++;
-    p.el.dataset.visited = v ? '1' : '0';
-  });
-  visitedEl.textContent = `가봤어요 ${n} / ${PLACES.length}`;
-}
-
-/* ── 시작 ─────────────────────────────── */
-syncVisited();
-layout();
-window.addEventListener('resize', layout);
-window.addEventListener('orientationchange', () => setTimeout(layout, 160));
-</script>
+    <footer class="foot">
+      <span class="org">공간21 프로덕션 · 시선마루 편집부</span>
+      <span class="bar" aria-hidden="true">|</span>
+      <span class="contact">문의 <a href="mailto:bompin@naver.com">bompin@naver.com</a> · <a href="tel:+827042905366">070-4290-5366</a></span>
+    </footer>
+  </div>
+</div>
 </body>
 </html>

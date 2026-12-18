@@ -1,8 +1,3 @@
+# 시선마루 — 인터넷신문 정식 등록 완료까지 '창간 준비 중' 비공개 (2026-12-18)
 User-agent: *
-Allow: /
-Disallow: /review-gala-2026-8f3k/
-Disallow: /review-weekend-20261219/
-Disallow: /review-pension-family-20261218/
-Disallow: /review-hotspring-parents-20261218/
-
-Sitemap: https://siseonmaru.com/sitemap.xml
+Disallow: /

@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>시선마루 — 창간 준비 중</title>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="googlebot" content="noindex, nofollow, noarchive">
+<meta name="description" content="문화예술정보지 시선마루가 정식 창간을 준비하고 있습니다.">
+<meta name="naver-site-verification" content="7eb4ed76ecca128b3edd7b0bc48f676e7303caca" />
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="시선마루">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="시선마루 — 창간 준비 중">
+<meta property="og:description" content="문화예술정보지 시선마루가 정식 창간을 준비하고 있습니다.">
+<meta property="og:url" content="https://siseonmaru.com/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23B4472B'/%3E%3Cpath d='M12 46 Q32 16 52 46' fill='none' stroke='%23F1E7D6' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='12' y1='52' x2='52' y2='52' stroke='%23F1E7D6' stroke-width='3' opacity='0.7'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;600;700&display=swap">
+<style>
+  :root{
+    --ink:#111;
+    --ink-soft:#3b3833;
+    --muted:#6f6a62;
+    --line:#dcd7cf;
+    --accent:#c84b31;
+    --paper:#ffffff;
+    --serif:"Noto Serif KR","Noto Serif CJK KR","Nanum Myeongjo","AppleMyungjo","Batang",serif;
+    --sans:"Pretendard Variable","Pretendard","Noto Sans KR","Noto Sans CJK KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;color-scheme:light}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:var(--sans);
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+    word-break:keep-all;
+    overflow-wrap:break-word;
+  }
+  .page{
+    min-height:100vh;
+    min-height:100svh;
+    display:flex;
+    flex-direction:column;
+    padding:clamp(30px,6vh,60px) clamp(22px,5vw,48px) clamp(24px,4.5vh,44px);
+  }
+  .frame{
+    width:100%;
+    max-width:760px;
+    margin:0 auto;
+    flex:1;
+    display:flex;
+    flex-direction:column;
+  }
+  .masthead{text-align:center}
+  .emblem{
+    display:block;
+    width:42px;
+    height:42px;
+    margin:0 auto 18px;
+  }
+  .kicker{
+    margin:0;
+    font-size:clamp(11px,1.55vw,13px);
+    font-weight:600;
+    letter-spacing:.2em;
+    line-height:1.6;
+    color:var(--ink);
+  }
+  .kicker .dot{color:var(--accent);margin:0 .15em}
+  .rule-double{
+    margin:20px 0 0;
+    height:5px;
+    border-top:2px solid var(--ink);
+    border-bottom:1px solid var(--ink);
+  }
+  .hero{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    padding:clamp(46px,10vh,96px) 0;
+    text-align:center;
+  }
+  .accent-rule{
+    display:block;
+    width:36px;
+    height:3px;
+    background:var(--accent);
+    margin:0 0 clamp(22px,3.6vh,34px);
+  }
+  h1{
+    margin:0;
+    font-family:var(--serif);
+    font-weight:700;
+    font-size:clamp(28px,4.5vw,44px);
+    line-height:1.44;
+    letter-spacing:-.02em;
+    color:var(--ink);
+    text-wrap:balance;
+  }
+  .lead{
+    margin:clamp(24px,3.8vh,34px) auto 0;
+    max-width:31em;
+    font-size:clamp(15px,1.55vw,17px);
+    line-height:1.95;
+    font-weight:400;
+    letter-spacing:-.005em;
+    color:var(--ink-soft);
+    text-wrap:balance;
+  }
+  .foot{
+    border-top:1px solid var(--line);
+    padding-top:18px;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    align-items:baseline;
+    column-gap:.55em;
+    row-gap:.2em;
+    text-align:center;
+    font-size:clamp(12px,1.35vw,13px);
+    line-height:1.85;
+    letter-spacing:.01em;
+    color:var(--muted);
+  }
+  .foot .bar{color:var(--line)}
+  .foot a{
+    color:var(--muted);
+    text-decoration:none;
+    border-bottom:1px solid var(--line);
+    padding-bottom:1px;
+    transition:color .15s ease, border-color .15s ease;
+  }
+  .foot a:hover,.foot a:focus-visible{color:var(--ink);border-color:var(--ink)}
+  .foot a:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:1px}
+  @media (max-width:600px){
+    .foot{flex-direction:column;align-items:center;row-gap:2px}
+    .kicker{letter-spacing:.14em}
+    .foot .bar{display:none}
+    .emblem{width:38px;height:38px;margin-bottom:16px}
+    .hero{padding:clamp(40px,8vh,72px) 0}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="frame">
+    <header class="masthead">
+      <svg class="emblem" viewBox="0 0 64 64" role="img" aria-label="시선마루">
+        <rect width="64" height="64" rx="10" fill="#B4472B"/>
+        <path d="M12 46 Q32 16 52 46" fill="none" stroke="#F1E7D6" stroke-width="5" stroke-linecap="round"/>
+        <line x1="12" y1="52" x2="52" y2="52" stroke="#F1E7D6" stroke-width="3" opacity="0.7"/>
+      </svg>
+      <p class="kicker">문화예술정보지 <span class="dot">·</span> 시선마루 (SISEONMARU)</p>
+      <div class="rule-double" aria-hidden="true"></div>
+    </header>
+
+    <main class="hero">
+      <span class="accent-rule" aria-hidden="true"></span>
+      <h1>정식 창간을 준비하고 있습니다.</h1>
+      <p class="lead">현재 인터넷신문 정식 등록 절차를 진행하고 있습니다. 등록을 마치는 대로 더욱 알찬 문화예술 기사와 함께 정식으로 찾아뵙겠습니다.</p>
+    </main>
+
+    <footer class="foot">
+      <span class="org">공간21 프로덕션 · 시선마루 편집부</span>
+      <span class="bar" aria-hidden="true">|</span>
+      <span class="contact">문의 <a href="mailto:bompin@naver.com">bompin@naver.com</a> · <a href="tel:+827042905366">070-4290-5366</a></span>
+    </footer>
+  </div>
+</div>
+</body>
+</html>
