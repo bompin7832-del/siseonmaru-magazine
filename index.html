@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap">
-<link rel="stylesheet" href="styles.css?v=20261218-11">
+<link rel="stylesheet" href="styles.css?v=20261218-12">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -101,11 +101,11 @@
   <nav class="sitenav" aria-label="지면과 상설 지도">
     <div class="wrap sitenav__row">
       <div class="tabs" role="tablist" aria-label="기사 섹션">
-        <button class="tab" type="button" role="tab" id="tab-all" data-cat="all" aria-selected="true" aria-controls="articleGrid" tabindex="0">전체 <span class="tab__n" data-count="all">16</span></button>
+        <button class="tab" type="button" role="tab" id="tab-all" data-cat="all" aria-selected="true" aria-controls="articleGrid" tabindex="0">전체 <span class="tab__n" data-count="all">17</span></button>
         <button class="tab" type="button" role="tab" id="tab-stage" data-cat="stage" aria-selected="false" aria-controls="articleGrid" tabindex="-1">공연·전시 <span class="tab__n" data-count="stage">5</span></button>
         <button class="tab" type="button" role="tab" id="tab-space" data-cat="space" aria-selected="false" aria-controls="articleGrid" tabindex="-1">공간·체험 <span class="tab__n" data-count="space">2</span></button>
         <button class="tab" type="button" role="tab" id="tab-travel" data-cat="travel" aria-selected="false" aria-controls="articleGrid" tabindex="-1">여행·일상 <span class="tab__n" data-count="travel">5</span></button>
-        <button class="tab" type="button" role="tab" id="tab-people" data-cat="people" aria-selected="false" aria-controls="articleGrid" tabindex="-1">인물 <span class="tab__n" data-count="people">0</span></button>
+        <button class="tab" type="button" role="tab" id="tab-people" data-cat="people" aria-selected="false" aria-controls="articleGrid" tabindex="-1">인물 <span class="tab__n" data-count="people">1</span></button>
         <button class="tab" type="button" role="tab" id="tab-column" data-cat="column" aria-selected="false" aria-controls="articleGrid" tabindex="-1">칼럼 <span class="tab__n" data-count="column">4</span></button>
       </div>
       <div class="mapnav" role="group" aria-label="상설 코너 지도와 섹션 목록">
@@ -124,7 +124,7 @@
     <div class="wrap">
       <div class="listview__head">
         <h2 class="listview__title" id="latestTitle">이번 호 지면</h2>
-        <p class="listview__status" id="filterStatus" aria-live="polite">전체 16편</p>
+        <p class="listview__status" id="filterStatus" aria-live="polite">전체 17편</p>
       </div>
       <div class="cardgrid" id="articleGrid" role="tabpanel" aria-labelledby="tab-all"></div>
       <p class="empty" id="emptyState" hidden>이 카테고리에 아직 발행된 기사가 없습니다.</p>
@@ -139,7 +139,7 @@
     <div class="wrap">
       <div class="listview__head">
         <h2 class="listview__title" id="sectionsTitle">섹션별 전체 목록</h2>
-        <p class="listview__status">5개 섹션 · 전체 16편 — 섹션 이름을 누르면 그 지면만 모아 봅니다.</p>
+        <p class="listview__status">5개 섹션 · 전체 17편 — 섹션 이름을 누르면 그 지면만 모아 봅니다.</p>
       </div>
       <div id="sectionsIndex"></div>
       <p class="secindex__back"><a href="#/">1면으로 돌아가기</a></p>
@@ -234,7 +234,7 @@
       </div>
     </section>
 
-    <!-- 6 · 인물 — 첫 인터뷰가 들어올 자리 -->
+    <!-- 6 · 인물 -->
     <section class="block" id="block-people" aria-labelledby="blockPeopleTitle">
       <div class="wrap">
         <div class="block__head">
@@ -242,8 +242,8 @@
             <a href="#/category/people">인물</a>
             <span class="block__chev" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 18 18"><path d="M6.5 3.5L12 9l-5.5 5.5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
           </h2>
-          <p class="block__sub">사람을 만나다 — 매주 문화예술인 인터뷰</p>
-          <a class="block__more" href="#/sections">섹션 소개 <span aria-hidden="true">→</span></a>
+          <p class="block__sub">시선마루 — 문화예술인을 만나다</p>
+          <a class="block__more" href="#/category/people">인물 1편 <span aria-hidden="true">→</span></a>
         </div>
         <div class="block__body" id="sec-people"></div>
       </div>
@@ -485,6 +485,6 @@
   </div>
 </dialog>
 
-<script src="app.js?v=20261218-10"></script>
+<script src="app.js?v=20261218-12"></script>
 </body>
 </html>

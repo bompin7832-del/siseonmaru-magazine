@@ -2039,3 +2039,159 @@ mark.hl {
   .mapnav::-webkit-scrollbar { display: none; }
   .mapnav__link { flex: 0 0 auto; }
 }
+
+/* =====================================================================
+   2026-12-18 인물 인터뷰 — 레드클래식 안희정 대표 (people-anhuijeong-20261218)
+   히어로 · 소제목 · Q 배지 · 인용구 · 한눈에 보기/목차 · 한 편뿐인 인물 섹션 카드
+   ===================================================================== */
+
+/* ---------- 인물 인터뷰 히어로 — 프로필 사진과 이름 ---------- */
+.article__figure--ivhero { margin: 0 0 clamp(16px, 2vw, 22px); }
+.ivhero {
+  position: relative; display: grid; grid-template-columns: minmax(0, 1.04fr) minmax(0, .96fr);
+  min-height: 372px; border-radius: 20px; overflow: hidden;
+  background: radial-gradient(130% 130% at 8% 0%, #322722 0%, #191a1d 46%, #0e0f11 100%);
+  color: #fff;
+}
+.ivhero__photo { position: relative; min-height: 100%; }
+.ivhero__photo img {
+  width: 100%; height: 100%; aspect-ratio: auto; object-fit: cover; object-position: 50% 16%;
+  border-radius: 0;
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 30%);
+  mask-image: linear-gradient(to right, transparent 0%, #000 30%);
+}
+.ivhero__text {
+  position: relative; z-index: 1; display: flex; flex-direction: column; justify-content: flex-end;
+  padding: clamp(24px, 3.4vw, 38px);
+}
+.ivhero__kicker { margin: 0 0 16px; font-size: .72rem; font-weight: 800; letter-spacing: .14em; color: #ff9d89; }
+.ivhero__kicker span { opacity: .65; }
+.ivhero__rule { display: block; width: 46px; height: 3px; border-radius: 2px; background: var(--accent); margin-bottom: 18px; }
+.ivhero__name {
+  margin: 0; font-family: var(--display); font-weight: 800; color: #fff;
+  font-size: clamp(2.1rem, 1.3rem + 2.7vw, 3.15rem); letter-spacing: -.045em; line-height: 1.05;
+}
+.ivhero__role { margin: 14px 0 0; font-size: .95rem; font-weight: 700; line-height: 1.6; color: #f5f1ec; word-break: keep-all; }
+.ivhero__role span { display: block; margin-top: 3px; font-size: .82rem; font-weight: 500; color: rgba(255, 255, 255, .7); }
+.article__figure--ivhero figcaption { text-align: left; }
+
+/* ---------- 인물 인터뷰 — 소제목 · 문답(Q/A) ---------- */
+.article__body > h3 {
+  position: relative; padding-left: 18px; margin: 2.5em 0 .9em;
+  font-size: calc(1.24rem * var(--reader-fs)); line-height: 1.45;
+}
+.article__body > h3::before {
+  content: ""; position: absolute; left: 0; top: .3em; width: 6px; height: 1.02em;
+  border-radius: 3px; background: var(--accent);
+}
+.article__body .lede { font-size: 1.05em; color: var(--ink); }
+.article__body .qa { margin: 0 0 2.2em; }
+.article__body .qa .q {
+  display: flex; align-items: flex-start; gap: 10px;
+  margin: 0 0 .8em; font-size: 1.03em; font-weight: 700; line-height: 1.62;
+  letter-spacing: -.015em; color: var(--ink);
+}
+.article__body .qa .q::before {
+  content: "Q"; flex: 0 0 auto;
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 1.75em; height: 1.75em; margin-top: .1em; border-radius: 8px;
+  background: var(--accent); color: #fff;
+  font-family: var(--sans); font-size: .72em; font-weight: 800; line-height: 1; letter-spacing: 0;
+  box-shadow: 0 2px 7px -2px rgba(224, 85, 63, .55);
+}
+.article__body .qa .a { color: var(--ink-2); }
+.article__body .qa .a > p { margin: 0 0 1em; }
+.article__body .qa .a > p:last-child { margin-bottom: 0; }
+.article__body .qa + h3 { margin-top: 2.6em; }
+
+/* ---------- 인물 인터뷰 — 인용구(pull quote) ---------- */
+.article__body .pullquote {
+  position: relative; margin: 1.7em 0 2em; padding: 22px 26px 20px;
+  border-left: 5px solid var(--accent); border-radius: 0 16px 16px 0;
+  background: linear-gradient(90deg, var(--accent-soft) 0%, #fff7f4 58%, #ffffff 100%);
+  color: var(--ink); font-family: var(--display); font-weight: 800;
+  font-size: calc(1.13rem * var(--reader-fs)); line-height: 1.62; letter-spacing: -.025em;
+  word-break: keep-all;
+}
+.article__body .pullquote::before {
+  content: "”"; position: absolute; right: 14px; bottom: -18px;
+  font-family: Georgia, "Noto Serif KR", serif; font-size: 4.4em; line-height: 1;
+  color: var(--accent); opacity: .16; pointer-events: none;
+}
+.article__body .pullquote p { margin: 0; }
+.article__body .pullquote cite {
+  display: block; margin-top: 12px; font-style: normal; font-family: var(--sans);
+  font-size: .74rem; font-weight: 700; letter-spacing: .02em; color: var(--accent-ink);
+}
+.article__body .pullquote--question {
+  padding: 26px 26px 24px; border-left: 0; border-radius: 18px; text-align: center;
+  background: radial-gradient(120% 150% at 8% 0%, #30343c 0%, #17191d 62%, #0d0e10 100%);
+  color: #fff; font-size: calc(1.1rem * var(--reader-fs)); line-height: 1.68; letter-spacing: -.02em;
+  box-shadow: 0 18px 36px -24px rgba(10, 11, 13, .6);
+}
+.article__body .pullquote--question::before {
+  content: "Q"; display: block; position: static; width: 34px; height: 34px; margin: 0 auto 12px;
+  border-radius: 10px; background: var(--accent); color: #fff; opacity: 1;
+  font-family: var(--sans); font-size: .84rem; font-weight: 800; line-height: 34px; letter-spacing: 0;
+}
+
+/* ---------- 한눈에 보기 · 이 기사 목차 — 인물 인터뷰용 정돈 ---------- */
+.summary--interview {
+  padding: 18px 20px 19px;
+  border: 1px solid var(--line); border-left: 5px solid var(--accent);
+  border-radius: 0 var(--r-md) var(--r-md) 0;
+  background: linear-gradient(180deg, #fff8f5 0%, var(--paper-2) 60%);
+}
+.summary--interview .summary__kicker { color: var(--accent-ink); }
+.summary--interview .summary__list li { color: var(--ink-2); }
+
+.arttoc--interview { padding: 16px 18px 14px; border: 1px solid var(--line); border-top: 3px solid var(--ink); box-shadow: var(--shadow-sm); }
+.arttoc--interview .arttoc__kicker { margin-bottom: 10px; }
+.arttoc--interview .arttoc__item { align-items: start; padding: 7px 0; }
+.arttoc--interview .arttoc__num {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 20px; height: 20px; border-radius: 6px; background: var(--accent-soft);
+  color: var(--accent-ink); font-size: .68rem; font-weight: 800; line-height: 1;
+}
+.arttoc--interview .arttoc__item:hover .arttoc__num { background: var(--accent); color: #fff; }
+
+@media (max-width: 640px) {
+  .ivhero { grid-template-columns: 1fr; min-height: 0; }
+  .ivhero__photo { grid-row: 1; grid-column: 1; height: 330px; }
+  .ivhero__photo img { object-position: 50% 14%; -webkit-mask-image: none; mask-image: none; }
+  .ivhero__text {
+    grid-row: 1; grid-column: 1; justify-content: flex-end; padding: 84px 20px 18px;
+    background: linear-gradient(180deg, rgba(12, 12, 14, 0) 26%, rgba(12, 12, 14, .82) 62%, rgba(10, 10, 12, .96) 100%);
+  }
+  .ivhero__name { font-size: 2.15rem; }
+  .ivhero__kicker { margin-bottom: 10px; }
+  .ivhero__rule { margin-bottom: 12px; }
+  .article__body .pullquote { padding: 18px 20px 16px; }
+  .article__body .pullquote--question { padding: 22px 20px 20px; }
+}
+
+/* ---------- 기사가 한 편뿐인 섹션 블록(인물) — 빈 오른쪽 칸을 남기지 않는다 ---------- */
+.layout-column:has(> .minigrid:empty) { grid-template-columns: minmax(0, 1fr); }
+.layout-column:has(> .minigrid:empty) > .minigrid { display: none; }
+.layout-column:has(> .minigrid:empty) .feat { max-width: none; }
+@media (min-width: 900px) {
+  .layout-column:has(> .minigrid:empty) .feat__link {
+    display: grid; grid-template-columns: minmax(0, .86fr) minmax(0, 1.14fr);
+    column-gap: clamp(22px, 2.8vw, 42px); align-items: center;
+  }
+  .layout-column:has(> .minigrid:empty) .feat__media { grid-column: 1; grid-row: 1 / span 5; }
+  .layout-column:has(> .minigrid:empty) .feat__cat,
+  .layout-column:has(> .minigrid:empty) .feat__title,
+  .layout-column:has(> .minigrid:empty) .feat__dek,
+  .layout-column:has(> .minigrid:empty) .feat__points,
+  .layout-column:has(> .minigrid:empty) .feat__meta { grid-column: 2; }
+  .layout-column:has(> .minigrid:empty) .feat__cat { margin-top: 0; }
+}
+
+/* ---------- 인물 인터뷰 — 기사 상단 코너 라벨 (시선마루 — 문화예술인을 만나다) ---------- */
+.article__corner {
+  margin: 0 0 8px; font-size: .74rem; font-weight: 800; letter-spacing: .1em; color: var(--accent-ink);
+}
+@media (max-width: 640px) {
+  .article__corner { font-size: .7rem; letter-spacing: .06em; margin-bottom: 6px; }
+}
