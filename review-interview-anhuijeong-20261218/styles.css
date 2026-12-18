@@ -2210,3 +2210,11 @@ mark.hl {
   .layout-column:has(> .minigrid:empty) .feat__meta { grid-column: 2; }
   .layout-column:has(> .minigrid:empty) .feat__cat { margin-top: 0; }
 }
+
+/* ---------- 인물 인터뷰 — 기사 상단 코너 라벨 (시선마루 — 문화예술인을 만나다) ---------- */
+.article__corner {
+  margin: 0 0 8px; font-size: .74rem; font-weight: 800; letter-spacing: .1em; color: var(--accent-ink);
+}
+@media (max-width: 640px) {
+  .article__corner { font-size: .7rem; letter-spacing: .06em; margin-bottom: 6px; }
+}
