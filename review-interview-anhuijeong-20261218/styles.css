@@ -2192,3 +2192,21 @@ mark.hl {
   .article__body .pullquote { padding: 18px 20px 16px; }
   .article__body .pullquote--question { padding: 22px 20px 20px; }
 }
+
+/* ---------- 기사가 한 편뿐인 섹션 블록(인물) — 빈 오른쪽 칸을 남기지 않는다 ---------- */
+.layout-column:has(> .minigrid:empty) { grid-template-columns: minmax(0, 1fr); }
+.layout-column:has(> .minigrid:empty) > .minigrid { display: none; }
+.layout-column:has(> .minigrid:empty) .feat { max-width: none; }
+@media (min-width: 900px) {
+  .layout-column:has(> .minigrid:empty) .feat__link {
+    display: grid; grid-template-columns: minmax(0, .86fr) minmax(0, 1.14fr);
+    column-gap: clamp(22px, 2.8vw, 42px); align-items: center;
+  }
+  .layout-column:has(> .minigrid:empty) .feat__media { grid-column: 1; grid-row: 1 / span 5; }
+  .layout-column:has(> .minigrid:empty) .feat__cat,
+  .layout-column:has(> .minigrid:empty) .feat__title,
+  .layout-column:has(> .minigrid:empty) .feat__dek,
+  .layout-column:has(> .minigrid:empty) .feat__points,
+  .layout-column:has(> .minigrid:empty) .feat__meta { grid-column: 2; }
+  .layout-column:has(> .minigrid:empty) .feat__cat { margin-top: 0; }
+}
