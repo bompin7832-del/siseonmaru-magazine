@@ -1,0 +1,477 @@
+/* =========================================================
+   시선마루 창간 기념 특집 「문화예술 현장을 지키는 사람들」
+   한 면 레이아웃 비공개 미리보기 시안 · 2026-12-20
+   - 흰 바탕 + 마루부리(MaruBuri) 명조체 + Pretendard UI (styles.css 이어 씀)
+   - 특집 제호 · 리드 인터뷰(01) · 4인 그리드(02~05) · 편집 방향
+   ========================================================= */
+
+/* ---------- 상단 헤더(특집판) ---------- */
+.special-head { justify-content: space-between; flex-wrap: wrap; }
+.special-head__nav {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 6px 8px;
+  margin-left: auto; font-family: var(--sans);
+}
+.special-head__badge {
+  padding: 5px 12px 6px; border-radius: 999px;
+  background: var(--accent-soft); color: var(--accent-ink);
+  font-size: .72rem; font-weight: 700; letter-spacing: .02em;
+}
+.special-head__link {
+  display: inline-flex; align-items: center; gap: 4px;
+  padding: 6px 12px 7px; border-radius: 999px;
+  background: var(--paper-2); border: 1px solid var(--line);
+  font-size: .75rem; font-weight: 500; color: var(--ink-2); white-space: nowrap;
+  transition: background .18s, border-color .18s, color .18s;
+}
+.special-head__link:hover { background: #fff; border-color: #d3d9e2; color: var(--ink); }
+
+/* ---------- 특집 제호 ---------- */
+.special-hero {
+  margin-top: clamp(16px, 2.2vw, 26px);
+  padding: clamp(28px, 3.6vw, 46px) clamp(8px, 3vw, 40px) clamp(22px, 2.8vw, 34px);
+  border-top: 3px solid var(--ink);
+  border-bottom: 4px double var(--ink);
+  text-align: center;
+}
+.special-hero__kicker {
+  display: inline-flex; align-items: center; gap: 12px;
+  font-family: var(--sans); font-size: .8rem; font-weight: 700;
+  letter-spacing: .16em; color: var(--accent-ink);
+}
+.special-hero__kicker::before,
+.special-hero__kicker::after {
+  content: ""; display: block; width: clamp(22px, 4vw, 52px); height: 1px;
+  background: currentColor; opacity: .5;
+}
+.special-hero__title {
+  margin-top: 14px;
+  font-family: var(--masthead);
+  font-size: clamp(2.05rem, 1.3rem + 3.3vw, 3.5rem);
+  font-weight: 700; line-height: 1.24; letter-spacing: -.02em;
+  color: var(--ink); word-break: keep-all; text-wrap: balance;
+}
+.special-hero__sub {
+  max-width: 34em; margin: 16px auto 0;
+  font-family: var(--read);
+  font-size: clamp(.98rem, .92rem + .32vw, 1.16rem);
+  font-weight: 400; line-height: 1.85; letter-spacing: -.003em;
+  color: var(--ink-3); word-break: keep-all; text-wrap: balance;
+}
+.special-hero__meta {
+  display: inline-flex; align-items: center; gap: 8px;
+  margin-top: 18px; padding: 6px 16px 7px;
+  border: 1px solid var(--line); border-radius: 999px;
+  font-family: var(--sans); font-size: .73rem; letter-spacing: .03em;
+  color: var(--ink-3);
+}
+.special-hero__meta .dot { color: var(--ink-4); }
+
+/* ---------- 상태 배지 ---------- */
+.status {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 4px 10px 5px; border-radius: 999px;
+  font-family: var(--sans); font-size: .68rem; font-weight: 700;
+  letter-spacing: .01em; line-height: 1.3; white-space: nowrap;
+}
+.status::before {
+  content: ""; width: 6px; height: 6px; border-radius: 50%;
+  background: currentColor; flex: 0 0 auto;
+}
+.status--done  { background: var(--ink); color: #fff; }
+.status--ready { background: #e7f3ed; color: #1f6b4a; }
+.status--wait  { background: #fbf1dd; color: #8a5a12; }
+.status--plan  { background: #eef0f4; color: #4b5563; }
+
+/* ---------- 01 리드 인터뷰 · 안희정 대표 ---------- */
+.lead {
+  display: grid;
+  grid-template-columns: minmax(0, 392px) minmax(0, 1fr);
+  gap: clamp(22px, 3.4vw, 46px);
+  align-items: start;
+  margin-top: clamp(26px, 3.4vw, 44px);
+}
+.lead__figure { margin: 0; }
+.lead__photo {
+  display: block; overflow: hidden;
+  border-radius: var(--r-xl); background: var(--paper-3);
+  box-shadow: var(--shadow-md);
+}
+.lead__photo img {
+  width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 0%;
+  transition: transform .55s var(--ease);
+}
+.lead__photo:hover img { transform: scale(1.025); }
+.lead__cap {
+  margin-top: 10px; font-family: var(--sans); font-size: .72rem;
+  line-height: 1.6; color: var(--ink-4);
+}
+.lead__cap .cap { color: var(--ink-3); }
+.lead__cap .credit { margin-left: 6px; }
+
+.lead__body { min-width: 0; }
+.lead__top {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 8px 12px;
+}
+.lead__no {
+  font-family: var(--masthead); font-size: .95rem; font-weight: 700;
+  letter-spacing: .04em; color: var(--accent-ink);
+}
+.lead__kicker {
+  font-family: var(--sans); font-size: .76rem; font-weight: 600;
+  letter-spacing: .06em; color: var(--ink-2);
+}
+.lead__top .status { margin-left: auto; }
+
+.lead__name {
+  display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px 14px;
+  margin-top: 12px;
+  font-family: var(--display);
+  font-size: clamp(2rem, 1.5rem + 1.6vw, 2.7rem);
+  font-weight: 700; letter-spacing: -.02em; line-height: 1.15;
+  color: var(--ink);
+}
+.lead__role {
+  font-family: var(--sans); font-size: .82rem; font-weight: 600;
+  letter-spacing: 0; color: var(--ink-3);
+}
+.lead__field {
+  margin-top: 8px; font-family: var(--sans); font-size: .76rem;
+  color: var(--ink-4); letter-spacing: .02em;
+}
+.lead__field b {
+  display: inline-block; margin-left: 4px; padding: 3px 9px 4px;
+  border-radius: 8px; background: var(--accent-soft); color: var(--accent-ink);
+  font-weight: 700;
+}
+.lead__title {
+  margin-top: 14px;
+  font-family: var(--display);
+  font-size: clamp(1.3rem, 1.1rem + .82vw, 1.72rem);
+  font-weight: 700; line-height: 1.46; letter-spacing: -.018em;
+  color: var(--ink); word-break: keep-all;
+}
+.lead__dek {
+  margin-top: 12px;
+  font-family: var(--read); font-size: .96rem; line-height: 1.9;
+  letter-spacing: -.003em; color: var(--ink-2); word-break: keep-all;
+}
+.lead__quote {
+  margin: 18px 0 0; padding: 4px 0 4px 18px;
+  border-left: 3px solid var(--accent);
+  font-style: normal;
+}
+.lead__quote p {
+  font-family: var(--read);
+  font-size: clamp(1.02rem, .96rem + .34vw, 1.16rem);
+  font-weight: 600; line-height: 1.78; letter-spacing: -.003em;
+  color: var(--ink); word-break: keep-all;
+}
+.lead__quote cite {
+  display: block; margin-top: 8px; font-style: normal;
+  font-family: var(--sans); font-size: .76rem; color: var(--ink-3);
+}
+
+.lead__facts {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 18px 0 0;
+  border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+}
+.lead__facts > div { padding: 11px 14px 12px 0; }
+.lead__facts > div + div { padding-left: 14px; border-left: 1px solid var(--line); }
+.lead__facts dt {
+  font-family: var(--sans); font-size: .7rem; font-weight: 600;
+  letter-spacing: .04em; color: var(--ink-4);
+}
+.lead__facts dd {
+  margin: 3px 0 0;
+  font-family: var(--display); font-size: .95rem; font-weight: 600;
+  line-height: 1.45; letter-spacing: -.01em; color: var(--ink);
+}
+.lead__facts-note {
+  margin-top: 7px; font-family: var(--sans); font-size: .69rem;
+  color: var(--ink-4);
+}
+.lead__actions {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 10px 14px;
+  margin-top: 16px;
+}
+.btn-cta {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 12px 20px; border-radius: 999px;
+  background: var(--ink); color: #fff;
+  font-family: var(--sans); font-size: .86rem; font-weight: 700;
+  letter-spacing: -.01em;
+  transition: background .18s var(--ease), transform .18s var(--ease);
+}
+.btn-cta:hover { background: var(--accent); transform: translateY(-1px); }
+.lead__note { font-family: var(--sans); font-size: .73rem; color: var(--ink-4); }
+
+/* ---------- 02–05 이어지는 네 개의 현장 ---------- */
+.roster { margin-top: clamp(30px, 3.8vw, 50px); }
+.roster__head {
+  display: flex; align-items: flex-end; justify-content: space-between;
+  flex-wrap: wrap; gap: 8px 20px;
+  padding-bottom: 13px; border-bottom: 1px solid var(--ink);
+}
+.roster__kicker {
+  font-family: var(--sans); font-size: .74rem; font-weight: 700;
+  letter-spacing: .16em; color: var(--accent-ink);
+}
+.roster__title {
+  margin-top: 5px;
+  font-family: var(--display);
+  font-size: clamp(1.4rem, 1.16rem + .86vw, 1.9rem);
+  font-weight: 700; letter-spacing: -.02em; line-height: 1.3; color: var(--ink);
+}
+.roster__status {
+  font-family: var(--sans); font-size: .76rem; color: var(--ink-3);
+  padding-bottom: 3px;
+}
+.roster__status .dot { margin: 0 5px; color: var(--ink-4); }
+
+.people {
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(12px, 1.5vw, 18px);
+  margin-top: clamp(16px, 1.9vw, 22px);
+}
+.people > li { display: flex; min-width: 0; }
+
+.pcard--opera { --pc: #2b5cb8; --pc-soft: #ebf1fb; }
+.pcard--child { --pc: #a9741a; --pc-soft: #fbf1dd; }
+.pcard--gukak { --pc: #c2412c; --pc-soft: #fdeeea; }
+.pcard--book  { --pc: #2c7a5a; --pc-soft: #e7f3ed; }
+
+.pcard {
+  display: flex; flex-direction: column; align-items: stretch;
+  width: 100%; height: 100%; min-width: 0;
+  padding: 17px 18px 15px;
+  text-align: left; cursor: pointer;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--pc, var(--ink));
+  border-radius: var(--r-lg);
+  transition: transform .22s var(--ease), box-shadow .22s var(--ease), border-color .22s var(--ease);
+}
+.pcard:hover, .pcard:focus-visible {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+  border-color: #d8dde5;
+  border-top-color: var(--pc, var(--ink));
+}
+.pcard__row {
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 6px 8px;
+}
+.pcard__no {
+  font-family: var(--masthead); font-size: .9rem; font-weight: 700;
+  letter-spacing: .04em; color: var(--pc, var(--accent-ink));
+}
+.pcard .status { font-size: .63rem; padding: 3px 8px 4px; }
+.pcard__field {
+  align-self: flex-start; margin-top: 13px;
+  padding: 4px 10px 5px; border-radius: 8px;
+  background: var(--pc-soft, var(--paper-2)); color: var(--pc, var(--accent-ink));
+  font-family: var(--sans); font-size: .7rem; font-weight: 700; letter-spacing: .02em;
+}
+.pcard__name {
+  margin-top: 12px;
+  font-family: var(--display);
+  font-size: clamp(1.24rem, 1.12rem + .4vw, 1.44rem);
+  font-weight: 700; letter-spacing: -.018em; line-height: 1.3;
+  color: var(--ink); word-break: keep-all;
+}
+.pcard__name small {
+  margin-left: 3px;
+  font-family: var(--sans); font-size: .72rem; font-weight: 600;
+  letter-spacing: 0; color: var(--ink-3);
+}
+.pcard__org {
+  margin-top: 5px;
+  font-family: var(--sans); font-size: .74rem; font-weight: 600;
+  letter-spacing: -.005em; color: var(--ink-3); word-break: keep-all;
+}
+.pcard__desc {
+  margin-top: 10px;
+  font-family: var(--read); font-size: .87rem; line-height: 1.8;
+  letter-spacing: -.003em; color: var(--ink-2); word-break: keep-all;
+}
+.pcard__quote {
+  margin-top: 14px; padding: 11px 13px 12px;
+  border-radius: var(--r-sm);
+  background: var(--pc-soft, var(--paper-2));
+  font-family: var(--read); font-size: .95rem; font-weight: 600;
+  line-height: 1.62; letter-spacing: -.003em;
+  color: var(--ink); word-break: keep-all;
+}
+.pcard__quote::before {
+  content: "“"; margin-right: 1px; color: var(--pc, var(--accent));
+  font-family: Georgia, "Times New Roman", serif; font-size: 1.12em; line-height: 0;
+}
+.pcard__quote::after {
+  content: "”"; margin-left: 1px; color: var(--pc, var(--accent));
+  font-family: Georgia, "Times New Roman", serif; font-size: 1.12em; line-height: 0;
+}
+.pcard__more {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-top: auto; padding-top: 15px;
+  font-family: var(--sans); font-size: .76rem; font-weight: 700;
+  color: var(--ink-2);
+}
+.pcard__more .arrow { color: var(--pc, var(--accent)); transition: transform .2s var(--ease); }
+.pcard:hover .pcard__more .arrow { transform: translateX(3px); }
+
+.roster__foot {
+  margin-top: 14px;
+  font-family: var(--sans); font-size: .74rem; line-height: 1.7;
+  color: var(--ink-4); word-break: keep-all;
+}
+
+/* ---------- 편집 방향 ---------- */
+.ednote {
+  margin-top: clamp(30px, 4vw, 52px);
+  padding: clamp(24px, 3vw, 36px) 0 clamp(26px, 3.2vw, 40px);
+  border-top: 3px solid var(--ink);
+  border-bottom: 1px solid var(--line);
+  text-align: center;
+}
+.ednote__kicker {
+  font-family: var(--sans); font-size: .72rem; font-weight: 700;
+  letter-spacing: .16em; color: var(--accent-ink);
+}
+.ednote__line {
+  max-width: 40em; margin: 10px auto 0;
+  font-family: var(--display);
+  font-size: clamp(1.2rem, 1rem + .95vw, 1.82rem);
+  font-weight: 700; letter-spacing: -.018em; line-height: 1.52;
+  color: var(--ink); word-break: keep-all; text-wrap: balance;
+}
+.ednote__dash { color: var(--ink-4); font-weight: 400; }
+
+/* ---------- 인터뷰 예고 모달 ---------- */
+.notice {
+  width: min(560px, 100% - 32px); max-width: 100%; max-height: min(88vh, 760px);
+  padding: 0; border: 0; border-radius: var(--r-xl); margin: auto;
+  background: var(--paper); color: var(--ink);
+  box-shadow: 0 40px 120px -24px rgba(20, 18, 15, .55);
+  overflow: auto;
+}
+.notice::backdrop {
+  background: rgba(15, 17, 21, .52);
+  -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px);
+}
+.notice__inner { position: relative; padding: clamp(22px, 3.4vw, 32px); }
+.notice__close {
+  position: absolute; top: 14px; right: 14px;
+  display: grid; place-items: center; width: 34px; height: 34px;
+  border-radius: 50%; background: var(--paper-2); color: var(--ink-3);
+  font-family: var(--sans); font-size: .82rem;
+  transition: background .18s, color .18s;
+}
+.notice__close:hover { background: var(--ink); color: #fff; }
+.notice__kicker {
+  font-family: var(--sans); font-size: .74rem; font-weight: 700;
+  letter-spacing: .1em; color: var(--pc, var(--accent-ink));
+  padding-right: 40px;
+}
+.notice__status { margin-top: 9px; }
+.notice__name {
+  margin-top: 10px;
+  font-family: var(--display); font-size: clamp(1.6rem, 1.36rem + 1vw, 2rem);
+  font-weight: 700; letter-spacing: -.02em; line-height: 1.25; color: var(--ink);
+}
+.notice__org {
+  margin-top: 5px;
+  font-family: var(--sans); font-size: .82rem; font-weight: 600; color: var(--ink-3);
+}
+.notice__desc {
+  margin-top: 14px;
+  font-family: var(--read); font-size: .95rem; line-height: 1.9;
+  letter-spacing: -.003em; color: var(--ink-2); word-break: keep-all;
+}
+.notice__quote {
+  margin: 16px 0 0; padding: 12px 16px 13px;
+  border-left: 3px solid var(--pc, var(--accent));
+  border-radius: 0 var(--r-sm) var(--r-sm) 0;
+  background: var(--pc-soft, var(--paper-2));
+  font-family: var(--read); font-size: 1rem; font-weight: 600;
+  line-height: 1.7; letter-spacing: -.003em; color: var(--ink); word-break: keep-all;
+}
+.notice__progress {
+  margin-top: 16px; padding: 14px 16px 15px;
+  border-radius: var(--r-md);
+  background: var(--paper-2); border: 1px solid var(--line-soft);
+}
+.notice__progress-title {
+  font-family: var(--sans); font-size: .72rem; font-weight: 700;
+  letter-spacing: .08em; color: var(--ink-2);
+  margin-bottom: 5px;
+}
+#noticeProgress {
+  font-family: var(--read); font-size: .9rem; line-height: 1.85;
+  letter-spacing: -.003em; color: var(--ink-2); word-break: keep-all;
+}
+.notice__hint {
+  margin-top: 14px;
+  font-family: var(--sans); font-size: .72rem; line-height: 1.7;
+  color: var(--ink-4); word-break: keep-all;
+}
+
+/* ---------- 반응형 ---------- */
+@media (max-width: 1080px) {
+  .lead { grid-template-columns: minmax(0, 312px) minmax(0, 1fr); }
+  .people { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 860px) {
+  .lead { grid-template-columns: 1fr; gap: 20px; }
+  .lead__figure { max-width: 440px; margin-inline: auto; }
+  .lead__photo img { aspect-ratio: 4 / 5; }
+  .special-head__nav { margin-left: 0; }
+}
+
+@media (max-width: 640px) {
+  .special-hero { margin-top: 12px; padding: 24px 2px 20px; }
+  .special-hero__kicker { font-size: .74rem; letter-spacing: .12em; gap: 8px; }
+  .special-hero__title { margin-top: 12px; font-size: clamp(1.82rem, 1.25rem + 3.6vw, 2.5rem); }
+  .special-hero__sub { margin-top: 12px; font-size: .96rem; line-height: 1.8; }
+  .special-hero__meta { margin-top: 14px; font-size: .69rem; padding: 5px 12px 6px; }
+
+  .lead { margin-top: 24px; gap: 16px; }
+  .lead__figure { max-width: none; margin-inline: 0; }
+  .lead__photo img { aspect-ratio: 4 / 5; }
+  .lead__no { font-size: .86rem; }
+  .lead__kicker { font-size: .71rem; letter-spacing: .02em; }
+  .lead__top .status { margin-left: 0; }
+  .lead__name { margin-top: 10px; font-size: 1.92rem; }
+  .lead__role { font-size: .78rem; }
+  .lead__title { margin-top: 12px; font-size: 1.28rem; }
+  .lead__dek { font-size: .93rem; line-height: 1.88; }
+  .lead__quote { margin-top: 16px; padding-left: 14px; }
+  .lead__quote p { font-size: 1rem; line-height: 1.78; }
+  .lead__facts { margin-top: 16px; }
+  .lead__facts > div { padding: 10px 8px 11px 0; }
+  .lead__facts > div + div { padding-left: 8px; }
+  .lead__facts dt { font-size: .64rem; letter-spacing: .02em; }
+  .lead__facts dd { font-size: .84rem; line-height: 1.42; }
+  .lead__actions { margin-top: 14px; }
+  .btn-cta { padding: 11px 18px; font-size: .84rem; }
+  .lead__note { font-size: .7rem; line-height: 1.6; }
+
+  .roster { margin-top: 32px; }
+  .roster__status { font-size: .72rem; padding-bottom: 0; }
+  .people { grid-template-columns: 1fr; gap: 12px; margin-top: 14px; }
+  .pcard { padding: 16px 16px 14px; }
+  .pcard__name { font-size: 1.34rem; }
+  .pcard__desc { font-size: .89rem; }
+  .pcard__quote { font-size: .96rem; }
+
+  .ednote { margin-top: 32px; padding: 24px 0 26px; }
+  .ednote__line { margin-top: 8px; }
+
+  .special-head__badge { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pcard, .pcard__more .arrow, .lead__photo img, .btn-cta { transition: none !important; }
+  .pcard:hover, .pcard:focus-visible { transform: none; }
+}
