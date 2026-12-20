@@ -2395,3 +2395,10 @@ body { line-height: 1.7; letter-spacing: -.003em; }
   letter-spacing: -.005em;
   word-break: keep-all;
 }
+.article__body .figure--shorts .shorts__credit {
+  display: block;
+  margin-top: 2px;
+  font-size: .72rem;
+  letter-spacing: .02em;
+  color: var(--ink-3);
+}
