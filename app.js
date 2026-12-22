@@ -3924,7 +3924,7 @@
       + '----\n'
       + '기사: ' + a.title + '\n'
       + '주소: ' + articleURL(a.id) + '\n';
-    return 'mailto:bompin@naver.com?subject=' + encodeURIComponent(subject) +
+    return 'mailto:maru@siseonmaru.com?subject=' + encodeURIComponent(subject) +
       '&body=' + encodeURIComponent(body);
   }
 
