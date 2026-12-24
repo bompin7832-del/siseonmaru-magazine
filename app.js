@@ -2288,6 +2288,7 @@
       cat: 'info',
       catLabel: '정보',
       sample: false,
+      hideInFeed: true,   /* 1면 상설 코너(지하철 지도) 카드로만 노출 — 섹션 그리드 카드에서는 제외 */
       title: '지하철 1~9호선 타고 만나는 서울의 문화공간',
       dek: '노선마다 세 곳에서 네 곳, 모두 서른두 곳. 미술관과 박물관, 도서관과 공연장, 강 위의 섬까지 지하철 한 장으로 닿는 자리를 모았습니다. 모든 카드에 역과 출구, 도보 거리, 주소, 관람료, 휴관일을 함께 적었습니다.',
       reporter: '정리 · 시선마루 편집부 (AI 자료 지원 · 최하진 감수)',
@@ -2295,7 +2296,7 @@
       dateLabel: '2026. 12. 14.',
       readMin: 9,
       summary: [
-        '1호선부터 9호선까지 노선별 3~4곳, 모두 32곳의 문화공간을 역·츌구·주소·관람료·휴관일과 함께 정리했습니다.',
+        '1호선부터 9호선까지 노선별 3~4곳, 모두 32곳의 문화공간을 역·출구·주소·관람료·휴관일과 함께 정리했습니다.',
         '관람료가 없는 곳이 서른 곳 가깝습니다. 국립중앙박물관·서울도서관·서울숲·탑골공원처럼 값 없이 하루를 보낼 수 있는 자리를 노선마다 고르게 넣었습니다.',
         '값과 문을 여는 날은 2026년 12월 13일 각 기관 공식 안내와 서울시 안내로 확인했습니다. 상설전시관 휴실·재개관처럼 12월 중 일정이 바뀌는 곳은 카드에 따로 적었습니다.'
       ],
@@ -2514,6 +2515,12 @@
 
   function sectionCards(key) {
     return ARTICLES.filter(function (a) { return a.sec === key; });
+  }
+
+  /* 1면 섹션 그리드 카드 — 상설 코너로 따로 소개하는 기사(hideInFeed)는 뺍니다.
+     (지면 목차·검색·목록·상설 코너 링크에는 그대로 남습니다) */
+  function feedCards(key) {
+    return sectionCards(key).filter(function (a) { return !a.hideInFeed; });
   }
 
   /* 인물 섹션 — 첫 인터뷰가 들어올 자리 */
@@ -3014,7 +3021,7 @@
     SECTION_INFO.forEach(function (s) {
       var el = document.getElementById('sec-' + s.key);
       if (!el) return;
-      var list = sectionCards(s.key);
+      var list = feedCards(s.key);
       if (!list.length) { el.innerHTML = soonHTML(); return; }
       /* 인물 — 창간 기념 연재 「문화예술 현장을 지키는 사람들」: 두 기사를 나란히 */
       if (s.key === 'people' && list.length > 1) {
