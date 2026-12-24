@@ -2265,7 +2265,7 @@ mark.hl {
   margin: clamp(10px, 1.2vw, 14px) 0 0;
   font-family: "Noto Serif KR", "Noto Serif CJK KR", "Nanum Myeongjo", "AppleMyungjo", var(--sans);
   font-size: clamp(.92rem, .84rem + .35vw, 1.08rem); line-height: 1.7; color: var(--ink-2);
-  letter-spacing: -.01em;
+  letter-spacing: -.01em; word-break: keep-all;
 }
 .launch__body {
   display: grid; grid-template-columns: minmax(240px, 318px) minmax(0, 1fr);
