@@ -1,0 +1,10 @@
+/* review-open-20261224 — 오픈 1면 비공개 미리보기 전용 (previewbar) */
+.previewbar { background: #1f2430; color: #fff; font-family: var(--sans); }
+.previewbar__row { display: flex; align-items: center; gap: 10px 14px; flex-wrap: wrap; padding: 9px 0; }
+.previewbar__tag {
+  flex: 0 0 auto; padding: 3px 10px; border-radius: 999px; background: var(--accent);
+  font-size: .68rem; font-weight: 800; letter-spacing: .04em;
+}
+.previewbar__text { font-size: .77rem; line-height: 1.55; color: rgba(255, 255, 255, .88); word-break: keep-all; }
+.previewbar__text strong { color: #fff; font-weight: 700; }
+@media (max-width: 640px) { .previewbar__row { padding: 8px 0; } }

@@ -430,14 +430,14 @@ PAGE = """<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{title} · 시선마루</title>
+<title>시선마루 · {title}</title>
 <meta name="description" content="{desc}">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="{share_url}"/>
 <meta property="og:type" content="article"/>
 <meta property="og:site_name" content="{site_name}"/>
 <meta property="og:locale" content="ko_KR"/>
-<meta property="og:title" content="{title}"/>
+<meta property="og:title" content="시선마루 · {title}"/>
 <meta property="og:description" content="{desc}"/>
 <meta property="og:image" content="{image}"/>
 <meta property="og:image:alt" content="{image_alt}"/>
@@ -445,7 +445,7 @@ PAGE = """<!doctype html>
 <meta property="article:published_time" content="{published}"/>
 <meta property="article:section" content="{section}"/>
 <meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:title" content="{title}"/>
+<meta name="twitter:title" content="시선마루 · {title}"/>
 <meta name="twitter:description" content="{desc}"/>
 <meta name="twitter:image" content="{image}"/>
 <meta name="twitter:image:alt" content="{image_alt}"/>
