@@ -351,7 +351,7 @@
       x: 345, y: 185,
       mapUrl: 'https://map.naver.com/p/search/광화문광장',
       officialUrl: 'https://www.seoullightgwanghwamun.com/ko/facade/program',
-      articleUrl: '../#/article/stage-yearend-light-2026'
+      articleUrl: '../article/stage-yearend-light-2026/'
     },
     {
       id: 2,
@@ -367,7 +367,7 @@
       x: 410, y: 238,
       mapUrl: 'https://map.naver.com/p/search/청계광장',
       officialUrl: 'https://stolantern.com/main',
-      articleUrl: '../#/article/stage-yearend-light-2026'
+      articleUrl: '../article/stage-yearend-light-2026/'
     },
     {
       id: 3,
@@ -383,7 +383,7 @@
       x: 535, y: 222,
       mapUrl: 'https://map.naver.com/p/search/동대문디자인플라자',
       officialUrl: 'https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=452',
-      articleUrl: '../#/article/stage-yearend-light-2026'
+      articleUrl: '../article/stage-yearend-light-2026/'
     },
     {
       id: 4,
@@ -489,7 +489,7 @@
       x: 165, y: 392,
       mapUrl: 'https://map.naver.com/p/search/서울아트책보고',
       officialUrl: 'https://www.artbookbogo.kr/seoul/index.do',
-      articleUrl: '../#/article/place-hidden-kids-20261224'
+      articleUrl: '../article/place-hidden-kids-20261224/'
     }
   ];
 
@@ -538,7 +538,7 @@
         '<p style="margin:0 0 10px;font-size:0.87rem;color:#3f3a34;">' + cur.desc + '</p>' +
         '<div class="detail-banner__links">' +
           '<a class="spot__link" href="' + cur.mapUrl + '" target="_blank" rel="noopener">네이버 지도 길찾기 ↗</a>' +
-          (cur.articleUrl ? '<a class="spot__link" href="' + cur.articleUrl + '">시선마루 기사 읽기 →</a>' : '') +
+          (cur.articleUrl ? '<a class="spot__link" href="' + cur.articleUrl + '" target="_top">시선마루 기사 읽기 →</a>' : '') +
           (cur.officialUrl ? '<a class="spot__link" href="' + cur.officialUrl + '" target="_blank" rel="noopener">공식 안내 ↗</a>' : '') +
         '</div>';
     }
@@ -557,7 +557,7 @@
           '<p class="spot__desc">' + s.desc + '</p>' +
           '<div class="spot__foot">' +
             '<a class="spot__link" href="' + s.mapUrl + '" target="_blank" rel="noopener">네이버 지도 ↗</a>' +
-            (s.articleUrl ? '<a class="spot__link" href="' + s.articleUrl + '">시선마루 기사 →</a>' : '') +
+            (s.articleUrl ? '<a class="spot__link" href="' + s.articleUrl + '" target="_top">시선마루 기사 →</a>' : '') +
             (s.officialUrl ? '<a class="spot__link" href="' + s.officialUrl + '" target="_blank" rel="noopener">공식 안내 ↗</a>' : '') +
           '</div>' +
         '</article>'
