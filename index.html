@@ -165,6 +165,59 @@
 
   <div id="homeView">
 
+    <!-- 00-A · 성탄 특집 — 메리 크리스마스, 특별한 날의 문화지도 (2026-12-25) -->
+    <section class="xmasmap" id="xmasMapSection" aria-labelledby="xmasMapTitle" style="padding:26px 0 10px;">
+      <div class="wrap">
+        <article style="background:linear-gradient(135deg,#fffaf6 0%,#f5faf7 100%);border:1px solid rgba(201,56,43,.22);border-radius:20px;padding:22px 22px 20px;box-shadow:0 8px 28px rgba(29,27,24,.05);">
+          <header style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px;margin-bottom:16px;">
+            <div>
+              <p style="margin:0 0 6px;font-size:0.82rem;font-weight:700;color:#c9382b;">🎄 MERRY CHRISTMAS · 2026년 12월 25일 오늘 문 여는 곳</p>
+              <h2 id="xmasMapTitle" style="margin:0 0 6px;font-family:'Noto Serif KR',serif;font-size:clamp(1.4rem,3vw,1.95rem);line-height:1.26;letter-spacing:-0.02em;color:#1d1b18;">메리 크리스마스, 특별한 날의 문화지도</h2>
+              <p style="margin:0;font-size:0.93rem;color:#5b5348;">성탄절 당일 실제 개관·공연하는 서울의 빛 축제·전시·공연·따뜻한 실내 10곳을 컬러 지도 한 장에 모았습니다.</p>
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:8px;">
+              <a class="btn btn--primary" href="christmas-map/" style="background:#c9382b;border-color:#c9382b;color:#fff;">개별 지도 페이지 크게 보기 →</a>
+            </div>
+          </header>
+
+          <div style="display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px;align-items:start;" class="xmasmap__grid">
+            <div style="background:#fff;border:1px solid rgba(29,27,24,.10);border-radius:16px;padding:12px;">
+              <iframe src="christmas-map/?embed=1" title="메리 크리스마스, 특별한 날의 문화지도" loading="eager" style="width:100%;height:560px;border:0;border-radius:10px;display:block;background:#f9f7f2;"></iframe>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:8px;">
+              <div style="background:#fff;border:1px solid rgba(29,27,24,.10);border-radius:14px;padding:13px 15px;">
+                <p style="margin:0 0 8px;font-size:0.82rem;font-weight:700;color:#186a4b;">📍 오늘(12/25) 바로 갈 수 있는 서울 10곳</p>
+                <ol style="margin:0;padding-left:18px;font-size:0.86rem;line-height:1.72;color:#2c2823;">
+                  <li><strong style="color:#d9483b;">서울라이트 광화문</strong> · 17:30~22:00 (무료)</li>
+                  <li><strong style="color:#e08a1e;">서울빛초롱축제 청계천</strong> · 18:00~22:00 (무료)</li>
+                  <li><strong style="color:#8c4fd9;">서울라이트 DDP</strong> · 19:00~21:30 (무료)</li>
+                  <li><strong style="color:#1b7f79;">리움미술관 《구정아: 우스모스》</strong> · ~18:00 (12/27 종료)</li>
+                  <li><strong style="color:#2563eb;">국립현대미술관 서울</strong> · 10:00~18:00</li>
+                  <li><strong style="color:#0284c7;">서울시립미술관 서소문본관</strong> · 10:00~20:00 (무료)</li>
+                  <li><strong style="color:#c026d3;">뮤지컬 〈크리스마스 캐럴〉</strong> · 15:00 세종M씨어터</li>
+                  <li><strong style="color:#e11d48;">발레 〈호두까기 인형〉</strong> · 14:00 예술의전당</li>
+                  <li><strong style="color:#15803d;">서울식물원 온실</strong> · 09:30~17:00 (실내 18~20°C)</li>
+                  <li><strong style="color:#ea580c;">서울아트책보고 《책마을, 마을책》</strong> · 10:00~19:00 (무료)</li>
+                </ol>
+              </div>
+              <div style="background:#eef6ff;border:1px solid #c7dfff;border-radius:12px;padding:10px 14px;font-size:0.82rem;color:#1e40af;">
+                🧣 <strong>한파 안내</strong> · 오늘 오후부터 기온이 크게 내려가 밤 -11°C까지 떨어집니다. 야외 빛 축제는 두툼하게 챙겨 입으세요.
+              </div>
+              <div style="display:flex;flex-wrap:wrap;gap:8px;">
+                <a class="btn" href="christmas-map/" style="flex:1;justify-content:center;">지도 크게 열기 · 길찾기 ↗</a>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <style>
+        @media (max-width: 860px) {
+          .xmasmap__grid { grid-template-columns: 1fr !important; }
+          .xmasmap__grid iframe { height: 420px !important; }
+        }
+      </style>
+    </section>
+
     <!-- 00 · 창간 취지 — 창간사와 창간 영상 (2026-12-24) -->
     <section class="launch" id="launch" aria-labelledby="launchTitle">
       <div class="wrap">
