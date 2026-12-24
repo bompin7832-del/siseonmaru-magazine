@@ -2618,6 +2618,7 @@
 
   var state = { filter: 'all', query: '', current: null, sections: false };
   var openedFromPage = false;
+  var lastTrackedArticle = null;
   var landedOnArticle = false;
 
   /* ---------------------------------------------------------
@@ -3450,6 +3451,18 @@
     resetCopyBtn();
     document.title = a.title + ' · 시선마루';
 
+    /* GA4 — 기사별 조회수 집계: 해시 라우팅(#/article/<id>)으로 기사를 열 때
+       가상 page_view를 보냅니다. 일반 / 랜딩의 최초 page_view(config)와 겹치지 않고,
+       같은 기사가 열려 있는 동안에는 한 번만 보냅니다. */
+    if (lastTrackedArticle !== a.id && typeof window.gtag === 'function') {
+      lastTrackedArticle = a.id;
+      window.gtag('event', 'page_view', {
+        page_title: a.title ? a.title + ' · 시선마루' : document.title,
+        page_location: window.location.href,
+        page_path: '/article/' + a.id + '/'
+      });
+    }
+
     if (!reader.open) {
       document.body.classList.add('is-locked');
       if (typeof reader.showModal === 'function') {
@@ -3468,6 +3481,7 @@
     }
     document.body.classList.remove('is-locked');
     state.current = null;
+    lastTrackedArticle = null;
     document.title = baseTitle;
   }
 
