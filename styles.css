@@ -1000,6 +1000,8 @@ mark.hit { background: #ffe1b8; color: var(--ink); border-radius: 3px; padding: 
 .article__body .figure--inline img { aspect-ratio: 16 / 9; object-fit: cover; }
 /* 공연 소개용 일러스트 — 잘라 내지 않고 그림 전체를 보여 준다 (2026-12-17) */
 .article__body .figure--inline.figure--stage img { aspect-ratio: auto; object-fit: contain; }
+/* 편집부 삽화(4:3) — 잘라 내지 않고 그림 전체를 보여 준다 (2026-12-24) */
+.article__body .figure--inline.figure--illus img { aspect-ratio: auto; object-fit: contain; }
 .article__body .figure--pair { clear: both; margin: 1.8em 0 1.6em; }
 .article__body .figure__pair { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .article__body .figure__pair img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border: 1px solid var(--hair); background: var(--paper-2); }
