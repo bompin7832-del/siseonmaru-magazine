@@ -62,6 +62,24 @@ SITE_DEFAULT = "https://siseonmaru.com"
 SITE_NAME = "시선마루 · 문화예술정보지"
 DESC_LIMIT = 250          # og:description 최대 길이(글자). 넘으면 낱말 경계에서 자름.
 
+# 구글 애널리틱스 4(GA4) — 시선마루 웹 데이터 스트림 측정 ID (2026-12-24 발급)
+GA4_MEASUREMENT_ID = "G-W5K0RVF71H"
+
+
+def ga4_snippet(measurement_id: str = GA4_MEASUREMENT_ID) -> str:
+    """GA4 gtag.js 스니펫 — 모든 정적 기사 페이지의 <head> 바로 다음에 넣습니다."""
+    mid = html.escape(measurement_id, quote=True)
+    return (
+        "<!-- Google Analytics (GA4) — 시선마루 방문 통계 -->\n"
+        f'<script async src="https://www.googletagmanager.com/gtag/js?id={mid}"></script>\n'
+        "<script>\n"
+        "  window.dataLayer = window.dataLayer || [];\n"
+        "  function gtag(){dataLayer.push(arguments);}\n"
+        "  gtag('js', new Date());\n"
+        f"  gtag('config', '{mid}');\n"
+        "</script>\n"
+    )
+
 # ---------------------------------------------------------------------------
 # 1. app.js 에서 ARTICLES 배열 꺼내기
 #    (자바스크립트 객체 리터럴을 읽는 작은 파서. 본문 생성 함수 호출은 건너뜀)
@@ -428,7 +446,7 @@ def plain_words(text: str) -> int:
 PAGE = """<!doctype html>
 <html lang="ko">
 <head>
-<meta charset="utf-8">
+{ga4}<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>시선마루 · {title}</title>
 <meta name="description" content="{desc}">
@@ -642,6 +660,7 @@ def build_page(article: dict, site: str, root: Path) -> str:
     images = images_of(article)
 
     return PAGE.format(
+        ga4=ga4_snippet(),
         title=html.escape(title, quote=True),
         desc=html.escape(desc, quote=True),
         image=html.escape(image, quote=True),
