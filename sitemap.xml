@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://siseonmaru.com/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -13,26 +13,14 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://siseonmaru.com/article/travel-hotspring-parents-2026-12-18/</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://siseonmaru.com/article/travel-pension-family-2026-12-18/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <loc>https://siseonmaru.com/article/people-komabook-20261223/</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://siseonmaru.com/article/stage-weekend-2026-12-19/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://siseonmaru.com/article/travel-rainy-cafe-seoul/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -43,8 +31,8 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://siseonmaru.com/article/stage-seocho-christmas/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <loc>https://siseonmaru.com/article/stage-yearend-light-2026/</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -91,12 +79,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://siseonmaru.com/article/stage-winter-hotsprings/</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://siseonmaru.com/article/stage-winter-trains/</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
@@ -110,13 +92,13 @@
   </url>
   <url>
     <loc>https://siseonmaru.com/museum-map/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://siseonmaru.com/subway-map/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

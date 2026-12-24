@@ -1,3 +1,15 @@
-# 시선마루 — 인터넷신문 정식 등록 완료까지 '창간 준비 중' 비공개 (2026-12-18)
+# 시선마루 · 문화예술정보지 — 인터넷신문 정식 오픈 (2026-12-24)
+# 검색엔진 수집 허용 · 비공개 검토 폴더와 백업 폴더는 제외
 User-agent: *
-Disallow: /
+Allow: /
+Disallow: /review-
+Disallow: /_open-ready-20261224/
+Disallow: /_live-backup-20261218/
+
+User-agent: Yeti
+Allow: /
+Disallow: /review-
+Disallow: /_open-ready-20261224/
+Disallow: /_live-backup-20261218/
+
+Sitemap: https://siseonmaru.com/sitemap.xml

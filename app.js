@@ -1752,70 +1752,108 @@
   }
 
   /* ---------------------------------------------------------
-     2026 서초 송년음악회 〈크리스마스 in 서초〉 (12.19)
-     ※ 2026-12-15 서초구청 보도자료(12. 3.)·행사예약 안내·서초구
-       누리집 금요음악회 안내, 공식 포스터·프로그램지로 확인했습니다.
-       확인되지 않은 값과 일정은 적지 않았습니다.
+     2026 연말 서울 빛 축제 — 서울라이트 광화문 · 광화문 마켓
+     · 서울빛초롱축제 · 서울라이트 DDP (2026. 12. 24. 기준)
+     ※ 2026-12-24 서울시 문화본부(news.seoul.go.kr), 서울라이트 광화문
+       공식 누리집, 서울시 내 손안에 서울(mediahub.seoul.go.kr),
+       서울관광재단 보도자료(16891·16910), 서울디자인재단 보도자료(4598),
+       서울시 펀서울, 서울 공식 관광정보(Visit Seoul)에서 직접 확인했습니다.
+       사진은 사용 허락을 받은 서울시·서울관광재단 보도사진만 자르지 않고 실었습니다.
      --------------------------------------------------------- */
-  function seochoChristmasFigureHTML() {
-    return '<figure class="article__figure article__figure--posterhero">' +
-      '<div class="posterhero">' +
-        '<div class="posterhero__shot">' +
-          '<img src="assets/seocho-christmas-poster.jpg" alt="2026 서초 송년음악회 뮤지컬 갈라 〈크리스마스 in 서초〉 공식 포스터 — 눈 내린 겨울 마을의 크리스마스 트리와 선물 상자, 캐럴을 부르는 사람들, 가운데에 Christmas in Seocho" width="1000" height="1414">' +
-        '</div>' +
-        '<div class="posterhero__text">' +
-          '<span class="posterhero__badge">12월 특집</span>' +
-          '<p class="posterhero__label">2026 서초 송년음악회</p>' +
-          '<p class="posterhero__title">뮤지컬 갈라<br>〈크리스마스 in 서초〉</p>' +
-          '<p class="posterhero__note">1994년 신춘음악회로 시작해 1,300회를 넘긴 서초금요음악회의 연말 무대. 코원필하모닉 오케스트라의 성탄 연주 위에 다섯 뮤지컬 배우의 갈라와 캐럴이 얹힙니다.</p>' +
-          '<p class="posterhero__meta">2026. 12. 19(토) 16:00 · 서초문화예술회관 아트홀<br>전체 관람가 · 전석 5,000원(서초구민 2,500원) · 645석 전석 매진</p>' +
-        '</div>' +
-      '</div>' +
-      '<figcaption><span class="cap">표는 이미 다 나갔습니다. 12월 19일 아트홀의 645석은 서초구 행사예약 안내에서 매진으로 닫혀 있습니다.</span> <span class="credit">사진 · 서초구청 제공</span></figcaption>' +
+  function yearendLightFigureHTML() {
+    return '<figure class="article__figure article__figure--illust">' +
+      '<img src="assets/yearend-light-gwanghwamun.jpg" alt="광화문 미디어파사드와 빛줄기가 밤하늘로 퍼진 2026 서울라이트 광화문 야경" width="1200" height="675">' +
+      '<figcaption><span class="cap">광화문 미디어파사드와 빛 조형물이 펼쳐진 2026 서울라이트 광화문 야경(2026년 12월 12일 촬영).</span> <span class="credit">사진, 서울시 제공</span></figcaption>' +
     '</figure>';
   }
 
-  function seochoChristmasArticleBody() {
+  function yearendLightArticleBody() {
     var parts = [];
 
-    parts.push('<p>12월 19일 토요일 오후 네 시, 서초문화예술회관 아트홀. 645석이 이미 다 나갔습니다. 서초구 행사예약 안내에는 “전석 매진으로 인해 현장 예매는 진행되지 않습니다”라는 한 줄이 붙어 있습니다. 표를 구할 수 없는 공연을 지면에 올리는 이유는, 이 무대가 한 해의 마지막 행사가 아니라 32년째 이어진 자리의 연말이기 때문입니다.</p>');
+    parts.push('<p>12월 24일, 크리스마스 이브. 해가 진 뒤 서울 도심 네 곳이 빛을 켭니다. 광화문광장의 서울라이트 광화문과 광화문 마켓, 청계천의 서울빛초롱축제, 동대문디자인플라자(DDP)의 서울라이트 DDP입니다. 네 곳 모두 관람료가 없고 예약도 필요하지 않습니다.</p>');
 
-    parts.push('<h3>1994년 3월의 금요일, 그리고 관객들</h3>');
-    parts.push('<p>서초금요음악회는 1994년 3월 신춘음악회로 처음 문을 열었습니다. 오랜 세월 누구나 무료로 문턱 없이 드나들던 열린 음악회였습니다. 최근 노쇼를 방지하고 최소한의 질서를 지키기 위해 5,000원(서초구민 2,500원)의 작은 입장료를 받기 시작했지만, 이 무대를 32년 동안 살려온 진짜 힘은 요금표에 있지 않습니다.</p>');
-    parts.push('<p>비가 오나 눈이 오나 매주 금요일 저녁이면 서초문화예술회관 아트홀 645석을 가득 채워 준 서초구민들과 관객들의 발걸음이 있었습니다. 2026년 9월 제1,300회를 넘기기까지, 무대 위 예술가들을 부르고 박수를 보낸 것은 언제나 그 객석이었습니다. 12월 19일의 무대는 그 32년의 시간과 1,300회의 금요일을 함께 만든 관객들을 위한 송년 자리입니다.</p>');
+    parts.push('<p>올겨울 이 네 곳은 12월 11일 시작한 2026 서울윈터페스티벌의 축입니다. 12월 11일 문을 연 서울라이트 광화문과 서울빛초롱축제·광화문 마켓은 1월 10일과 1월 31일까지 이어지고, 12월 17일 시작한 서울라이트 DDP는 12월 31일에 닫힙니다. 같은 밤에 함께 볼 수 있지만 끝나는 날이 저마다 다르니, 먼저 가고 싶은 곳의 날짜부터 챙기셔야 합니다.</p>');
 
-    parts.push('<h3>1부, 겨울 저녁의 오케스트라</h3>');
-    parts.push('<p>1부는 코원필하모닉 오케스트라가 맡습니다. 차이콥스키의 〈잠자는 숲속의 미녀〉 왈츠와 “사탕요정의 춤”, 르로이 앤더슨의 “타자기”·“썰매 타기”·“크리스마스 페스티벌”, 영화 〈나 홀로 집에〉의 “Somewhere in My Memory”가 겨울 저녁의 문을 엽니다.</p>');
-    parts.push('<p>2020년 젊은 연주자들이 모여 창단한 단체로, 작곡가의 나라를 따라가는 “음악여행 프로젝트”와 자연을 주제로 한 기획 연주 “THE NATURE”를 무대에 올려 왔습니다. 지휘는 빈 국립음대에서 학사와 예술석사를 마치고 비엔나 챔버오케스트라 등을 지휘한 최현이가 맡습니다.</p>');
+    parts.push('<div class="tablewrap"><table class="overview overview--light">' +
+      '<caption>네 곳, 한눈에 · 2026. 12. 24. 확인</caption>' +
+      '<thead><tr><th scope="col">축제</th><th scope="col">기간</th><th scope="col">운영 시간</th><th scope="col">장소</th><th scope="col">지하철</th><th scope="col">무료 · 특이사항</th></tr></thead>' +
+      '<tbody>' +
+      '<tr><td data-label="축제"><strong>서울라이트 광화문</strong></td><td data-label="기간">12.11~1.10<br>(미디어파사드 1.3까지)</td><td data-label="운영 시간">매일 18:00~23:00</td><td data-label="장소">광화문·광화문광장 일대</td><td data-label="지하철">5호선 광화문역 7·9번<br>3호선 경복궁역 6번</td><td data-label="무료 · 특이사항">무료. 12.31 22:00 신년 카운트다운</td></tr>' +
+      '<tr><td data-label="축제"><strong>광화문 마켓</strong></td><td data-label="기간">12.11~1.10</td><td data-label="운영 시간">일~목 17:30~22:00<br>금·토 17:30~22:30<br>12.31은 다음 날 00:30까지</td><td data-label="장소">광화문광장 남측·세종로공원 일대</td><td data-label="지하철">5호선 광화문역 9번</td><td data-label="무료 · 특이사항">입장 무료. 스탬프 투어로 루돌프 회전목마 무료</td></tr>' +
+      '<tr><td data-label="축제"><strong>서울빛초롱축제</strong></td><td data-label="기간">12.11~1.31 (52일)</td><td data-label="운영 시간">매일 18:00~23:00</td><td data-label="장소">청계천 청계광장~삼일교 약 1.2km</td><td data-label="지하철">5호선 광화문역 5번(146m)</td><td data-label="무료 · 특이사항">무료. 네 구역, 한 바퀴 20~30분</td></tr>' +
+      '<tr><td data-label="축제"><strong>서울라이트 DDP</strong></td><td data-label="기간">12.17~12.31</td><td data-label="운영 시간">일~목 18:00~22:00<br>금·토·12.24~25 18:00~23:00</td><td data-label="장소">DDP 전면·어울림광장 일대</td><td data-label="지하철">2·4·5호선 동대문역사문화공원역 1번(365m)</td><td data-label="무료 · 특이사항">무료. 12.31 23:00~1.1 01:00 카운트다운·불꽃쇼</td></tr>' +
+      '</tbody></table></div>');
 
-    parts.push('<h3>2부, 오케스트라와 함께 서는 뮤지컬</h3>');
-    parts.push('<p>2부는 뮤지컬 갈라입니다. 마이클 리, 백형훈, 임정모, 윤형렬, 박혜민이 오케스트라와 한 무대에 섭니다. 〈지킬앤하이드〉의 “This is the moment”로 시작해 〈엘리자벳〉 “나는 나만의 것”, 〈웃는 남자〉 “모두의 세상”, 〈프랑켄슈타인〉 “너의 꿈 속에서”, 〈드라큘라〉 “Loving you keeps me alive”, 〈오페라의 유령〉 “Till I hear you sing”, 〈라스트키스〉 “내일로 가는 계단”이 이어집니다.</p>');
-    parts.push('<p>잠깐 숨을 고른 뒤에는 〈위대한 쇼맨〉 “The greatest show”, 〈위키드〉 “Defying Gravity”, 〈데스노트〉 “키라”, 〈노트르담 드 파리〉 “Belle”, 〈아이다〉 “My strongest Suit”, 〈킹키부츠〉 “Land of Lola”, 〈렌트〉 “Seasons of love”가 무대를 채우고, “Must have love”와 “O holy night”로 닫습니다. 갈라의 끝이 캐럴인 것은 이 밤이 한 해를 보내는 자리이기 때문입니다.</p>');
+    parts.push('<h3>광화문, 600년의 벽 위에 빛이 흐른다</h3>');
+    parts.push('<p>2026 서울라이트 광화문의 주제는 ‘윤슬: 시간의 수면’입니다. 윤슬은 햇빛이나 달빛에 비쳐 반짝이는 잔물결을 뜻하는 순우리말로, 축제에서는 과거와 현재, 미래와 상상이 정해진 순서 없이 섞이는 시간의 흐름을 가리킵니다. 행사는 12월 11일 시작해 1월 10일까지 광화문과 광화문광장 일대에서 매일 오후 6시부터 11시까지 열립니다. 관람료는 없습니다.</p>');
 
-    parts.push('<p>다섯 배우가 서는 자리는 각자의 이력이 겹치는 지점입니다. 마이클 리는 〈에비타〉와 〈지저스 크라이스트 수퍼스타〉, 〈노트르담 드 파리〉를 오갔고, 백형훈은 〈두도시이야기〉와 〈킹키부츠〉, 〈명성황후〉에서 무대를 지켰습니다. 임정모는 〈레베카〉·〈데스노트〉·〈드라큘라〉에서, 윤형렬은 〈안나 카레니나〉·〈에비타〉·〈원스〉에서, 박혜민은 〈브람스〉·〈싯다르타〉에서 중심 역을 맡아 왔습니다. 32년 동안 구민들이 아껴온 무대에 국내 정상급 배우들이 기꺼이 화답하는 자리입니다.</p>');
+    parts.push('<p>광화문 외벽에 빛을 쏘는 미디어파사드는 1월 3일까지만 상영합니다. 여섯 편의 작품이 이어집니다. 포바이포가 교대 의식에서 착안한 ‘빛의 교대’로 시작해 로와정의 ‘마주치는 시간’(과거), 홍승혜의 ‘하늘-땅-사람’(현재), 장진승의 ‘데이터 궤적’(미래), 람한의 ‘임계의 낙원’(상상)이 뒤를 잇고, 마지막은 프랑스 작가 필립 로카의 ‘INCIDENCE’가 장식합니다.</p>');
 
-    parts.push('<figure class="figure figure--pair">' +
-      '<div class="figure__pair">' +
-        '<div><img src="assets/seocho-christmas-cast.jpg" alt="출연진 소개 — 코원필하모닉 오케스트라와 지휘자 최현이, 마이클 리·백형훈·임정모·윤형렬·박혜민의 프로필 사진과 주요 출연작" width="1100" height="1100" loading="lazy"><span class="figure__label">출연진</span></div>' +
-        '<div><img src="assets/seocho-christmas-program.jpg" alt="전체 프로그램 — 1부 오케스트라 여섯 곡, 2부 뮤지컬 갈라와 캐럴 열여섯 곡" width="1100" height="1100" loading="lazy"><span class="figure__label">프로그램</span></div>' +
-      '</div>' +
-      '<figcaption><span class="cap">왼쪽은 무대에 서는 사람들, 오른쪽은 1부와 2부의 전체 프로그램. 프로그램은 당일 사정에 따라 바뀔 수 있습니다.</span> <span class="credit">사진 · 서초구청 제공</span></figcaption>' +
-    '</figure>');
+    parts.push('<p>상영은 오후 6시부터 오후 10시 30분까지 30분 간격으로 하루 열 번 시작하며, 한 회차는 약 28분입니다. 다만 서울시 안내 가운데에는 상영 시각을 ‘매시 20분·50분’으로 적은 자료도 있어, 가기 전에 축제 공식 누리집의 그날 시간표를 한 번 확인하는 편이 좋습니다.</p>');
 
-    parts.push('<h3>1,300회를 함께한 사람들</h3>');
-    parts.push('<p>무대 밖에도 두 가지가 마련되어 있습니다. 공연 말미에는 좌석번호 추첨으로 선물을 나눕니다. 그리고 1,300회를 기념해 지난 9월부터 11월까지 이어진 “서초금요음악회와의 소중한 추억” 사연 공모의 당첨자 20명이 이날 객석에 초대됩니다. 32년 사이 이 음악회에서 무엇을 보았는지 적어 낸 사람들이, 마지막 밤에 자기 자리를 받는 셈입니다.</p>');
-    parts.push('<p>전성수 서초구청장은 이 공연이 “가족과 함께 특별한 추억을 만드는 시간”이 되기를 바란다면서 “일상 속에서 문화예술을 가까이 누릴 수 있는 문화도시 서초를 만들어 나가겠다”고 말했습니다. 한 번의 화려한 축제보다 어려운 것은, 주민들이 비가 오나 눈이 오나 찾을 수 있도록 32년 동안 자리를 지켜온 일입니다. 그리고 645석 전석 매진은 그 세월 동안 이 무대를 자기 삶의 일부로 여겨온 관객들이 보낸 가장 뜨거운 화답입니다.</p>');
+    parts.push('<p>광장에는 빛 조형물 네 점이 세종대왕 동상 북측에서 광화문까지 이어집니다. 관람객의 움직임을 따라 윤슬이 깨어나는 입구 조형물 ‘빛의 발원’, 길이 30m의 빛 터널 ‘빛의 물길’, 지름 15m의 바닥 조명 ‘빛의 여울’을 지나면 2027년 정미년 양의 해를 형상화한 포토존 ‘빛의 구름’이 나옵니다. 조형물에서는 매시 20분과 50분에 회당 약 4분의 라이팅 공연이 펼쳐집니다. 조형물과 포토존은 1월 10일까지 남습니다.</p>');
 
-    parts.push('<h3>표가 없어도 남는 것</h3>');
-    parts.push('<p>연말의 문화행사는 화려함으로 기억되기 쉽습니다. 조명이 많고, 초대하는 이름이 크고, 한 번 열리고 닫힙니다. 서초금요음악회가 32년 동안 남긴 것은 그 반대입니다. 눈이 오나 비가 오나 객석을 채워 온 주민들이 있었기에, 다음 금요일에도 같은 시간에 문을 열 수 있다는 약속. 표가 다 나간 이번 무대에서도 독자가 마음에 담아갈 것은 32년 동안 이 무대를 지켜낸 관객들의 발걸음입니다.</p>');
+    parts.push('<p>시민이 만든 빛도 함께 걸립니다. 세종문화회관 외벽에는 공모 선정작 여섯 점이 매시 30분부터 상영되고, 광화문역 9번 출구 해치마당 미디어월에서는 QR 코드로 새해 소원을 띄우는 ‘모두의 소원’에 참여할 수 있습니다.</p>');
 
-    parts.push('<p>공연은 전체 관람가입니다. 선예매로 잡은 자리는 당일 예매자와 동반자 모두 서초구민임을 확인하는 신분증을 지참해야 하고, 국가유공자·수급자·차상위계층·장애인·저소득 한부모가족 할인을 받은 관객도 증빙 서류를 함께 챙기셔야 합니다. 표는 전석 매진으로 현장 판매가 없습니다. 문의는 서초구 문화관광과(02-2155-6208)나 서초구청 누리집으로 하시면 됩니다.</p>');
+    parts.push('<p>12월 31일 오후 10시부터는 광화문광장 북측 야외무대에서 ‘2027 광화문 신년 카운트다운’이 다음 날 오전 0시 30분까지 이어집니다. 래이부, 최재림, 안세권, QWER 등이 무대에 오르고, 자정에는 광화문과 명동 일대 16곳의 전광판에서 카운트다운 영상이 동시에 상영됩니다.</p>');
 
-    parts.push('<p class="note">이 기사는 2026년 12월 15일 서초구청 보도자료(12. 3.)와 행사예약 안내, 서초구 누리집의 금요음악회 안내, 공식 포스터와 프로그램지로 확인해 썼습니다. 프로그램은 당일 사정에 따라 바뀔 수 있습니다. 요금은 전석 5,000원, 서초구민 2,500원 등이며, 표는 이미 매진되어 현장에서 팔지 않습니다.</p>');
+    parts.push('<h3>광화문광장 남쪽, 시간이 멈춘 산타마을</h3>');
+    parts.push('<p>광화문광장 남측과 세종로공원 일대에는 1월 10일까지 2026 광화문 마켓이 섭니다. 주제는 ‘광화문의 크리스마스, 시간이 멈춘 산타마을’입니다. 오후 5시 30분에 문을 열어 일요일부터 목요일까지는 오후 10시, 금요일과 토요일은 오후 10시 30분에 닫습니다. 12월 31일에는 다음 날 오전 0시 30분까지 연장합니다. 입장료는 없습니다.</p>');
 
-    parts.push('<p class="src">확인한 페이지 · <a href="https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?bcIdx=413033&amp;cbIdx=61" target="_blank" rel="noopener noreferrer">서초구청 보도자료 「크리스마스 in 서초 개최」 (2026. 12. 3.)</a> · <a href="https://www.seocho.go.kr/site/seocho/ex/reservation/re00403.do?riIdx=04021600" target="_blank" rel="noopener noreferrer">서초구 행사예약 「2026 서초 송년음악회: 크리스마스 in 서초」 (전석 매진 안내)</a></p>');
+    parts.push('<p>시계가 멈춘 산타마을을 옮겨 놓은 공간은 네 곳입니다. ‘시간의 광장’에는 시간의 관람차와 산타의 목소리를 들을 수 있는 전화부스가 서고, ‘마켓 빌리지’에는 높이 15m의 크리스마스트리 아래 소상공인 부스 32개 동과 산타의 집·산타 극장이 들어섭니다. ‘글로벌 마켓’은 영국·독일·뉴질랜드 등 7개국의 먹거리를, ‘테이스트 가든’은 지역 농특산물 장터 ‘서로장터’와 푸드트럭을 소개합니다.</p>');
 
-    parts.push('<p class="sign">— 시선마루 편집부 (AI 자료 지원 · 최하진 감수) · 2026. 12. 15.</p>');
+    parts.push('<figure class="figure figure--inline figure--photo"><img src="assets/yearend-light-market-tree.jpg" alt="광화문광장의 15m 대형 크리스마스트리와 마켓 부스들 — 2026 광화문 마켓" width="1200" height="800" loading="lazy" decoding="async"><figcaption><span class="cap">광화문광장의 15m 크리스마스트리와 마켓 부스.</span> <span class="credit">사진 · 서울관광재단 제공</span></figcaption></figure>');
+
+    parts.push('<p>현장에서 안내 책자를 받아 스탬프 투어를 마치면 루돌프 회전목마를 무료로 탈 수 있습니다. 지하철 5호선 광화문역 9번 출구로 나오면 마켓이 바로 앞입니다.</p>');
+
+    parts.push('<h3>청계천 1.2km, 52일의 빛</h3>');
+    parts.push('<p>청계광장에서 삼일교까지 약 1.2km 구간에서는 2026 서울빛초롱축제가 1월 31일까지 열립니다. 2009년 시작한 축제의 18회째이자 역대 가장 긴 52일입니다. 매일 오후 6시부터 11시까지 불을 켜며 관람료는 없습니다. 주제는 ‘서울의 낭만: 빛의 교향곡’입니다.</p>');
+
+    parts.push('<p>구간은 네 개의 악장으로 나뉩니다. 1구역 ‘한양서곡’은 경복궁 근정전을 대형 LED로 되살리고 청계천 산책로 벽면에 100m 길이의 미디어월을 세워 조선 궁궐과 육조거리의 풍경을 보여 줍니다. 2구역 ‘아날로그 랩소디’에서는 한지로 만든 옛 TV 모양에 130인치 LED 화면을 붙인 ‘브라운관 TV’가 옛 장면을 내보냅니다. 3구역 ‘네온 소나타’는 100m 길이의 빛 터널 ‘마이 소울 로드’를 따라 서울의 랜드마크와 해치를 보여 주고, 4구역 ‘빛의 환상곡’의 삼일교에는 대형 성 ‘판타지아 캐슬’이 섰습니다.</p>');
+
+    parts.push('<figure class="figure figure--inline figure--photo"><img src="assets/yearend-light-chorong-tv.jpg" alt="청계천 물가에 세운 한지 브라운관 TV 조형물을 감상하는 사람들" width="1200" height="800" loading="lazy" decoding="async"><figcaption><span class="cap">청계천 2구역 ‘아날로그 랩소디’의 한지 ‘브라운관 TV’.</span> <span class="credit">사진 · 서울관광재단 제공</span></figcaption></figure>');
+
+    parts.push('<figure class="figure figure--poster figure--photo"><img src="assets/yearend-light-chorong-view.jpg" alt="2026 서울빛초롱축제 전경 — 광화문과 광화문광장 일대가 밤에 불을 밝힌 모습" width="1200" height="1500" loading="lazy" decoding="async"><figcaption><span class="cap">보도자료에 ‘2026 서울빛초롱축제 전경’으로 실린 사진. 광화문과 광화문광장 일대가 함께 담겨 있다.</span> <span class="credit">사진 · 서울관광재단 제공</span></figcaption></figure>');
+
+    parts.push('<p>청계광장에서 삼일교까지 쉬지 않고 걸으면 20~30분이 걸립니다. 어르신이나 어린이가 함께라면 1~2구역만 보고 되돌아오는 편이 낫습니다. 청계천 바닥은 돌길이라 해가 진 뒤 얼어붙기 쉽습니다. 지하철 5호선 광화문역 5번 출구에서 청계광장까지 약 146m입니다.</p>');
+
+    parts.push('<h3>동대문 DDP, 222m 외벽이 선물 상자로</h3>');
+    parts.push('<p>동대문디자인플라자(DDP)에서는 12월 17일 시작한 서울라이트 DDP 2026 겨울이 12월 31일까지 15일간 열립니다. 올해 주제는 ‘K-아이코닉 라이트’입니다. 222m 길이의 DDP 외벽에 모스그래픽의 ‘Open the Box’를 시작으로 카카오프렌즈의 ‘FRIENDS UNIVERSE: Finding Stars’, 오요우의 ‘빛나는 모든 계절’, 성립의 ‘Between the Lines’, 해치&소울프렌즈의 ‘Seoulful Winter’ 다섯 편의 미디어아트가 30분 간격으로 반복 상영됩니다.</p>');
+
+    parts.push('<p>일요일부터 목요일까지는 오후 6시부터 10시까지, 금요일과 토요일, 크리스마스 이브와 당일인 12월 24~25일에는 오후 11시까지 연장합니다. 관람료는 없고 예약도 필요하지 않습니다. 24~25일에는 라이언·춘식이·복심이가 K-팝에 맞춰 춤을 추는 특별 영상 ‘라춘복즈 퍼포먼스’가 추가로 상영됩니다. 한파쉼터와 캐릭터 포토존, AI 포토부스도 운영합니다.</p>');
+
+    parts.push('<p>12월 31일 밤 11시부터 다음 날 오전 1시까지는 어울림광장과 DDP 전면부에서 새해맞이 카운트다운 ‘2027 First Light’가 이어집니다. SM엔터테인먼트의 나이비스가 미디어파사드 DJ쇼를, 장기하와 힙노시스테라피가 라이브 공연을 맡습니다. 자정에는 불꽃쇼가 오르고, 이어서 카카오프렌즈 K-POP 퍼포먼스가 2027년의 첫 순간을 장식합니다.</p>');
+
+    parts.push('<p>메인 행사가 끝난 뒤 1월 1일부터 31일까지는 ‘365라이트쇼’가 이어집니다. 지하철 2·4·5호선 동대문역사문화공원역 1번 출구에서 약 365m입니다.</p>');
+
+    parts.push('<h3>남은 날짜로 고르기</h3>');
+    parts.push('<p>네 곳을 다 보려면 순서를 정하면 됩니다. 광화문광장에서 청계광장까지는 걸어 5분 남짓이니, 서울라이트 광화문과 광화문 마켓을 같은 저녁에 보고 청계천으로 내려가는 동선이 편합니다. 다만 미디어파사드는 1월 3일, 서울라이트 DDP는 12월 31일에 끝나니 이 둘을 먼저 챙기셔야 합니다.</p>');
+
+    parts.push('<p>12월 25일 성탄절 낮에는 광화문광장에서 K-댄스 퍼포먼스 전국 경연대회 결선이 오후 2시부터 3시 30분까지 열립니다. 12월 31일 밤에는 광화문과 DDP에서 각각 카운트다운이 열립니다. 한 사람이 양쪽을 다 볼 수는 없으니 한 곳을 고르셔야 합니다. 두 곳 모두 인파가 크게 몰리고 도심 교통이 통제될 수 있어 대중교통과 막차 시간을 미리 확인하는 편이 좋습니다.</p>');
+
+    parts.push('<h3>추위에 대비할 것들</h3>');
+    parts.push('<p>네 곳 모두 바깥에서 보는 행사입니다. 세 가지만 챙기시면 됩니다. 첫째는 손끝과 귀를 가릴 장갑·목도리·핫팩, 둘째는 미끄러지지 않는 신발입니다. 청계천 산책로는 돌길이고 물가라 해가 진 뒤 잘 얼어붙습니다. 셋째는 몸을 녹일 곳을 미리 알아 두는 것입니다. DDP는 행사 기간 한파쉼터를 열고, 광화문 마켓에는 따뜻한 음식과 음료를 파는 푸드트럭과 식음 공간이 있습니다.</p>');
+
+    parts.push('<p>미디어파사드와 라이팅 공연은 정해진 시각에 반복하니, 시작 시각에 맞춰 급히 나서기보다 여유 있게 도착해 중간에 몸을 녹였다 돌아오는 편이 낫습니다. 서울시는 기상과 현장 상황에 따라 프로그램과 운영 시간이 바뀔 수 있다고 밝혔습니다.</p>');
+
+    parts.push('<h3>출처와 확인</h3>');
+    parts.push('<ul class="sources">' +
+      '<li>서울특별시 문화본부 「2026 서울라이트 광화문」 (2026. 12. 10. 수정) · <a href="https://news.seoul.go.kr/culture/archives/535691" target="_blank" rel="noopener noreferrer">news.seoul.go.kr/culture/archives/535691</a></li>' +
+      '<li>2026 서울라이트 광화문 공식 누리집 — 미디어파사드 · 빛의 여정 · 신년 카운트다운 · <a href="https://www.seoullightgwanghwamun.com/ko/facade/program" target="_blank" rel="noopener noreferrer">seoullightgwanghwamun.com/ko/facade/program</a> · <a href="https://www.seoullightgwanghwamun.com/ko/journey/program" target="_blank" rel="noopener noreferrer">…/journey/program</a> · <a href="https://www.seoullightgwanghwamun.com/ko/countdown/program" target="_blank" rel="noopener noreferrer">…/countdown/program</a></li>' +
+      '<li>서울특별시 「2026 서울윈터페스티벌」 안내 (2026. 12. 21. 수정) · <a href="https://news.seoul.go.kr/culture/archives/535603" target="_blank" rel="noopener noreferrer">news.seoul.go.kr/culture/archives/535603</a></li>' +
+      '<li>서울시 내 손안에 서울 「빛과 낭만의 겨울 동화가 펼쳐진다! ‘서울윈터페스티벌’ 200% 즐기기」 (2026. 12. 16.) · <a href="https://mediahub.seoul.go.kr/archives/2020365" target="_blank" rel="noopener noreferrer">mediahub.seoul.go.kr/archives/2020365</a></li>' +
+      '<li>서울시 내 손안에 서울 「2026 서울라이트 광화문 개막」 (2026. 12. 3.) · <a href="https://mediahub.seoul.go.kr/archives/2020235" target="_blank" rel="noopener noreferrer">mediahub.seoul.go.kr/archives/2020235</a></li>' +
+      '<li>서울관광재단 보도자료 「서울빛초롱축제·광화문 마켓 12월 11일 개막…」 (2026. 12. 3.) · <a href="https://www.sto.or.kr/press/16891_/16891" target="_blank" rel="noopener noreferrer">sto.or.kr/press/16891_/16891</a></li>' +
+      '<li>서울관광재단 보도자료 「서울빛초롱축제·광화문 마켓 개막, 서울의 겨울을 밝히다!」 (2026. 12. 14.) · <a href="https://www.sto.or.kr/press/16910_/16910" target="_blank" rel="noopener noreferrer">sto.or.kr/press/16910_/16910</a></li>' +
+      '<li>2026 서울빛초롱축제·광화문 마켓 공식 누리집 · <a href="https://stolantern.com/main" target="_blank" rel="noopener noreferrer">stolantern.com/main</a></li>' +
+      '<li>서울디자인재단 보도자료 「DDP 222m 외벽 밝히는 K-아이콘… ‘서울라이트 DDP 겨울’ 개막」 (2026. 12. 4.) · <a href="https://www.seouldesign.or.kr/?act=view&amp;bbsno=4598&amp;boardno=36&amp;cates=&amp;menuno=578&amp;siteno=1" target="_blank" rel="noopener noreferrer">seouldesign.or.kr (bbsno=4598)</a></li>' +
+      '<li>서울시 펀서울 「서울라이트 DDP 2026 겨울」 · <a href="https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=452" target="_blank" rel="noopener noreferrer">festival.seoul.go.kr (festacode=452)</a></li>' +
+      '<li>서울 공식 관광정보 Visit Seoul — 서울라이트 DDP 2026 겨울 · 2026 서울빛초롱축제 · 2026 광화문 마켓 · <a href="https://korean.visitseoul.net/events/SeoulLightDDP2026Winter/KOP4vpsb4" target="_blank" rel="noopener noreferrer">korean.visitseoul.net (DDP)</a> · <a href="https://korean.visitseoul.net/events/2026SeoulLanternFestival/KOPi0rhml" target="_blank" rel="noopener noreferrer">(빛초롱축제)</a> · <a href="https://korean.visitseoul.net/events/2026GwanghwamunMarket/KOP0rc1ic" target="_blank" rel="noopener noreferrer">(광화문 마켓)</a></li>' +
+    '</ul>');
+
+    parts.push('<p class="note">이 기사는 2026년 12월 24일 서울시 문화본부와 서울라이트 광화문 공식 누리집, 서울관광재단·서울디자인재단 보도자료, 서울시 펀서울, 서울 공식 관광정보(Visit Seoul)를 직접 열어 확인한 내용으로 썼습니다. 행사 기간과 시간은 기상과 현장 상황에 따라 바뀔 수 있습니다. 서울라이트 광화문 미디어파사드의 상영 시각은 서울시 안내와 축제 누리집이 서로 다르게 적고 있어, 본문은 축제 누리집의 시간표를 따르되 방문 전 재확인을 권했습니다. 사진은 서울시와 서울관광재단에서 보도용으로 제공받아 자르지 않고 그대로 실었습니다. 서울라이트 광화문의 사진 크레딧은 서울시가 지정한 문구 그대로 ‘사진, 서울시 제공’이고, 서울빛초롱축제와 광화문 마켓은 ‘사진 · 서울관광재단 제공’입니다.</p>');
+
+    parts.push('<p class="sign">— 정리 · 시선마루 편집부 (AI 자료 지원 · 최하진 감수) · 2026. 12. 24.</p>');
 
     return parts.join('');
   }
@@ -1839,6 +1877,8 @@
   /* 2026-12-18 인물 인터뷰 — 레드클래식 안희정 대표 (review-interview-anhuijeong-20261218) */
   var INTERVIEW_ANHUIJEONG_BODY = "<p class=\"lede\">“익숙한 소재로 익숙하지 않은 이야기를 하고 싶었습니다.” 〈화이트 라이 크리스마스〉를 처음 구상하게 된 계기를 묻자 안희정 대표가 한 말이다.</p>\n\n<figure class=\"figure figure--shorts\">\n  <video src=\"assets/siseonmaru-anhuijeong-shorts-20261220.mp4\" poster=\"assets/interview-anhuijeong-profile.jpg\" width=\"1080\" height=\"1920\" controls playsinline preload=\"metadata\" aria-label=\"시선마루 쇼츠로 보는 안희정 대표 인터뷰 (41초)\"></video>\n  <figcaption>▶ 시선마루 쇼츠로 보는 안희정 대표 인터뷰 (41초)<span class=\"shorts__credit\"> · 사진 레드클래식 제공</span></figcaption>\n</figure>\n\n<p>안 대표는 클래식 피아니스트로 활동하며 음악이 지닌 아름다움과 감동을 더 많은 사람과 나누고 싶었다고 한다. 클래식 음악을 어렵게 느끼는 이들도 조금 더 쉽고 친근하게 클래식을 경험할 수 있도록 한 것이 공연 기획의 출발점이었다. 안 대표가 이끄는 레드클래식은 클래식 음악의 정통성을 기반으로 연극·뮤지컬·무용·미디어아트 등 장르의 경계를 넘어 새로운 예술적 경험을 만들어가는 공연예술 기획·제작 단체다. 슬로건은 ‘Taste the Arts’다.</p>\n\n<p>〈화이트 라이 크리스마스〉는 작곡가가 이전에 피노키오와 한 소녀를 소재로 만들었던 짧은 리딩 공연에서 시작됐다. 새로운 작품을 구상하던 중 그 공연에서 가능성을 발견한 안 대표는 창작진과 함께 이야기의 구조와 인물의 관계를 넓혀 갔고, 소녀에게는 성냥팔이 소녀라는 또 다른 고전 인물의 서사를 부여했다. 진짜 사람이 되기를 꿈꾸는 피노키오와 인간다운 삶의 온기를 바라는 성냥팔이 소녀. 서로 다른 결핍과 소망을 가진 두 인물이 클래식 선율과 노래, 연기가 어우러지는 한 무대에서 만난다. 이 무대를 기획·제작한 레드클래식의 안희정 대표를 서면으로 만났다.</p>\n\n<figure class=\"figure figure--inline figure--stage\">\n  <img src=\"assets/interview-anhuijeong-stage.jpg?v=20261218-rot\" alt=\"소월아트홀 무대 위 〈화이트 라이 크리스마스〉 화면 앞으로 피아노와 의자, 크리스마스트리와 곰인형 소품이 놓여 있고 객석이 관객으로 가득 찬 공연 현장\" width=\"1344\" height=\"1344\" loading=\"lazy\" decoding=\"async\">\n  <figcaption><span class=\"cap\">소월아트홀에서 진행된 〈화이트 라이 크리스마스〉 공연 현장. 레드클래식에 따르면 여섯 차례 공연 모두 객석을 가득 채웠다.</span> <span class=\"credit\">사진 · 레드클래식 제공</span></figcaption>\n</figure>\n\n<h3>여섯 번의 무대, 레드클래식이 밝힌 약 3,000명의 관객</h3>\n<div class=\"qa\">\n<p class=\"q\">Q. 2026 공연봄날에 지원한 253개 작품 가운데 선정되어 소월아트홀에서 〈화이트 라이 크리스마스〉를 선보이셨습니다. 실제 공연에서 관객들의 반응은 어땠나요?</p>\n<div class=\"a\">\n<p>이번 〈화이트 라이 크리스마스〉는 소월아트홀에서 진행된 여섯 차례의 공연 모두 객석을 가득 채우며 약 3,000명의 관객과 만날 수 있었습니다.</p><p>레드클래식은 올해로 네 번째 공연봄날을 함께하고 있습니다. 그동안 클래식 음악과 프로젝션 맵핑을 활용한 〈클래식x미디어아트 인생그림책〉으로 학생 관객들에게 많은 사랑을 받았는데, 올해는 클래식과 뮤지컬을 융합한 창작 음악극으로 또 한 번 좋은 반응을 얻을 수 있어 뜻깊었습니다.</p><p>공연 이후 관객분들이 남겨주신 후기를 읽으면서 특히 인상적이었던 것은 작품을 감상하는 관점이 다양했다는 점입니다. 클래식 피아노 선율과 배우들의 노래, 연기가 어우러지는 무대에 대한 호평도 있었고, 작품 속 인물의 선택과 행동에 대해 자신의 생각을 풀어낸 후기도 있었습니다.</p><p>클래식 음악을 기반으로 다양한 형태의 창작 작품을 선보이고 있는데, 이번 공연에서도 관객들이 음악과 이야기를 함께 즐기고 작품이 던지는 질문에 공감해 주셨다는 점이 제작자로서 무엇보다 기뻤습니다.</p>\n</div>\n</div>\n\n<blockquote class=\"pullquote\"><p>관객들이 음악과 이야기를 함께 즐기고 작품이 던지는 질문에 공감해 주셨다는 점이 제작자로서 무엇보다 기뻤습니다.</p><cite>— 안희정 레드클래식 대표</cite></blockquote>\n\n<h3>‘Taste the Arts’ — 클래식의 정통성 위에서</h3>\n<div class=\"qa\">\n<p class=\"q\">Q. 제작자로서의 감동이 더욱 컸겠습니다. 레드클래식은 어떤 회사인가요?</p>\n<div class=\"a\">\n<p>레드클래식은 클래식 음악의 정통성을 기반으로 장르의 경계를 넘어 새로운 예술적 경험을 만들어가는 공연예술 기획, 제작 단체입니다.</p><p>클래식 피아니스트로 활동하면서 음악이 지닌 아름다움과 감동을 더 많은 사람과 나누고 싶었습니다. 클래식 음악을 어렵게 느끼는 분들이 조금 더 쉽고 친근하게 클래식 음악을 경험할 수 있도록 하고자 시작한 것이 공연 기획의 출발점이었습니다. 누구나 자신의 감각과 경험을 통해 예술을 향유할 수 있기를 바라는 마음은 레드클래식의 슬로건인 ‘Taste the Arts’에도 담겨 있습니다.</p><p>이러한 생각은 클래식 음악을 연극, 뮤지컬, 무용, 미디어아트 등 다양한 예술 장르와 결합하는 창작 작업으로 이어졌습니다. 각 장르의 고유한 예술성과 전문성을 존중하면서 서로의 표현 가능성을 확장하는 작품을 만들어가고 있습니다. 저희에게 장르의 융합은 이야기를 전달하는 하나의 방법이며, 그 이야기의 중심에는 언제나 사람이 있습니다.</p>\n</div>\n</div>\n\n<blockquote class=\"pullquote\"><p>장르의 융합은 이야기를 전달하는 하나의 방법이며, 그 이야기의 중심에는 언제나 사람이 있습니다.</p><cite>— 안희정 레드클래식 대표</cite></blockquote>\n\n<h3>익숙한 소재로, 익숙하지 않은 이야기</h3>\n<div class=\"qa\">\n<p class=\"q\">Q. 〈화이트 라이 크리스마스〉를 처음 구상하시게 된 계기가 궁금합니다.</p>\n<div class=\"a\">\n<p>익숙한 소재로 익숙하지 않은 이야기를 하고 싶었습니다.</p><p>새로운 작품을 구상하던 중 작곡가가 이전에 피노키오와 한 소녀를 소재로 제작했던 짧은 리딩 공연을 접하게 되었습니다. 그 안에서 새로운 작품으로 발전시킬 수 있는 가능성을 발견했고, 창작진과 함께 이야기의 구조와 인물의 관계를 확장해 나가기 시작했습니다.</p><p>그 과정에서 소녀에게 성냥팔이 소녀라는 또 다른 고전 속 인물의 서사를 부여하고, 제페토와 다양한 인형 캐릭터를 등장시키며 작품의 세계를 더욱 풍성하게 만들었습니다.</p><p>진짜 사람이 되기를 꿈꾸는 피노키오와 인간다운 삶의 온기를 바라는 성냥팔이 소녀. 서로 다른 결핍과 소망을 가진 두 인물의 만남을 통해 관객들이 익숙하게 알고 있던 고전 속에서 새로운 이야기와 질문을 발견할 수 있기를 바랐습니다.</p>\n</div>\n</div>\n\n<h3>선의의 거짓말, 그 선택에 담긴 마음</h3>\n<div class=\"qa\">\n<p class=\"q\">Q. 제목의 ‘화이트 라이(선의의 거짓말)’가 이 작품에서는 어떤 의미로 다가오는지, 관객들에게 가장 전하고 싶었던 메시지는 무엇인가요?</p>\n<div class=\"a\">\n<p>진짜 사람이 되기 위해 거짓말을 해서는 안 되는 피노키오가 누군가를 위해 거짓말을 해야 한다면 어떤 선택을 할까요?</p><p>〈화이트 라이 크리스마스〉는 이러한 역설적인 상황을 통해 무엇이 우리를 진정으로 인간답게 만드는지 질문하는 작품입니다. 거짓말이라는 행위 자체의 옳고 그름을 넘어, 그 선택에 담긴 마음을 들여다보고 싶었습니다.</p><p>기술의 발전으로 세상은 빠르게 변화하고 있지만, 사랑받고 싶은 마음, 누군가와 연결되고 싶은 마음, 타인의 아픔에 공감하는 마음은 시대가 변해도 달라지지 않는다고 생각합니다. 실제로 공연 이후 선의의 거짓말이 과연 옳은 선택인지 고민하며 자신의 생각을 풀어낸 관객 후기도 있었습니다. 작품이 던진 질문이 공연이 끝난 이후에도 이어지고 있다는 점이 인상적이었습니다.</p><p>결국 이 작품을 통해 이야기하고 싶었던 것은 거짓말 자체보다는 사람을 향한 마음입니다. 하나의 정답을 제시하기보다는 관객들이 각자의 삶 속에서 소중한 사람과 관계를 돌아보고, 진정한 인간다움의 의미를 생각해 볼 수 있기를 바랐습니다.</p>\n</div>\n</div>\n\n<blockquote class=\"pullquote\"><p>결국 이 작품을 통해 이야기하고 싶었던 것은 거짓말 자체보다는 사람을 향한 마음입니다.</p><cite>— 안희정 레드클래식 대표</cite></blockquote>\n\n<h3>클래식과 극, 경계를 넘는 무대</h3>\n<div class=\"qa\">\n<p class=\"q\">Q. 레드클래식은 평소 살롱 콘서트나 클래식 전통을 넘나드는 무대를 꾸준히 만들어 오셨는데, 이번 작품에서도 클래식 피아노 선율과 배우들의 노래·연기가 어우러진 점이 인상적이었습니다. 음악과 극을 결합할 때 가장 신경 쓰신 부분은 무엇인가요?</p>\n<div class=\"a\">\n<p>가장 중요하게 생각한 것은 뮤지컬의 극적 전달력을 살리면서도 클래식 음악이 지닌 고유의 깊이와 울림을 잃지 않는 것이었습니다.</p><p>이번 작품에서는 뮤지컬 작가와 작곡가의 창작 역량에 레드클래식의 클래식 음악적 전문성을 결합했습니다. 기존 클래식 음악이 단순한 배경음악에 머무르지 않고 인물의 감정과 극의 흐름을 이끌어갈 수 있도록 음악과 장면의 관계를 중요하게 고려했습니다. 특히 작곡가는 기존 클래식 작품과 편곡, 새롭게 창작한 음악을 유기적으로 연결해 작품 전체에 음악적 통일성을 더해주었습니다.</p><p>로시니의 오페라 〈세비야의 이발사〉 중 ‘Zitti, zitti, piano, piano’를 활용한 장면이 대표적인 예입니다. 원곡이 지닌 위트와 리듬감은 극적 재미를 더하고, 관객은 이야기에 몰입하는 과정에서 자연스럽게 오페라 음악의 매력을 경험하게 됩니다.</p><p>클래식 음악을 통해 극의 표현력을 확장하고, 극을 통해 클래식 음악을 새로운 방식으로 경험하게 하는 것. 그것이 레드클래식이 추구하는 장르 융합의 방향입니다.</p>\n</div>\n</div>\n\n<h3>객석 안의 아이와 어른</h3>\n<div class=\"qa\">\n<p class=\"q\">Q. 이번 공연이 청소년과 가족 관객이 함께 보는 무대였는데, 객석에서 특별히 기억에 남는 반응이나 에피소드가 있었나요? 아이들과 어른들이 느끼는 포인트가 달랐을 것 같은데요.</p>\n<div class=\"a\">\n<p>공연봄날은 학생들이 직접 공연장을 찾아 수준 높은 공연예술을 경험할 수 있도록 마련된 사업인데, 올해는 처음으로 가족과 함께 관람할 수 있는 기회도 마련되었습니다. 덕분에 초등학생부터 고등학생, 어린아이부터 부모님까지 폭넓은 연령층의 관객을 만날 수 있었습니다.</p><p>피노키오를 응원하는 아이들의 목소리와 이야기에 몰입해 눈물을 흘리는 아이들과 부모님들의 모습이 기억에 남습니다. 특히 가족 관람 회차에서 다음에 펼쳐질 장면을 미리 이야기하는 아이들이 있었는데, 이미 공연을 관람한 아이들이 다시 찾아온 것 같아 무척 반갑고 기뻤습니다.</p><p>아이들이 인물과 이야기에 몰입하며 즉각적인 반응을 보여주었다면, 어른들은 작품 속 관계와 선택의 의미를 자신의 삶에 비추어 감상하기도 했습니다. 아이를 위해 공연을 보러 왔지만 어른인 자신에게도 많은 생각할 거리를 남겨준 작품이었다는 후기도 기억에 남습니다.</p><p>저는 좋은 가족 공연이란 모든 세대가 같은 감동을 느끼는 공연이 아니라, 하나의 작품 안에서 각자의 감동을 발견할 수 있는 공연이라고 생각합니다. 이번 공연을 통해 그러한 가능성을 다시 한번 확인할 수 있었습니다.</p>\n</div>\n</div>\n\n<figure class=\"figure figure--inline figure--stage\">\n  <img src=\"assets/interview-anhuijeong-shoot.jpg?v=20261218-rot\" alt=\"소월아트홀 무대 위에 카메라와 조명을 세우고 촬영이 진행 중인 현장 — 분홍색 정장을 입은 안희정 대표가 의자에 앉아 있고 앞쪽 객석에 스태프들이 보인다\" width=\"1344\" height=\"1008\" loading=\"lazy\" decoding=\"async\">\n  <figcaption><span class=\"cap\">무대 위에서 진행된 인터뷰 촬영 현장.</span> <span class=\"credit\">사진 · 레드클래식 제공</span></figcaption>\n</figure>\n\n<blockquote class=\"pullquote\"><p>좋은 가족 공연이란 모든 세대가 같은 감동을 느끼는 공연이 아니라, 하나의 작품 안에서 각자의 감동을 발견할 수 있는 공연이라고 생각합니다.</p><cite>— 안희정 레드클래식 대표</cite></blockquote>\n\n<h3>내년, 그리고 베토벤 서거 200주년</h3>\n<div class=\"qa\">\n<p class=\"q\">Q. 연말을 지나 내년에는 레드클래식에서 어떤 새로운 무대나 프로젝트를 준비하고 계신지 살짝 들려주실 수 있을까요?</p>\n<div class=\"a\">\n<p>내년에는 그동안 제작해 온 어린이 음악극을 비롯한 기존 창작 레퍼토리의 완성도를 높이고, 보다 다양한 무대에서 관객들과 만날 수 있도록 준비하고 있습니다. 한 번의 공연으로 끝나는 것이 아니라 지속적으로 발전하고 사랑받을 수 있는 레퍼토리를 구축하는 것 역시 레드클래식의 중요한 과제입니다.</p><p>또한 2027년 베토벤 서거 200주년을 맞아 그의 음악과 삶을 조명하는 공연도 구상하고 있습니다. 위대한 작곡가로서의 베토벤뿐만 아니라 한 인간으로서 그가 겪었던 고뇌와 삶에 대한 의지를 이야기하고 싶습니다.</p><p>지금은 수많은 자극과 콘텐츠가 넘쳐나지만, 충분히 느끼고 생각하기도 전에 모든 것이 빠르게 소비되고 잊히는 시대인 것 같습니다. 그런 시대를 살아가면서 수백 년이 지나도 변함없이 사랑받고, 다시 마주할 때마다 새로운 감동을 주는 고전의 힘을 더욱 깊이 느끼게 됩니다.</p><p>저는 클래식 음악이 지닌 그 힘을 믿습니다. 앞으로도 클래식의 본질을 지키면서 사람의 마음에 닿는 작품을 만들어가고 싶습니다. 더 강렬한 자극보다는 더 깊은 울림을 주고, 관객이 잠시 머물러 느끼고 생각할 수 있는 공연, 그리고 무대의 막이 내린 이후에도 오래도록 여운이 남는 작품을 준비해 나가겠습니다.</p>\n</div>\n</div>\n\n<h3>독자에게 — 자신만의 방식으로 예술을 즐기길</h3>\n<div class=\"qa\">\n<p class=\"q\">Q. 마지막으로 문화예술정보지 《시선마루》 독자분들과 공연을 사랑하는 분들께 따뜻한 인사 한마디 부탁드립니다.</p>\n<div class=\"a\">\n<p>레드클래식의 슬로건인 ‘Taste the Arts’처럼 예술은 누군가의 해석이나 정해진 기준이 아니라 자신의 감각과 경험으로 즐길 때 더욱 특별해진다고 생각합니다.</p><p>《시선마루》 독자 여러분께서도 일상 속에서 자신만의 방식으로 예술을 즐기는 순간이 많아지기를 바랍니다.</p><p>올 한 해 공연장에서 함께해 주신 모든 분께 감사드리며, 새해에도 좋은 작품으로 찾아뵙겠습니다. 따뜻하고 행복한 연말 보내시기를 바랍니다.</p>\n</div>\n</div>\n\n<blockquote class=\"pullquote\"><p>‘Taste the Arts’처럼 예술은 누군가의 해석이나 정해진 기준이 아니라 자신의 감각과 경험으로 즐길 때 더욱 특별해진다고 생각합니다.</p><cite>— 안희정 레드클래식 대표</cite></blockquote>\n\n<p class=\"note\">이 인터뷰는 서면으로 진행했습니다. 안희정 대표가 2026년 12월 18일 보내 주신 답변을 바탕으로 정리했고, 사진은 레드클래식에서 제공했습니다.</p>\n\n<p class=\"sign\">— 정리 · 시선마루 편집부 · 2026. 12. 18.</p>";
 
+  var INTERVIEW_KOMABOOK_BODY = "<p class=\"lede\" id=\"intro\">“For Children으로 기울어진 사회에 By Children이 필요하다고 생각했습니다.”</p>\n\n<figure class=\"figure figure--shorts\">\n<video src=\"assets/siseonmaru-komabook-shorts-20261223.mp4\" poster=\"assets/interview-komabook-01.jpg\" width=\"1080\" height=\"1920\" controls playsinline preload=\"metadata\" aria-label=\"시선마루 쇼츠로 보는 책방 꼬마 KOMA 인터뷰 (48초)\"></video>\n<figcaption>▶ 시선마루 쇼츠로 보는 책방 꼬마 KOMA 인터뷰 (48초)<span class=\"shorts__credit\">· 사진 책방 꼬마 KOMA 제공</span></figcaption>\n</figure>\n\n<p>책방 꼬마 KOMA의 설계를 열흘 앞두고, ‘어린이 책방인데 어른들이 다 결정해도 괜찮을까’ 하는 물음에서 어린이 자문위원단이 꾸려졌다. 장애·비장애 어린이 10명이다. 답은 그 한 문장으로 돌아온다.</p>\n\n<p>홍제동 골목, 40년 넘게 미용실로 쓰였던 8평 남짓한 자리에 그림책방이 문을 열었다. 문 앞 계단 두 개에는 전국 20개 팀이 보내 온 레고 브릭으로 만든 경사로가 놓여 있다. 어른들이 운영하는 매장에는 경사로가 없는 경우가 많은데, 이 작은 가게의 경사로에는 이름이 붙어 있다. ‘경꾸’, 경사로 꾸미기다.</p>\n\n<p>책방을 연 사람은 홍제동에 사는 나리와 토토다. 나리는 그림책 작가로, 토토는 아동권리 활동가로 어린이 곁에서 10년을 지냈다. 두 사람은 앞으로의 10년을 설계하며 먼 곳이 아닌 우리 동네에서 새로운 활동을 해보고 싶었다고 한다.</p>\n\n<p>제1회 꼬마그림책축제에는 538명의 독자가 찾아왔다. 사전 교육과 온라인 행진 참여 인원까지 합치면 1,288명이다. 모든 어린이를 환영하기 위해 접근성 프로그램을 높이는 데 예산을 다 써서, 홍보비는 50만 원도 채 쓰지 않았다.</p>\n\n<p>〈문화예술 현장을 지키는 사람들〉 취재팀이 책방지기 나리와 토토를 서면으로 만났다. 답변은 토토 책방지기가 보내왔다.</p>\n\n<h3>1. 홍제동에 문화촌이 있었습니다</h3>\n\n<div class=\"qa\">\n<p class=\"q\">Q. 먼저 책방 꼬마 KOMA가 어떤 곳인지 소개해 주세요. ‘KOMA’는 Kids Of Meaningful Archive의 약자라고 들었습니다. 번화가가 아닌 홍제동 골목, 40년 넘게 미용실로 쓰였던 8평 남짓한 자리에 문을 여신 이유가 궁금합니다.</p>\n<div class=\"a\">\n<p>책방지기인 나리와 토토가 홍제동에 살기 때문입니다. 홍제동은 예로부터 문화촌이란 마을이 있었는데요. 동시 〈과수원길〉로 유명한 박화목 시인과 문인들이 살았던 곳이라 합니다. 하지만 현재는 어린이들이 문화예술을 향유할 수 있는 공간이 없는 것이 사실입니다.</p>\n<p>저희도 어린이를 키우면서 서대문구가 아닌 마포구나 종로구, 은평구로 나가곤 했는데요. 나리는 그림책 작가로, 토토는 아동권리 활동가로 어린이 곁에서 10년 동안 활동한 두 사람은 앞으로 10년을 설계하며, 먼 곳이 아닌 우리 동네에서부터 새로운 활동을 해보고 싶었습니다.</p>\n</div>\n</div>\n\n<figure class=\"figure figure--inline figure--photo figure--portrait\">\n<img src=\"assets/interview-komabook-01.jpg\" alt=\"책방 꼬마 문 앞에 나란히 선 책방지기 나리와 토토 — 간판 ‘책방 꼬마’와 나무 창틀, 문 앞 계단의 레고 경사로가 보인다\" width=\"1200\" height=\"1600\" loading=\"lazy\" decoding=\"async\">\n<figcaption><span class=\"cap\">책방 꼬마 문 앞에 나란히 선 책방지기 나리와 토토. 간판 ‘책방 꼬마’, 나무 창틀, 문 앞 계단의 레고 경사로가 함께 보인다.</span> <span class=\"credit\">사진 · 책방 꼬마 KOMA 제공</span></figcaption>\n</figure>\n\n<h3>2. For Children으로 기울어진 사회에 By Children</h3>\n\n<div class=\"qa\">\n<p class=\"q\">Q. 장애·비장애 어린이 자문위원 10명과 함께 공간을 설계하셨다고 들었습니다. 설계를 열흘 앞두고 “어린이 책방인데 어른들이 다 결정해도 괜찮을까” 하는 물음에서 자문단을 꾸리셨다는데, 아이들의 그림과 말이 ‘모든 어린이를 환영하는 그림책방’을 어떻게 만들어 갔는지 궁금합니다.</p>\n<div class=\"a\">\n<p>우리 사회의 어른들은 어린이에게 좋은 걸 많이 주려고 하는 성향이 있습니다. 좋은 태도라고 생각하는데, 한편으론 이 때문에 어린이의 의견을 듣는 것이 낯설어 보이기도 합니다. For Children으로 기울어진 사회에 By Children이 필요하다고 생각했습니다. 유엔아동권리협약 제12조 아동의견존중에 따르면, 아동은 아동과 관련된 현안에 의견을 낼 권리가 있습니다. 세이브더칠드런 재직 당시, 항상 지켜왔던 사업 접근 방식을 책방에도 그대로 적용해본 것입니다.</p>\n</div>\n</div>\n\n<blockquote class=\"pullquote\">\n<p>For Children으로 기울어진 사회에 By Children이 필요하다고 생각했습니다.</p>\n<cite>— 책방 꼬마 KOMA 토토 책방지기</cite>\n</blockquote>\n\n<figure class=\"figure figure--inline figure--photo\">\n<img src=\"assets/interview-komabook-05.jpg\" alt=\"책방 꼬마 유리창 앞에 나란히 선 책방지기 나리와 토토 — 창에는 ‘책방 꼬마’ 판과 흰색 그림 장식, 노란 고양이 얼굴이 붙어 있다\" width=\"1200\" height=\"900\" loading=\"lazy\" decoding=\"async\">\n<figcaption><span class=\"cap\">책방 꼬마 유리창 앞의 책방지기 나리와 토토. 창에는 ‘책방 꼬마’ 판과 흰색 그림 장식, 노란 고양이 얼굴이 붙어 있다.</span> <span class=\"credit\">사진 · 책방 꼬마 KOMA 제공</span></figcaption>\n</figure>\n\n<h3>3. ‘휠꾸’를 보고 놀랐습니다</h3>\n\n<div class=\"qa\">\n<p class=\"q\">Q. 자문위원 중 휠체어 탄 어린이의 이야기와, 1만여 개의 레고 브릭으로 만든 경사로 이야기도 함께 들려주세요.</p>\n<div class=\"a\">\n<p>특히 인상깊었던 건 자문위원 중 휠체어 탄 어린이가 있었는데, 그 어린이의 휠체어가 꾸며져 있었습니다. 일명 ‘휠꾸’를 보고 많이 놀랐던 기억이 납니다. 어린이들은 이미 다른 세계로 나아간 기분이었던 거죠.</p>\n<p>반면 어른들이 운영하는 매장들은 경사로가 없는 경우가 많았고요. 때문에 우리는 ‘경꾸(경사로 꾸미기)’를 해봐야겠다고 마음 먹었고, 우연히 사회적협동조합 ‘오늘의 행동’에서 하는 레고 경사로를 접하게 되었습니다.</p>\n<p>책방 앞 계단이 2개여서, 레고 브릭이 많이 필요한 상황이었던 터라, 집에 잠들어있는 레고 브릭을 기부해달라고 SNS에 요청했습니다. 전국 20개팀에서 보내온 레고 브릭으로 만들어진 레고 경사로는 다른 어린이의 길이 되었습니다. 저희에겐 더 없이 값진 보물입니다.</p>\n</div>\n</div>\n\n<figure class=\"figure figure--inline figure--photo figure--portrait\">\n<img src=\"assets/interview-komabook-03.jpg\" alt=\"‘휠꾸’로 꾸민 휠체어를 타고 책방 꼬마 앞 레고 경사로를 내려오는 어린이\" width=\"1200\" height=\"1601\" loading=\"lazy\" decoding=\"async\">\n<figcaption><span class=\"cap\">‘휠꾸’로 꾸민 휠체어를 타고 책방 꼬마 앞 레고 경사로를 내려오는 어린이. 휠체어에는 검은색 코바늘뜨기와 데이지꽃 장식이 달려 있다.</span> <span class=\"credit\">사진 · 책방 꼬마 KOMA 제공</span></figcaption>\n</figure>\n\n<blockquote class=\"pullquote\">\n<p>어린이들은 이미 다른 세계로 나아간 기분이었던 거죠.</p>\n<cite>— 책방 꼬마 KOMA 토토 책방지기</cite>\n</blockquote>\n\n<figure class=\"figure figure--inline figure--photo figure--portrait\">\n<img src=\"assets/interview-komabook-02.jpg\" alt=\"책방 꼬마 문 앞 계단을 오르는 발 — 두 개의 계단 위로 레고 브릭 경사로가 덮여 있다\" width=\"1200\" height=\"1600\" loading=\"lazy\" decoding=\"async\">\n<figcaption><span class=\"cap\">책방 꼬마 문 앞 계단을 오르는 발. 두 개의 계단 위로 레고 브릭 경사로가 덮여 있다.</span> <span class=\"credit\">사진 · 책방 꼬마 KOMA 제공</span></figcaption>\n</figure>\n\n<h3>4. 그림책은 생애 처음 맞이하는 매체입니다</h3>\n\n<div class=\"qa\">\n<p class=\"q\">Q. 신발을 벗고 들어와 바닥에 누워 책을 보고, 책방을 “집 같다”고 말하는 아이들이 있다고 들었습니다. 그림책이 어린이에게, 또 그 아이를 데리고 온 어른에게 어떤 힘을 건넨다고 보시나요?</p>\n<div class=\"a\">\n<p>그림책은 인간의 생애주기에서 가장 처음으로 맞이하는 매체입니다. 그림책을 통해 어린이는 세상을 배우고 세상에 나갈 준비를 할 수 있습니다. 한편으로 그림책은 어린이 독자를 포함한 다양한 연령을 아우르는 하나의 장르입니다. 어린이와 어른은 공동 독자로서 그림책이 건네는 다정하고도 근사(近似)한 세계를 마주하게 됩니다.</p>\n<p>그림책방인 꼬마는 그 누구도 배제되지 않도록 모든 독자들을 맞이하는 공간으로서 설계/운영하고자 했습니다. 유니버설 디자인을 적용한 책방과 축제에 온 장애/비장애 어린이들이 그림책이란 매체를 통해 함께 어우러지는 모습들을 볼 때면 ‘우리는 앞으로 이렇게 살아야 하는 거구나’ 속으로 생각합니다. 꼬마는 그 어린이 독자들을 통해 배우고 있습니다.</p>\n</div>\n</div>\n\n<figure class=\"figure figure--inline figure--photo figure--portrait\">\n<img src=\"assets/interview-komabook-04.jpg\" alt=\"책방 꼬마 안, 바닥에 엎드려 그림책을 들여다보는 어린이\" width=\"1200\" height=\"1601\" loading=\"lazy\" decoding=\"async\">\n<figcaption><span class=\"cap\">책방 꼬마 안, 바닥에 엎드려 그림책을 들여다보는 어린이.</span> <span class=\"credit\">사진 · 책방 꼬마 KOMA 제공</span></figcaption>\n</figure>\n\n<h3>5. 책은 상품이면서 공공재입니다</h3>\n\n<div class=\"qa\">\n<p class=\"q\">Q. 작은 동네 그림책방을 지켜 오시는 보람과 현실적인 고민을 솔직하게 들려주세요. 지역에서 어린이 문화 공간을 꾸준히 이어 가는 데 가장 어려운 점은 무엇인지도 궁금합니다.</p>\n<div class=\"a\">\n<p>매출입니다. 책방을 오픈하고 축제까지 진행하며 퇴직금을 다 썼네요. 책방은 책 판매만으로는 지속이 어렵습니다. 이제 6개월밖에 되지 않은 책방이 우는 소리를 하고 싶진 않습니다. 그럼에도 책 읽는 인구가 줄어들고, 온라인 대형 서점들 틈에서 동네 책방의 운영은 확실히 어렵다고 느꼈습니다. 책은 상품이면서도 공공재로 여겨지기 때문에, 어린이 독자의 책 구매는 제한적일 수밖에 없다는 것도 알게 됐습니다.</p>\n<p>책방 꼬마가 예비 사회적기업 지정을 받고 소셜임팩트 섹터의 일원으로 책방의 역할을 찾기 위해 고군분투하는 것도 이러한 이유입니다. 동네에 거점을 둔 마이크로 복합문화예술공간으로서 기능하며, 새로운 활로를 찾아내보고자 노력 중입니다.</p>\n</div>\n</div>\n\n<h3>6. 538명, 그리고 1,288명</h3>\n\n<div class=\"qa\">\n<p class=\"q\">Q. 앞으로 책방 꼬마에서 꿈꾸시는 프로그램이나 계획이 있다면 들려주세요.</p>\n<div class=\"a\">\n<p>제1회 꼬마그림책축제에 538명의 독자 분들이 방문해주셨습니다. 사전 교육과 온라인 행진 참여 인원까지 합치면 1,288명의 독자 분들을 만났습니다. 모든 어린이를 환영하기 위해 접근성 프로그램을 높이는 데 예산을 다 써서, 홍보비는 50만 원도 채 쓰지 않았는데 이뤄낸 결과입니다. 홍제동/홍은동 주민 분들이, 그림책을 좋아하는 독자 분들이 이런 축제를 기다려왔다는 걸 느낄 수 있었던 하루였습니다. 사회적기업 창업팀으로 선정되어 그 예산으로 축제를 개최할 수 있었지만, 내년에는 어떻게 독자 분들을 만날 수 있을지 고민 중입니다.</p>\n<p>더하여, ‘모든’ 어린이에는 장애/비장애 어린이뿐 아니라 취약계층 어린이, 이주배경 어린이 등도 포함되어야 할 것입니다. 모든 어린이의 독서 접근권과 문해력 격차 해소라는 비전을 세우고 새로운 활동을 궁리하고 있습니다.</p>\n</div>\n</div>\n\n<p>공식 포스터에 적힌 대로 제1회 꼬마그림책축제는 2026년 11월 7일(토), 홍제유연(서울시 서대문구 홍제동 266-271 · 홍제교 부근)에서 열렸다.</p>\n\n<figure class=\"figure figure--inline figure--photo figure--portrait\">\n<img src=\"assets/interview-komabook-06.jpg\" alt=\"제1회 꼬마 그림책 축제 공식 포스터 — 2026년 11월 7일(토) 홍제유연, 서울시 서대문구 홍제동 266-271 홍제교 부근\" width=\"1200\" height=\"1697\" loading=\"lazy\" decoding=\"async\">\n<figcaption><span class=\"cap\">제1회 꼬마그림책축제 공식 포스터 — 2026년 11월 7일(토) 홍제유연(서울시 서대문구 홍제동 266-271 · 홍제교 부근).</span> <span class=\"credit\">이미지 · 책방 꼬마 KOMA 제공</span></figcaption>\n</figure>\n\n<h3>7. 자신의 목소리로 세상을 바꾸는 동네</h3>\n\n<div class=\"qa\">\n<p class=\"q\">Q. 문화예술과 어린이 문화 현장의 일선을 지키는 사람으로서, 시선마루 독자들에게 마지막으로 전하고 싶은 말씀이 있다면 부탁드립니다.</p>\n<div class=\"a\">\n<p>어린이를 소비자가 아닌 독자로서, 문화예술을 향유할 권리가 있는 사회의 한 구성원으로서 책방 꼬마는 여러 실험과 활동을 해보고 있습니다. 꼬마는 모든 어린이가 자기 방식으로 책을 만나고, 자신의 목소리로 세상을 바꾸는 동네를 꿈꿉니다. 책방 꼬마의 비전과 미션에 공감하는 분들은 앞으로도 많은 관심과 애정을 보내주시길 바랍니다. 후원, 협찬, 협력 모두 환영입니다. <a href=\"https://www.komabook.co.kr\" target=\"_blank\" rel=\"noopener noreferrer\">www.komabook.co.kr</a></p>\n</div>\n</div>\n\n<blockquote class=\"pullquote\">\n<p>꼬마는 모든 어린이가 자기 방식으로 책을 만나고, 자신의 목소리로 세상을 바꾸는 동네를 꿈꿉니다.</p>\n<cite>— 책방 꼬마 KOMA 토토 책방지기</cite>\n</blockquote>\n\n<p class=\"note\">이 인터뷰는 서면으로 진행했습니다. 책방 꼬마 KOMA의 토토 책방지기가 2026년 12월 23일 보내 주신 답변을 바탕으로 정리했고, 사진은 책방 꼬마 KOMA에서 제공했습니다. 공식 출처 — <a href=\"https://www.komabook.co.kr\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.komabook.co.kr</a> (확인일 2026-12-23).</p>\n\n<p class=\"sign\">— 정리 · 시선마루 편집부 · 2026. 12. 23.</p>";
+
   var ARTICLES = [
     {
       id: 'people-anhuijeong-20261218',
@@ -1846,7 +1886,7 @@
       cat: 'people',
       catLabel: '인물',
       subtag: '레드클래식 안희정 대표',
-      corner: '시선마루 — 문화예술인을 만나다',
+      corner: '문화예술 현장을 지키는 사람들',
       sample: false,
       title: "“익숙한 소재로, 익숙하지 않은 이야기” — 레드클래식 안희정 대표",
       dek: "2026 공연봄날에 지원한 253개 작품 가운데 선정된 〈화이트 라이 크리스마스〉. 레드클래식 측에 따르면 소월아트홀에서 여섯 차례 공연 모두 객석을 가득 채우며 약 3,000명의 관객을 만났다. 그 무대를 기획·제작한 레드클래식의 안희정 대표를 서면으로 만났다.",
@@ -1864,8 +1904,37 @@
       alt: "짙은 검정 배경 앞에서 검은색 민소매 터틀넥을 입고 환하게 웃고 있는 레드클래식 안희정 대표의 프로필 사진",
       caption: "레드클래식 안희정 대표.",
       credit: "사진 · 레드클래식 제공",
-      figureHTML: "<figure class=\"article__figure article__figure--ivhero\"><div class=\"ivhero\"><div class=\"ivhero__text\"><p class=\"ivhero__kicker\">시선마루 <span aria-hidden=\"true\">—</span> 문화예술인을 만나다</p><span class=\"ivhero__rule\" aria-hidden=\"true\"></span><p class=\"ivhero__name\">안희정</p><p class=\"ivhero__role\">레드클래식 대표<span>〈화이트 라이 크리스마스〉 기획·제작</span></p></div><div class=\"ivhero__photo\"><img src=\"assets/interview-anhuijeong-profile.jpg?v=20261218-rot\" alt=\"짙은 검정 배경 앞에서 검은색 민소매 터틀넥을 입고 환하게 웃고 있는 레드클래식 안희정 대표의 프로필 사진\" width=\"1000\" height=\"1500\"></div></div><figcaption><span class=\"cap\">레드클래식 안희정 대표.</span> <span class=\"credit\">사진 · 레드클래식 제공</span></figcaption></figure>",
+      figureHTML: "<figure class=\"article__figure article__figure--ivhero\"><div class=\"ivhero\"><div class=\"ivhero__text\"><p class=\"ivhero__kicker\">문화예술 현장을 지키는 사람들 <span aria-hidden=\"true\">—</span> ①</p><span class=\"ivhero__rule\" aria-hidden=\"true\"></span><p class=\"ivhero__name\">안희정</p><p class=\"ivhero__role\">레드클래식 대표<span>〈화이트 라이 크리스마스〉 기획·제작</span></p></div><div class=\"ivhero__photo\"><img src=\"assets/interview-anhuijeong-profile.jpg?v=20261218-rot\" alt=\"짙은 검정 배경 앞에서 검은색 민소매 터틀넥을 입고 환하게 웃고 있는 레드클래식 안희정 대표의 프로필 사진\" width=\"1000\" height=\"1500\"></div></div><figcaption><span class=\"cap\">레드클래식 안희정 대표.</span> <span class=\"credit\">사진 · 레드클래식 제공</span></figcaption></figure>",
       body: INTERVIEW_ANHUIJEONG_BODY
+    },
+
+    {
+      id: 'people-komabook-20261223',
+      card: 'assets/interview-komabook-05.jpg',
+      cat: 'people',
+      catLabel: '인물',
+      subtag: '책방 꼬마 KOMA',
+      corner: '문화예술 현장을 지키는 사람들',
+      sample: false,
+      title: '“자기 방식으로 책을 만나고, 자신의 목소리로 세상을 바꾸는 동네” — 책방 꼬마 KOMA',
+      dek: '홍제동 골목, 40년 넘게 미용실로 쓰였던 8평 남짓한 자리. 어른들이 공간을 다 정하기 열흘 앞두고 장애·비장애 어린이 자문위원 10명이 모였다. 휠체어를 꾸민 ‘휠꾸’, 전국 20개 팀이 보내 온 레고 브릭으로 만든 경사로 ‘경꾸’. 제1회 꼬마그림책축제에 538명이, 사전 교육과 온라인 행진까지 합치면 1,288명이 찾아왔다. 책방지기 나리와 토토를 서면으로 만났다.',
+      reporter: '서면 인터뷰 정리 · 시선마루 편집부',
+      date: '2026-12-23',
+      dateLabel: '2026. 12. 23.',
+      readMin: 8,
+      summary: [
+        '책방 꼬마 KOMA는 홍제동 골목의 그림책방이다. 나리는 그림책 작가, 토토는 아동권리 활동가로 어린이 곁에서 10년을 지냈다.',
+        '공간 설계를 열흘 앞두고 장애·비장애 어린이 자문위원 10명이 모였다. 휠체어를 꾸민 ‘휠꾸’, 전국 20개 팀이 보낸 레고 브릭으로 만든 경사로 ‘경꾸’는 그 자리에서 나왔다.',
+        '그림책은 생애 처음 맞이하는 매체다. 어린이와 어른이 공동 독자로서 다정하고 근사한 세계를 함께 마주한다.',
+        '제1회 꼬마그림책축제에 538명, 온라인 행진까지 합치면 1,288명이 찾아왔다. 토토 책방지기는 “책은 상품이면서 공공재”라며 동네 책방의 어려움도 솔직하게 말했다.',
+      ],
+      photo: 'assets/interview-komabook-01.jpg',
+      ogImage: 'assets/interview-komabook-01.jpg',
+      alt: '책방 꼬마 문 앞에 나란히 선 책방지기 나리와 토토 — 간판 ‘책방 꼬마’와 나무 창틀, 문 앞 계단의 레고 경사로가 보인다',
+      caption: '책방 꼬마 문 앞에 나란히 선 책방지기 나리와 토토.',
+      credit: '사진 · 책방 꼬마 KOMA 제공',
+      figureHTML: '<figure class="article__figure article__figure--ivhero"><div class="ivhero"><div class="ivhero__text"><p class="ivhero__kicker">문화예술 현장을 지키는 사람들 <span aria-hidden="true">—</span> ②</p><span class="ivhero__rule" aria-hidden="true"></span><p class="ivhero__name">책방 꼬마 KOMA</p><p class="ivhero__role">나리·토토 책방지기<span>홍제동 유니버설 그림책방</span></p></div><div class="ivhero__photo"><img src="assets/interview-komabook-01.jpg" alt="책방 꼬마 문 앞에 나란히 선 책방지기 나리와 토토 — 간판 ‘책방 꼬마’와 나무 창틀, 문 앞 계단의 레고 경사로가 보인다" width="1200" height="1600"></div></div><figcaption><span class="cap">책방 꼬마 문 앞에 나란히 선 책방지기 나리와 토토.</span> <span class="credit">사진 · 책방 꼬마 KOMA 제공</span></figcaption></figure>',
+      body: INTERVIEW_KOMABOOK_BODY
     },
 
     {
@@ -1945,29 +2014,31 @@
       ].join('')
     },
     {
-      id: 'stage-seocho-christmas',
-      card: 'assets/card-seocho-christmas.jpg',
-      cat: 'event',
-      catLabel: '행사',
-      subtag: '송년음악회',
+      id: 'stage-yearend-light-2026',
+      card: 'assets/yearend-light-gwanghwamun.jpg',
+      cat: 'stage',
+      catLabel: '공연·전시',
+      subtag: '연말 빛 축제',
       sample: false,
-      title: '비가 오나 눈이 오나 객석을 채운 32년 — 서초 송년음악회 〈크리스마스 in 서초〉',
-      dek: '1994년 신춘음악회로 시작해 1,300회를 넘긴 서초금요음악회가 여는 연말 무대. 12월 19일 오후 4시 서초문화예술회관 아트홀 645석은 이미 다 나갔습니다. 남은 것은 무대와, 눈이 오나 비가 오나 그 자리를 32년 동안 지켜온 관객들의 이야기입니다.',
+      title: '한 해를 닫는 네 개의 빛 — 2026 연말 서울 빛 축제',
+      dek: '광화문광장의 서울라이트 광화문, 청계천의 서울빛초롱축제, 광화문 마켓, 동대문 DDP의 서울라이트 DDP가 12월 24일 크리스마스 이브에 함께 불을 켠다. 모두 무료이고 예약도 없다. 끝나는 날은 12월 31일부터 1월 31일까지 저마다 다르다.',
       reporter: '정리 · 시선마루 편집부 (AI 자료 지원 · 최하진 감수)',
-      date: '2026-12-15',
-      dateLabel: '2026. 12. 15.',
-      readMin: 5,
+      date: '2026-12-24',
+      dateLabel: '2026. 12. 24.',
+      readMin: 8,
       summary: [
-        '12월 19일(토) 오후 4시 서초문화예술회관 아트홀. 645석 전석 매진으로 현장 판매는 없습니다.',
-        '1994년 3월 문을 연 서초금요음악회는 눈이 오나 비가 오나 객석을 채워 준 구민들의 발걸음으로 32년간 1,300회를 넘겼습니다.',
-        '1부는 코원필하모닉 오케스트라의 성탄 연주, 2부는 마이클 리·백형훈·임정모·윤형렬·박혜민의 뮤지컬 갈라와 캐럴입니다.'
+        '서울라이트 광화문은 1월 10일까지 광화문광장 일대에서 매일 18:00~23:00. 광화문 미디어파사드는 1월 3일까지 상영한다.',
+        '서울빛초롱축제는 1월 31일까지 청계천 청계광장~삼일교 약 1.2km에서 매일 18:00~23:00. 서울라이트 DDP는 12월 31일까지, 24~25일은 23시까지 연장한다.',
+        '광화문 마켓은 1월 10일까지. 일~목 17:30~22:00, 금·토 17:30~22:30, 12월 31일은 다음 날 0시 30분까지 연다.',
+        '12월 31일 밤에는 광화문과 DDP에서 새해 카운트다운이 열린다. 네 곳 모두 무료다.',
       ],
-      photo: 'assets/seocho-christmas-poster.jpg',
-      alt: '2026 서초 송년음악회 〈크리스마스 in 서초〉 공식 포스터 — 눈 내린 마을의 크리스마스 트리와 선물 상자, 캐럴을 부르는 사람들',
-      caption: '표는 이미 다 나갔습니다. 12월 19일 아트홀의 645석은 서초구 행사예약 안내에서 매진으로 닫혀 있습니다.',
-      credit: '사진 · 서초구청 제공',
-      figureHTML: seochoChristmasFigureHTML(),
-      body: seochoChristmasArticleBody()
+      photo: 'assets/yearend-light-gwanghwamun.jpg',
+      ogImage: 'assets/yearend-light-gwanghwamun.jpg',
+      alt: '광화문 미디어파사드와 빛줄기가 밤하늘로 퍼진 2026 서울라이트 광화문 야경',
+      caption: '광화문 미디어파사드와 빛 조형물이 펼쳐진 2026 서울라이트 광화문 야경(2026년 12월 12일 촬영).',
+      credit: '사진, 서울시 제공',
+      figureHTML: yearendLightFigureHTML(),
+      body: yearendLightArticleBody()
     },
     {
       id: 'stage-kid-with-bike',
@@ -2323,7 +2394,7 @@
       id: 'people-anhuijeong-20261218',
       href: '#/article/people-anhuijeong-20261218',
       label: '“익숙한 소재로, 익숙하지 않은 이야기” — 레드클래식 안희정 대표',
-      kicker: '인물 · 시선마루 — 문화예술인을 만나다',
+      kicker: '인물 · 문화예술 현장을 지키는 사람들',
       titleHTML: '“익숙한 소재로,<br>익숙하지 않은 이야기”',
       dek: '2026 공연봄날에 지원한 253개 작품 가운데 선정된 〈화이트 라이 크리스마스〉. 레드클래식 측에 따르면 소월아트홀에서 여섯 차례 공연 모두 객석을 가득 채우며 약 3,000명의 관객을 만났다. 그 무대를 기획·제작한 레드클래식의 안희정 대표를 서면으로 만났다.',
       by: '2026. 12. 18. · 시선마루 편집부',
@@ -2349,18 +2420,18 @@
       bg: '#f6efe6', ink: '#8a4a35'
     },
     {
-      id: 'stage-seocho-christmas',
-      href: '#/article/stage-seocho-christmas',
-      label: '서초 송년음악회 〈크리스마스 in 서초〉 — 비가 오나 눈이 오나 객석을 채운 32년',
-      kicker: '행사 · 12월 19일 송년음악회',
-      titleHTML: '비가 오나 눈이 오나<br>객석을 채운 32년',
-      dek: '1994년 신춘음악회로 시작해 1,300회를 넘긴 서초금요음악회. 비가 오나 눈이 오나 객석을 지켜온 구민들의 발걸음이 만든 32년의 무대. 12월 19일 오후 4시, 아트홀 645석은 이미 다 나갔습니다.',
-      by: '2026. 12. 15. · 시선마루 편집부',
+      id: 'stage-yearend-light-2026',
+      href: '#/article/stage-yearend-light-2026',
+      label: '한 해를 닫는 네 개의 빛 — 2026 연말 서울 빛 축제',
+      kicker: '행사 · 연말 서울 빛 축제',
+      titleHTML: '한 해를 닫는<br>네 개의 빛',
+      dek: '광화문광장의 서울라이트 광화문, 청계천의 서울빛초롱축제, 광화문 마켓, 동대문 DDP의 서울라이트 DDP. 모두 무료, 예약도 없습니다. 끝나는 날은 12월 31일부터 1월 31일까지 저마다 다릅니다.',
+      by: '2026. 12. 24. · 시선마루 편집부',
       cta: '특집 기사 읽기',
-      img: 'assets/hero-seocho-christmas.jpg',
-      alt: '눈 내린 겨울 풍경 속 크리스마스 트리와 선물 상자, 캐럴을 부르는 여섯 사람 — 2026 서초 송년음악회 포스터의 한 장면',
-      badge: '12. 19 · 전석 매진',
-      bg: '#eef3fb', ink: '#22406e'
+      img: 'assets/yearend-light-gwanghwamun.jpg',
+      alt: '광화문 미디어파사드와 빛줄기가 밤하늘로 퍼진 2026 서울라이트 광화문 야경',
+      badge: '12. 24 ~ 1. 31 · 무료',
+      bg: '#eef4fb', ink: '#1d3d63'
     },
     {
       id: 'changgan',
@@ -2413,14 +2484,15 @@
     { key: 'stage', label: '공연·전시', desc: '이번 주에 볼 무대와 전시' },
     { key: 'space', label: '공간·체험', desc: '머물고 만져 보는 곳 — 체험관·문화공간' },
     { key: 'travel', label: '여행·일상', desc: '기차 타고 떠나는 겨울 여행 — 창밖의 풍경을 따라' },
-    { key: 'people', label: '인물', desc: '시선마루 — 문화예술인을 만나다' },
+    { key: 'people', label: '인물', desc: '문화예술 현장을 지키는 사람들' },
     { key: 'column', label: '칼럼', desc: '발행인의 시선 — 창간사와 책·영화 이야기' }
   ];
 
   var SECTION_OF = {
     'people-anhuijeong-20261218': 'people',
     'stage-weekend-2026-12-19': 'stage',
-    'stage-seocho-christmas': 'stage',
+    'stage-yearend-light-2026': 'stage',
+    'people-komabook-20261223': 'people',
     'stage-december-2026': 'stage',
     'stage-winter-musicals': 'stage',
     'stage-free-benefits': 'stage',
@@ -2465,11 +2537,16 @@
     return ARTICLES.filter(function (a) { return a.id === id; })[0] || null;
   }
 
-  /* 인물 인터뷰 연재 코너 이름 — 2026-12-18 확정 (기사 상단·히어로 키커·인물 섹션에 함께 씁니다) */
-  var PEOPLE_CORNER = '시선마루 — 문화예술인을 만나다';
+  /* 인물 인터뷰 연재 코너 이름 — 2026-12-24 개편: 「문화예술 현장을 지키는 사람들」 */
+  var PEOPLE_CORNER = '문화예술 현장을 지키는 사람들';
   function cornerOf(a) {
     if (a.corner) return a.corner;
     return a.cat === 'people' ? PEOPLE_CORNER : '';
+  }
+
+  /* 목록·카드 제목 — 인물 기사는 앞에 ‘인물 — ’을 붙여 시리즈임을 드러냅니다 */
+  function listTitle(a) {
+    return (a.cat === 'people' ? '인물 — ' : '') + a.title;
   }
 
   /* 배지 — 칼럼은 세부 분야까지 함께 (칼럼 · 영화) */
@@ -2668,7 +2745,7 @@
   /* 기사 하나에서 검색에 쓸 글을 미리 한 덩어리로 모아 둡니다. */
   function searchIndex(a) {
     if (a._idx) return a._idx;
-    var parts = [a.title, a.dek, a.catLabel, a.alt, a.caption];
+    var parts = [listTitle(a), a.dek, a.catLabel, a.alt, a.caption];
     if (a.summary) parts = parts.concat(a.summary);
     parts.push(stripTags(a.body));
     a._idx = parts.join(' ').replace(/\s+/g, ' ').toLowerCase();
@@ -2740,7 +2817,7 @@
       '<img src="' + media + '" alt="' + a.alt + '" width="720" height="540" loading="lazy" decoding="async">' +
       '</figure>' +
       '<p class="card__cat card__cat--' + a.cat + '">' + badgeText(a) + '</p>' +
-      '<h3 class="card__title">' + markHTML(a.title, terms) + '</h3>' +
+      '<h3 class="card__title">' + markHTML(listTitle(a), terms) + '</h3>' +
       '<p class="card__dek">' + markHTML(a.dek, terms) + '</p>' +
       '<p class="card__meta"><span class="card__date">' + a.dateLabel + '</span>' +
       '<span class="card__author">' + shortBy(a) + '</span></p>' +
@@ -2756,7 +2833,7 @@
       (a.isCover ? '<span class="feat__badge">표지 기사</span>' : '') +
       '</figure>' +
       '<p class="feat__cat">' + badgeText(a) + '</p>' +
-      '<h3 class="feat__title">' + markHTML(a.title, terms) + '</h3>' +
+      '<h3 class="feat__title">' + markHTML(listTitle(a), terms) + '</h3>' +
       '<p class="feat__dek">' + markHTML(a.dek, terms) + '</p>' +
       (a.summary && a.summary.length
         ? '<ul class="feat__points">' + a.summary.slice(0, 2).map(function (t) {
@@ -2865,29 +2942,29 @@
      첫 화면 섹션 블록 — 칼럼 / 행사 / 여행·정보
      --------------------------------------------------------- */
   /* ---------------------------------------------------------
-     1면 특집 띠 — 2026 서초 송년음악회 (문화지도·무료혜택 바로 아래)
+     1면 특집 띠 — 2026 연말 서울 빛 축제 (문화지도·무료혜택 바로 아래)
      --------------------------------------------------------- */
   function renderSpecial() {
     var el = document.getElementById('specialBlock');
     if (!el) return;
-    var a = byId('stage-seocho-christmas');
+    var a = byId('stage-yearend-light-2026');
     if (!a) return;
     var href = '#/article/' + a.id;
     el.innerHTML =
       '<article class="special reveal">' +
         '<div class="special__text">' +
-          '<p class="special__kicker">이번 호 특집 <span aria-hidden="true">·</span> 12월 19일 송년음악회</p>' +
-          '<h2 class="special__title"><a href="' + href + '">비가 오나 눈이 오나 객석을 채운 32년</a></h2>' +
-          '<p class="special__dek">1994년 신춘음악회로 시작해 1,300회를 넘긴 서초금요음악회. 비가 오나 눈이 오나 객석을 지켜온 구민들의 발걸음이 만든 32년의 무대. 12월 19일 오후 4시, 아트홀 645석은 이미 다 나갔습니다.</p>' +
-          '<p class="special__meta">2026. 12. 19(토) 16:00 · 서초문화예술회관 아트홀 · 전석 5,000원(서초구민 2,500원)</p>' +
+          '<p class="special__kicker">이번 호 특집 <span aria-hidden="true">·</span> 2026 연말 서울 빛 축제</p>' +
+          '<h2 class="special__title"><a href="' + href + '">한 해를 닫는 네 개의 빛</a></h2>' +
+          '<p class="special__dek">광화문광장의 서울라이트 광화문과 광화문 마켓, 청계천의 서울빛초롱축제, 동대문 DDP의 서울라이트 DDP. 서울 도심 네 곳이 12월 24일 크리스마스 이브에 함께 불을 켭니다. 모두 무료, 예약도 없습니다.</p>' +
+          '<p class="special__meta">2026. 12. 24. ~ 2027. 1. 31. · 광화문 · 청계천 · DDP · 네 곳 모두 무료</p>' +
           '<div class="special__actions">' +
             '<a class="special__cta" href="' + href + '">특집 기사 읽기 <span aria-hidden="true">→</span></a>' +
-            '<span class="special__tag">645석 전석 매진</span>' +
+            '<span class="special__tag">네 곳 모두 무료</span>' +
           '</div>' +
         '</div>' +
         '<figure class="special__fig">' +
-          '<a href="' + href + '"><img src="assets/hero-seocho-christmas.jpg" alt="눈 내린 겨울 풍경 속 크리스마스 트리와 선물 상자, 캐럴을 부르는 여섯 사람 — 2026 서초 송년음악회 포스터의 한 장면" width="1600" height="1100" loading="lazy" decoding="async"></a>' +
-          '<figcaption>사진 · 서초구청 제공</figcaption>' +
+          '<a href="' + href + '"><img src="assets/yearend-light-gwanghwamun.jpg" alt="광화문 미디어파사드와 빛줄기가 밤하늘로 퍼진 2026 서울라이트 광화문 야경" width="1200" height="675" loading="lazy" decoding="async"></a>' +
+          '<figcaption>사진, 서울시 제공</figcaption>' +
         '</figure>' +
       '</article>';
   }
@@ -2904,7 +2981,7 @@
         items = list.map(function (a, i) {
           return '<li><a class="toc__link" href="#/article/' + a.id + '">' +
             '<span class="toc__n">' + (i + 1) + '</span>' +
-            '<span class="toc__t">' + a.title +
+            '<span class="toc__t">' + listTitle(a) +
             (a.subtag ? ' <span class="toc__sub">' + a.subtag + '</span>' : '') +
             '</span></a></li>';
         }).join('');
@@ -2927,7 +3004,7 @@
       '</div>' +
       '<div class="toc">' + cols + '</div>' +
       '<p class="tocblock__foot">특집은 1면 위 특집 배너에 따로 모았습니다. ' +
-        '<a href="#/article/stage-seocho-christmas">이번 호 특집 — 서초 송년음악회 〈크리스마스 in 서초〉</a></p>' +
+        '<a href="#/article/stage-yearend-light-2026">이번 호 특집 — 한 해를 닫는 네 개의 빛, 2026 연말 서울 빛 축제</a></p>' +
       '</div>';
   }
 
@@ -2938,6 +3015,15 @@
       if (!el) return;
       var list = sectionCards(s.key);
       if (!list.length) { el.innerHTML = soonHTML(); return; }
+      /* 인물 — 창간 기념 연재 「문화예술 현장을 지키는 사람들」: 두 기사를 나란히 */
+      if (s.key === 'people' && list.length > 1) {
+        el.innerHTML = '<div class="peopleseries">' +
+          '<p class="peopleseries__head"><span class="peopleseries__label">창간 기념 인터뷰</span><span class="peopleseries__name">문화예술 현장을 지키는 사람들</span></p>' +
+          '<div class="peopleseries__grid">' +
+            list.map(function (a) { return cardHTML(a, { wide: true }); }).join('') +
+          '</div></div>';
+        return;
+      }
       var feat = list[0];
       var rest = list.slice(1);
       var mini = rest.map(function (a) { return cardHTML(a, {}); }).join('');
@@ -2957,7 +3043,7 @@
             return '<li class="secindex__item"><a class="secindex__link" href="#/article/' + a.id + '">' +
               '<span class="secindex__n">' + (i + 1) + '</span>' +
               '<span class="secindex__body">' +
-                '<span class="secindex__title">' + a.title + '</span>' +
+                '<span class="secindex__title">' + listTitle(a) + '</span>' +
                 '<span class="secindex__dek">' + a.dek + '</span>' +
               '</span>' +
               '<span class="secindex__meta">' +
@@ -2989,7 +3075,7 @@
   }
 
   function renderHome() {
-    /* 00 · 1면 특집 배너 — 2026 서초 송년음악회 (특집은 섹션 대신 배너로 유지) */
+    /* 00 · 1면 특집 배너 — 2026 연말 서울 빛 축제 (특집은 섹션 대신 배너로 유지) */
     renderSpecial();
     /* 01 · 지면 목차 — 이번 호 전체 기사 */
     if (tocBlock) tocBlock.innerHTML = tocHTML();
