@@ -1881,34 +1881,6 @@
 
   var ARTICLES = [
     {
-      id: 'people-anhuijeong-20261218',
-      card: "assets/card-interview-anhuijeong.jpg?v=20261218-rot",
-      cat: 'people',
-      catLabel: '인물',
-      subtag: '레드클래식 안희정 대표',
-      corner: '문화예술 현장을 지키는 사람들',
-      sample: false,
-      title: "“익숙한 소재로, 익숙하지 않은 이야기” — 레드클래식 안희정 대표",
-      dek: "2026 공연봄날에 지원한 253개 작품 가운데 선정된 〈화이트 라이 크리스마스〉. 레드클래식 측에 따르면 소월아트홀에서 여섯 차례 공연 모두 객석을 가득 채우며 약 3,000명의 관객을 만났다. 그 무대를 기획·제작한 레드클래식의 안희정 대표를 서면으로 만났다.",
-      reporter: '정리 · 시선마루 편집부',
-      date: '2026-12-18',
-      dateLabel: '2026. 12. 18.',
-      readMin: 7,
-      summary: [
-        "2026 공연봄날에 지원한 253개 작품 가운데 선정된 〈화이트 라이 크리스마스〉. 레드클래식 측에 따르면 소월아트홀에서 여섯 차례 공연 모두 객석을 가득 채우며 약 3,000명의 관객을 만났다. 레드클래식은 올해로 네 번째 공연봄날을 함께했다.",
-        "레드클래식은 클래식 음악의 정통성을 기반으로 연극·뮤지컬·무용·미디어아트와 장르의 경계를 넘는 공연예술 기획·제작 단체다. 슬로건은 ‘Taste the Arts’다.",
-        "안희정 대표는 내년에 어린이 음악극 등 기존 창작 레퍼토리의 완성도를 높이고, 2027년 베토벤 서거 200주년을 맞아 그의 음악과 삶을 조명하는 공연을 구상하고 있다고 말했다.",
-      ],
-      photo: "assets/interview-anhuijeong-profile.jpg?v=20261218-rot",
-      ogImage: "assets/interview-anhuijeong-profile.jpg",
-      alt: "짙은 검정 배경 앞에서 검은색 민소매 터틀넥을 입고 환하게 웃고 있는 레드클래식 안희정 대표의 프로필 사진",
-      caption: "레드클래식 안희정 대표.",
-      credit: "사진 · 레드클래식 제공",
-      figureHTML: "<figure class=\"article__figure article__figure--ivhero\"><div class=\"ivhero\"><div class=\"ivhero__text\"><p class=\"ivhero__kicker\">문화예술 현장을 지키는 사람들 <span aria-hidden=\"true\">—</span> ①</p><span class=\"ivhero__rule\" aria-hidden=\"true\"></span><p class=\"ivhero__name\">안희정</p><p class=\"ivhero__role\">레드클래식 대표<span>〈화이트 라이 크리스마스〉 기획·제작</span></p></div><div class=\"ivhero__photo\"><img src=\"assets/interview-anhuijeong-profile.jpg?v=20261218-rot\" alt=\"짙은 검정 배경 앞에서 검은색 민소매 터틀넥을 입고 환하게 웃고 있는 레드클래식 안희정 대표의 프로필 사진\" width=\"1000\" height=\"1500\"></div></div><figcaption><span class=\"cap\">레드클래식 안희정 대표.</span> <span class=\"credit\">사진 · 레드클래식 제공</span></figcaption></figure>",
-      body: INTERVIEW_ANHUIJEONG_BODY
-    },
-
-    {
       id: 'people-komabook-20261223',
       card: 'assets/interview-komabook-05.jpg',
       cat: 'people',
@@ -1935,6 +1907,34 @@
       credit: '사진 · 책방 꼬마 KOMA 제공',
       figureHTML: '<figure class="article__figure article__figure--ivhero"><div class="ivhero"><div class="ivhero__text"><p class="ivhero__kicker">문화예술 현장을 지키는 사람들 <span aria-hidden="true">—</span> ②</p><span class="ivhero__rule" aria-hidden="true"></span><p class="ivhero__name">책방 꼬마 KOMA</p><p class="ivhero__role">나리·토토 책방지기<span>홍제동 유니버설 그림책방</span></p></div><div class="ivhero__photo"><img src="assets/interview-komabook-01.jpg" alt="책방 꼬마 문 앞에 나란히 선 책방지기 나리와 토토 — 간판 ‘책방 꼬마’와 나무 창틀, 문 앞 계단의 레고 경사로가 보인다" width="1200" height="1600"></div></div><figcaption><span class="cap">책방 꼬마 문 앞에 나란히 선 책방지기 나리와 토토.</span> <span class="credit">사진 · 책방 꼬마 KOMA 제공</span></figcaption></figure>',
       body: INTERVIEW_KOMABOOK_BODY
+    },
+
+    {
+      id: 'people-anhuijeong-20261218',
+      card: "assets/card-interview-anhuijeong.jpg?v=20261218-rot",
+      cat: 'people',
+      catLabel: '인물',
+      subtag: '레드클래식 안희정 대표',
+      corner: '문화예술 현장을 지키는 사람들',
+      sample: false,
+      title: "“익숙한 소재로, 익숙하지 않은 이야기” — 레드클래식 안희정 대표",
+      dek: "2026 공연봄날에 지원한 253개 작품 가운데 선정된 〈화이트 라이 크리스마스〉. 레드클래식 측에 따르면 소월아트홀에서 여섯 차례 공연 모두 객석을 가득 채우며 약 3,000명의 관객을 만났다. 그 무대를 기획·제작한 레드클래식의 안희정 대표를 서면으로 만났다.",
+      reporter: '정리 · 시선마루 편집부',
+      date: '2026-12-18',
+      dateLabel: '2026. 12. 18.',
+      readMin: 7,
+      summary: [
+        "2026 공연봄날에 지원한 253개 작품 가운데 선정된 〈화이트 라이 크리스마스〉. 레드클래식 측에 따르면 소월아트홀에서 여섯 차례 공연 모두 객석을 가득 채우며 약 3,000명의 관객을 만났다. 레드클래식은 올해로 네 번째 공연봄날을 함께했다.",
+        "레드클래식은 클래식 음악의 정통성을 기반으로 연극·뮤지컬·무용·미디어아트와 장르의 경계를 넘는 공연예술 기획·제작 단체다. 슬로건은 ‘Taste the Arts’다.",
+        "안희정 대표는 내년에 어린이 음악극 등 기존 창작 레퍼토리의 완성도를 높이고, 2027년 베토벤 서거 200주년을 맞아 그의 음악과 삶을 조명하는 공연을 구상하고 있다고 말했다.",
+      ],
+      photo: "assets/interview-anhuijeong-profile.jpg?v=20261218-rot",
+      ogImage: "assets/interview-anhuijeong-profile.jpg",
+      alt: "짙은 검정 배경 앞에서 검은색 민소매 터틀넥을 입고 환하게 웃고 있는 레드클래식 안희정 대표의 프로필 사진",
+      caption: "레드클래식 안희정 대표.",
+      credit: "사진 · 레드클래식 제공",
+      figureHTML: "<figure class=\"article__figure article__figure--ivhero\"><div class=\"ivhero\"><div class=\"ivhero__text\"><p class=\"ivhero__kicker\">문화예술 현장을 지키는 사람들 <span aria-hidden=\"true\">—</span> ①</p><span class=\"ivhero__rule\" aria-hidden=\"true\"></span><p class=\"ivhero__name\">안희정</p><p class=\"ivhero__role\">레드클래식 대표<span>〈화이트 라이 크리스마스〉 기획·제작</span></p></div><div class=\"ivhero__photo\"><img src=\"assets/interview-anhuijeong-profile.jpg?v=20261218-rot\" alt=\"짙은 검정 배경 앞에서 검은색 민소매 터틀넥을 입고 환하게 웃고 있는 레드클래식 안희정 대표의 프로필 사진\" width=\"1000\" height=\"1500\"></div></div><figcaption><span class=\"cap\">레드클래식 안희정 대표.</span> <span class=\"credit\">사진 · 레드클래식 제공</span></figcaption></figure>",
+      body: INTERVIEW_ANHUIJEONG_BODY
     },
 
     {
@@ -2391,18 +2391,18 @@
      ========================================================= */
   var HERO = [
     {
-      id: 'people-anhuijeong-20261218',
-      href: '#/article/people-anhuijeong-20261218',
-      label: '“익숙한 소재로, 익숙하지 않은 이야기” — 레드클래식 안희정 대표',
+      id: 'people-komabook-20261223',
+      href: '#/article/people-komabook-20261223',
+      label: '“자기 방식으로 책을 만나고, 자신의 목소리로 세상을 바꾸는 동네” — 책방 꼬마 KOMA',
       kicker: '인물 · 문화예술 현장을 지키는 사람들',
-      titleHTML: '“익숙한 소재로,<br>익숙하지 않은 이야기”',
-      dek: '2026 공연봄날에 지원한 253개 작품 가운데 선정된 〈화이트 라이 크리스마스〉. 레드클래식 측에 따르면 소월아트홀에서 여섯 차례 공연 모두 객석을 가득 채우며 약 3,000명의 관객을 만났다. 그 무대를 기획·제작한 레드클래식의 안희정 대표를 서면으로 만났다.',
-      by: '2026. 12. 18. · 시선마루 편집부',
+      titleHTML: '“자기 방식으로 책을 만나고,<br>자신의 목소리로 세상을 바꾸는 동네”',
+      dek: '홍제동 골목 8평, 장애·비장애 어린이 자문위원 10명과 레고 브릭 경사로 ‘경꾸’로 문을 연 그림책방. 책방지기 나리와 토토를 서면으로 만났습니다.',
+      by: '2026. 12. 23. · 시선마루 편집부',
       cta: '인터뷰 읽기',
-      img: 'assets/card-interview-anhuijeong.jpg?v=20261218-rot',
-      alt: '짙은 검정 배경 앞에서 검은색 민소매 터틀넥을 입고 환하게 웃고 있는 레드클래식 안희정 대표의 프로필 사진',
-      badge: '인물 · 안희정 대표',
-      bg: '#f3ece7', ink: '#6b3b2a'
+      img: 'assets/interview-komabook-05.jpg',
+      alt: '책방 꼬마 유리창 앞에 나란히 선 책방지기 나리와 토토',
+      badge: '인물 · 책방 꼬마 KOMA',
+      bg: '#f2f0e4', ink: '#4a5a2f'
     },
 
     {
