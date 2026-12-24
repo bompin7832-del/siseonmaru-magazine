@@ -68,20 +68,30 @@
     font-family: 'Noto Serif KR', serif;
     font-weight: 700; font-size: 1.08rem; letter-spacing: -0.02em;
     display: flex; align-items: center; gap: 8px;
+    white-space: nowrap; flex-shrink: 0;
   }
   .brand__badge {
     font-family: 'Pretendard Variable', sans-serif;
     font-size: 0.72rem; font-weight: 700;
     padding: 2px 8px; border-radius: 999px;
     background: #fcebe9; color: var(--xmas-red);
+    white-space: nowrap;
   }
-  .topbar__actions { display: flex; align-items: center; gap: 8px; }
+  .topbar__actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
   .btn {
     display: inline-flex; align-items: center; gap: 6px;
     padding: 7px 13px; border-radius: 999px;
     font-size: 0.84rem; font-weight: 600;
     border: 1px solid var(--line); background: var(--paper); color: var(--ink);
     cursor: pointer; transition: background .15s, border-color .15s;
+    white-space: nowrap;
+  }
+  @media (max-width: 640px) {
+    .topbar__in { padding: 10px 12px; gap: 6px; }
+    .brand { font-size: 0.95rem; gap: 5px; }
+    .brand__badge { font-size: 0.66rem; padding: 2px 6px; }
+    .topbar__actions { gap: 5px; }
+    .btn { padding: 5px 9px; font-size: 0.75rem; }
   }
   .btn:hover { background: var(--paper2); }
   .btn--primary {
@@ -499,7 +509,7 @@
   ];
 
   var activeCat = 'all';
-  var activeId = 1;
+  var activeId = null;
 
   var pinLayer = document.getElementById('pinLayer');
   var cardList = document.getElementById('cardList');
@@ -510,8 +520,8 @@
     var filtered = SPOTS.filter(function (s) {
       return activeCat === 'all' || s.cat === activeCat;
     });
-    if (!filtered.some(function (s) { return s.id === activeId; }) && filtered.length) {
-      activeId = filtered[0].id;
+    if (activeId !== null && !filtered.some(function (s) { return s.id === activeId; })) {
+      activeId = null;
     }
 
     // SVG pins
@@ -530,13 +540,17 @@
       );
     }).join('');
 
-    // Selected detail banner under map
-    var cur = SPOTS.find(function (s) { return s.id === activeId; }) || filtered[0];
+    // Selected detail banner under map (shown only when a pin or card is clicked)
+    var cur = activeId !== null ? SPOTS.find(function (s) { return s.id === activeId; }) : null;
     if (cur) {
+      detailBanner.style.display = '';
       detailBanner.innerHTML =
-        '<div class="detail-banner__top">' +
-          '<span class="detail-banner__cat" style="background:' + cur.color + '">' + cur.id + '번 · ' + cur.catLabel + '</span>' +
-          '<span style="font-size:0.8rem;color:#6b6257;">' + cur.area + '</span>' +
+        '<div class="detail-banner__top" style="justify-content:space-between;">' +
+          '<div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">' +
+            '<span class="detail-banner__cat" style="background:' + cur.color + '">' + cur.id + '번 · ' + cur.catLabel + '</span>' +
+            '<span style="font-size:0.8rem;color:#6b6257;">' + cur.area + '</span>' +
+          '</div>' +
+          '<button type="button" id="closeDetailBtn" aria-label="상세 닫기" style="border:1px solid rgba(29,27,24,.14);background:#fff;border-radius:999px;padding:2px 9px;font-size:0.78rem;cursor:pointer;color:#5b5348;">닫기 ×</button>' +
         '</div>' +
         '<h2 class="detail-banner__title">' + cur.title + '</h2>' +
         '<p class="detail-banner__info"><strong>오늘 운영</strong> ' + cur.hours + ' · <strong>요금</strong> ' + cur.fee + '</p>' +
@@ -546,6 +560,16 @@
           (cur.articleUrl ? '<a class="spot__link" href="' + cur.articleUrl + '" target="_top">시선마루 기사 읽기 →</a>' : '') +
           (cur.officialUrl ? '<a class="spot__link" href="' + cur.officialUrl + '" target="_blank" rel="noopener">공식 안내 ↗</a>' : '') +
         '</div>';
+      var closeBtn = document.getElementById('closeDetailBtn');
+      if (closeBtn) {
+        closeBtn.addEventListener('click', function () {
+          activeId = null;
+          render();
+        });
+      }
+    } else {
+      detailBanner.style.display = 'none';
+      detailBanner.innerHTML = '';
     }
 
     // Cards
