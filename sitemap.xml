@@ -13,6 +13,12 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://siseonmaru.com/article/movie-winter-10-20261226/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://siseonmaru.com/article/stage-weekend-2026-12-26/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
@@ -31,14 +37,14 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://siseonmaru.com/article/people-anhuijeong-20261218/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <loc>https://siseonmaru.com/article/people-komabook-20261223/</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://siseonmaru.com/article/people-komabook-20261223/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <loc>https://siseonmaru.com/article/people-anhuijeong-20261218/</loc>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -116,13 +122,13 @@
   </url>
   <url>
     <loc>https://siseonmaru.com/museum-map/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://siseonmaru.com/subway-map/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

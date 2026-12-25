@@ -118,8 +118,9 @@
   <nav class="sitenav" aria-label="지면과 상설 지도">
     <div class="wrap sitenav__row">
       <div class="tabs" role="tablist" aria-label="기사 섹션">
-        <button class="tab" type="button" role="tab" id="tab-all" data-cat="all" aria-selected="true" aria-controls="articleGrid" tabindex="0">전체 <span class="tab__n" data-count="all">17</span></button>
+        <button class="tab" type="button" role="tab" id="tab-all" data-cat="all" aria-selected="true" aria-controls="articleGrid" tabindex="0">전체 <span class="tab__n" data-count="all">18</span></button>
         <button class="tab" type="button" role="tab" id="tab-stage" data-cat="stage" aria-selected="false" aria-controls="articleGrid" tabindex="-1">공연·전시 <span class="tab__n" data-count="stage">6</span></button>
+        <button class="tab" type="button" role="tab" id="tab-movie" data-cat="movie" aria-selected="false" aria-controls="articleGrid" tabindex="-1">영화 <span class="tab__n" data-count="movie">1</span></button>
         <button class="tab" type="button" role="tab" id="tab-space" data-cat="space" aria-selected="false" aria-controls="articleGrid" tabindex="-1">공간·체험 <span class="tab__n" data-count="space">4</span></button>
         <button class="tab" type="button" role="tab" id="tab-travel" data-cat="travel" aria-selected="false" aria-controls="articleGrid" tabindex="-1">여행·일상 <span class="tab__n" data-count="travel">1</span></button>
         <button class="tab" type="button" role="tab" id="tab-people" data-cat="people" aria-selected="false" aria-controls="articleGrid" tabindex="-1">인물 <span class="tab__n" data-count="people">2</span></button>
@@ -141,7 +142,7 @@
     <div class="wrap">
       <div class="listview__head">
         <h2 class="listview__title" id="latestTitle">이번 호 지면</h2>
-        <p class="listview__status" id="filterStatus" aria-live="polite">전체 17편</p>
+        <p class="listview__status" id="filterStatus" aria-live="polite">전체 18편</p>
       </div>
       <div class="cardgrid" id="articleGrid" role="tabpanel" aria-labelledby="tab-all"></div>
       <p class="empty" id="emptyState" hidden>이 카테고리에 아직 발행된 기사가 없습니다.</p>
@@ -156,7 +157,7 @@
     <div class="wrap">
       <div class="listview__head">
         <h2 class="listview__title" id="sectionsTitle">섹션별 전체 목록</h2>
-        <p class="listview__status">5개 섹션 · 전체 17편 — 섹션 이름을 누르면 그 지면만 모아 봅니다.</p>
+        <p class="listview__status">6개 섹션 · 전체 18편 — 섹션 이름을 누르면 그 지면만 모아 봅니다.</p>
       </div>
       <div id="sectionsIndex"></div>
       <p class="secindex__back"><a href="#/">1면으로 돌아가기</a></p>
@@ -255,8 +256,23 @@
       </div>
     </section>
 
+    <!-- 3-1 · 영화 -->
+    <section class="block" id="block-movie" aria-labelledby="blockMovieTitle">
+      <div class="wrap">
+        <div class="block__head">
+          <h2 class="block__title" id="blockMovieTitle">
+            <a href="#/category/movie">영화</a>
+            <span class="block__chev" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 18 18"><path d="M6.5 3.5L12 9l-5.5 5.5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </h2>
+          <p class="block__sub">겨울방학에 아이와 앉아 볼 영화 — 편집인이 고른 열 편</p>
+          <a class="block__more" href="#/category/movie">영화 1편 <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="block__body" id="sec-movie"></div>
+      </div>
+    </section>
+
     <!-- 4 · 공간·체험 -->
-    <section class="block" id="block-space" aria-labelledby="blockSpaceTitle">
+    <section class="block block--tint" id="block-space" aria-labelledby="blockSpaceTitle">
       <div class="wrap">
         <div class="block__head">
           <h2 class="block__title" id="blockSpaceTitle">
@@ -271,7 +287,7 @@
     </section>
 
     <!-- 5 · 여행·일상 (기차여행) -->
-    <section class="block block--tint" id="block-travel" aria-labelledby="blockTravelTitle">
+    <section class="block" id="block-travel" aria-labelledby="blockTravelTitle">
       <div class="wrap">
         <div class="block__head">
           <h2 class="block__title" id="blockTravelTitle">
@@ -286,7 +302,7 @@
     </section>
 
     <!-- 6 · 인물 -->
-    <section class="block" id="block-people" aria-labelledby="blockPeopleTitle">
+    <section class="block block--tint" id="block-people" aria-labelledby="blockPeopleTitle">
       <div class="wrap">
         <div class="block__head">
           <h2 class="block__title" id="blockPeopleTitle">
@@ -301,7 +317,7 @@
     </section>
 
     <!-- 7 · 시선마루 칼럼 -->
-    <section class="block block--tint" id="block-column" aria-labelledby="blockColumnTitle">
+    <section class="block" id="block-column" aria-labelledby="blockColumnTitle">
       <div class="wrap">
         <div class="block__head">
           <h2 class="block__title" id="blockColumnTitle">
@@ -432,6 +448,7 @@
         <h3 class="footer__title">지면</h3>
         <ul class="footer__links">
           <li><a href="#/category/stage" data-cat-link="stage">공연·전시</a></li>
+          <li><a href="#/category/movie" data-cat-link="movie">영화</a></li>
           <li><a href="#/category/space" data-cat-link="space">공간·체험</a></li>
           <li><a href="#/category/travel" data-cat-link="travel">여행·일상</a></li>
           <li><a href="#/category/people" data-cat-link="people">인물</a></li>
@@ -536,6 +553,6 @@
   </div>
 </dialog>
 
-<script src="app.js?v=20261226-weekend1"></script>
+<script src="app.js?v=20261226-movie1"></script>
 </body>
 </html>

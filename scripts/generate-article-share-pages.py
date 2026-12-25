@@ -369,7 +369,7 @@ def to_url(path: str, site: str) -> str:
 # 3. 본문·요약·출처 — 정적 HTML 에 그대로 넣을 조각
 # ---------------------------------------------------------------------------
 
-ASSET_RE = re.compile(r'(src|href)="(assets/[^"]*)"')
+ASSET_RE = re.compile(r'(src|href|poster)="(assets/[^"]*)"')
 MAP_RE = re.compile(r'href="(museum-map/|subway-map/)"')
 
 
@@ -691,12 +691,16 @@ def build_page(article: dict, site: str, root: Path) -> str:
 SITEMAP_HEAD = ('<?xml version="1.0" encoding="UTF-8"?>\n'
                 '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
 MAP_PAGES = [("museum-map/", "2026-12-15"), ("subway-map/", "2026-12-15")]
+# 상설 지도와 별도로 손으로 올린 단일 페이지 — sitemap 재생성 때 빠지지 않게 함께 적는다
+EXTRA_PAGES = [("christmas-map/", "2026-12-25", "0.9", "daily")]
 
 
 def build_sitemap(articles: list[dict], site: str) -> str:
     dates = [a.get("date") for a in articles if a.get("date")]
     latest = max(dates) if dates else "2026-12-14"
     rows = [(f"{site}/", latest, "1.0", "daily")]
+    for path, lastmod, priority, freq in EXTRA_PAGES:
+        rows.append((f"{site}/{path}", lastmod, priority, freq))
     for a in articles:
         rows.append((f"{site}/article/{a['id']}/", a.get("updated") or a.get("date") or latest, "0.7", "monthly"))
     for path, lastmod in MAP_PAGES:
