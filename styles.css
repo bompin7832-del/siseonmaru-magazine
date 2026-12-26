@@ -26,6 +26,7 @@
 
   /* 지면별 색 — 배지 글자색으로만 은은하게 */
   --cat-column: #c2412c;
+  --cat-education: #5b46b8;
   --cat-event: #2b5cb8;
   --cat-travel: #2c7a5a;
   --cat-info: #a9741a;
@@ -208,6 +209,7 @@ ul, ol { padding: 0; list-style: none; }
   font-size: .7rem; font-weight: 700; letter-spacing: -.005em; white-space: nowrap;
 }
 .cat--column { background: rgba(194, 65, 44, .10); color: var(--cat-column); }
+.cat--education { background: rgba(91, 70, 184, .10); color: var(--cat-education); }
 .cat--event { background: rgba(43, 92, 184, .10); color: var(--cat-event); }
 .cat--travel { background: rgba(44, 122, 90, .11); color: var(--cat-travel); }
 .cat--info { background: rgba(169, 116, 26, .12); color: var(--cat-info); }
@@ -407,6 +409,7 @@ ul, ol { padding: 0; list-style: none; }
 .card__link:hover .card__media img { transform: scale(1.045); }
 .card__cat { margin-top: 13px; font-size: .73rem; font-weight: 700; letter-spacing: -.005em; color: var(--ink-3); }
 .card__cat--column { color: var(--cat-column); }
+.card__cat--education { color: var(--cat-education); }
 .card__cat--event { color: var(--cat-event); }
 .card__cat--travel { color: var(--cat-travel); }
 .card__cat--info { color: var(--cat-info); }
@@ -1380,6 +1383,7 @@ mark.hit { background: #ffe1b8; color: var(--ink); border-radius: 3px; padding: 
   font-size: .68rem; font-weight: 700;
 }
 .reader__cat.cat--event { background: rgba(43, 92, 184, .10); color: var(--cat-event); }
+.reader__cat.cat--education { background: rgba(91, 70, 184, .10); color: var(--cat-education); }
 .reader__cat.cat--travel { background: rgba(44, 122, 90, .11); color: var(--cat-travel); }
 .reader__cat.cat--info { background: rgba(169, 116, 26, .12); color: var(--cat-info); }
 .reader__close {

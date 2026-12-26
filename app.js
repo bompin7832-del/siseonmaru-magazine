@@ -7,7 +7,7 @@
 (function () {
   'use strict';
 
-  /* 6개 섹션 체계 (2026-12-18 개편 · 2026-12-26 영화 섹션 추가) */
+  /* 7개 섹션 체계 (2026-12-18 개편 · 2026-12-26 영화·교육 섹션 추가) */
   var CAT_LABEL = {
     all: '전체',
     stage: '공연·전시',
@@ -15,11 +15,12 @@
     space: '공간·체험',
     travel: '여행·일상',
     people: '인물',
+    education: '교육',
     column: '칼럼'
   };
 
   /* 지면 순서 — 탭과 같은 차례를 씁니다 */
-  var CAT_ORDER = ['stage', 'movie', 'space', 'travel', 'people', 'column'];
+  var CAT_ORDER = ['stage', 'movie', 'space', 'travel', 'people', 'education', 'column'];
 
   /* 지난 주소(#/category/info·event 등)로 들어온 독자를 새 섹션으로 이어 줍니다 */
   var LEGACY_CAT = {
@@ -1918,9 +1919,10 @@
     {
       id: 'column-kids-books-20261226',
       card: 'assets/kids-books-20261226-lead.jpg',
-      cat: 'column',
-      catLabel: '칼럼',
+      cat: 'education',
+      catLabel: '교육',
       subtag: '겨울방학 특집 · 그림책 10선',
+      isColumn: true,   /* 교육 섹션으로 옮겨도 칼럼 요약(형광펜) 모양은 유지 */
       sample: false,
       title: '학교 가기 전, 아이와 펼칠 그림책 열 권',
       dek: '편집인이 고른 열 권 — 기차 한 대에서 시작해, 알 속에서 나오는 아이의 이야기까지',
@@ -2305,9 +2307,10 @@
       id: 'column-ai-reading',
       card: 'assets/card-column-ai-reading.jpg',
       thumb: 'assets/rail-ai-reading.jpg',
-      cat: 'column',
-      catLabel: '칼럼',
+      cat: 'education',
+      catLabel: '교육',
       subtag: '독서·글쓰기',
+      isColumn: true,   /* 교육 섹션으로 옮겨도 칼럼 요약(형광펜) 모양은 유지 */
       sample: false,
       title: '요약은 결론을 주지만, 읽기는 질문을 남깁니다',
       dek: 'AI가 줄거리를 정리해 주는 시대, 아이에게 남겨야 할 것은 요약이 아니라 질문입니다. AI를 읽기의 대신이 아니라 대화 상대로 쓰는 법과 하루 15분 루틴을 정리했습니다.',
@@ -2692,8 +2695,8 @@
   ];
 
   /* ---------------------------------------------------------
-     6개 섹션 배치 — 2026-12-18 개편, 2026-12-26 영화 섹션 추가
-     공연·전시 / 영화 / 공간·체험 / 여행·일상 / 인물 / 칼럼
+     7개 섹션 배치 — 2026-12-18 개편, 2026-12-26 영화·교육 섹션 추가
+     공연·전시 / 영화 / 공간·체험 / 여행·일상 / 인물 / 교육 / 칼럼
      (특집 기사는 1면 상단 특집 배너로 따로 유지합니다)
      --------------------------------------------------------- */
   var SECTION_INFO = [
@@ -2702,6 +2705,7 @@
     { key: 'space', label: '공간·체험', desc: '머물고 만져 보는 곳 — 체험관·문화공간' },
     { key: 'travel', label: '여행·일상', desc: '기차 타고 떠나는 겨울 여행 — 창밖의 풍경을 따라' },
     { key: 'people', label: '인물', desc: '문화예술 현장을 지키는 사람들' },
+    { key: 'education', label: '교육', desc: '아이와 함께 자라는 시간 — 독서·글쓰기·추천도서' },
     { key: 'column', label: '칼럼', desc: '발행인의 시선 — 창간사와 책 이야기' }
   ];
 
@@ -2723,9 +2727,9 @@
     'stage-winter-trains': 'travel',
     'changgan': 'column',
     'stage-kid-with-bike': 'movie',
-    'column-ai-reading': 'column',
+    'column-ai-reading': 'education',
     'column-doggy-poop': 'column',
-    'column-kids-books-20261226': 'column'
+    'column-kids-books-20261226': 'education'
   };
 
   ARTICLES.forEach(function (a) {
@@ -3229,7 +3233,7 @@
       '<div class="tocblock__head">' +
         '<p class="tocblock__kicker">이번 호 한눈에</p>' +
         '<h2 class="tocblock__title" id="tocTitle">지면 목차</h2>' +
-        '<p class="tocblock__sub">6개 섹션 ' + total + '편 — 제목을 누르면 그 기사로 바로 갑니다.</p>' +
+        '<p class="tocblock__sub">' + SECTION_INFO.length + '개 섹션 ' + total + '편 — 제목을 누르면 그 기사로 바로 갑니다.</p>' +
         '<a class="tocblock__all" href="#/sections">섹션별 전체 목록 <span aria-hidden="true">→</span></a>' +
       '</div>' +
       '<div class="toc">' + cols + '</div>' +

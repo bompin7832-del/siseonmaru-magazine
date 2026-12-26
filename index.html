@@ -13,7 +13,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>시선마루 · 문화예술정보지</title>
 <meta name="naver-site-verification" content="7eb4ed76ecca128b3edd7b0bc48f676e7303caca" />
-<meta name="description" content="문화예술정보지 시선마루는 학교와 도서관에서 창작자와 관객을 잇는 문화예술기획 브랜드 시선마루가 발행하는 문화예술정보지입니다. 공연·전시, 영화, 공간·체험, 여행·일상, 인물, 칼럼 여섯 섹션으로 이번 호를 엽니다.">
+<meta name="description" content="문화예술정보지 시선마루는 학교와 도서관에서 창작자와 관객을 잇는 문화예술기획 브랜드 시선마루가 발행하는 문화예술정보지입니다. 공연·전시, 영화, 공간·체험, 여행·일상, 인물, 교육, 칼럼 일곱 섹션으로 이번 호를 엽니다.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://siseonmaru.com/">
 <meta name="theme-color" content="#ffffff">
@@ -36,7 +36,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;600;700&display=swap">
-<link rel="stylesheet" href="styles.css?v=20261226-kidsbooks1">
+<link rel="stylesheet" href="styles.css?v=20261226-education1">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -124,7 +124,8 @@
         <button class="tab" type="button" role="tab" id="tab-space" data-cat="space" aria-selected="false" aria-controls="articleGrid" tabindex="-1">공간·체험 <span class="tab__n" data-count="space">4</span></button>
         <button class="tab" type="button" role="tab" id="tab-travel" data-cat="travel" aria-selected="false" aria-controls="articleGrid" tabindex="-1">여행·일상 <span class="tab__n" data-count="travel">1</span></button>
         <button class="tab" type="button" role="tab" id="tab-people" data-cat="people" aria-selected="false" aria-controls="articleGrid" tabindex="-1">인물 <span class="tab__n" data-count="people">2</span></button>
-        <button class="tab" type="button" role="tab" id="tab-column" data-cat="column" aria-selected="false" aria-controls="articleGrid" tabindex="-1">칼럼 <span class="tab__n" data-count="column">4</span></button>
+        <button class="tab" type="button" role="tab" id="tab-education" data-cat="education" aria-selected="false" aria-controls="articleGrid" tabindex="-1">교육 <span class="tab__n" data-count="education">2</span></button>
+        <button class="tab" type="button" role="tab" id="tab-column" data-cat="column" aria-selected="false" aria-controls="articleGrid" tabindex="-1">칼럼 <span class="tab__n" data-count="column">2</span></button>
       </div>
       <div class="mapnav" role="group" aria-label="상설 코너 지도와 섹션 목록">
         <a class="mapnav__link mapnav__link--index" href="#/sections">섹션 전체 목록 <span class="mapnav__arrow" aria-hidden="true">☰</span></a>
@@ -157,7 +158,7 @@
     <div class="wrap">
       <div class="listview__head">
         <h2 class="listview__title" id="sectionsTitle">섹션별 전체 목록</h2>
-        <p class="listview__status">6개 섹션 · 전체 20편 — 섹션 이름을 누르면 그 지면만 모아 봅니다.</p>
+        <p class="listview__status">7개 섹션 · 전체 20편 — 섹션 이름을 누르면 그 지면만 모아 봅니다.</p>
       </div>
       <div id="sectionsIndex"></div>
       <p class="secindex__back"><a href="#/">1면으로 돌아가기</a></p>
@@ -316,8 +317,23 @@
       </div>
     </section>
 
+    <!-- 6-1 · 교육 -->
+    <section class="block" id="block-education" aria-labelledby="blockEducationTitle">
+      <div class="wrap">
+        <div class="block__head">
+          <h2 class="block__title" id="blockEducationTitle">
+            <a href="#/category/education">교육</a>
+            <span class="block__chev" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 18 18"><path d="M6.5 3.5L12 9l-5.5 5.5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </h2>
+          <p class="block__sub">아이와 함께 자라는 시간 — 독서·글쓰기·추천도서</p>
+          <a class="block__more" href="#/category/education">교육 2편 <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="block__body" id="sec-education"></div>
+      </div>
+    </section>
+
     <!-- 7 · 시선마루 칼럼 -->
-    <section class="block" id="block-column" aria-labelledby="blockColumnTitle">
+    <section class="block block--tint" id="block-column" aria-labelledby="blockColumnTitle">
       <div class="wrap">
         <div class="block__head">
           <h2 class="block__title" id="blockColumnTitle">
@@ -325,7 +341,7 @@
             <span class="block__chev" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 18 18"><path d="M6.5 3.5L12 9l-5.5 5.5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
           </h2>
           <p class="block__sub">발행인의 시선 — 창간사와 책 이야기</p>
-          <a class="block__more" href="#/category/column">칼럼 4편 <span aria-hidden="true">→</span></a>
+          <a class="block__more" href="#/category/column">칼럼 2편 <span aria-hidden="true">→</span></a>
         </div>
         <div class="block__body" id="sec-column"></div>
       </div>
@@ -452,6 +468,7 @@
           <li><a href="#/category/space" data-cat-link="space">공간·체험</a></li>
           <li><a href="#/category/travel" data-cat-link="travel">여행·일상</a></li>
           <li><a href="#/category/people" data-cat-link="people">인물</a></li>
+          <li><a href="#/category/education" data-cat-link="education">교육</a></li>
           <li><a href="#/category/column" data-cat-link="column">칼럼</a></li>
           <li><a href="#/sections">섹션 전체 목록</a></li>
           <li><a href="#reporter">독자 투고</a></li>
@@ -553,6 +570,6 @@
   </div>
 </dialog>
 
-<script src="app.js?v=20261226-kidsbooks1"></script>
+<script src="app.js?v=20261226-education1"></script>
 </body>
 </html>
