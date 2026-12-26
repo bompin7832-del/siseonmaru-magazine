@@ -2426,3 +2426,30 @@ mark.hl {
   .article__body table.overview--books tbody tr:last-child td,
   .article__body table.overview--books tbody tr:last-child th { border-bottom: 0; }
 }
+
+/* ---------- 2026-12-26 칼럼 「학교 가기 전, 아이와 펼칠 그림책 열 권」 — 책별 공식 표지 ---------- */
+/* 책 소개 머리: 왼쪽에 표지(비율 그대로, 잘라 내지 않음), 오른쪽에 서지 상자 */
+.article__body .book {
+  display: grid; grid-template-columns: minmax(0, 212px) minmax(0, 1fr);
+  gap: clamp(16px, 2.4vw, 26px); align-items: center;
+  margin: 2px 0 1.7em;
+}
+.article__body .book-cover { margin: 0; }
+.article__body .book-cover img {
+  display: block; width: 100%; height: auto;
+  aspect-ratio: auto; object-fit: contain;
+  border: 1px solid var(--line); border-radius: 6px;
+  background: var(--paper-2);
+  box-shadow: 0 8px 20px -12px rgba(20, 18, 15, .35);
+}
+.article__body .book-cover figcaption {
+  margin-top: 7px; padding: 0; border: 0;
+  font-family: var(--sans); font-size: .7rem; line-height: 1.5;
+  letter-spacing: .01em; color: var(--ink-3); text-align: center;
+}
+.article__body .book .spec { margin: 0; }
+@media (max-width: 640px) {
+  .article__body .book { grid-template-columns: minmax(0, 1fr); gap: 12px; margin-bottom: 1.5em; }
+  .article__body .book-cover { width: min(58%, 210px); margin: 0 auto; }
+  .article__body .book-cover figcaption { margin-top: 6px; }
+}
