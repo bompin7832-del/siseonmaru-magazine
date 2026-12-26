@@ -518,6 +518,12 @@ PAGE = """<!doctype html>
                 padding: 9px 0; border-bottom: 1px solid #f2eade; font-size: 15px; }}
   .spec__row:last-child {{ border-bottom: none; }}
   .spec__key {{ font-weight: 700; font-size: 13.5px; color: #4f4842; }}
+  .spec--film .spec__row {{ grid-template-columns: 92px minmax(0, 1fr); }}
+  .spec__row .sub {{ display: block; color: #6b625b; font-size: 13px; line-height: 1.5; margin-top: 2px; }}
+  .spec__row .ott {{ display: inline-block; margin-right: 4px; padding: 1px 8px; border-radius: 999px; background: #fdeeea; color: #c2412c; font-size: 12.5px; font-weight: 700; }}
+  .spoiler {{ margin: 0 0 16px; padding: 12px 16px; border: 1px solid #f3d9cf; border-left: 4px solid #E0553F; background: #fdeeea; color: #312b26; border-radius: 10px; font-size: 14.5px !important; line-height: 1.65; }}
+  .spoiler strong {{ color: #a8452c; font-weight: 800; margin-right: .3em; }}
+  p.ask {{ font-size: 18px !important; line-height: 1.75; font-weight: 700; color: #241f1c; }}
   .sources {{ list-style: none; padding-left: 0 !important; font-size: 13px; color: #3d3630; }}
   .sources li {{ margin: 4px 0; word-break: break-all; }}
   .wxcredit {{ display: block; margin: -8px 0 16px; font-size: 12.5px; color: #6b625b; }}

@@ -2357,3 +2357,28 @@ mark.hl {
 @media (max-width: 640px) {
   .article__body .figure--inline.figure--stage.figure--stageposter { max-width: 300px; }
 }
+
+/* ---------- 2026-12-26 영화 칼럼 《그을린 사랑》 — 스포일러 안내 · 도입부 3줄 · 영화 정보 표 ---------- */
+.article__body .spoiler {
+  margin: 0 0 1.3em; padding: 12px 16px;
+  border: 1px solid #f3d9cf; border-left: 4px solid var(--accent);
+  background: var(--accent-soft); color: var(--ink-2);
+  border-radius: 10px;
+  font-size: .9rem; line-height: 1.7;
+}
+.article__body .spoiler strong { color: var(--accent-ink); font-weight: 800; margin-right: .3em; }
+.article__body p.ask {
+  margin: 0 0 1.5em;
+  font-size: calc(1.12rem * var(--reader-fs)); line-height: 1.75; font-weight: 700;
+  letter-spacing: -.012em; color: var(--ink);
+}
+.article__body .spec--film .spec__row { grid-template-columns: 100px minmax(0, 1fr); }
+.article__body .spec__row .sub { display: block; margin-top: 2px; color: var(--ink-3); font-size: .82em; line-height: 1.5; }
+.article__body .spec__row .ott {
+  display: inline-block; margin-right: 4px; padding: 1px 8px;
+  border-radius: 999px; background: var(--accent-soft); color: var(--accent-ink);
+  font-size: .8em; font-weight: 700;
+}
+@media (max-width: 640px) {
+  .article__body .spec--film .spec__row { grid-template-columns: 78px minmax(0, 1fr); gap: 10px; }
+}
