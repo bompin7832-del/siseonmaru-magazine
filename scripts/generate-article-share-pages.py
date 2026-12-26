@@ -371,6 +371,8 @@ def to_url(path: str, site: str) -> str:
 
 ASSET_RE = re.compile(r'(src|href|poster)="(assets/[^"]*)"')
 MAP_RE = re.compile(r'href="(museum-map/|subway-map/)"')
+# 앱 안 기사 이동(해시 경로)은 정적 공유 페이지에서도 눌리는 주소(/article/<id>/)로 바꿉니다.
+HASH_ARTICLE_RE = re.compile(r'href="#/article/([A-Za-z0-9._-]+)"')
 
 
 def as_str(value) -> str:
@@ -388,6 +390,7 @@ def fix_links(fragment: str) -> str:
         return ""
     out = ASSET_RE.sub(lambda m: f'{m.group(1)}="/{m.group(2)}"', fragment)
     out = MAP_RE.sub(r'href="/\1"', out)
+    out = HASH_ARTICLE_RE.sub(lambda m: f'href="/article/{m.group(1)}/"', out)
     return out
 
 
@@ -520,6 +523,12 @@ PAGE = """<!doctype html>
   .spec__key {{ font-weight: 700; font-size: 13.5px; color: #4f4842; }}
   .spec--film .spec__row {{ grid-template-columns: 92px minmax(0, 1fr); }}
   .spec__row .sub {{ display: block; color: #6b625b; font-size: 13px; line-height: 1.5; margin-top: 2px; }}
+  article h3 .num {{ color: #E0553F; margin-right: .45em; font-weight: 700; }}
+  table.overview--books {{ min-width: 680px; }}
+  table.overview--books td:first-child {{ white-space: nowrap; }}
+  table.overview--books td.ymin {{ white-space: nowrap; }}
+  table.overview--books td .sub {{ display: block; color: #6b625b; font-size: 12px; font-weight: 400; }}
+  table.overview--books tbody th .sub {{ display: block; color: #6b625b; font-size: 12.5px; font-weight: 500; margin-top: 2px; }}
   .spec__row .ott {{ display: inline-block; margin-right: 4px; padding: 1px 8px; border-radius: 999px; background: #fdeeea; color: #c2412c; font-size: 12.5px; font-weight: 700; }}
   .spoiler {{ margin: 0 0 16px; padding: 12px 16px; border: 1px solid #f3d9cf; border-left: 4px solid #E0553F; background: #fdeeea; color: #312b26; border-radius: 10px; font-size: 14.5px !important; line-height: 1.65; }}
   .spoiler strong {{ color: #a8452c; font-weight: 800; margin-right: .3em; }}

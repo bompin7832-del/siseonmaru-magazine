@@ -2382,3 +2382,43 @@ mark.hl {
 @media (max-width: 640px) {
   .article__body .spec--film .spec__row { grid-template-columns: 78px minmax(0, 1fr); gap: 10px; }
 }
+
+/* ---------- 2026-12-26 칼럼 「학교 가기 전, 아이와 펼칠 그림책 열 권」 — 열 권 한눈에 보기 표 ---------- */
+/* 여섯 칸(#·제목·글그림·출판사·권장 연령·한 줄)에 맞춰 칸 폭을 따로 잡습니다 —
+   일반 기사 표의 5칸 폭(31/14/22/15/18%)을 그대로 쓰면 여섯째 칸이 0이 됩니다. */
+.article__body table.overview--books { table-layout: fixed; min-width: 0; }
+.article__body table.overview--books thead th { white-space: normal; }
+.article__body table.overview--books th,
+.article__body table.overview--books td { padding: 10px 9px; overflow-wrap: anywhere; }
+.article__body table.overview--books > * > tr > :nth-child(1) { width: 6%; white-space: nowrap; }
+.article__body table.overview--books > * > tr > :nth-child(2) { width: 20%; }
+.article__body table.overview--books > * > tr > :nth-child(3) { width: 22%; }
+.article__body table.overview--books > * > tr > :nth-child(4) { width: 15%; }
+.article__body table.overview--books > * > tr > :nth-child(5) { width: 17%; }
+.article__body table.overview--books > * > tr > :nth-child(6) { width: 20%; }
+.article__body table.overview--books thead th:first-child,
+.article__body table.overview--books tbody td:first-child { padding-left: 12px; }
+.article__body table.overview--books thead th:last-child,
+.article__body table.overview--books tbody td:last-child { padding-right: 12px; }
+.article__body table.overview--books td .sub { display: block; color: var(--ink-3); font-size: .78em; font-weight: 400; }
+.article__body table.overview--books tbody th .sub { display: block; margin-top: 2px; color: var(--ink-3); font-size: .82em; font-weight: 500; }
+/* 좁은 화면: 항목별 카드로 펼치지 않고, 표 그대로 .tablewrap 안에서 가로로 넘겨 봅니다(미리보기와 같은 방식) */
+@media (max-width: 640px) {
+  .article__body table.overview--books { display: table; min-width: 680px; table-layout: fixed; }
+  .article__body table.overview--books thead { display: table-header-group; }
+  .article__body table.overview--books tbody { display: table-row-group; }
+  .article__body table.overview--books tr,
+  .article__body table.overview--books tbody tr { display: table-row; padding: 0; border-top: 0; }
+  .article__body table.overview--books th,
+  .article__body table.overview--books td,
+  .article__body table.overview--books tbody td:nth-child(n),
+  .article__body table.overview--books tbody th { display: table-cell; width: auto; padding: 9px 8px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+  .article__body table.overview--books thead th { display: table-cell; }
+  .article__body table.overview--books caption { display: table-caption; width: 100%; max-width: none; }
+  .article__body table.overview--books thead th:first-child,
+  .article__body table.overview--books tbody td:first-child { padding-left: 12px; }
+  .article__body table.overview--books thead th:last-child,
+  .article__body table.overview--books tbody td:last-child { padding-right: 12px; }
+  .article__body table.overview--books tbody tr:last-child td,
+  .article__body table.overview--books tbody tr:last-child th { border-bottom: 0; }
+}
