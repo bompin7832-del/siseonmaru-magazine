@@ -155,6 +155,37 @@
   .wxcredit { display: block; margin: -8px 0 16px; font-size: 12.5px; color: #6b625b; }
   .back { margin: 34px 0 0; padding-top: 18px; border-top: 1px solid #e6dccd; font-size: 14px; }
   .back a { color: #E0553F; font-weight: 700; text-decoration: none; }
+  /* 기사 하단 퍼가기(공유) — 메인 앱의 .sharebar 와 같은 모양 */
+  .sharebar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+              gap: 14px 22px; margin: 28px 0 0; padding: 20px 22px;
+              border: 1px solid #f2d3ca; border-radius: 16px;
+              background: linear-gradient(180deg, #fff 0%, #fff8f6 100%); }
+  .sharebar__text { flex: 1 1 260px; min-width: 0; }
+  .sharebar__kicker { margin: 0; font-size: 12px; font-weight: 700; letter-spacing: .14em; color: #c2412c; }
+  .sharebar__title { margin: 6px 0 0; font-size: 17px; font-weight: 800; line-height: 1.45; letter-spacing: -.02em; color: #241f1c; }
+  .sharebar__desc { margin: 4px 0 0; font-size: 13.5px; line-height: 1.7; color: #4f4842; }
+  .sharebar__actions { display: flex; flex-wrap: wrap; gap: 8px; }
+  .sharebtn { display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+              min-height: 44px; padding: 0 18px; border: 1px solid #e6e9ee; border-radius: 999px;
+              background: #fff; font: inherit; font-size: 14px; font-weight: 700; color: #3b3640;
+              cursor: pointer; white-space: nowrap; }
+  .sharebtn:hover { border-color: #d3d9e2; box-shadow: 0 2px 10px -4px rgba(17, 19, 23, .1); }
+  .sharebtn--primary { border-color: transparent; background: #16130f; color: #fff; }
+  .sharebtn--primary:hover { background: #e0553f; color: #fff; }
+  .sharebtn.is-done { border-color: transparent; background: #fdeeea; color: #c2412c; }
+  .sharebar__url { flex: 1 1 100%; margin: 0; padding-top: 10px; border-top: 1px solid #f0e2dd;
+                   font-size: 12px; color: #6b625b; overflow-wrap: anywhere; }
+  .sharebar__url code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .95em; color: #3d3630; word-break: break-all; }
+  .toast { position: fixed; left: 50%; bottom: max(24px, env(safe-area-inset-bottom)); transform: translate(-50%, 10px);
+           z-index: 20; max-width: min(520px, calc(100% - 32px)); padding: 11px 18px; border-radius: 999px;
+           background: #16130f; color: #fff; text-align: center; font-size: 13.5px; font-weight: 500;
+           opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .2s, transform .28s, visibility .2s; }
+  .toast.is-on { opacity: 1; visibility: visible; transform: translate(-50%, 0); }
+  @media (max-width: 560px) {
+    .sharebar { padding: 16px; gap: 12px; }
+    .sharebar__actions { flex: 1 1 100%; }
+    .sharebtn { flex: 1 1 0; }
+  }
 </style>
 <script>location.replace("https://siseonmaru.com/#/article/column-ai-reading");</script>
 </head>
@@ -175,8 +206,96 @@
     <div class="article__body">
 <h3>요약 세 줄과, 읽지 않은 저녁</h3><p>아이가 독서록 숙제를 앞두고 기계에 묻는다. “이 책 요약해 줘.” 몇 초면 줄거리와 주제까지 화면에 뜬다. 아이는 그 문장을 옮겨 적고 숙제를 끝낸다. 그 저녁, 아이의 방에는 책이 한 번도 펼쳐지지 않았다.</p><p><mark class="hl">요약은 결론을 주고, 읽기는 질문을 남긴다.</mark> “이 책은 우정에 관한 이야기야”라는 한 줄은 머리에 정보를 더할 뿐이지만, “나는 왜 이 장면에서 화가 났을까”라는 물음은 아이를 한참 그 자리에 붙잡아 둔다. 우리가 아이에게 남겨 주어야 할 것은 후자다.</p><h3>어른도 책을 덮은 시대</h3><p>2025년 국민 독서실태 조사에서 종이책을 한 권이라도 읽은 성인은 28.8%로 역대 최저를 기록했다. 어른도 책을 덮고 요약에 기대는 시대에 아이에게만 책을 펴라고 다그치기는 어렵다.</p><p>뇌과학자 매리언 울프는 《다시, 책으로》에서 “읽는 뇌가 간직한 관조의 차원을 지켜야 공동의 지성과 연민, 지혜가 남는다”고 썼다. 요약본만 훑고 지나가면 타인의 마음에 닿는 힘도, 스스로 따져 묻는 힘도 자라지 않는다. 국어 시험의 서술형 문항도, 친구와 다툰 뒤의 화해도 결국 오래 붙잡고 생각할 줄 아는 아이가 해낸다.</p><h3>AI를 곁에 두는 순서</h3><p>AI를 못 쓰게 막을 수는 없다. 다만 순서가 바뀌면 안 된다.</p><p>아이가 먼저 한 장이라도 읽고, 서툰 말로라도 자기 생각을 먼저 꺼내 놓게 해야 한다. 그다음에야 AI에게 물어본다. “내가 이해한 것과 네가 정리한 것이 어떻게 다를까?” <mark class="hl">그렇게 되면 AI는 정답을 알려 주는 선생이 아니라, 생각을 견주어 볼 상대가 된다.</mark></p><p>가끔 AI가 책 속 인물이나 사건을 틀리게 말할 때가 있다. 그럴 때 “기계도 틀리네” 하고 함께 웃어넘기면 아이는 배운다. 기계의 말도 의심하고 확인해야 한다는 것을. 한양대 조병영 교수가 말한 ‘답변을 의심하고 자기 생각과 구분하는 힘’이 바로 거기서 생긴다.</p><h3>책 밖으로 이어지는 길</h3><p>아이가 책을 멀리하는 이유는 책이 재미없어서가 아니라, 책만 덩그러니 남아 있어서다. 같은 이야기가 무대에 오르고 영화가 되는 것을 보면 책은 다시 열린다.</p><p>영화를 먼저 보고 원작의 첫 장을 펼쳐 보거나, 겨울 공연을 예매해 두고 그 동화책을 미리 읽어 두는 것만으로도 충분하다. 도서관에 가서 아이가 직접 사서에게 “이런 이야기 좋아하는데 뭐가 있을까요?” 물어보게 하는 경험은, 어른이 골라 준 열 권보다 오래 남는다.</p><h3>하루 15분, 마주 앉는 시간</h3><p>거창하게 한 시간을 잡을 필요는 없다. 매일 15분이면 족하다. <mark class="hl">아이가 읽든 어른이 읽어 주든 5분쯤 소리 내어 읽고, 무슨 일이 있었는지 5분쯤 이야기를 나눈 뒤, 이유를 묻는 질문 하나만 던져 보자.</mark> “이 사람은 왜 그랬을까?”, “네가 그 자리에 있었다면 어땠을까?” 정답이 없는 질문이라 아이가 틀릴 일도 없다.</p><p class="note">그 15분 동안은 어른의 휴대폰도 뒤집어 두어야 한다. 옥스퍼드대 조지은 교수의 말처럼 교육의 핵심은 기계가 아니라 어른과 아이 사이의 작은 마주 봄에 있다.</p><h3>끝까지 읽지 않아도 괜찮다</h3><p>아이가 책을 중간에 덮는 일은 흔하다. 재미없으면 덮는 게 자연스럽다. 그만둔 책 대신 다른 책을 건네면 된다. 그림책도, 만화도, 오디오북도 다 읽기다. 이야기를 붙잡고 있으면 그것이 독서다.</p><p>이번 겨울 방학, 한 권과 하루 15분, 질문 하나만 정해 보자. 시선마루도 아이와 함께 읽고 본 이야기를 나눌 <strong>독자 투고</strong>의 자리를 열어 두고 기다린다.</p><p class="src">자료 · <a href="https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=22278" target="_blank" rel="noopener noreferrer">문화체육관광부 「2025년 국민 독서실태 조사 결과 발표」 (2026. 3. 6.)</a> — 성인 종이책 독서율 28.8%(역대 최저) 수치의 출처입니다. 인용한 전문가의 책과 발언은 기사 본문에 이름을 밝혀 적었습니다.</p><p class="sign">— 발행인 최하진 (초안 정리 AI 지원)</p>
     </div>
+    <section class="sharebar" aria-label="이 기사 퍼가기">
+      <div class="sharebar__text">
+        <p class="sharebar__kicker">퍼가기</p>
+        <p class="sharebar__title">이 기사를 다른 분에게도 전해 주세요</p>
+        <p class="sharebar__desc">카카오톡·메신저로 보내거나, 아래 기사 주소를 복사해 붙여 넣으세요.</p>
+      </div>
+      <div class="sharebar__actions">
+        <button class="sharebtn sharebtn--primary" type="button" data-share="native" data-title="시선마루 · 요약은 결론을 주지만, 읽기는 질문을 남깁니다" data-text="AI가 줄거리를 정리해 주는 시대, 아이에게 남겨야 할 것은 요약이 아니라 질문입니다. AI를 읽기의 대신이 아니라 대화 상대로 쓰는 법과 하루 15분 루틴을 정리했습니다." data-url="https://siseonmaru.com/article/column-ai-reading/">
+          <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 10.5V2m0 0L4.8 5.2M8 2l3.2 3.2M2.5 9.5v3a1 1 0 0 0 1 1h9a1 1 0 0 0 1-1v-3" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span data-share-label>공유하기</span>
+        </button>
+        <button class="sharebtn" type="button" data-share="copy" data-url="https://siseonmaru.com/article/column-ai-reading/">
+          <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path d="M6.5 9.5a3 3 0 0 0 4.2 0l2.3-2.3a3 3 0 0 0-4.2-4.2l-1 1M9.5 6.5a3 3 0 0 0-4.2 0L3 8.8a3 3 0 0 0 4.2 4.2l1-1" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round"/></svg>
+          <span data-share-label>링크 복사</span>
+        </button>
+      </div>
+      <p class="sharebar__url">기사 주소 <code>https://siseonmaru.com/article/column-ai-reading/</code></p>
+    </section>
+    <div class="toast" id="shareToast" role="status" aria-live="polite"></div>
     <p class="back"><a href="https://siseonmaru.com/#/article/column-ai-reading">시선마루에서 이 기사 읽기 →</a></p>
   </article>
 </main>
+<script>
+(function () {
+  var toast = document.getElementById('shareToast');
+  var timer = null;
+  function say(msg) {
+    if (!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('is-on');
+    clearTimeout(timer);
+    timer = setTimeout(function () { toast.classList.remove('is-on'); }, 2800);
+  }
+  function legacyCopy(text) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.cssText = 'position:fixed;top:-1000px;left:0;opacity:0;';
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (err) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+  function copyLink(url, btn) {
+    function done(ok) {
+      if (!ok) {
+        say('링크를 자동으로 복사하지 못했어요. 주소창의 주소를 복사해 주세요.');
+        return;
+      }
+      say('기사 링크를 복사했어요. 카톡이나 메시지에 붙여 넣으세요.');
+      if (!btn) return;
+      var label = btn.querySelector('[data-share-label]');
+      var prev = label ? label.textContent : '';
+      btn.classList.add('is-done');
+      if (label) label.textContent = '복사했어요';
+      setTimeout(function () {
+        btn.classList.remove('is-done');
+        if (label) label.textContent = prev || '링크 복사';
+      }, 2400);
+    }
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(url).then(function () { done(true); }, function () { done(legacyCopy(url)); });
+    } else {
+      done(legacyCopy(url));
+    }
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('.sharebtn'), function (btn) {
+    btn.addEventListener('click', function () {
+      var url = btn.getAttribute('data-url');
+      var kind = btn.getAttribute('data-share');
+      var copyBtn = document.querySelector('.sharebtn[data-share="copy"]') || btn;
+      if (kind === 'native' && typeof navigator.share === 'function') {
+        navigator.share({
+          title: btn.getAttribute('data-title') || document.title,
+          text: btn.getAttribute('data-text') || '',
+          url: url
+        }).then(function () {}, function (err) {
+          if (err && (err.name === 'AbortError' || err.code === 20)) return;
+          copyLink(url, copyBtn);
+        });
+      } else if (kind === 'native') {
+        copyLink(url, copyBtn);
+      } else {
+        copyLink(url, btn);
+      }
+    });
+  });
+})();
+</script>
 </body>
 </html>

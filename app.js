@@ -2929,21 +2929,40 @@
     return ok;
   }
 
-  function resetCopyBtn() {
-    if (!copyBtn) return;
-    copyBtn.classList.remove('is-done');
-    copyBtnText.textContent = '링크 복사';
+  /* 기사 하단 퍼가기 버튼 — 기사를 열 때마다 새로 그려지므로 열려 있는 버튼을 찾아서 씁니다 */
+  function shareBtnOf(kind) {
+    return readerBody ? readerBody.querySelector('[data-share="' + kind + '"]') : null;
   }
 
-  function copyArticleLink() {
-    if (!state.current) return;
-    var url = articleURL(state.current);
+  function shareLabelOf(btn) {
+    return btn ? btn.querySelector('[data-share-label]') : null;
+  }
 
+  /* 위 툴바의 '링크 복사'와 기사 본문 아래의 '링크 복사'가 함께 '복사했어요'로 바뀝니다 */
+  function copyBtns() {
+    var pairs = [];
+    if (copyBtn) pairs.push([copyBtn, copyBtnText]);
+    var bottom = shareBtnOf('copy');
+    if (bottom) pairs.push([bottom, shareLabelOf(bottom)]);
+    return pairs;
+  }
+
+  function setCopyDone(done) {
+    copyBtns().forEach(function (pair) {
+      pair[0].classList.toggle('is-done', !!done);
+      if (pair[1]) pair[1].textContent = done ? '복사했어요' : '링크 복사';
+    });
+  }
+
+  function resetCopyBtn() {
+    setCopyDone(false);
+  }
+
+  function copyTextWithFeedback(url) {
     function done(ok) {
       if (ok) {
         showToast('기사 링크를 복사했어요. 카톡이나 메시지에 붙여 넣으세요.');
-        copyBtnText.textContent = '복사했어요';
-        copyBtn.classList.add('is-done');
+        setCopyDone(true);
         clearTimeout(copyTimer);
         copyTimer = setTimeout(resetCopyBtn, 2400);
       } else {
@@ -2958,7 +2977,65 @@
     }
   }
 
+  function copyArticleLink() {
+    if (!state.current) return;
+    copyTextWithFeedback(articleURL(state.current));
+  }
+
   if (copyBtn) copyBtn.addEventListener('click', copyArticleLink);
+
+  /* ---------------------------------------------------------
+     기사 하단 퍼가기 — 다 읽은 자리에서 공유하기 · 링크 복사
+     --------------------------------------------------------- */
+  function shareHTML(a) {
+    var url = articleURL(a.id);
+    return [
+      '<aside class="sharebar" aria-label="이 기사 퍼가기">',
+      '<div class="sharebar__text">',
+      '<p class="sharebar__kicker">퍼가기</p>',
+      '<p class="sharebar__title">이 기사를 다른 분에게도 전해 주세요</p>',
+      '<p class="sharebar__desc">카카오톡·메신저로 보내거나, 아래 기사 주소를 복사해 붙여 넣으세요.</p>',
+      '</div>',
+      '<div class="sharebar__actions">',
+      '<button class="sharebtn sharebtn--primary" type="button" data-share="native">',
+      '<svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 10.5V2m0 0L4.8 5.2M8 2l3.2 3.2M2.5 9.5v3a1 1 0 0 0 1 1h9a1 1 0 0 0 1-1v-3" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+      '<span data-share-label>공유하기</span>',
+      '</button>',
+      '<button class="sharebtn" type="button" data-share="copy">',
+      '<svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path d="M6.5 9.5a3 3 0 0 0 4.2 0l2.3-2.3a3 3 0 0 0-4.2-4.2l-1 1M9.5 6.5a3 3 0 0 0-4.2 0L3 8.8a3 3 0 0 0 4.2 4.2l1-1" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round"/></svg>',
+      '<span data-share-label>링크 복사</span>',
+      '</button>',
+      '</div>',
+      '<p class="sharebar__url">기사 주소 <code>', escapeHTML(url), '</code></p>',
+      '</aside>'
+    ].join('');
+  }
+
+  function shareArticle() {
+    if (!state.current) return;
+    var a = byId(state.current);
+    var url = articleURL(state.current);
+
+    /* 모바일 브라우저의 네이티브 공유 창 — 제목·부제·기사 공유 주소를 넘깁니다 */
+    if (typeof navigator.share === 'function') {
+      var data = { title: ((a && a.title) ? a.title : document.title) + ' · 시선마루', url: url };
+      var text = a ? stripTags(a.dek || '').replace(/\s+/g, ' ').trim() : '';
+      if (text) data.text = text;
+      try {
+        navigator.share(data).then(function () {}, function (err) {
+          /* 공유 창을 그냥 닫았을 때는 아무것도 하지 않습니다 */
+          if (err && (err.name === 'AbortError' || err.code === 20)) return;
+          copyTextWithFeedback(url);   /* 공유 창을 못 열면 링크 복사로 */
+        });
+      } catch (err) {
+        copyTextWithFeedback(url);
+      }
+      return;
+    }
+
+    /* 데스크톱처럼 공유 창이 없는 브라우저 — 링크를 복사하고 토스트로 안내 */
+    copyTextWithFeedback(url);
+  }
 
   /* ---------------------------------------------------------
      목록 그리기
@@ -3677,6 +3754,7 @@
     readerCat.textContent = cornerOf(a) || badgeText(a);
     readerBody.innerHTML = articleHTML(a);
     buildArticleTOC();
+    readerBody.insertAdjacentHTML('beforeend', shareHTML(a));
     readerBody.insertAdjacentHTML('beforeend', feedbackHTML(a));
     readerFoot.innerHTML = navHTML(a);
     readerScroll.scrollTop = 0;
@@ -3949,6 +4027,14 @@
     if (e.target.closest('[data-subway-top]')) {
       var reduceTop = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       readerScroll.scrollTo({ top: 0, behavior: reduceTop ? 'auto' : 'smooth' });
+      return;
+    }
+
+    /* 기사 하단 퍼가기 — 공유하기 / 링크 복사 */
+    var shareBtn = e.target.closest('[data-share]');
+    if (shareBtn) {
+      if (shareBtn.getAttribute('data-share') === 'native') shareArticle();
+      else copyArticleLink();
       return;
     }
 

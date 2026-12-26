@@ -160,6 +160,37 @@
   .wxcredit { display: block; margin: -8px 0 16px; font-size: 12.5px; color: #6b625b; }
   .back { margin: 34px 0 0; padding-top: 18px; border-top: 1px solid #e6dccd; font-size: 14px; }
   .back a { color: #E0553F; font-weight: 700; text-decoration: none; }
+  /* 기사 하단 퍼가기(공유) — 메인 앱의 .sharebar 와 같은 모양 */
+  .sharebar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+              gap: 14px 22px; margin: 28px 0 0; padding: 20px 22px;
+              border: 1px solid #f2d3ca; border-radius: 16px;
+              background: linear-gradient(180deg, #fff 0%, #fff8f6 100%); }
+  .sharebar__text { flex: 1 1 260px; min-width: 0; }
+  .sharebar__kicker { margin: 0; font-size: 12px; font-weight: 700; letter-spacing: .14em; color: #c2412c; }
+  .sharebar__title { margin: 6px 0 0; font-size: 17px; font-weight: 800; line-height: 1.45; letter-spacing: -.02em; color: #241f1c; }
+  .sharebar__desc { margin: 4px 0 0; font-size: 13.5px; line-height: 1.7; color: #4f4842; }
+  .sharebar__actions { display: flex; flex-wrap: wrap; gap: 8px; }
+  .sharebtn { display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+              min-height: 44px; padding: 0 18px; border: 1px solid #e6e9ee; border-radius: 999px;
+              background: #fff; font: inherit; font-size: 14px; font-weight: 700; color: #3b3640;
+              cursor: pointer; white-space: nowrap; }
+  .sharebtn:hover { border-color: #d3d9e2; box-shadow: 0 2px 10px -4px rgba(17, 19, 23, .1); }
+  .sharebtn--primary { border-color: transparent; background: #16130f; color: #fff; }
+  .sharebtn--primary:hover { background: #e0553f; color: #fff; }
+  .sharebtn.is-done { border-color: transparent; background: #fdeeea; color: #c2412c; }
+  .sharebar__url { flex: 1 1 100%; margin: 0; padding-top: 10px; border-top: 1px solid #f0e2dd;
+                   font-size: 12px; color: #6b625b; overflow-wrap: anywhere; }
+  .sharebar__url code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .95em; color: #3d3630; word-break: break-all; }
+  .toast { position: fixed; left: 50%; bottom: max(24px, env(safe-area-inset-bottom)); transform: translate(-50%, 10px);
+           z-index: 20; max-width: min(520px, calc(100% - 32px)); padding: 11px 18px; border-radius: 999px;
+           background: #16130f; color: #fff; text-align: center; font-size: 13.5px; font-weight: 500;
+           opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .2s, transform .28s, visibility .2s; }
+  .toast.is-on { opacity: 1; visibility: visible; transform: translate(-50%, 0); }
+  @media (max-width: 560px) {
+    .sharebar { padding: 16px; gap: 12px; }
+    .sharebar__actions { flex: 1 1 100%; }
+    .sharebtn { flex: 1 1 0; }
+  }
 </style>
 <script>location.replace("https://siseonmaru.com/#/article/place-hidden-adults-20261224");</script>
 </head>
@@ -346,8 +377,96 @@
 
       
     </div>
+    <section class="sharebar" aria-label="이 기사 퍼가기">
+      <div class="sharebar__text">
+        <p class="sharebar__kicker">퍼가기</p>
+        <p class="sharebar__title">이 기사를 다른 분에게도 전해 주세요</p>
+        <p class="sharebar__desc">카카오톡·메신저로 보내거나, 아래 기사 주소를 복사해 붙여 넣으세요.</p>
+      </div>
+      <div class="sharebar__actions">
+        <button class="sharebtn sharebtn--primary" type="button" data-share="native" data-title="시선마루 · [어른 편] 미술관 말고, 시선마루가 아끼는 어른의 공간" data-text="걷다 지치면 앉을 곳이 필요하다. 소리를 듣는 방, 레코드가 꽂힌 갤러리, 출판사 사옥 3층의 청음 라운지, 소설가가 살던 한옥의 찻집, 삼청동 골목 지하의 재즈 바. 다섯 곳 모두 2026년 12월과 2027년 1월에도 문을 여는 것을 공식 안내로 확인했다." data-url="https://siseonmaru.com/article/place-hidden-adults-20261224/">
+          <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 10.5V2m0 0L4.8 5.2M8 2l3.2 3.2M2.5 9.5v3a1 1 0 0 0 1 1h9a1 1 0 0 0 1-1v-3" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span data-share-label>공유하기</span>
+        </button>
+        <button class="sharebtn" type="button" data-share="copy" data-url="https://siseonmaru.com/article/place-hidden-adults-20261224/">
+          <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path d="M6.5 9.5a3 3 0 0 0 4.2 0l2.3-2.3a3 3 0 0 0-4.2-4.2l-1 1M9.5 6.5a3 3 0 0 0-4.2 0L3 8.8a3 3 0 0 0 4.2 4.2l1-1" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round"/></svg>
+          <span data-share-label>링크 복사</span>
+        </button>
+      </div>
+      <p class="sharebar__url">기사 주소 <code>https://siseonmaru.com/article/place-hidden-adults-20261224/</code></p>
+    </section>
+    <div class="toast" id="shareToast" role="status" aria-live="polite"></div>
     <p class="back"><a href="https://siseonmaru.com/#/article/place-hidden-adults-20261224">시선마루에서 이 기사 읽기 →</a></p>
   </article>
 </main>
+<script>
+(function () {
+  var toast = document.getElementById('shareToast');
+  var timer = null;
+  function say(msg) {
+    if (!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('is-on');
+    clearTimeout(timer);
+    timer = setTimeout(function () { toast.classList.remove('is-on'); }, 2800);
+  }
+  function legacyCopy(text) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.cssText = 'position:fixed;top:-1000px;left:0;opacity:0;';
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (err) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+  function copyLink(url, btn) {
+    function done(ok) {
+      if (!ok) {
+        say('링크를 자동으로 복사하지 못했어요. 주소창의 주소를 복사해 주세요.');
+        return;
+      }
+      say('기사 링크를 복사했어요. 카톡이나 메시지에 붙여 넣으세요.');
+      if (!btn) return;
+      var label = btn.querySelector('[data-share-label]');
+      var prev = label ? label.textContent : '';
+      btn.classList.add('is-done');
+      if (label) label.textContent = '복사했어요';
+      setTimeout(function () {
+        btn.classList.remove('is-done');
+        if (label) label.textContent = prev || '링크 복사';
+      }, 2400);
+    }
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(url).then(function () { done(true); }, function () { done(legacyCopy(url)); });
+    } else {
+      done(legacyCopy(url));
+    }
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('.sharebtn'), function (btn) {
+    btn.addEventListener('click', function () {
+      var url = btn.getAttribute('data-url');
+      var kind = btn.getAttribute('data-share');
+      var copyBtn = document.querySelector('.sharebtn[data-share="copy"]') || btn;
+      if (kind === 'native' && typeof navigator.share === 'function') {
+        navigator.share({
+          title: btn.getAttribute('data-title') || document.title,
+          text: btn.getAttribute('data-text') || '',
+          url: url
+        }).then(function () {}, function (err) {
+          if (err && (err.name === 'AbortError' || err.code === 20)) return;
+          copyLink(url, copyBtn);
+        });
+      } else if (kind === 'native') {
+        copyLink(url, copyBtn);
+      } else {
+        copyLink(url, btn);
+      }
+    });
+  });
+})();
+</script>
 </body>
 </html>

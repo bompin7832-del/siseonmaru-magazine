@@ -156,6 +156,37 @@
   .wxcredit { display: block; margin: -8px 0 16px; font-size: 12.5px; color: #6b625b; }
   .back { margin: 34px 0 0; padding-top: 18px; border-top: 1px solid #e6dccd; font-size: 14px; }
   .back a { color: #E0553F; font-weight: 700; text-decoration: none; }
+  /* 기사 하단 퍼가기(공유) — 메인 앱의 .sharebar 와 같은 모양 */
+  .sharebar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+              gap: 14px 22px; margin: 28px 0 0; padding: 20px 22px;
+              border: 1px solid #f2d3ca; border-radius: 16px;
+              background: linear-gradient(180deg, #fff 0%, #fff8f6 100%); }
+  .sharebar__text { flex: 1 1 260px; min-width: 0; }
+  .sharebar__kicker { margin: 0; font-size: 12px; font-weight: 700; letter-spacing: .14em; color: #c2412c; }
+  .sharebar__title { margin: 6px 0 0; font-size: 17px; font-weight: 800; line-height: 1.45; letter-spacing: -.02em; color: #241f1c; }
+  .sharebar__desc { margin: 4px 0 0; font-size: 13.5px; line-height: 1.7; color: #4f4842; }
+  .sharebar__actions { display: flex; flex-wrap: wrap; gap: 8px; }
+  .sharebtn { display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+              min-height: 44px; padding: 0 18px; border: 1px solid #e6e9ee; border-radius: 999px;
+              background: #fff; font: inherit; font-size: 14px; font-weight: 700; color: #3b3640;
+              cursor: pointer; white-space: nowrap; }
+  .sharebtn:hover { border-color: #d3d9e2; box-shadow: 0 2px 10px -4px rgba(17, 19, 23, .1); }
+  .sharebtn--primary { border-color: transparent; background: #16130f; color: #fff; }
+  .sharebtn--primary:hover { background: #e0553f; color: #fff; }
+  .sharebtn.is-done { border-color: transparent; background: #fdeeea; color: #c2412c; }
+  .sharebar__url { flex: 1 1 100%; margin: 0; padding-top: 10px; border-top: 1px solid #f0e2dd;
+                   font-size: 12px; color: #6b625b; overflow-wrap: anywhere; }
+  .sharebar__url code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .95em; color: #3d3630; word-break: break-all; }
+  .toast { position: fixed; left: 50%; bottom: max(24px, env(safe-area-inset-bottom)); transform: translate(-50%, 10px);
+           z-index: 20; max-width: min(520px, calc(100% - 32px)); padding: 11px 18px; border-radius: 999px;
+           background: #16130f; color: #fff; text-align: center; font-size: 13.5px; font-weight: 500;
+           opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .2s, transform .28s, visibility .2s; }
+  .toast.is-on { opacity: 1; visibility: visible; transform: translate(-50%, 0); }
+  @media (max-width: 560px) {
+    .sharebar { padding: 16px; gap: 12px; }
+    .sharebar__actions { flex: 1 1 100%; }
+    .sharebtn { flex: 1 1 0; }
+  }
 </style>
 <script>location.replace("https://siseonmaru.com/#/article/changgan");</script>
 </head>
@@ -176,8 +207,96 @@
     <div class="article__body">
 <p>평생 이 일을 꿈꾼 이유는 문화예술 정보를 관객 가까이에 가져다주고 싶었기 때문입니다. 좋은 공연을 준비하는 창작자들의 예술 작품을 시민들의 곁으로 가져다놓고 싶었습니다. 세월이 변하여 휴대폰만 열면 정보가 쏟아지지만, 이제 <mark class="hl">시선마루는 그 많은 정보 속에서 빛나는 것을 선별해 전하는 예술 큐레이터의 역할을 하려 합니다.</mark></p><p>부산에서 문화예술안내지 《문화통신》을, 서울·경기에서 《말뚝이》를 펴내며 예술의전당, 정동소극장, 꾸러기 음악회와 함께 문화예술 체험을 기획하던 기억이 지금도 선명합니다. 예전에는 기사를 작성하고 편집하고 인쇄하여 일일이 손으로 배달해야 했지만, 지금은 휴대폰으로 누구나 받아볼 수 있는 세상이 되었습니다. 시선마루는 이제 그 한 알의 포도를 여러분의 손 안으로 배달하고자 합니다.</p><h3>지나온 자리 — 《문화통신》과 《말뚝이》</h3><figure class="figure figure--archive"><div class="figure__archive"><div class="figure__archive-item"><img src="/assets/archive-munhwatongsin.jpg" alt="《문화통신》 실물 발행본 여러 부" width="420" height="315"><span class="figure__label">《문화통신》 표지</span></div><div class="figure__archive-item"><img src="/assets/archive-munhwa-inside.jpg" alt="《문화통신》 펼친 내지" width="420" height="560"><span class="figure__label">《문화통신》 내지</span></div><div class="figure__archive-item"><img src="/assets/archive-malttugi.jpg" alt="《말뚝이》 실물 발행본 여러 부" width="420" height="315"><span class="figure__label">《말뚝이》 표지</span></div><div class="figure__archive-item"><img src="/assets/archive-malttugi-inside.jpg" alt="《말뚝이》 펼친 내지 — 빌리 엘리어트, 1일 연극 체험학교" width="420" height="315"><span class="figure__label">《말뚝이》 내지</span></div></div><figcaption><span class="cap">손으로 배달하던 지면이 휴대폰 속으로 옮겨 오기까지, 시선마루는 두 번의 걸음을 지나왔습니다. 《말뚝이》 지면에는 〈빌리 엘리어트〉와 〈1일 연극 체험학교〉 같은 공연·체험 기사가 실려 있습니다.</span> <span class="credit">사진 · 최하진 제공</span></figcaption></figure><p><mark class="hl">신발을 벗고 오르면 누구나 같은 높이에 앉는 평평한 마루처럼, 창작자와 관객이 한자리에 모여 시선을 나누는 것이 시선마루가 꿈꾸는 풍경입니다.</mark> 지면에는 화려한 소식보다 한 사람의 작업을 오래 들여다본 글을 싣겠습니다. 이번 겨울에는 아이와 함께 볼 영화와 공연, 아이의 독서를 고민하는 부모를 위한 이야기, 그리고 학교와 도서관 곁을 지켜 온 사람들의 목소리로 시작합니다. 외부 광고 없이, 빠른 요약 대신 끝까지 읽고 싶은 문장을 쓰겠습니다.</p><p>시선마루는 처음부터 열린 매거진이고 싶습니다. 그래서 독자 투고와 함께 지면을 엽니다. 나이도 전공도 경력도 묻지 않습니다. 이미 잘 쓰는 사람보다, 먼저 보고 오래 바라보는 사람을 기다립니다. 아이가 다니는 학교의 작은 전시, 동네 도서관의 낯선 프로그램, 그 자리에 있던 사람만 쓸 수 있는 한 문단이면 충분합니다.</p><p>새로운 시대를 눈앞에 두고 있습니다. 인공지능이 일상을 바꾸는 시대일수록 저는 문화예술의 힘을 믿으며, 앞으로 그 가치는 더욱 커질 것입니다. 인간에 대한 깊은 이해와 애정을 가져야 할 때이기 때문입니다. <mark class="hl">우리 아이들이, 또 우리 모두가 나아갈 길을 찾을 때 흔들리지 않는 좌표가 되어 줄 것은 결국 문학과 철학, 그리고 예술입니다.</mark> 겨울 저녁, 마루 끝에 앉아 첫 인사를 드립니다. 부디 이 마루에 올라 함께 앉아 주시길 바랍니다.</p><p class="sign">— 발행인 최하진</p>
     </div>
+    <section class="sharebar" aria-label="이 기사 퍼가기">
+      <div class="sharebar__text">
+        <p class="sharebar__kicker">퍼가기</p>
+        <p class="sharebar__title">이 기사를 다른 분에게도 전해 주세요</p>
+        <p class="sharebar__desc">카카오톡·메신저로 보내거나, 아래 기사 주소를 복사해 붙여 넣으세요.</p>
+      </div>
+      <div class="sharebar__actions">
+        <button class="sharebtn sharebtn--primary" type="button" data-share="native" data-title="시선마루 · 마루 끝에 앉아, 처음 인사를 드립니다" data-text="정보가 쏟아지는 시대, 예술 큐레이터로서 한 알의 포도를 손 안으로 배달하고자 합니다. 문화예술정보지 시선마루 발행인이 처음 인사를 드립니다." data-url="https://siseonmaru.com/article/changgan/">
+          <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 10.5V2m0 0L4.8 5.2M8 2l3.2 3.2M2.5 9.5v3a1 1 0 0 0 1 1h9a1 1 0 0 0 1-1v-3" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span data-share-label>공유하기</span>
+        </button>
+        <button class="sharebtn" type="button" data-share="copy" data-url="https://siseonmaru.com/article/changgan/">
+          <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path d="M6.5 9.5a3 3 0 0 0 4.2 0l2.3-2.3a3 3 0 0 0-4.2-4.2l-1 1M9.5 6.5a3 3 0 0 0-4.2 0L3 8.8a3 3 0 0 0 4.2 4.2l1-1" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round"/></svg>
+          <span data-share-label>링크 복사</span>
+        </button>
+      </div>
+      <p class="sharebar__url">기사 주소 <code>https://siseonmaru.com/article/changgan/</code></p>
+    </section>
+    <div class="toast" id="shareToast" role="status" aria-live="polite"></div>
     <p class="back"><a href="https://siseonmaru.com/#/article/changgan">시선마루에서 이 기사 읽기 →</a></p>
   </article>
 </main>
+<script>
+(function () {
+  var toast = document.getElementById('shareToast');
+  var timer = null;
+  function say(msg) {
+    if (!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('is-on');
+    clearTimeout(timer);
+    timer = setTimeout(function () { toast.classList.remove('is-on'); }, 2800);
+  }
+  function legacyCopy(text) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.cssText = 'position:fixed;top:-1000px;left:0;opacity:0;';
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (err) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+  function copyLink(url, btn) {
+    function done(ok) {
+      if (!ok) {
+        say('링크를 자동으로 복사하지 못했어요. 주소창의 주소를 복사해 주세요.');
+        return;
+      }
+      say('기사 링크를 복사했어요. 카톡이나 메시지에 붙여 넣으세요.');
+      if (!btn) return;
+      var label = btn.querySelector('[data-share-label]');
+      var prev = label ? label.textContent : '';
+      btn.classList.add('is-done');
+      if (label) label.textContent = '복사했어요';
+      setTimeout(function () {
+        btn.classList.remove('is-done');
+        if (label) label.textContent = prev || '링크 복사';
+      }, 2400);
+    }
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(url).then(function () { done(true); }, function () { done(legacyCopy(url)); });
+    } else {
+      done(legacyCopy(url));
+    }
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('.sharebtn'), function (btn) {
+    btn.addEventListener('click', function () {
+      var url = btn.getAttribute('data-url');
+      var kind = btn.getAttribute('data-share');
+      var copyBtn = document.querySelector('.sharebtn[data-share="copy"]') || btn;
+      if (kind === 'native' && typeof navigator.share === 'function') {
+        navigator.share({
+          title: btn.getAttribute('data-title') || document.title,
+          text: btn.getAttribute('data-text') || '',
+          url: url
+        }).then(function () {}, function (err) {
+          if (err && (err.name === 'AbortError' || err.code === 20)) return;
+          copyLink(url, copyBtn);
+        });
+      } else if (kind === 'native') {
+        copyLink(url, copyBtn);
+      } else {
+        copyLink(url, btn);
+      }
+    });
+  });
+})();
+</script>
 </body>
 </html>
