@@ -7,7 +7,7 @@
 (function () {
   'use strict';
 
-  /* 5개 섹션 체계 (2026-12-18 개편) */
+  /* 6개 섹션 체계 (2026-12-18 개편 · 2026-12-26 영화 섹션 추가) */
   var CAT_LABEL = {
     all: '전체',
     stage: '공연·전시',
@@ -2173,9 +2173,10 @@
       id: 'stage-kid-with-bike',
       card: 'assets/card-stage-kid-with-bike.jpg',
       thumb: 'assets/rail-kid-with-bike.jpg',
-      cat: 'column',
-      catLabel: '칼럼',
-      subtag: '영화',
+      cat: 'movie',
+      catLabel: '영화',
+      subtag: '칼럼',
+      isColumn: true,   /* 영화 섹션으로 옮겨도 칼럼 요약(형광펜) 모양은 유지 */
       sample: false,
       title: '자전거 하나를 끝까지 놓지 않은 아이에게, 어른이 한 일',
       dek: '아빠를 찾아 매일 자전거를 달리는 열한 살 시릴과, 그 아이에게 주말마다 자기 집 문을 열어 준 미용사 사만다의 이야기. 《자전거 탄 소년》은 큰 사건 대신 한 사람이 계속 곁에 있어 주는 일이 아이를 어떻게 지탱하는지를 87분 동안 조용히 보여 줍니다.',
@@ -2621,17 +2622,17 @@
   ];
 
   /* ---------------------------------------------------------
-     5개 섹션 배치 — 2026-12-18 개편
-     공연·전시 / 공간·체험 / 여행·일상 / 인물 / 칼럼
+     6개 섹션 배치 — 2026-12-18 개편, 2026-12-26 영화 섹션 추가
+     공연·전시 / 영화 / 공간·체험 / 여행·일상 / 인물 / 칼럼
      (특집 기사는 1면 상단 특집 배너로 따로 유지합니다)
      --------------------------------------------------------- */
   var SECTION_INFO = [
     { key: 'stage', label: '공연·전시', desc: '이번 주에 볼 무대와 전시' },
-    { key: 'movie', label: '영화', desc: '겨울방학에 아이와 앉아 볼 영화 — 편집인이 고른 열 편' },
+    { key: 'movie', label: '영화', desc: '겨울방학에 아이와 앉아 볼 영화 — 특집 열 편과 영화 칼럼' },
     { key: 'space', label: '공간·체험', desc: '머물고 만져 보는 곳 — 체험관·문화공간' },
     { key: 'travel', label: '여행·일상', desc: '기차 타고 떠나는 겨울 여행 — 창밖의 풍경을 따라' },
     { key: 'people', label: '인물', desc: '문화예술 현장을 지키는 사람들' },
-    { key: 'column', label: '칼럼', desc: '발행인의 시선 — 창간사와 책·영화 이야기' }
+    { key: 'column', label: '칼럼', desc: '발행인의 시선 — 창간사와 책 이야기' }
   ];
 
   var SECTION_OF = {
@@ -2650,7 +2651,7 @@
     'guide-subway-culture': 'space',
     'stage-winter-trains': 'travel',
     'changgan': 'column',
-    'stage-kid-with-bike': 'column',
+    'stage-kid-with-bike': 'movie',
     'column-ai-reading': 'column',
     'column-doggy-poop': 'column'
   };
@@ -3466,7 +3467,7 @@
      --------------------------------------------------------- */
   function summaryHTML(a) {
     if (!a.summary || !a.summary.length) return '';
-    var isCol = a.cat === 'column';
+    var isCol = a.cat === 'column' || a.isColumn;
     var isPeople = a.cat === 'people';
     return [
       '<aside class="summary', isCol ? ' summary--highlight' : '', isPeople ? ' summary--interview' : '', '" aria-labelledby="summaryTitle">',

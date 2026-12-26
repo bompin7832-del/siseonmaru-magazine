@@ -402,7 +402,7 @@ def summary_html(article: dict) -> str:
     items = "".join(f"<li>{line}</li>" for line in lines if isinstance(line, str) and line.strip())
     if not items:
         return ""
-    kicker = "핵심 요약" if article.get("cat") == "column" else "한눈에 보기"
+    kicker = "핵심 요약" if (article.get("cat") == "column" or article.get("isColumn")) else "한눈에 보기"
     return f'<section class="summary"><h2>{kicker}</h2><ul>{items}</ul></section>'
 
 
@@ -772,10 +772,11 @@ def main(argv: list[str]) -> int:
                 print(f"! {aid}: 대표 사진이 SVG({img_path}) — 카톡·SNS 미리보기에 안 나올 수 있습니다. "
                       f"PNG/JPG 로 만들어 ogImage 로 지정하세요.", file=sys.stderr)
 
-        if not body_html(article).strip() and article.get("cat") != "column":
+        is_col = article.get("cat") == "column" or bool(article.get("isColumn"))
+        if not body_html(article).strip() and not is_col:
             empty_body.append(aid)
 
-        if not sources_of(article) and article.get("cat") != "column":
+        if not sources_of(article) and not is_col:
             no_src.append(aid)
 
         page = build_page(article, site, root)
