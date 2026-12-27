@@ -2502,3 +2502,82 @@ mark.hl {
   .sharebar__actions { flex: 1 1 100%; }
   .sharebtn { flex: 1 1 0; padding: 0 12px; }
 }
+
+/* ---------- 2026-12-28 정식 발행: 「한 해의 마지막 밤, 종소리가 모이는 자리」 — 제야의 종·카운트다운 ---------- */
+/* 대표 일러스트·포스터 모음처럼 글 첫머리에 오는 큰 사진 */
+.article__body .figure--lead { margin: 0 0 1.7em; }
+.article__body .figure--lead img { display: block; width: 100%; height: auto; }
+.article__body .figure--lead figcaption {
+  margin-top: 8px; padding-top: 7px; border-top: 1px solid var(--hair);
+  font-family: var(--sans); font-size: .76rem; line-height: 1.7; color: var(--ink-3);
+}
+.article__body .figure--lead .cap { color: var(--ink-2); }
+.article__body .figure--lead .credit { display: block; margin-top: 2px; font-size: .71rem; letter-spacing: .04em; }
+/* 전국 행사 공식 포스터 8점 격자 (데스크톱 4열 · 모바일 2열) */
+.article__body .postergrid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px 10px; margin: 0 0 8px; align-items: start; }
+.article__body .postergrid .pg { display: block; }
+.article__body .postergrid .pg img {
+  display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; object-position: top center;
+  border: 1px solid var(--line); border-radius: 8px; background: var(--paper-2);
+  box-shadow: 0 8px 18px -14px rgba(20, 18, 15, .45);
+}
+.article__body .postergrid .pg b { display: block; margin-top: 7px; font-size: .76rem; font-weight: 800; color: var(--ink); letter-spacing: -.01em; line-height: 1.35; }
+.article__body .postergrid .pg i { display: block; font-style: normal; font-size: .7rem; color: var(--ink-3); line-height: 1.4; }
+/* 권역·장소 소제목 (h4) */
+.article__body h4.venue {
+  margin: 1.9em 0 .7em; font-family: var(--display); font-weight: 800;
+  font-size: calc(1.04rem * var(--reader-fs)); line-height: 1.45; letter-spacing: -.025em; color: var(--ink);
+  word-break: keep-all;
+}
+.article__body h4.venue::before { content: ""; display: inline-block; width: 14px; height: 2px; background: var(--accent); margin: 0 8px 5px 0; vertical-align: middle; }
+/* 넓은 안내 사진(홍보물·교통 안내) — 잘라 내지 않고 비율 그대로, 가운데 정렬 */
+.article__body .figure--wide { clear: both; width: auto; max-width: 640px; margin: 1.7em auto; }
+.article__body .figure--wide img { width: 100%; height: auto; aspect-ratio: auto; object-fit: contain; border-radius: 12px; }
+/* 포스터는 기사 흐름 가운데에 세운다 (글 옆에 띄우지 않음) */
+.article__body .figure--poster.figure--center { float: none; width: auto; max-width: 440px; margin: 1.7em auto; clear: both; }
+.article__body .figure--poster.figure--center img { border: 1px solid var(--line); }
+/* 전국 행사 표(다섯 칸)·해맞이 표(세 칸) — 좁은 화면에서도 표 그대로 .tablewrap 안에서 가로로 넘겨 봅니다 */
+.article__body table.overview--events { min-width: 688px; }
+.article__body table.overview--events td:first-child { white-space: nowrap; color: var(--ink-3); font-size: .78em; }
+.article__body table.overview--events tbody th { white-space: nowrap; }
+.article__body table.overview--events td.ymin { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.article__body table.overview--sunrise { min-width: 640px; }
+.article__body table.overview--sunrise tbody th { white-space: nowrap; }
+.article__body table.overview--sunrise td.ymin { white-space: nowrap; font-variant-numeric: tabular-nums; font-weight: 700; color: var(--ink); }
+.article__body table.overview--sunrise td .sub { display: inline; margin-left: 6px; color: var(--ink-3); font-size: .88em; font-weight: 500; }
+@media (max-width: 640px) {
+  .article__body .postergrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .article__body .figure--poster.figure--center { max-width: min(100%, 360px); margin: 1.4em auto; }
+  .article__body table.overview--events,
+  .article__body table.overview--sunrise { display: table; table-layout: auto; }
+  .article__body table.overview--events thead,
+  .article__body table.overview--sunrise thead { display: table-header-group; }
+  .article__body table.overview--events tbody,
+  .article__body table.overview--sunrise tbody { display: table-row-group; }
+  .article__body table.overview--events tr,
+  .article__body table.overview--sunrise tr { display: table-row; padding: 0; border-top: 0; }
+  .article__body table.overview--events th, .article__body table.overview--events td,
+  .article__body table.overview--events tbody th, .article__body table.overview--events tbody td,
+  .article__body table.overview--sunrise th, .article__body table.overview--sunrise td,
+  .article__body table.overview--sunrise tbody th, .article__body table.overview--sunrise tbody td {
+    display: table-cell; width: auto; padding: 9px 10px; border-bottom: 1px solid var(--line);
+    text-align: left; vertical-align: top;
+  }
+  .article__body table.overview--events caption,
+  .article__body table.overview--sunrise caption { display: table-caption; width: 100%; max-width: none; padding: 12px 15px 0; }
+  .article__body table.overview--events tbody tr:last-child td,
+  .article__body table.overview--events tbody tr:last-child th,
+  .article__body table.overview--sunrise tbody tr:last-child td { border-bottom: 0; }
+}
+
+/* ---------- 2026-12-28 정식 발행: 「겨울방학, 책으로 떠나는 여행」 — 청소년 문학 20선 표지 모음 ---------- */
+.article__body .covergrid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 9px; align-items: end; margin: 0 0 8px; }
+.article__body .covergrid a { display: block; cursor: pointer; }
+.article__body .covergrid img {
+  display: block; width: 100%; height: auto; margin: 0;
+  border: 1px solid var(--line); border-radius: 5px; background: var(--paper-2);
+  box-shadow: 0 6px 14px -10px rgba(20, 18, 15, .4);
+}
+@media (max-width: 560px) {
+  .article__body .covergrid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 7px; }
+}

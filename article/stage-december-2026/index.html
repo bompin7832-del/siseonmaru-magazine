@@ -150,6 +150,29 @@
     .book { grid-template-columns: minmax(0, 1fr); gap: 10px; }
     .book-cover { width: min(58%, 190px); margin: 0 auto; }
   }
+  /* 2026-12-28 정식 발행 — 제야의 종·카운트다운(포스터 격자·넓은 안내 사진·행사 표), 청소년 문학 20선(표지 모음) */
+  article h4 { margin: 28px 0 8px; font-size: 17px; line-height: 1.45; letter-spacing: -.02em; }
+  figure.figure--lead { margin-top: 0; }
+  figure.figure--lead img { width: 100%; height: auto; }
+  .postergrid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px 10px; margin: 0 0 8px; align-items: start; }
+  .postergrid .pg { display: block; }
+  .postergrid .pg img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; object-position: top center;
+                         border: 1px solid #e6dccd; border-radius: 8px; background: #fbf7f1; }
+  .postergrid .pg b { display: block; margin-top: 6px; font-size: 12.5px; font-weight: 800; }
+  .postergrid .pg i { display: block; font-style: normal; font-size: 11.5px; color: #6b625b; }
+  .covergrid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 9px; align-items: end; margin: 0 0 8px; }
+  .covergrid a { display: block; }
+  .covergrid img { display: block; width: 100%; height: auto; margin: 0; border: 1px solid #e6dccd; border-radius: 5px; background: #fbf7f1; }
+  figure.figure--wide { max-width: 640px; margin: 22px auto; }
+  figure.figure--wide img { aspect-ratio: auto; object-fit: contain; }
+  figure.figure--poster.figure--center { max-width: 440px; margin: 22px auto; }
+  table.overview--events { min-width: 688px; }
+  table.overview--sunrise { min-width: 640px; }
+  table.overview--events td:first-child, table.overview--events td.ymin, table.overview--sunrise td.ymin { white-space: nowrap; }
+  @media (max-width: 560px) {
+    .postergrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .covergrid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 7px; }
+  }
   .spec__row .ott { display: inline-block; margin-right: 4px; padding: 1px 8px; border-radius: 999px; background: #fdeeea; color: #c2412c; font-size: 12.5px; font-weight: 700; }
   .spoiler { margin: 0 0 16px; padding: 12px 16px; border: 1px solid #f3d9cf; border-left: 4px solid #E0553F; background: #fdeeea; color: #312b26; border-radius: 10px; font-size: 14.5px !important; line-height: 1.65; }
   .spoiler strong { color: #a8452c; font-weight: 800; margin-right: .3em; }
