@@ -2523,6 +2523,15 @@ mark.hl {
 }
 .article__body .postergrid .pg b { display: block; margin-top: 7px; font-size: .76rem; font-weight: 800; color: var(--ink); letter-spacing: -.01em; line-height: 1.35; }
 .article__body .postergrid .pg i { display: block; font-style: normal; font-size: .7rem; color: var(--ink-3); line-height: 1.4; }
+/* 포스터를 누르면 각 행사·지자체 공식 홈페이지가 새 창으로 열립니다 (2026-12-28) */
+.article__body .postergrid a.pg { color: inherit; text-decoration: none; cursor: pointer; }
+.article__body .postergrid a.pg img { transition: opacity .16s ease; }
+.article__body .postergrid a.pg:hover img,
+.article__body .postergrid a.pg:focus-visible img { opacity: .84; }
+.article__body figure a.figlink { display: block; cursor: pointer; }
+.article__body figure a.figlink img { transition: opacity .16s ease; }
+.article__body figure a.figlink:hover img,
+.article__body figure a.figlink:focus-visible img { opacity: .86; }
 /* 권역·장소 소제목 (h4) */
 .article__body h4.venue {
   margin: 1.9em 0 .7em; font-family: var(--display); font-weight: 800;

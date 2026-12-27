@@ -80,7 +80,25 @@
   "copyrightHolder": {
     "@type": "Organization",
     "name": "공간21 프로덕션"
-  }
+  },
+  "citation": [
+    "https://garts.kr/index.do?menuId=00000243",
+    "https://daum.jeonju.go.kr/main/menu?bwrite_id=Vc9uoHABjaL4&do=view&gc=1018WXIQ",
+    "https://www.suwon.go.kr/web/board/BD_board.view.do?bbsCd=1042&seq=20261224135335177",
+    "https://www.incheon.go.kr/IC010101/view?cntPerPage=&curPage=1&nttNo=2046417&srchKey=&srchSiteRealmCode=&srchWord=",
+    "https://daejeontour.co.kr/festival_djt/72?page=1",
+    "https://visitgangneung.net/pub/gnfestival/5264.do",
+    "https://www.countdownbusan.co.kr/",
+    "https://www.changwon.go.kr/cwportal/10310/10429/10430.web?amode=view&gcode=1009&idx=889384",
+    "https://www.seoul.go.kr/story/bell/pc.html?ver2024=",
+    "https://www.seoullightgwanghwamun.com/ko",
+    "http://www.ddp.or.kr/index.html?act=view&bbsno=800&bbstopno=800&boardno=16&menuno=241&siteno=2&subno=1",
+    "https://www.lwt.co.kr/ko/thecountdown.do",
+    "https://09.dpfc.or.kr/05_community/sub06_pop.php?idx=2349&thisday=2026-12-31",
+    "https://www.bfo.or.kr/bbs/content.php?co_id=bell_overview",
+    "https://www.gimhae.go.kr/03360/00023/00025.web?amode=view&gcode=1172&idx=2599151",
+    "https://homigot.phcf.or.kr/phcf/festival_detail/view.do?festivalId=FST_HOMIGOT_2026_001&tab=timetable"
+  ]
 }
 </script>
 <style>
@@ -158,6 +176,12 @@
                          border: 1px solid #e6dccd; border-radius: 8px; background: #fbf7f1; }
   .postergrid .pg b { display: block; margin-top: 6px; font-size: 12.5px; font-weight: 800; }
   .postergrid .pg i { display: block; font-style: normal; font-size: 11.5px; color: #6b625b; }
+  .postergrid a.pg { color: inherit; text-decoration: none; cursor: pointer; }
+  .postergrid a.pg img { transition: opacity .16s ease; }
+  .postergrid a.pg:hover img, .postergrid a.pg:focus-visible img { opacity: .84; }
+  figure a.figlink { display: block; cursor: pointer; }
+  figure a.figlink img { transition: opacity .16s ease; }
+  figure a.figlink:hover img, figure a.figlink:focus-visible img { opacity: .86; }
   .covergrid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 9px; align-items: end; margin: 0 0 8px; }
   .covergrid a { display: block; }
   .covergrid img { display: block; width: 100%; height: auto; margin: 0; border: 1px solid #e6dccd; border-radius: 5px; background: #fbf7f1; }
@@ -231,14 +255,14 @@
     <div class="article__body">
 <figure class="figure--lead posterlead">
       <div class="postergrid">
-        <span class="pg"><img src="/assets/countdown-gyeongju.jpg" alt="2026 제야의 종 타종식 경주 포스터" width="900" height="1273" loading="lazy" decoding="async" /><b>경주</b><i>신라대종 · 23:30</i></span>
-        <span class="pg"><img src="/assets/countdown-jeonju.jpg" alt="2026 전주제야축제 포스터" width="900" height="1273" loading="lazy" decoding="async" /><b>전주</b><i>노송광장 · 21:00</i></span>
-        <span class="pg"><img src="/assets/countdown-suwon.jpg" alt="2027 새해맞이 경축타종 수원 포스터" width="900" height="1273" loading="lazy" decoding="async" /><b>수원</b><i>여민각 · 23:40</i></span>
-        <span class="pg"><img src="/assets/countdown-incheon.jpg" alt="2026 인천 송년제야 문화축제 포스터" width="577" height="814" loading="lazy" decoding="async" /><b>인천</b><i>문화예술회관 · 18:00</i></span>
-        <span class="pg"><img src="/assets/countdown-daejeon-yeter.jpg" alt="제10회 2026 옛터 신년 불꽃놀이축제 포스터" width="900" height="1272" loading="lazy" decoding="async" /><b>대전</b><i>옛터민속박물관 · 22:00</i></span>
-        <span class="pg"><img src="/assets/countdown-gangneung.jpg" alt="주문진 도깨비 불꽃축제 강릉시 안내" width="848" height="1200" loading="lazy" decoding="async" /><b>강릉</b><i>주문진 · 자정 불꽃</i></span>
-        <span class="pg"><img src="/assets/countdown-busan-countdown.jpg" alt="2027 카운트다운 부산 포스터" width="800" height="1132" loading="lazy" decoding="async" /><b>부산 광안리</b><i>카운트다운 · 22:00</i></span>
-        <span class="pg"><img src="/assets/countdown-changwon-masan.jpg" alt="마산타종식 포스터" width="1000" height="996" loading="lazy" decoding="async" /><b>창원 마산</b><i>불종거리 · 22:00</i></span>
+        <a class="pg" href="https://garts.kr/index.do?menuId=00000243" target="_blank" rel="noopener noreferrer"><img src="/assets/countdown-gyeongju.jpg" alt="2026 제야의 종 타종식 경주 포스터" width="900" height="1273" loading="lazy" decoding="async" /><b>경주</b><i>신라대종 · 23:30</i></a>
+        <a class="pg" href="https://daum.jeonju.go.kr/main/menu?bwrite_id=Vc9uoHABjaL4&amp;do=view&amp;gc=1018WXIQ" target="_blank" rel="noopener noreferrer"><img src="/assets/countdown-jeonju.jpg" alt="2026 전주제야축제 포스터" width="900" height="1273" loading="lazy" decoding="async" /><b>전주</b><i>노송광장 · 21:00</i></a>
+        <a class="pg" href="https://www.suwon.go.kr/web/board/BD_board.view.do?bbsCd=1042&amp;seq=20261224135335177" target="_blank" rel="noopener noreferrer"><img src="/assets/countdown-suwon.jpg" alt="2027 새해맞이 경축타종 수원 포스터" width="900" height="1273" loading="lazy" decoding="async" /><b>수원</b><i>여민각 · 23:40</i></a>
+        <a class="pg" href="https://www.incheon.go.kr/IC010101/view?cntPerPage=&amp;curPage=1&amp;nttNo=2046417&amp;srchKey=&amp;srchSiteRealmCode=&amp;srchWord=" target="_blank" rel="noopener noreferrer"><img src="/assets/countdown-incheon.jpg" alt="2026 인천 송년제야 문화축제 포스터" width="577" height="814" loading="lazy" decoding="async" /><b>인천</b><i>문화예술회관 · 18:00</i></a>
+        <a class="pg" href="https://daejeontour.co.kr/festival_djt/72?page=1" target="_blank" rel="noopener noreferrer"><img src="/assets/countdown-daejeon-yeter.jpg" alt="제10회 2026 옛터 신년 불꽃놀이축제 포스터" width="900" height="1272" loading="lazy" decoding="async" /><b>대전</b><i>옛터민속박물관 · 22:00</i></a>
+        <a class="pg" href="https://visitgangneung.net/pub/gnfestival/5264.do" target="_blank" rel="noopener noreferrer"><img src="/assets/countdown-gangneung.jpg" alt="주문진 도깨비 불꽃축제 강릉시 안내" width="848" height="1200" loading="lazy" decoding="async" /><b>강릉</b><i>주문진 · 자정 불꽃</i></a>
+        <a class="pg" href="https://www.countdownbusan.co.kr/" target="_blank" rel="noopener noreferrer"><img src="/assets/countdown-busan-countdown.jpg" alt="2027 카운트다운 부산 포스터" width="800" height="1132" loading="lazy" decoding="async" /><b>부산 광안리</b><i>카운트다운 · 22:00</i></a>
+        <a class="pg" href="https://www.changwon.go.kr/cwportal/10310/10429/10430.web?amode=view&amp;gcode=1009&amp;idx=889384" target="_blank" rel="noopener noreferrer"><img src="/assets/countdown-changwon-masan.jpg" alt="마산타종식 포스터" width="1000" height="996" loading="lazy" decoding="async" /><b>창원 마산</b><i>불종거리 · 22:00</i></a>
       </div>
       <figcaption><span class="cap">전국 행사 공식 포스터. 왼쪽 위부터 경주 신라대종, 전주 노송광장, 수원 여민각, 인천문화예술회관, 대전 옛터민속박물관, 강릉 주문진, 부산 광안리, 창원 마산 불종거리.</span> <span class="credit">포스터 · 각 지방자치단체·주최 측</span></figcaption>
     </figure>
@@ -312,7 +336,7 @@
       <p>종각역은 피하는 편이 좋다. 1호선은 밤 11시부터 행사가 끝날 때까지 종각역을 무정차로 지나가고, 출입구도 통제된다. 광화문역이나 안국역, 종로3가역, 을지로입구역에서 내려 걸어오면 된다. 보신각사거리에는 한파쉼터를 겸한 의료 부스 6동과 구급차 13대, 이동식 화장실 3대가 놓인다. 종로타워와 제일은행, 영풍빌딩에는 종합안내소가 선다.</p>
 
       <figure class="figure figure--wide">
-        <img src="/assets/countdown-seoul-bell.jpg" alt="2026년 제야의 종 타종행사 보신각 홍보물" width="600" height="315" loading="lazy" decoding="async" />
+        <a class="figlink" href="https://www.seoul.go.kr/story/bell/pc.html?ver2024=" target="_blank" rel="noopener noreferrer"><img src="/assets/countdown-seoul-bell.jpg" alt="2026년 제야의 종 타종행사 보신각 홍보물" width="600" height="315" loading="lazy" decoding="async" /></a>
         <figcaption><span class="cap">2027년 붉은 양의 해, 2026년 제야의 종 타종행사 홍보물.</span> <span class="credit">서울시</span></figcaption>
       </figure>
 
@@ -331,7 +355,7 @@
       <p>같은 기간 광화문광장에서는 '2026 서울라이트 광화문'(12월 11일~2027년 1월 10일)이 이어진다. 광화문 미디어파사드는 1월 3일까지, 매일 저녁 6시부터 11시까지 매시 정각과 30분에 상영된다. 마지막 상영은 밤 10시 30분이다.</p>
 
       <figure class="figure figure--wide">
-        <img src="/assets/newyear-family-seoullight-gwanghwamun.jpg" alt="광화문 미디어파사드와 빛 조형물이 펼쳐진 2026 서울라이트 광화문 야경" width="1200" height="675" loading="lazy" decoding="async" />
+        <a class="figlink" href="https://www.seoullightgwanghwamun.com/ko" target="_blank" rel="noopener noreferrer"><img src="/assets/newyear-family-seoullight-gwanghwamun.jpg" alt="광화문 미디어파사드와 빛 조형물이 펼쳐진 2026 서울라이트 광화문 야경" width="1200" height="675" loading="lazy" decoding="async" /></a>
         <figcaption><span class="cap">광화문 미디어파사드와 빛 조형물이 펼쳐진 2026 서울라이트 광화문(12월 12일 촬영).</span> <span class="credit">사진, 서울시 제공</span></figcaption>
       </figure>
 
@@ -350,7 +374,7 @@
       <p>DDP 앞 8차선 도로가 통제되고, 동대문역사문화공원역 1번 출구 출입도 막힌다. 1번 출구에서 DDP까지는 26m다.</p>
 
       <figure class="figure figure--wide">
-        <img src="/assets/countdown-ddp.jpg" alt="카카오프렌즈와 해치가 그려진 서울라이트 DDP 2026 겨울 미디어파사드" width="600" height="455" loading="lazy" decoding="async" />
+        <a class="figlink" href="http://www.ddp.or.kr/index.html?act=view&amp;bbsno=800&amp;bbstopno=800&amp;boardno=16&amp;menuno=241&amp;siteno=2&amp;subno=1" target="_blank" rel="noopener noreferrer"><img src="/assets/countdown-ddp.jpg" alt="카카오프렌즈와 해치가 그려진 서울라이트 DDP 2026 겨울 미디어파사드" width="600" height="455" loading="lazy" decoding="async" /></a>
         <figcaption><span class="cap">서울라이트 DDP 2026 겨울 미디어파사드. 카카오프렌즈 'FRIENDS UNIVERSE: Finding Stars'.</span> <span class="credit">DDP</span></figcaption>
       </figure>
 
@@ -368,7 +392,7 @@
       <p>당일 오후 10시부터 타워 단지와 석촌호수 동호 일부 구간이 통제된다. 안전·교통 관리 인력은 지난해의 약 네 배인 1,000여 명. 사물인터넷 스캐너와 AI 영상 분석 카메라, 드론으로 인파를 살핀다. 서울스카이는 118층에서 카운트다운 행사를 열고 다음 날 오전 0시 30분까지 연장 운영하며, 1월 1일 오전 6시 30분부터 8시 30분까지는 해돋이 행사를 연다. 롯데월드 어드벤처는 다음 날 오전 0시 30분까지 연장 운영한다.</p>
 
       <figure class="figure figure--poster figure--center">
-        <img src="/assets/countdown-lotte.jpg" alt="2027 롯데월드타워 더 카운트다운 포스터" width="900" height="1273" loading="lazy" decoding="async" />
+        <a class="figlink" href="https://www.lwt.co.kr/ko/thecountdown.do" target="_blank" rel="noopener noreferrer"><img src="/assets/countdown-lotte.jpg" alt="2027 롯데월드타워 더 카운트다운 포스터" width="900" height="1273" loading="lazy" decoding="async" /></a>
         <figcaption><span class="cap">2027 롯데월드타워 더 카운트다운 포스터. 12월 31일, LIGHT ON.</span> <span class="credit">롯데물산</span></figcaption>
       </figure>
 
@@ -404,7 +428,7 @@
       <p>인천시의 송년제야 문화축제는 올해 '재외동포와 함께하는' 행사다. 오후 6시부터 야외광장이 열리고 9시 30분까지 미디어아트 포토존과 재외동포 체험 부스, AI 타로, 양 키링 만들기 같은 부대행사가 이어진다. 8시 오프닝 영상에 이어 8시 5분부터 재외동포 공연 세 팀과 지역예술단체가 무대를 잇고, 10시부터 11시 25분까지는 해원과 경인고속도로, 민우혁이 초청 가수 무대에 오른다. 11시 30분부터 0시 20분까지 타종행사와 불꽃쇼, 신년 메시지, 세계 재외동포와의 영상 연결, 카운트다운이 열린다. 비가 오거나 바람이 세면 공연 장소가 대공연장으로 바뀔 수 있다. 주차장이 혼잡할 수 있어 인천시는 대중교통을 권한다.</p>
 
       <figure class="figure figure--poster figure--center">
-        <img src="/assets/countdown-incheon-timetable.jpg" alt="2026 인천 송년제야 문화축제 시간별 행사 안내" width="800" height="1000" loading="lazy" decoding="async" />
+        <a class="figlink" href="https://www.incheon.go.kr/IC010101/view?cntPerPage=&amp;curPage=1&amp;nttNo=2046417&amp;srchKey=&amp;srchSiteRealmCode=&amp;srchWord=" target="_blank" rel="noopener noreferrer"><img src="/assets/countdown-incheon-timetable.jpg" alt="2026 인천 송년제야 문화축제 시간별 행사 안내" width="800" height="1000" loading="lazy" decoding="async" /></a>
         <figcaption><span class="cap">2026 인천 송년제야 문화축제 시간별 행사 안내. 타종식·불꽃쇼는 23:30~24:20.</span> <span class="credit">인천시</span></figcaption>
       </figure>
 
@@ -481,7 +505,7 @@
       <p>도로는 31일 오후 10시 30분부터 다음 날 오전 1시 30분까지 동인네거리~삼덕네거리, 공평네거리~동신교 서편이 전면 통제된다. 시내버스 18개 노선이 우회하고, 도시철도는 다음 날 오전 1시 10분경 반월당역과 명덕역을 통과하도록 연장 운행한다. 안전관리 인력 700여 명이 행사장에 배치된다.</p>
 
       <figure class="figure figure--poster figure--center">
-        <img src="/assets/countdown-daegu-traffic.jpg" alt="2026년 제야의 타종행사 대중교통 연장 및 우회운행 안내" width="800" height="1197" loading="lazy" decoding="async" />
+        <a class="figlink" href="https://09.dpfc.or.kr/05_community/sub06_pop.php?idx=2349&amp;thisday=2026-12-31" target="_blank" rel="noopener noreferrer"><img src="/assets/countdown-daegu-traffic.jpg" alt="2026년 제야의 타종행사 대중교통 연장 및 우회운행 안내" width="800" height="1197" loading="lazy" decoding="async" /></a>
         <figcaption><span class="cap">2026년 제야의 타종행사 대중교통 연장 및 우회운행 안내. 도시철도 1·2호선 반월당역 01:20, 3호선 청라언덕역 01:12·01:16.</span> <span class="credit">대구시</span></figcaption>
       </figure>
 
@@ -498,7 +522,7 @@
       <p>도시철도 1호선 남포역 7번 출구에서 용두산공원 에스컬레이터까지 걸어서 5~10분이다. 지난해에는 공원 수용 인원을 넘으면 출입로 A~F가 차례로 막혔고, 남포역 기준 도시철도와 남포동을 지나는 버스 여섯 노선이 연장 운행됐다. 올해 연장 운행은 12월 27일 기준으로 아직 공고되지 않았다.</p>
 
       <figure class="figure figure--wide">
-        <img src="/assets/countdown-busan-bell.jpg" alt="2027 부산 시민의 종 타종행사 홍보 이미지와 포스터" width="1200" height="600" loading="lazy" decoding="async" />
+        <a class="figlink" href="https://www.bfo.or.kr/bbs/content.php?co_id=bell_overview" target="_blank" rel="noopener noreferrer"><img src="/assets/countdown-busan-bell.jpg" alt="2027 부산 시민의 종 타종행사 홍보 이미지와 포스터" width="1200" height="600" loading="lazy" decoding="async" /></a>
         <figcaption><span class="cap">2027 부산 시민의 종 타종행사. 2026년 12월 31일 밤 11시, 중구 용두산공원 일원.</span> <span class="credit">부산축제조직위원회</span></figcaption>
       </figure>
 
@@ -558,7 +582,7 @@
       <p>차량은 31일 오후 9시부터 다음 날 새벽 1시까지 가야사거리~구봉초 삼거리 50m 구간이 통제된다. 부산김해경전철은 박물관역 기준 사상행 오전 1시 13분, 가야대행 오전 1시 44분까지 연장 운행한다. 다음 날에는 읍면동 12곳에서 해맞이 행사와 떡국 나눔이 열린다.</p>
 
       <figure class="figure figure--wide">
-        <img src="/assets/countdown-gimhae.jpg" alt="야간 조명을 밝힌 김해 시민의 종" width="640" height="427" loading="lazy" decoding="async" />
+        <a class="figlink" href="https://www.gimhae.go.kr/03360/00023/00025.web?amode=view&amp;gcode=1172&amp;idx=2599151" target="_blank" rel="noopener noreferrer"><img src="/assets/countdown-gimhae.jpg" alt="야간 조명을 밝힌 김해 시민의 종" width="640" height="427" loading="lazy" decoding="async" /></a>
         <figcaption><span class="cap">김해 대성동 시민의 종. 2026년 12월.</span> <span class="credit">사진, 김해시 제공(부산일보)</span></figcaption>
       </figure>
 
@@ -589,7 +613,7 @@
       <p>차를 가져가기 전에 확인할 것이 있다. 잦은 비로 호미곶 인근 논밭의 지반이 약해져 예년처럼 임시 주차장으로 쓸 수 없게 됐다. 포항시는 구룡포읍 구룡포리 1372번지 일원에 약 2,500면 규모의 임시 주차장을 만들고 셔틀버스 30대를 사전 예약제로 운행한다. 예약은 12월 29일 오후 2시부터 포항문화재단 누리집에서 받는다. 차량 통제는 31일 오후 2시부터 1월 1일 오전 10시까지 호미곶길 등 세 구간 2.9km다. 환호공원 스페이스워크는 31일 오후 5시부터 다음 날 오전 10시까지, 해안 시설 여섯 곳과 영일대 해상누각, 여남 해상스카이워크는 1월 1일 새벽 1시부터 오전 9시까지 출입이 막힌다.</p>
 
       <figure class="figure figure--wide">
-        <img src="/assets/countdown-homigot.jpg" alt="호미곶 해맞이광장의 해돋이" width="940" height="627" loading="lazy" decoding="async" />
+        <a class="figlink" href="https://homigot.phcf.or.kr/phcf/festival_detail/view.do?festivalId=FST_HOMIGOT_2026_001&amp;tab=timetable" target="_blank" rel="noopener noreferrer"><img src="/assets/countdown-homigot.jpg" alt="호미곶 해맞이광장의 해돋이" width="940" height="627" loading="lazy" decoding="async" /></a>
         <figcaption><span class="cap">호미곶 해맞이광장의 일출.</span> <span class="credit">한국관광공사 호미곶한민족해맞이축전 안내</span></figcaption>
       </figure>
 
