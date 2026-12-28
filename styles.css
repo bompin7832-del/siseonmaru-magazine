@@ -2590,3 +2590,7 @@ mark.hl {
 @media (max-width: 560px) {
   .article__body .covergrid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 7px; }
 }
+
+/* ---------- 2026-12-28 정식 발행: 영화 칼럼 《퐁네프의 연인들》 — 렘브란트 자화상(세로)을 자르지 않고 절반 폭으로 ---------- */
+.article__figure--portrait img { aspect-ratio: auto; object-fit: contain; max-width: min(100%, 460px); margin-inline: auto; }
+.article__figure--portrait figcaption { text-align: center; }
