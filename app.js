@@ -3579,7 +3579,7 @@
     if (latestTitle) {
       latestTitle.textContent = terms.length
         ? '검색 결과'
-        : (state.filter === 'all' ? '이번 호 지면' : CAT_LABEL[state.filter] + ' 지면');
+        : (state.filter === 'all' ? '이번 호' : CAT_LABEL[state.filter]);
     }
 
     if (statusEl) {
