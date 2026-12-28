@@ -11,7 +11,7 @@
   var CAT_LABEL = {
     all: '전체',
     stage: '공연·전시',
-    movie: '영화',
+    movie: '최하진의 영화인문학',
     space: '공간·체험',
     travel: '여행·일상',
     people: '인물',
@@ -1902,13 +1902,48 @@
      --------------------------------------------------------- */
   var PONTNEUF_BODY = "<div class=\"spec spec--film\">\n        <div class=\"spec__row\"><div class=\"spec__key\">제목 · 원제</div><div>퐁네프의 연인들 <span class=\"sub\">Les Amants du Pont-Neuf · 1991</span></div></div>\n        <div class=\"spec__row\"><div class=\"spec__key\">감독 · 각본</div><div>레오 까락스 <span class=\"sub\">Leos Carax</span></div></div>\n        <div class=\"spec__row\"><div class=\"spec__key\">출연</div><div>줄리엣 비노쉬 · 드니 라방 · 클라우스 미하엘 그뤼버 <span class=\"sub\">미셸 · 알렉스 · 한스 역</span></div></div>\n        <div class=\"spec__row\"><div class=\"spec__key\">제작국 · 연도</div><div>프랑스 · 1991년</div></div>\n        <div class=\"spec__row\"><div class=\"spec__key\">상영시간</div><div>125분</div></div>\n        <div class=\"spec__row\"><div class=\"spec__key\">관람등급</div><div>청소년관람불가 (19세 이상) <span class=\"sub\">2014년 11월 12일 등급분류 · 심의번호 2014-MF01239</span></div></div>\n        <div class=\"spec__row\"><div class=\"spec__key\">국내 개봉</div><div>1992년 4월 18일 · 2014년 12월 4일 재개봉 · 2026년 1월 28일 재개봉</div></div>\n      </div>\n\n      <p>“네가 사랑하는 사람이 있다면 내일 아침 ‘하늘이 하얗다’고 해 줘. 그게 만일 나라면 난 ‘구름은 검다’고 대답할 거야. 그러면 서로 사랑하는지 알 수 있는 거야.”</p>\n\n      <p>시력을 잃어 가는 화가 지망생 미셸(줄리엣 비노쉬)에게 건넨 노숙자 알렉스(드니 라방)의 말은 빛과 그림자에 대한 고백이다. 미셸에게 하얀 하늘과 검은 구름의 경계가 흐려지듯, 파리의 가장 오래된 다리 퐁네프 위에서 만난 두 사람의 사랑에도 경계는 없었다. 레오 까락스 감독의 1991년 작 〈퐁네프의 연인들〉은 그 벼랑 끝 사랑 한가운데에 북유럽의 거장 렘브란트를 불러온다.</p>\n\n      <p>앞을 못 보는 미셸과 노숙자 알렉스는 그 처지와 외모에서 보듯 극과 극이다. <mark class=\"hl\">그 지점이 오히려 두 사람을 사랑으로 엮어 주는 매듭이 된다. 상대의 결핍과 허기를 이해해 주는 길 위의 연인이란 얼마나 처연하도록 아름다운가.</mark> 그림을 보고 싶어 하는 미셸을 위해, 미술관 경비원으로 일했던 다리 위 동료 한스가 한밤중 루브르의 문을 연다. 미셸이 그토록 마주하고 싶었던 작품 앞에 섰지만, 이미 흐려진 눈 대신 손끝의 감각에 의지할 수밖에 없다.</p>\n\n      <p>그 그림이 렘브란트(1606~1669)가 노년에 그린 〈화판 앞의 화가의 초상〉(1660)이다. 살아생전 100여 점의 자화상을 남긴 렘브란트는 파산과 시련을 지나던 시기에 작업복과 흰 모자를 쓴 채 이젤 앞에 선 자신을 화폭에 담았다. ‘빛과 그림자의 화가’답게 강렬한 명암 대비와 두터운 붓 터치 속에는 인간의 고독하고 내밀한 얼굴이 고스란히 배어 있다.</p>\n\n      <figure class=\"figure figure--inline figure--photo figure--portrait\">\n        <img src=\"assets/rembrandt-selfportrait-easel-1660.jpg\" alt=\"렘브란트 〈화판 앞의 화가의 초상〉(1660) — 흰 작업모를 쓰고 붉은 작업복 차림으로 이젤 앞에 선 화가가 오른손을 팔 받침대에 올리고 정면을 바라본다. 오른쪽 가장자리에 이젤 기둥이, 오른손 아래에는 붓과 팔레트가 보인다.\" width=\"1275\" height=\"1584\" loading=\"lazy\" decoding=\"async\" />\n        <figcaption><span class=\"cap\">렘브란트, 〈화판 앞의 화가의 초상〉(1660), 캔버스에 유화, 111×85cm. 작업복과 흰 모자를 쓴 채 이젤 앞에 선 화가 — 미셸이 어둠 속에서 손끝으로 더듬은 그림이다.</span> <span class=\"credit\">루브르 박물관 소장 · 퍼블릭 도메인 (INV 1747 · Wikimedia Commons)</span></figcaption>\n      </figure>\n\n      <p>한스가 지켜보는 가운데, 미셸은 희미한 시력에 기대어 작은 촛불로 그림을 더듬는다. 그 순간 촛불이 비춘 것은 루브르의 명화만이 아니었다. <mark class=\"hl\">칠흑 같은 어둠 속에서 한 시대를 살아가는 청춘 남녀의 위태롭고도 눈부신 사랑 역시, 렘브란트의 화폭처럼 빛과 그림자 사이로 짙게 덧칠되고 있었다.</mark> 다빈치와 미켈란젤로에 견주어지는 거장의 자화상이 영화 속 두 연인의 비극과 운명을 비추는 거울이 된 셈이다. 서른 해가 훌쩍 지난 지금 다시 꺼내 보아도, 레오 까락스와 두 배우가 렘브란트의 빛과 만나 빚어낸 이 밤의 장면은 여전히 지워지지 않는 잔상으로 남는다.</p>\n\n      <h3 id=\"sources\">출처와 확인</h3>\n      <ul class=\"sources\">\n        <li>루브르 박물관 컬렉션 — Autoportrait au chevalet et à l'appui-main de peintre (Rembrandt, 1660, INV 1747 ; MR 936) · <a href=\"https://collections.louvre.fr/ark:/53355/cl010062020\" rel=\"nofollow noopener\" target=\"_blank\">collections.louvre.fr/ark:/53355/cl010062020</a></li>\n        <li>Wikimedia Commons — File: Self portrait at the easel, Rembrandt van Rijn, 1660, Louvre, Paris.jpg (퍼블릭 도메인, 1275×1584) · <a href=\"https://commons.wikimedia.org/wiki/File:Self_portrait_at_the_easel,_Rembrandt_van_Rijn,_1660,_Louvre,_Paris.jpg\" rel=\"nofollow noopener\" target=\"_blank\">commons.wikimedia.org</a></li>\n        <li>한국영화데이터베이스(KMDb) — 「퐁네프의 연인들」 (F/04324) · <a href=\"https://www.kmdb.or.kr/db/kor/detail/movie/F/04324\" rel=\"nofollow noopener\" target=\"_blank\">kmdb.or.kr (F/04324)</a></li>\n        <li>씨네21 — 「퐁네프의 연인들」 상세정보 (movie_id=961) · <a href=\"https://cine21.com/movie/info/?movie_id=961\" rel=\"nofollow noopener\" target=\"_blank\">cine21.com (movie_id=961)</a></li>\n        <li>한국영상자료원(KOFIC) — 「퐁네프의 연인들」 (PM_003290) · <a href=\"https://www.koreafilm.or.kr/movie/PM_003290\" rel=\"nofollow noopener\" target=\"_blank\">koreafilm.or.kr (PM_003290)</a></li>\n        <li>위키백과 (영문) — Les Amants du Pont-Neuf · <a href=\"https://en.wikipedia.org/wiki/Les_Amants_du_Pont-Neuf\" rel=\"nofollow noopener\" target=\"_blank\">en.wikipedia.org</a></li>\n        <li>위키백과 (영문) — Self-portraits by Rembrandt · <a href=\"https://en.wikipedia.org/wiki/Self-portraits_by_Rembrandt\" rel=\"nofollow noopener\" target=\"_blank\">en.wikipedia.org</a></li>\n        <li>신동아 — 「퐁네프의 연인들」 원초적인 사랑과 절대 고독 (2006. 4. 11.) · <a href=\"https://shindonga.donga.com/Series/article/all/13/105359/1\" rel=\"nofollow noopener\" target=\"_blank\">shindonga.donga.com</a></li>\n        <li>서울신문 — 이명옥의 예술가의 명언 「주름진 손으로 그린 삶의 의지… 어둠속에서 길어낸 ‘영혼의 빛’」 (2026. 11. 29.) · <a href=\"https://www.seoul.co.kr/news/editOpinion/opinion/lmo-art/2026/11/30/20261130025001\" rel=\"nofollow noopener\" target=\"_blank\">seoul.co.kr</a></li>\n        <li>문화일보 — 김병종의 시화기행 「서사가 흐르는 다리, 시·그림·노래·영화가 되다」 (2020. 3. 19.) · <a href=\"https://www.munhwa.com/article/11176204\" rel=\"nofollow noopener\" target=\"_blank\">munhwa.com/article/11176204</a></li>\n      </ul>\n\n      <p class=\"note\">이 기사는 2026년 12월 28일, 루브르 박물관 컬렉션 사이트와 한국영화데이터베이스(KMDb), 씨네21, 한국영상자료원(KOFIC)의 작품 정보를 직접 열어 확인한 내용으로 정리했습니다. 그림은 Wikimedia Commons에 공개된 렘브란트 〈화판 앞의 화가의 초상〉(1660, 루브르 박물관 소장) 퍼블릭 도메인 이미지를 내려받아 실었습니다. 국내 개봉·재개봉 일정과 등급은 확인일 기준입니다.</p>\n\n      <p class=\"sign\">— 발행인 최하진 (편집 정리 AI 지원)</p>";
 
+  /* ---------------------------------------------------------
+     2026-12-29 정식 발행 — 겨울 온천 여행 4곳 「찬 바람 불면 물부터 찾게 되는 겨울 온천 여행 4곳」
+     미리보기 review-hotspring-winter-20261228 의 본문(도입부·4곳 비교표·4곳 상세·출발 전 체크 팁)을
+     그대로 옮기고, 검토용 배너·편집인 검수 메모·출처와 확인 목록·내부 확인/검증 문구만 뺀 정식 지면 본문입니다.
+     일러스트 5장은 AI 생성 이미지 고지(캡션) 그대로 유지했습니다.
+     --------------------------------------------------------- */
+  var HOTSPRING_WINTER_BODY = "<p>찬 바람이 옷깃을 여미게 하는 계절이면 몸은 먼저 따뜻한 물을 떠올린다. 온천은 겨울 여행의 여러 이유 가운데 가장 단순한 이유다. 멀리 걸을 계획을 세우지 않아도 되고, 하루의 끝을 물에 담그고 나오면 그날의 추위는 대개 잊힌다.</p>\n\n      <p>시선마루가 겨울 온천 여행지 네 곳을 골랐다. 서울 안에서 반나절이면 다녀올 수 있는 도심 유황탕 한 곳, 차로 두 시간 안팎이면 닿는 당일치기 두 곳, 기차로 하루를 내어 가는 부산 동래 한 곳이다. 값과 시간, 가는 길은 각 시설의 공식 안내를 기준으로 적었다. 사진 대신 넣은 수채 일러스트는 AI로 생성한 이미지이며 실제 장소와 다르다.</p>\n\n      <div class=\"tablewrap tablewrap--stack\">\n        <table class=\"overview\">\n          <caption>네 곳을 한 표로</caption>\n          <thead>\n            <tr>\n              <th scope=\"col\">온천</th>\n              <th scope=\"col\">지역</th>\n              <th scope=\"col\">서울에서 편도<br />(예상 소요 시간)</th>\n              <th scope=\"col\">물</th>\n              <th scope=\"col\">겨울 값 (성인)</th>\n            </tr>\n          </thead>\n          <tbody>\n            <tr>\n              <th scope=\"row\">우리유황온천</th>\n              <td data-label=\"지역\">서울 광진</td>\n              <td data-label=\"서울에서 편도\">지하철 35분<br />(반포역 기준)</td>\n              <td data-label=\"물\">pH 9.41 중탄산나트륨·유황</td>\n              <td data-label=\"겨울 값\">평일 13,000 / 주말·공휴일 15,000<br />만 65세 이상 평일 11,000 / 주말·공휴일 13,000</td>\n            </tr>\n            <tr>\n              <th scope=\"row\">파라다이스 스파 도고</th>\n              <td data-label=\"지역\">충남 아산</td>\n              <td data-label=\"서울에서 편도\">차 2시간<br />대중교통 3시간 30분</td>\n              <td data-label=\"물\">유황온천 · 국민보양온천</td>\n              <td data-label=\"겨울 값\">스파 51,000 / 59,000<br />대욕장만 13,000</td>\n            </tr>\n            <tr>\n              <th scope=\"row\">테르메덴</th>\n              <td data-label=\"지역\">경기 이천</td>\n              <td data-label=\"서울에서 편도\">차 1시간 10분<br />대중교통 2시간 50분</td>\n              <td data-label=\"물\">pH 9.02 나트륨·중탄산천(원탕 40℃)</td>\n              <td data-label=\"겨울 값\">종일권 55,000<br />만 65세 이상 27,500(본인·동반 1인 적용) · 대욕장 18,000</td>\n            </tr>\n            <tr>\n              <th scope=\"row\">허심청</th>\n              <td data-label=\"지역\">부산 동래</td>\n              <td data-label=\"서울에서 편도\">KTX 포함 3시간 50분<br />차 4시간 50분</td>\n              <td data-label=\"물\">알칼리성 약식염천(원수 45~56℃)</td>\n              <td data-label=\"겨울 값\">평일 15,000 / 주말 18,000<br />경로 할인 없음</td>\n            </tr>\n          </tbody>\n        </table>\n      </div>\n\n      <h3><span class=\"num\">1</span>우리유황온천 — 구의역에서 걸어 십삼 분, 서울 안의 유황탕</h3>\n\n      <figure class=\"figure figure--inline figure--illus\">\n        <img src=\"assets/hotspring-parents-seoul.jpg\" alt=\"서울 동네 건물 사이에 자리한 실내 온천탕을 그린 수채 일러스트. 타일 벽과 커다란 탕, 김이 오르고 창밖으로 낮은 건물들이 보인다\" width=\"1152\" height=\"864\" loading=\"lazy\" />\n        <figcaption><span class=\"cap\">서울 동네 건물 사이에 자리한 실내 온천탕을 그린 수채 일러스트.</span> <span class=\"credit\">일러스트 · 시선마루 (AI 생성 이미지로 실제 장소와 다를 수 있습니다)</span></figcaption>\n      </figure>\n\n      <div class=\"spec\">\n        <div class=\"spec__row\"><div class=\"spec__key\">주소</div><div>서울 광진구 자양로5길 33, YM프라젠스파 지하 2층 (자양동 663-21) · 02-3436-0005. 건물 1층 자양마트 옆에 온천 입구가 있음</div></div>\n        <div class=\"spec__row\"><div class=\"spec__key\">가는 길</div><div>2호선 구의역 4번 출구에서 840m, 걸어 13분. 반포역에서 7호선으로 건대입구까지 12분, 2호선으로 한 정거장 — 도보까지 35분</div></div>\n        <div class=\"spec__row\"><div class=\"spec__key\">물</div><div>지하 1,040m, 온천공 2공(평균 굴착 910m). 중탄산나트륨천에 유황이 든 알칼리성수, 평균 pH 9.41, 원수 최고 33.6℃, 하루 542톤</div></div>\n        <div class=\"spec__row\"><div class=\"spec__key\">운영</div><div>매일 05:30~21:00, 연중무휴</div></div>\n        <div class=\"spec__row\"><div class=\"spec__key\">요금</div><div>성인 평일 13,000원·주말·공휴일 15,000원. 만 65세 이상 경로 평일 11,000원·주말·공휴일 13,000원, 08시 이전 아침 온천 11,000·13,000원, 어린이(2~7세) 9,000원. 소금방은 여탕에서만 2,000원 추가</div></div>\n        <div class=\"spec__row\"><div class=\"spec__key\">탕</div><div>남탕 — 대온천탕·열탕·냉탕·급냉탕·안마탕·히노끼탕·건식·습식 사우나. 여탕 — 대온천탕·열탕·냉탕·이벤트탕·안마탕·건식사우나·토굴방 6칸·소금방. 별도의 찜질방은 없음</div></div>\n        <div class=\"spec__row\"><div class=\"spec__key\">주차</div><div>건물 지하 3층, 온천 이용객 3시간 무료(카운터에 차량번호 등록). 지하 4층은 아파트 전용</div></div>\n        <div class=\"spec__row\"><div class=\"spec__key\">곁에</div><div>자양전통시장 걸어 12분(0.7km) · 뚝섬한강공원 걸어 27분(1.8km) · 아차산 생태공원, 건대입구 커먼그라운드</div></div>\n      </div>\n\n      <p>2005년에 문을 연 광진구 첫 온천이다. 지하 1,040m에서 두 개의 온천공으로 물을 올린다. 나트륨과 중탄산이 주성분이고 유황이 섞여 있어 유황 특유의 냄새가 난다. 평균 pH 9.41의 알칼리성수다.</p>\n\n      <p>원수의 온도는 최고 33.6℃다. 몸을 담그는 탕의 온도는 탕마다 다르게 잡는다.</p>\n\n      <p>온천 대욕장은 남탕과 여탕으로 나뉘어 있어 남녀가 함께 들어갈 수 없다. 소금방과 토굴방은 여탕에만 있다. 소금방은 2,000원을 더 내야 하고, 남탕에는 대신 히노끼탕과 습식사우나가 있다. 일행과 같은 공간에서 오래 머물고 싶다면 나올 시간을 미리 정해 두는 편이 낫다.</p>\n\n      <p>성인 요금은 평일 13,000원, 주말·공휴일 15,000원이다. 만 65세 이상 동반자가 있다면 경로 요금은 평일 11,000원, 주말·공휴일 13,000원이고, 아침 8시 이전에 들어가도 같은 값이다. 제로페이와 문화누리카드를 쓸 수 있고, 건물 지하 3층 주차는 세 시간 무료다. 온천은 지하 2층이라 엘리베이터로 내려간다. 방문 전 전화로 출입 동선을 한 번 확인하면 좋다.</p>\n\n      <p>온천을 마치면 자양전통시장이 걸어 십이 분이다. 반찬거리와 저녁거리를 사서 돌아오는 코스가 자연스럽다. 뚝섬한강공원은 걸어 이십칠 분이라 겨울에는 멀다. 해가 진 뒤에 한강을 걷는 일은 이 계획에서 빼는 편이 좋다. 대신 아차산 생태공원이나 건대입구 커먼그라운드를 곁들이면 반나절 일정이 알맞게 채워진다.</p>\n\n      <h3><span class=\"num\">2</span>파라다이스 스파 도고 — 겨울 성수기, 대욕장만 쓰면 13,000원</h3>\n\n      <figure class=\"figure figure--inline figure--illus\">\n        <img src=\"assets/hotspring-parents-dogo.jpg\" alt=\"눈 쌓인 야외 온천 단지를 그린 수채 일러스트. 나무 정자 아래 김이 오르는 탕과 눈 덮인 썬베드, 뒤로 겨울 산이 보인다\" width=\"1344\" height=\"756\" loading=\"lazy\" />\n        <figcaption><span class=\"cap\">눈 쌓인 야외 온천 단지와 정자 아래 탕을 그린 수채 일러스트.</span> <span class=\"credit\">일러스트 · 시선마루 (AI 생성 이미지로 실제 장소와 다를 수 있습니다)</span></figcaption>\n      </figure>\n\n      <div class=\"spec\">\n        <div class=\"spec__row\"><div class=\"spec__key\">주소</div><div>충청남도 아산시 도고면 도고온천로 176 · 041-537-7100</div></div>\n        <div class=\"spec__row\"><div class=\"spec__key\">가는 길</div><div>반포에서 차 약 2시간(106km). 대중교통은 서울고속버스터미널→천안→신창→430번 버스로 3시간 30분</div></div>\n        <div class=\"spec__row\"><div class=\"spec__key\">물</div><div>유황온천. 황화수소 0.277mg/l · 규산 40.9 · 중탄산 187.0 · 칼슘 55.3. 하루 3,000톤. 충청도 1호 국민보양온천. 대욕장과 테마탕 40℃ 안팎, 실내외 온천풀 35℃ 안팎</div></div>\n        <div class=\"spec__row\"><div class=\"spec__key\">운영</div><div>성수기(2026.12.18~2027.3.1) — 온천대욕장 08:00~20:00(월~목)·08:00~21:00(금~일·공휴일). 실내바데풀 09:00~19:00·09:00~20:00, 실외유수풀 10:00~19:00·10:00~20:00, 파도풀 11:00~17:00·10:00~19:50. 매표는 대욕장 마감 한 시간 전까지</div></div>\n        <div class=\"spec__row\"><div class=\"spec__key\">요금</div><div>성수기 스파 주중 51,000원·주말 59,000원(온천대욕장과 실내외풀 포함). 선셋스파 34,000원(15시부터 발권, 다른 할인 불가), 나이트스파 25,000원(금·토·일·공휴일 17시부터). <strong>대욕장만 쓰면 주중·주말 모두 13,000원.</strong> 36개월 미만은 증빙을 지참하면 무료</div></div>\n        <div class=\"spec__row\"><div class=\"spec__key\">곁에</div><div>외암민속마을 차 23분(17.1km) · 온양전통시장 차 26분(13.2km) · 온양민속박물관 차 30분(13.7km)</div></div>\n      </div>\n\n      <p>도고는 지금 겨울 성수기(2026.12.18~2027.3.1) 요금이 적용된다. 성수기 스파 값은 주중 51,000원, 주말 59,000원이고, 온천대욕장은 주말·공휴일 오전 8시부터 오후 9시까지 운영한다. 12월 18일 시작된 성수기 일정이 3월 1일까지 이어진다.</p>\n\n      <p>스파를 고르기 전에 요금표에서 먼저 볼 것은 온천대욕장 값(13,000원)이다. 물놀이 시설을 쓰지 않고 온천대욕장만 이용하면 주중도 주말도 13,000원이다. 성수기 주말에도 값이 같다. 40℃ 안팎의 대욕장과 테마탕, 35℃ 안팎의 실내외 온천풀이 스파 요금에 들어 있지만, 파도풀과 슬라이드까지 가지 않아도 된다면 굳이 59,000원을 낼 이유가 없다. 다만 사우나는 주말에 현장 사정에 따라 입장이 일부 제한될 수 있다고 안내되어 있다.</p>\n\n      <p>온천 뒤의 하루는 외암민속마을 쪽으로 잡는 편이 낫다. 차로 이십삼 분, 동절기에는 오전 9시부터 오후 5시까지 연다. 어른 2,000원이고 만 65세 이상은 무료다. 주차도 무료다. 다만 매주 월요일에는 민속관 같은 일부 시설이 쉰다. 돌아오는 길에 온양전통시장에 들러 반찬을 사면 저녁까지 해결된다.</p>\n\n      <h3><span class=\"num\">3</span>테르메덴 — 눈 내리는 숲속, 겨울 성수기와 연말 시간표</h3>\n\n      <figure class=\"figure figure--inline figure--illus\">\n        <img src=\"assets/hotspring-parents-termeden.jpg\" alt=\"눈 내리는 숲속의 유리 돔 온천 홀을 그린 수채 일러스트. 둥근 바데풀에서 물줄기가 솟고 창밖은 눈 덮인 소나무숲이다\" width=\"1344\" height=\"756\" loading=\"lazy\" />\n        <figcaption><span class=\"cap\">숲속 유리 돔 온천 홀과 바데풀을 그린 수채 일러스트.</span> <span class=\"credit\">일러스트 · 시선마루 (AI 생성 이미지로 실제 장소와 다를 수 있습니다)</span></figcaption>\n      </figure>\n\n      <div class=\"spec\">\n        <div class=\"spec__row\"><div class=\"spec__key\">주소</div><div>경기도 이천시 모가면 사실로 984 · 031-645-2000</div></div>\n        <div class=\"spec__row\"><div class=\"spec__key\">가는 길</div><div>반포에서 차 1시간 10분(70km). 신분당선→판교에서 경강선→이천역, 이천역에서 8203번 버스로 2시간 50분. 이천역에서 차로 15분</div></div>\n        <div class=\"spec__row\"><div class=\"spec__key\">물</div><div>지하 800~1,200m, pH 9.02 나트륨·중탄산천. 원탕(용출) 온도 40℃이며 실제 수영장·바데풀 수온과는 다르다. 실내외 모든 용수가 천연 온천수</div></div>\n        <div class=\"spec__row\"><div class=\"spec__key\">운영</div><div>성수기(2026.12.1~2027.3.1) — 온천대욕장 09:00~20:00(월~목)·09:00~22:00(금~일·공휴일), 풀&amp;스파 실내 09:00~19:00·09:00~21:00, 실외 09:00~18:00·09:00~20:00, 찜질스파 11:00~19:00·10:00~21:00. 12월 24일과 28~31일은 평일이어도 주말 시간으로 운영</div></div>\n        <div class=\"spec__row\"><div class=\"spec__key\">요금</div><div>종일권 대인 55,000원·소인 45,000원, 오후권(14시 이후) 29,000원, 야간권(17시 이후) 25,000원, 온천대욕장권 18,000원. 찜질복 대여 5,000원</div></div>\n        <div class=\"spec__row\"><div class=\"spec__key\">할인</div><div><strong>만 65세 이상·장애인은 종일권 50%(27,500원), 대욕장 20%(14,400원)</strong> — 본인과 동반 1인, 신분증 지참. 오후권·야간권은 제외. 이천시민은 종일권 40%</div></div>\n        <div class=\"spec__row\"><div class=\"spec__key\">겨울 실외</div><div>실외 1층 온천풀·이벤트스파, 2층 파이어배스탕·인피니티풀, 마운틴슬라이드 운영. 워터플레이존과 키즈 슬라이드는 시즌 종료로 쉼</div></div>\n        <div class=\"spec__row\"><div class=\"spec__key\">곁에</div><div>설봉공원 차 19분(12km) · 이천세라피아(경기도자미술관) 차 22분(11.6km)</div></div>\n      </div>\n\n      <p>테르메덴의 성수기는 12월 1일부터 3월 1일까지 이어진다. 해가 짧은 계절이라 저녁 시간표가 특히 중요하다. 12월 28일부터 31일까지는 평일이어도 주말·공휴일 시간으로 운영한다. 온천대욕장은 오전 9시부터 밤 10시까지, 풀&amp;스파 실내는 밤 9시, 실외는 오후 8시, 찜질스파는 오전 10시부터 밤 9시까지다.</p>\n\n      <p>요금은 종일권 대인 55,000원, 오후 두 시 이후 오후권 29,000원, 오후 다섯 시 이후 야간권 25,000원, 온천대욕장권 18,000원이다. 겨울에는 해가 짧으니 이왕이면 일찍 나서 종일권을 사고 천천히 머무는 편이 낫다. 만 65세 이상 동반자가 있다면 종일권 50%(27,500원), 대욕장 20%(14,400원) 할인이 본인과 동반 1인에게 적용된다. 신분증을 지참해야 하고 오후권·야간권은 할인 대상이 아니다.</p>\n\n      <p>겨울에도 실외 1층 온천풀과 이벤트스파, 2층 파이어배스탕과 인피니티풀, 마운틴슬라이드는 운영한다. 워터플레이존과 키즈 슬라이드는 시즌 종료로 쉰다. 파이어배스의 불 연출은 토·일요일과 연휴 오후 다섯 시에 하루 한 번, 10분 동안 켠다.</p>\n\n      <p>온천 뒤에는 이천 쌀밥 정식으로 한 끼를 먹고 세라피아에 들르면 된다. 경기도자미술관이 함께 있는 자리로, 오전 열 시부터 오후 여섯 시까지 열고 입장은 다섯 시에 마감한다. 성인 3,000원이고 만 65세 이상은 무료다. 매주 월요일과 1월 1일은 쉰다. 날이 덜 추우면 설봉공원 산책을 더해도 좋다.</p>\n\n      <h3><span class=\"num\">4</span>허심청 — 새벽 다섯 시 반에 문을 여는 도심 온천</h3>\n\n      <figure class=\"figure figure--inline figure--illus\">\n        <img src=\"assets/hotspring-parents-heosimcheong.jpg\" alt=\"유리 돔 천장 아래 넓은 온천탕과 분수가 있는 대형 온천 홀을 그린 수채 일러스트. 가장자리로 긴 나무 의자가 늘어서 있다\" width=\"1344\" height=\"756\" loading=\"lazy\" />\n        <figcaption><span class=\"cap\">유리 돔 천장 아래 대형 온천장을 그린 수채 일러스트.</span> <span class=\"credit\">일러스트 · 시선마루 (AI 생성 이미지로 실제 장소와 다를 수 있습니다)</span></figcaption>\n      </figure>\n\n      <div class=\"spec\">\n        <div class=\"spec__row\"><div class=\"spec__key\">주소</div><div>부산광역시 동래구 온천장로107번길 32, 4·5층 (호텔농심과 이어짐) · 051-550-2200</div></div>\n        <div class=\"spec__row\"><div class=\"spec__key\">가는 길</div><div>서울역에서 KTX로 부산역까지 2시간 16분, 1호선 온천장역까지 26분 — 모두 3시간 50분. 온천장역 1번 출구에서 걸어 9분. 차로는 4시간 50분(390km)</div></div>\n        <div class=\"spec__row\"><div class=\"spec__key\">물</div><div>알칼리성 약식염천. 원수(용출) 온도 45~56℃이며 실제 입욕하는 탕의 온도는 다르다. 마그네슘 함량이 많은 온천. 4,300㎡에 남녀 3,000명, 40여 종의 탕</div></div>\n        <div class=\"spec__row\"><div class=\"spec__key\">운영</div><div>매일 05:30~22:00(입장은 21:30까지), 찜질시설 06:30~21:00, 연중무휴</div></div>\n        <div class=\"spec__row\"><div class=\"spec__key\">요금</div><div>중학생 이상 평일 15,000원·토·일·공휴일 18,000원, 초등학생 11,000·12,000원, 12개월~미취학 7,000원, 20인 이상 단체 12,000·15,000원. 찜질은 가운 대여 4,000원 별도</div></div>\n        <div class=\"spec__row\"><div class=\"spec__key\">이용</div><div>들어갈 때 내지 않고, 나올 때 4층 안내데스크에서 계산하는 후불제</div></div>\n        <div class=\"spec__row\"><div class=\"spec__key\">주차</div><div>건물 주차장. 온천만 이용하면 4시간 무료</div></div>\n        <div class=\"spec__row\"><div class=\"spec__key\">곁에</div><div>온천천 산책로(온천장역 앞) · 동래시장 걸어 42분(2.6km) · 온천장 카페거리</div></div>\n      </div>\n\n      <p>동래온천은 신라 때부터 사람이 몸을 담가 온 물이다. 다리를 다친 학이 날아오른 자리에서 뜨거운 물이 솟았다는 이야기가 전한다. 1991년 동래의 재개발과 함께 문을 연 허심청은 그 물을 쓰는 대형 온천 시설이다. 유리 돔 아래 4,300㎡의 홀에 장수탕·화목탕·청자탕·동굴탕·노천탕까지 마흔 가지가 넘는 탕이 모여 있다.</p>\n\n      <p>이곳의 값어치는 새벽 다섯 시 반에 문을 연다는 데 있다. 부산에 아침 기차로 닿아 하루를 여기서 시작할 수 있다. 안내된 원수(용출) 온도는 45~56℃이며, 실제로 몸을 담그는 탕의 온도는 이와 다르다. 나올 때 계산하는 후불제라 지갑을 들고 다닐 일이 없고, 찜질까지 하려면 가운 4,000원을 따로 낸다.</p>\n\n      <p>이곳은 나이로 값을 깎지 않는다. 경로 할인은 따로 없다. 대신 평일 15,000원, 주말 18,000원으로 값 자체가 낮고, 주차 네 시간이 무료다. 온천을 마치고 온천천을 따라 걸으면 카페거리가 이어지고, 조금 더 걷겠다면 동래시장까지 사십 분 남짓이다. 다만 겨울 저녁에 그 거리를 걸을 계획이라면 낮으로 옮기는 편이 좋다.</p>\n\n      <h3>겨울 온천 여행, 출발 전에 정해 둘 것</h3>\n\n      <p><strong>어느 문으로 들어가 어디서 내리는지.</strong> 우리유황온천은 건물 1층 자양마트 옆 입구에서 엘리베이터를 타고 지하 2층으로 내려간다. 허심청은 4·5층이다. 온천장역에서 허심청까지는 걸어 구 분이고, 구의역에서 우리유황온천까지는 십삼 분이다. 큰 짐이 있다면 출입구와 엘리베이터 위치를 미리 확인해 두는 편이 좋다. 우리유황온천은 방문 전 전화(02-3436-0005)로 동선을 확인하면 확실하다.</p>\n\n      <p><strong>온천과 찜질은 다른 방이다.</strong> 우리유황온천에는 별도의 찜질방이 없고, 소금방과 토굴방은 여탕에만 있다. 테르메덴의 찜질스파는 찜질복을 빌려야 들어갈 수 있고(5,000원), 허심청의 찜질은 가운 대여료(4,000원)를 따로 낸다. 도고의 사우나는 주말에 입장이 제한될 수 있다. 대욕장과 사우나는 남녀가 나뉘어 있어 이성이 함께 이용할 수 없다. 같은 공간에서 시간을 보내고 싶다면 수영복을 입고 함께 들어가는 도고 스파의 실내외 풀장이나 테르메덴의 풀&amp;스파 쪽으로 계획을 세우는 편이 낫다.</p>\n\n      <p><strong>물의 온도.</strong> 허심청은 원수(용출) 온도가 45~56℃로 안내되어 있으나 실제 입욕하는 탕의 온도와는 다르다. 도고의 대욕장과 테마탕은 40℃ 안팎, 테르메덴은 원탕 온도 40℃, 우리유황온천은 원수 최고 33.6℃로 안내되어 있다. 지나치게 뜨거운 탕이나 급격한 냉온욕은 피하고, 무리하지 않는 범위에서 즐기는 것이 좋다. 입욕 전후 충분히 수분을 섭취하고, 심혈관질환이나 혈압 관련 질환이 있다면 의료진과 상담한 뒤 이용하는 것이 안전하다. 물에서 나온 뒤에 앉을 자리가 어디인지도 미리 봐 두면 좋다.</p>\n\n      <p><strong>해가 지는 시각과 귀가.</strong> 12월의 해는 다섯 시를 넘기면 진다. 온천이 끝나는 시간보다 바깥이 먼저 어두워지므로, 시장이나 산책은 온천 앞에 두고 온천을 마지막에 두는 편이 낫다. 문 닫는 시간은 곳마다 다르다. 허심청은 밤 10시(입장 9시 30분까지), 테르메덴 대욕장은 금~일·공휴일 밤 10시(월~목 오후 8시), 도고는 주말 오후 9시, 우리유황온천은 오후 9시다. 나온 뒤에 체온이 빠르게 식으므로 갈아입을 옷과 여분 수건, 머리를 덮을 수건을 챙기고, 기차나 버스로 돌아갈 때는 막차 시간을 먼저 확인한다.</p>\n\n      <p><strong>만 65세 이상 동반자 할인.</strong> 테르메덴 종일권은 27,500원(본인과 동반 1인), 우리유황온천은 평일 11,000원(주말·공휴일 13,000원)이 되고, 외암민속마을과 경기도자미술관은 입장이 무료다. 할인을 받는 곳에서는 현장에서 나이를 확인하므로 신분증을 챙겨야 한다. 테르메덴 할인은 동반 1인까지 함께 적용되므로 두 사람이 간다면 한 사람 신분증으로 확인하면 된다.</p>\n\n      <p class=\"sign\">— 정리 · 시선마루 편집부 · 2026. 12. 29.</p>\n";
+
   var ARTICLES = [
 
+    {
+      id: 'travel-hotspring-winter-20261229',
+      card: 'assets/card-hotspring-winter.jpg',
+      cat: 'travel',
+      catLabel: '여행·일상',
+      subtag: '겨울 온천',
+      sample: false,
+      title: '찬 바람 불면 물부터 찾게 되는 겨울 온천 여행 4곳',
+      dek: '서울 광진의 유황탕에서 아산 도고, 이천 테르메덴, 부산 동래 허심청까지 — 겨울 하루, 또는 하룻밤으로 다녀오기 좋은 네 곳의 물과 값, 가는 길.',
+      reporter: '정리 · 시선마루 편집부',
+      date: '2026-12-29',
+      dateLabel: '2026. 12. 29.',
+      datePublished: '2026-12-29T06:00:00+09:00',
+      readMin: 8,
+      summary: [
+        '서울 도심에서 유황탕 한 번, 차로 두 시간 안팎이면 아산과 이천, 하루를 온전히 내면 부산 동래까지. 겨울 하루나 1박 일정에 맞춰 고를 수 있는 네 곳입니다.',
+        '아산 도고는 2026년 12월 18일부터 2027년 3월 1일까지 겨울 성수기 요금·시간이 적용됩니다. 스파는 주중 51,000원·주말 59,000원, 대욕장만 쓰면 13,000원입니다. 이천 테르메덴은 12월 1일부터 3월 1일까지 성수기이며, 12월 28~31일은 평일이어도 주말 시간으로 운영합니다.',
+        '기차로 부산까지 내려간다면 허심청이 새벽 다섯 시 반에 문을 엽니다. 온천 뒤에는 온천천과 카페거리, 서울에서는 자양전통시장, 아산에서는 외암민속마을, 이천에서는 경기도자미술관을 곁들일 수 있습니다.'
+      ],
+      photo: 'assets/hotspring-winter-hero.jpg',
+      ogImage: 'assets/hotspring-winter-hero.jpg',
+      alt: '눈이 내리는 겨울 밤, 소나무숲과 등불이 켜진 나무 정자 곁에서 김이 오르는 야외 온천탕을 그린 수채 일러스트',
+      caption: '눈 내리는 겨울 밤, 등불이 켜진 야외 온천탕을 그린 수채 일러스트.',
+      credit: '일러스트 · 시선마루 (AI 생성 이미지로 실제 장소와 다를 수 있습니다)',
+      figureHTML: '<figure class="article__figure article__figure--illust"><img src="assets/hotspring-winter-hero.jpg" alt="눈이 내리는 겨울 밤, 소나무숲과 등불이 켜진 나무 정자 곁에서 김이 오르는 야외 온천탕을 그린 수채 일러스트" width="1200" height="675"><figcaption><span class="cap">눈 내리는 겨울 밤, 등불이 켜진 야외 온천탕을 그린 수채 일러스트.</span> <span class="credit">일러스트 · 시선마루 (AI 생성 이미지로 실제 장소와 다를 수 있습니다)</span></figcaption></figure>',
+      body: HOTSPRING_WINTER_BODY
+    },
     {
       id: 'movie-pontneuf-20261228',
       card: 'assets/rembrandt-selfportrait-easel-1660.jpg',
       cat: 'movie',
-      catLabel: '영화',
+      catLabel: '최하진의 영화인문학',
       subtag: '칼럼',
       isColumn: true,   /* 영화 섹션의 영화 칼럼 — 칼럼 요약(핵심 요약 · 형광펜) 모양 유지 */
       sample: false,
@@ -2019,7 +2054,7 @@
       id: "movie-winter-10-20261226",
       card: "assets/winter-movies-20261226-lead.jpg",
       cat: 'movie',
-      catLabel: '영화',
+      catLabel: '최하진의 영화인문학',
       subtag: "겨울방학 특집 · 편집인이 고른 10편",
       sample: false,
       title: "겨울방학, 아이와 앉아 볼 영화 열 편",
@@ -2045,7 +2080,7 @@
       id: 'movie-incendies-20261226',
       card: 'assets/card-movie-incendies-20261226.jpg',
       cat: 'movie',
-      catLabel: '영화',
+      catLabel: '최하진의 영화인문학',
       subtag: '칼럼',
       isColumn: true,   /* 영화 섹션의 영화 칼럼 — 칼럼 요약(핵심 요약 · 형광펜) 모양 유지 */
       sample: false,
@@ -2317,7 +2352,7 @@
       card: 'assets/card-stage-kid-with-bike.jpg',
       thumb: 'assets/rail-kid-with-bike.jpg',
       cat: 'movie',
-      catLabel: '영화',
+      catLabel: '최하진의 영화인문학',
       subtag: '칼럼',
       isColumn: true,   /* 영화 섹션으로 옮겨도 칼럼 요약(형광펜) 모양은 유지 */
       sample: false,
@@ -2677,6 +2712,21 @@
     },
 
     {
+      id: 'travel-hotspring-winter-20261229',
+      href: '#/article/travel-hotspring-winter-20261229',
+      label: '찬 바람 불면 물부터 찾게 되는 겨울 온천 여행 4곳 — 서울 광진 유황탕, 아산 도고, 이천 테르메덴, 부산 동래 허심청',
+      kicker: '여행·일상 · 겨울 온천 4곳',
+      titleHTML: '찬 바람 불면<br>물부터 찾게 되는 겨울 온천 4곳',
+      dek: '서울 광진의 유황탕에서 아산 도고, 이천 테르메덴, 부산 동래 허심청까지 — 겨울 하루, 또는 하룻밤으로 다녀오기 좋은 네 곳의 물과 값, 가는 길.',
+      by: '2026. 12. 29. · 시선마루 편집부',
+      cta: '기사 읽기',
+      img: 'assets/hotspring-winter-hero.jpg',
+      alt: "눈이 내리는 겨울 밤, 소나무숲과 등불이 켜진 나무 정자 곁에서 김이 오르는 야외 온천탕을 그린 수채 일러스트",
+      badge: '여행 · 겨울 온천',
+      bg: '#eef4f7', ink: '#2f5a6b'
+    },
+
+    {
       id: 'stage-weekend-2026-12-26',
       href: '#/article/stage-weekend-2026-12-26',
       label: '한파 속, 불을 켜 둔 다섯 개의 방 — 12월 마지막 주말·연말 일정',
@@ -2783,15 +2833,16 @@
      --------------------------------------------------------- */
   var SECTION_INFO = [
     { key: 'stage', label: '공연·전시', desc: '이번 주에 볼 무대와 전시' },
-    { key: 'movie', label: '영화', desc: '겨울방학에 아이와 앉아 볼 영화 — 특집 열 편과 영화 칼럼' },
+    { key: 'movie', label: '최하진의 영화인문학', desc: '최하진 발행인이 고른 영화 — 겨울방학 열 편과 영화 칼럼' },
     { key: 'space', label: '공간·체험', desc: '머물고 만져 보는 곳 — 체험관·문화공간' },
-    { key: 'travel', label: '여행·일상', desc: '기차 타고 떠나는 겨울 여행 — 창밖의 풍경을 따라' },
+    { key: 'travel', label: '여행·일상', desc: '겨울 온천과 기차 여행 — 하루, 또는 하룻밤' },
     { key: 'people', label: '인물', desc: '문화예술 현장을 지키는 사람들' },
     { key: 'education', label: '교육', desc: '아이와 함께 자라는 시간 — 독서·글쓰기·추천도서' },
     { key: 'column', label: '칼럼', desc: '발행인의 시선 — 창간사와 책 이야기' }
   ];
 
   var SECTION_OF = {
+    'travel-hotspring-winter-20261229': 'travel',
     'movie-pontneuf-20261228': 'movie',
     'countdown-20261231': 'stage',
     'teen-books-20261227': 'education',

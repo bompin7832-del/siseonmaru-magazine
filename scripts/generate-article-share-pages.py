@@ -691,7 +691,7 @@ def build_jsonld(article: dict, site: str, images: list[str], sources: list[str]
     share_url = f"{site}/article/{aid}/"
     date = (article.get("date") or "").strip()
     updated = (article.get("updated") or "").strip()
-    published = f"{date}T09:00:00+09:00" if date else ""
+    published = (article.get("datePublished") or "").strip() or (f"{date}T09:00:00+09:00" if date else "")
     modified = f"{updated}T09:00:00+09:00" if updated else published
     body_text = plain(as_str(article.get("body")))
     keywords = [plain(article.get("catLabel")), plain(article.get("subtag"))]
@@ -846,7 +846,7 @@ def build_page(article: dict, site: str, root: Path) -> str:
     share_url = f"{site}/article/{aid}/"
     target = f"{site}/#/article/{aid}"
     date = (article.get("date") or "").strip()
-    published = f"{date}T09:00:00+09:00" if date else ""
+    published = (article.get("datePublished") or "").strip() or (f"{date}T09:00:00+09:00" if date else "")
     section = article.get("catLabel") or ""
     subtag = article.get("subtag") or ""
     subtag_line = f" · {subtag}" if subtag else ""
