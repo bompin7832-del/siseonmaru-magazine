@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <meta name="googlebot" content="noindex, nofollow, noarchive" />
+  <meta name="referrer" content="no-referrer" />
+  <title>빛과 그림자 사이, 다리 위의 연인들 — 〈퐁네프의 연인들〉 — 시선마루 (비공개 검토용)</title>
+  <meta name="description" content="시선마루 비공개 검토용 미리보기 — 빛과 그림자 사이, 다리 위의 연인들. 레오 까락스의 1991년 작 〈퐁네프의 연인들〉." />
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap" />
+  <style>
+    :root {
+      --paper: #fffefc;
+      --paper-2: #f8f6f2;
+      --paper-3: #f3efe8;
+      --line: #e7e2d9;
+      --ink: #14161a;
+      --ink-2: #3f454d;
+      --ink-3: #6f7681;
+      --accent: #e0553f;
+      --accent-ink: #c2412c;
+      --accent-soft: #fdeeea;
+      --band-bg: #fbf4ee;
+      --band-ink: #8a4a35;
+      --band-line: #efdccf;
+      --font: "Pretendard", "Pretendard Variable", "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Segoe UI", sans-serif;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #151513;
+        --paper-2: #1d1c19;
+        --paper-3: #24221d;
+        --line: #302e28;
+        --ink: #f0efe9;
+        --ink-2: #c9c7bd;
+        --ink-3: #9a978d;
+        --accent: #e97460;
+        --accent-ink: #f08a76;
+        --accent-soft: #33201c;
+        --band-bg: #221b16;
+        --band-ink: #dcae97;
+        --band-line: #3a2c23;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--font);
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+      -webkit-text-size-adjust: 100%;
+      word-break: keep-all;
+      overflow-wrap: anywhere;
+    }
+
+    ::selection { background: #ffe1d6; color: #14161a; }
+
+    .reviewband {
+      border-bottom: 1px solid var(--band-line);
+      background: var(--band-bg);
+      color: var(--band-ink);
+      padding: 8px 16px calc(8px + env(safe-area-inset-top, 0px));
+      padding-top: calc(8px + env(safe-area-inset-top, 0px));
+      text-align: center;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: .04em;
+      line-height: 1.5;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+    }
+
+    .reviewband__dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 999px;
+      background: var(--accent);
+      flex: 0 0 auto;
+    }
+
+    .reviewband a { color: inherit; }
+
+    .masthead {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 22px 20px 0;
+      display: flex;
+      align-items: baseline;
+      gap: 9px;
+    }
+
+    .masthead__word {
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: -.04em;
+      color: var(--ink);
+      line-height: 1;
+    }
+
+    .masthead__tag {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .02em;
+      color: var(--ink-3);
+    }
+
+    .masthead__rule {
+      flex: 1 1 auto;
+      height: 1px;
+      background: var(--line);
+      align-self: center;
+    }
+
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 22px 20px calc(44px + env(safe-area-inset-bottom, 0px));
+    }
+
+    .kicker {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .01em;
+      color: var(--accent-ink);
+      background: var(--accent-soft);
+      padding: 4px 11px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: clamp(25px, 5.4vw, 36px);
+      line-height: 1.3;
+      letter-spacing: -.03em;
+      margin: 0 0 12px;
+      font-weight: 800;
+      color: var(--ink);
+    }
+
+    .dek {
+      font-size: clamp(15px, 2.2vw, 17px);
+      line-height: 1.55;
+      color: var(--ink-2);
+      margin: 0 0 16px;
+      font-weight: 500;
+    }
+
+    .byline {
+      font-size: 13px;
+      color: var(--ink-3);
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 22px;
+    }
+
+    .byline .dot { margin: 0 .45em; color: var(--ink-3); opacity: .6; }
+
+    .summary-box {
+      background: var(--paper-2);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin: 0 0 26px;
+    }
+
+    .summary-box__title {
+      font-size: 12.5px;
+      font-weight: 800;
+      letter-spacing: .04em;
+      color: var(--accent-ink);
+      margin: 0 0 8px;
+    }
+
+    .summary-box ul {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 14.5px;
+      line-height: 1.62;
+      color: var(--ink-2);
+    }
+
+    .summary-box li + li { margin-top: 6px; }
+    .summary-box li::marker { color: var(--accent); }
+
+    article p {
+      font-size: 16.5px;
+      line-height: 1.82;
+      margin: 0 0 20px;
+      color: var(--ink);
+      letter-spacing: -.005em;
+    }
+
+    article p a { color: var(--accent-ink); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+
+    figure {
+      margin: 26px 0;
+    }
+
+    figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+      background: var(--paper-3);
+    }
+
+    figcaption {
+      margin-top: 9px;
+      font-size: 12.5px;
+      line-height: 1.55;
+      color: var(--ink-3);
+    }
+
+    figcaption .cap { color: var(--ink-2); }
+    figcaption .credit { opacity: .78; margin-left: .15em; }
+
+    .figure--inline {
+      margin: 30px auto 32px;
+      max-width: 560px;
+    }
+
+    .figure--inline img {
+      border: 1px solid var(--line);
+    }
+
+    h3 {
+      font-size: 16.5px;
+      font-weight: 800;
+      letter-spacing: -.01em;
+      margin: 34px 0 14px;
+      padding-top: 22px;
+      border-top: 1px solid var(--line);
+      color: var(--ink);
+      scroll-margin-top: 16px;
+    }
+
+    .spec {
+      background: var(--paper-2);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 6px 18px;
+      margin: 0 0 22px;
+    }
+
+    .spec__row {
+      display: grid;
+      grid-template-columns: 92px minmax(0, 1fr);
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 14.5px;
+      line-height: 1.58;
+      color: var(--ink);
+    }
+
+    .spec__row:last-child { border-bottom: none; }
+
+    .spec__key {
+      font-weight: 700;
+      color: var(--ink-3);
+      font-size: 13.5px;
+      padding-top: 1px;
+    }
+
+    .spec--film .spec__row { grid-template-columns: 100px minmax(0, 1fr); }
+    .spec__row .sub { display: block; color: var(--ink-3); font-size: 12.5px; line-height: 1.5; margin-top: 2px; }
+
+    @media (max-width: 640px) {
+      .spec--film .spec__row { grid-template-columns: 78px minmax(0, 1fr); gap: 10px; font-size: 14px; }
+    }
+
+    .note {
+      font-size: 13.5px !important;
+      line-height: 1.65 !important;
+      color: var(--ink-3) !important;
+      background: var(--paper-2);
+      border: 1px solid var(--line);
+      padding: 13px 16px;
+      border-radius: 12px;
+      margin-top: 22px;
+    }
+
+    .sign {
+      font-size: 13.5px !important;
+      color: var(--ink-3) !important;
+      text-align: right;
+      margin-top: 14px;
+      margin-bottom: 0 !important;
+    }
+
+    .sources {
+      margin: 10px 0 0;
+      padding: 0;
+      list-style: none;
+      font-size: 12.5px;
+      line-height: 1.7;
+      color: var(--ink-3);
+    }
+
+    .sources li { margin-bottom: 4px; }
+    .sources a { color: var(--accent-ink); text-decoration: none; word-break: break-all; }
+    .sources a:hover { text-decoration: underline; }
+
+    .editnote {
+      margin-top: 30px;
+      border: 1px dashed var(--band-line);
+      background: var(--band-bg);
+      color: var(--band-ink);
+      border-radius: 14px;
+      padding: 16px 18px;
+      font-size: 13px;
+      line-height: 1.7;
+      scroll-margin-top: 16px;
+    }
+
+    .editnote h4 {
+      margin: 0 0 8px;
+      font-size: 12.5px;
+      font-weight: 800;
+      letter-spacing: .04em;
+    }
+
+    .editnote ul { margin: 0; padding-left: 17px; }
+    .editnote li + li { margin-top: 5px; }
+    .editnote strong { color: var(--ink-2); }
+
+    .facthead {
+      margin: 46px 0 10px;
+      padding-top: 22px;
+      border-top: 2px solid var(--ink);
+      scroll-margin-top: 16px;
+    }
+
+    .facthead h3 {
+      margin: 0 0 8px;
+      padding: 0;
+      border: 0;
+      font-size: 19px;
+    }
+
+    .facthead p {
+      font-size: 13.5px !important;
+      color: var(--ink-3);
+      margin: 0 0 14px;
+    }
+
+    .tablewrap {
+      margin: 0 0 26px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .tablewrap--fact { margin-top: 16px; }
+
+    table.fact {
+      width: 100%;
+      min-width: 960px;
+      border-collapse: collapse;
+      font-size: 12.5px;
+      line-height: 1.55;
+    }
+
+    table.fact caption {
+      caption-side: top;
+      text-align: left;
+      font-size: 12.5px;
+      font-weight: 800;
+      letter-spacing: .04em;
+      color: var(--accent-ink);
+      padding: 13px 16px 0;
+    }
+
+    table.fact th,
+    table.fact td {
+      padding: 9px 10px;
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+      color: var(--ink-2);
+    }
+
+    table.fact thead th {
+      background: var(--paper-2);
+      color: var(--ink-3);
+      font-size: 12px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    table.fact tr.grp th {
+      background: var(--paper-3);
+      color: var(--ink);
+      font-size: 12.5px;
+      font-weight: 800;
+      letter-spacing: .02em;
+      padding: 8px 10px;
+    }
+
+    table.fact td:first-child { white-space: nowrap; color: var(--ink-3); font-variant-numeric: tabular-nums; }
+    table.fact td:nth-child(2) { font-weight: 700; color: var(--ink); width: 17%; }
+    table.fact td:nth-child(3) { width: 27%; }
+    table.fact td:nth-child(4) { width: 31%; }
+    table.fact a { color: var(--accent-ink); word-break: break-all; }
+    table.fact tr:last-child td { border-bottom: none; }
+
+    .st { display: inline-block; font-weight: 800; font-size: 11px; padding: 1px 6px; border-radius: 999px; white-space: nowrap; }
+    .st--ok { background: #e6f4ec; color: #1c6b45; }
+    .st--warn { background: #fdf0dc; color: #8a5300; }
+    .st--unk { background: #f1ece4; color: #6b5a43; }
+    @media (prefers-color-scheme: dark) {
+      .st--ok { background: #1c3328; color: #8bd3ae; }
+      .st--warn { background: #3a2c14; color: #e7b867; }
+      .st--unk { background: #2c2820; color: #b3a68f; }
+    }
+
+    footer.reviewfoot {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0 20px calc(36px + env(safe-area-inset-bottom, 0px));
+      font-size: 12px;
+      color: var(--ink-3);
+      text-align: center;
+      letter-spacing: .02em;
+    }
+
+    /* ===== 영화 칼럼 규칙 (정식 영화 칼럼·review-incendies-20261226과 같은 규칙) ===== */
+    mark.hl {
+      background: linear-gradient(180deg, transparent 42%, rgba(254, 240, 138, .92) 42%, rgba(254, 240, 138, .92) 92%, transparent 92%);
+      color: inherit;
+      padding: 0 3px;
+      border-radius: 2px;
+    }
+    @media (prefers-color-scheme: dark) {
+      mark.hl { background: linear-gradient(180deg, transparent 42%, rgba(180, 146, 40, .62) 42%, rgba(180, 146, 40, .62) 92%, transparent 92%); }
+    }
+
+  </style>
+</head>
+<body>
+  <div class="reviewband" role="note">
+    <span class="reviewband__dot" aria-hidden="true"></span>
+    <span>시선마루 · 사전 검토용 원고 (비공개 미리보기) · <a href="#editnote">검수 메모 ↓</a> · <a href="#factcheck">사실 검증표 ↓</a> · 정식 발행 전 · 검색 수집 차단(noindex)</span>
+  </div>
+
+  <header class="masthead">
+    <span class="masthead__word">시선마루</span>
+    <span class="masthead__tag">문화예술정보지</span>
+    <span class="masthead__rule" aria-hidden="true"></span>
+  </header>
+
+  <main class="wrap">
+    <span class="kicker">영화 · 칼럼</span>
+    <h1>빛과 그림자 사이, 다리 위의 연인들 — 〈퐁네프의 연인들〉</h1>
+    <p class="dek">1991 · 레오 까락스 (Les Amants du Pont-Neuf)</p>
+    <div class="byline">글 · 최하진 발행인 (편집 정리 AI 지원)<span class="dot">·</span>2026. 12. 28.<span class="dot">·</span>정보 확인 12. 28. 17시<span class="dot">·</span>읽는 시간 3분</div>
+
+    <section class="summary-box" aria-label="한눈에 보기">
+      <div class="summary-box__title">한눈에 보기</div>
+      <ul>
+        <li>〈퐁네프의 연인들〉(Les Amants du Pont-Neuf, 1991) — 프랑스 · 125분 · 레오 까락스 감독·각본. 줄리엣 비노쉬(미셸)와 드니 라방(알렉스)이 파리의 가장 오래된 다리 퐁네프 위에서 만난다.</li>
+        <li>시력을 잃어 가는 화가 지망생 미셸과 노숙자 알렉스. 하얀 하늘과 검은 구름의 경계가 흐려지듯 두 사람의 사랑에도 경계는 없었다 — <mark class="hl">상대의 결핍과 허기를 이해해 주는 길 위의 연인</mark>이다.</li>
+        <li>한밤중 루브르에서 렘브란트의 자화상 〈화판 앞의 화가의 초상〉(1660)을 마주하는 장면이 영화의 한가운데를 이룬다. 이 글에는 그 그림을 함께 실었다(루브르 박물관 소장 · 퍼블릭 도메인).</li>
+      </ul>
+    </section>
+
+    <article>
+      <div class="spec spec--film">
+        <div class="spec__row"><div class="spec__key">제목 · 원제</div><div>퐁네프의 연인들 <span class="sub">Les Amants du Pont-Neuf · 1991</span></div></div>
+        <div class="spec__row"><div class="spec__key">감독 · 각본</div><div>레오 까락스 <span class="sub">Leos Carax</span></div></div>
+        <div class="spec__row"><div class="spec__key">출연</div><div>줄리엣 비노쉬 · 드니 라방 · 클라우스 미하엘 그뤼버 <span class="sub">미셸 · 알렉스 · 한스 역</span></div></div>
+        <div class="spec__row"><div class="spec__key">제작국 · 연도</div><div>프랑스 · 1991년</div></div>
+        <div class="spec__row"><div class="spec__key">상영시간</div><div>125분</div></div>
+        <div class="spec__row"><div class="spec__key">관람등급</div><div>청소년관람불가 (19세 이상) <span class="sub">2014년 11월 12일 등급분류 · 심의번호 2014-MF01239</span></div></div>
+        <div class="spec__row"><div class="spec__key">국내 개봉</div><div>1992년 4월 18일 · 2014년 12월 4일 재개봉 · 2026년 1월 28일 재개봉</div></div>
+      </div>
+
+      <p>“네가 사랑하는 사람이 있다면 내일 아침 ‘하늘이 하얗다’고 해 줘. 그게 만일 나라면 난 ‘구름은 검다’고 대답할 거야. 그러면 서로 사랑하는지 알 수 있는 거야.”</p>
+
+      <p>시력을 잃어 가는 화가 지망생 미셸(줄리엣 비노쉬)에게 건넨 노숙자 알렉스(드니 라방)의 말은 빛과 그림자에 대한 고백이다. 미셸에게 하얀 하늘과 검은 구름의 경계가 흐려지듯, 파리의 가장 오래된 다리 퐁네프 위에서 만난 두 사람의 사랑에도 경계는 없었다. 레오 까락스 감독의 1991년 작 〈퐁네프의 연인들〉은 그 벼랑 끝 사랑 한가운데에 북유럽의 거장 렘브란트를 불러온다.</p>
+
+      <p>앞을 못 보는 미셸과 노숙자 알렉스는 그 처지와 외모에서 보듯 극과 극이다. <mark class="hl">그 지점이 오히려 두 사람을 사랑으로 엮어 주는 매듭이 된다. 상대의 결핍과 허기를 이해해 주는 길 위의 연인이란 얼마나 처연하도록 아름다운가.</mark> 알렉스는 그림을 보고 싶어 하는 미셸을 위해, 미술관 경비원으로 일했던 동료 한스의 도움으로 한밤중 루브르의 문을 연다. 미셸이 그토록 마주하고 싶었던 작품 앞에 섰지만, 이미 흐려진 눈 대신 손끝의 감각에 의지할 수밖에 없다.</p>
+
+      <p>그 그림이 렘브란트(1606~1669)가 노년에 그린 〈화판 앞의 화가의 초상〉(1660)이다. 살아생전 100여 점의 자화상을 남긴 렘브란트는 파산과 시련을 지나던 시기에 작업복과 흰 모자를 쓴 채 이젤 앞에 선 자신을 화폭에 담았다. ‘빛과 그림자의 화가’답게 강렬한 명암 대비와 두터운 붓 터치 속에는 인간의 고독하고 내밀한 얼굴이 고스란히 배어 있다.</p>
+
+      <figure class="figure figure--inline">
+        <img src="../assets/rembrandt-selfportrait-easel-1660.jpg" alt="렘브란트 〈화판 앞의 화가의 초상〉(1660) — 흰 작업모를 쓰고 붉은 작업복 차림으로 이젤 앞에 선 화가가 오른손을 팔 받침대에 올리고 정면을 바라본다. 오른쪽 가장자리에 이젤 기둥이, 오른손 아래에는 붓과 팔레트가 보인다." width="1275" height="1584" loading="lazy" decoding="async" />
+        <figcaption><span class="cap">렘브란트, 〈화판 앞의 화가의 초상〉(1660), 캔버스에 유화, 111×85cm. 작업복과 흰 모자를 쓴 채 이젤 앞에 선 화가 — 미셸이 어둠 속에서 손끝으로 더듬은 그림이다.</span> <span class="credit">루브르 박물관 소장 · 퍼블릭 도메인 (INV 1747 · Wikimedia Commons)</span></figcaption>
+      </figure>
+
+      <p>알렉스는 희미한 시력에 기대어 그림을 더듬는 미셸의 곁에서 묵묵히 촛불을 들어 준다. 그 순간 촛불이 비춘 것은 루브르의 명화만이 아니었다. <mark class="hl">칠흑 같은 어둠 속에서 한 시대를 살아가는 청춘 남녀의 위태롭고도 눈부신 사랑 역시, 렘브란트의 화폭처럼 빛과 그림자 사이로 짙게 덧칠되고 있었다.</mark> 다빈치와 미켈란젤로에 견주어지는 거장의 자화상이 영화 속 두 연인의 비극과 운명을 비추는 거울이 된 셈이다. 서른 해가 훌쩍 지난 지금 다시 꺼내 보아도, 레오 까락스와 두 배우가 렘브란트의 빛과 만나 빚어낸 이 밤의 장면은 여전히 지워지지 않는 잔상으로 남는다.</p>
+
+      <h3 id="sources">출처와 확인</h3>
+      <ul class="sources">
+        <li>루브르 박물관 컬렉션 — Autoportrait au chevalet et à l'appui-main de peintre (Rembrandt, 1660, INV 1747 ; MR 936) · <a href="https://collections.louvre.fr/ark:/53355/cl010062020" rel="nofollow noopener" target="_blank">collections.louvre.fr/ark:/53355/cl010062020</a></li>
+        <li>Wikimedia Commons — File: Self portrait at the easel, Rembrandt van Rijn, 1660, Louvre, Paris.jpg (퍼블릭 도메인, 1275×1584) · <a href="https://commons.wikimedia.org/wiki/File:Self_portrait_at_the_easel,_Rembrandt_van_Rijn,_1660,_Louvre,_Paris.jpg" rel="nofollow noopener" target="_blank">commons.wikimedia.org</a></li>
+        <li>한국영화데이터베이스(KMDb) — 「퐁네프의 연인들」 (F/04324) · <a href="https://www.kmdb.or.kr/db/kor/detail/movie/F/04324" rel="nofollow noopener" target="_blank">kmdb.or.kr (F/04324)</a></li>
+        <li>씨네21 — 「퐁네프의 연인들」 상세정보 (movie_id=961) · <a href="https://cine21.com/movie/info/?movie_id=961" rel="nofollow noopener" target="_blank">cine21.com (movie_id=961)</a></li>
+        <li>한국영상자료원(KOFIC) — 「퐁네프의 연인들」 (PM_003290) · <a href="https://www.koreafilm.or.kr/movie/PM_003290" rel="nofollow noopener" target="_blank">koreafilm.or.kr (PM_003290)</a></li>
+        <li>위키백과 (영문) — Les Amants du Pont-Neuf · <a href="https://en.wikipedia.org/wiki/Les_Amants_du_Pont-Neuf" rel="nofollow noopener" target="_blank">en.wikipedia.org</a></li>
+        <li>위키백과 (영문) — Self-portraits by Rembrandt · <a href="https://en.wikipedia.org/wiki/Self-portraits_by_Rembrandt" rel="nofollow noopener" target="_blank">en.wikipedia.org</a></li>
+        <li>신동아 — 「퐁네프의 연인들」 원초적인 사랑과 절대 고독 (2006. 4. 11.) · <a href="https://shindonga.donga.com/Series/article/all/13/105359/1" rel="nofollow noopener" target="_blank">shindonga.donga.com</a></li>
+        <li>서울신문 — 이명옥의 예술가의 명언 「주름진 손으로 그린 삶의 의지… 어둠속에서 길어낸 ‘영혼의 빛’」 (2026. 11. 29.) · <a href="https://www.seoul.co.kr/news/editOpinion/opinion/lmo-art/2026/11/30/20261130025001" rel="nofollow noopener" target="_blank">seoul.co.kr</a></li>
+        <li>문화일보 — 김병종의 시화기행 「서사가 흐르는 다리, 시·그림·노래·영화가 되다」 (2020. 3. 19.) · <a href="https://www.munhwa.com/article/11176204" rel="nofollow noopener" target="_blank">munhwa.com/article/11176204</a></li>
+      </ul>
+
+      <p class="note">이 기사는 2026년 12월 28일, 루브르 박물관 컬렉션 사이트와 한국영화데이터베이스(KMDb), 씨네21, 한국영상자료원(KOFIC)의 작품 정보를 직접 열어 확인한 내용으로 정리했습니다. 그림은 Wikimedia Commons에 공개된 렘브란트 〈화판 앞의 화가의 초상〉(1660, 루브르 박물관 소장) 퍼블릭 도메인 이미지를 내려받아 실었습니다. 국내 개봉·재개봉 일정과 등급은 확인일 기준입니다.</p>
+
+      <p class="sign">— 발행인 최하진 (편집 정리 AI 지원)</p>
+
+      <div class="editnote" id="editnote">
+        <h4>검수 메모 — 최하진 님께 (발행 시 삭제)</h4>
+        <ul>
+          <li><strong>제목 · 부제</strong>: 제목안 그대로 큰제목 “빛과 그림자 사이, 다리 위의 연인들 — 〈퐁네프의 연인들〉”, 부제(덱) “1991 · 레오 까락스 (Les Amants du Pont-Neuf)”로 실었습니다. 더 간결한 제목을 원하시면 말씀해 주세요.</li>
+          <li><strong>본문</strong>: 보내주신 개고 원고 5문단을 문장·따옴표·띄어쓰기 한 글자도 고치지 않고 그대로 실었습니다(임의 축약 없음). 지면 표시로 형광펜 두 곳만 더했습니다 — 3문단 “그 지점이 오히려 두 사람을 사랑으로 엮어 주는 매듭이 된다. 상대의 결핍과 허기를 이해해 주는 길 위의 연인이란 얼마나 처연하도록 아름다운가.”, 5문단 “칠흑 같은 어둠 속에서 한 시대를 살아가는 청춘 남녀의 위태롭고도 눈부신 사랑 역시, 렘브란트의 화폭처럼 빛과 그림자 사이로 짙게 덧칠되고 있었다.”</li>
+          <li><strong>그림</strong>: 렘브란트 〈화판 앞의 화가의 초상〉(1660) — Wikimedia Commons의 퍼블릭 도메인 원본(1275×1584)을 내려받아 <code>assets/rembrandt-selfportrait-easel-1660.jpg</code>로 넣고 <code>read_file</code>로 열어 흰 작업모·작업복·이젤·붓·팔레트를 확인했습니다. 루브르 공식 제목은 《Autoportrait au chevalet et à l'appui-main de peintre》(INV 1747 ; MR 936), 캔버스에 유화, 111×85cm이며, 캡션·출처에 “루브르 박물관 소장 · 퍼블릭 도메인”을 적었습니다. 본문 4문단 바로 뒤에 넣었습니다.</li>
+          <li><strong>확인 요청 1 — 루브르 장면의 촛불</strong>: 5문단은 “알렉스는 … 미셸의 곁에서 묵묵히 촛불을 들어 준다”, 3문단은 “알렉스는 … 한스의 도움으로 한밤중 루브르의 문을 연다”로 되어 있습니다. 그런데 영화에서 밤의 루브르로 미셸을 데려가는 사람은 알렉스가 아니라 <strong>한스</strong>입니다. 신동아 2006년 해설은 “미셸과 한스는 늦은 밤 박물관을 찾아간다. 한스가 미셸을 목말태우고 미셸은 촛불을 든 채 렘브란트의 자화상을 감상한다”고 적고, 영문 위키백과 줄거리(“Hans … uses his former life to help her realise her dream”), The Fifth Desk·Cineaste 등 해설도 “Hans takes/spirits Michèle into the Louvre”로 적습니다. 알렉스가 촛불을 비춘다고 쓴 한국 글도 있습니다(문화일보 김병종 ‘시화기행’, 2020-03-19). 원고는 그대로 두었으니 고칠지 여부는 편집인께서 정해 주십시오.</li>
+          <li><strong>확인 요청 2 — “미술관 경비원으로 일했던 동료 한스”</strong>: 한스는 퐁네프 다리에서 알렉스와 함께 지내는 노숙자이고, 젊은 시절 미술관 경비원으로 오래 일한 이력이 있습니다(서울신문 2026-11-29 “경비원으로 일했던 한스의 도움”, RTE 2018 “former Louvre security guard Hans”). ‘동료’가 다리 위 동료라는 뜻이면 그대로 괜찮습니다.</li>
+          <li><strong>확인 요청 3 — 표현 두 곳</strong>: “북유럽의 거장 렘브란트”는 보통 ‘네덜란드의 거장’으로 씁니다(렘브란트는 네덜란드 화가). “서른 해가 훌쩍 지난 지금”은 1991년작에서 2026년까지 35년이 지났습니다. 두 곳 모두 원고 그대로 두었습니다.</li>
+          <li><strong>작품 정보</strong>: KMDb·씨네21·KOFIC에서 확인한 값으로 표를 채웠습니다 — 프랑스 · 1991년 · 125분 · 청소년관람불가(2014년 분류, 2014-MF01239) · 국내 개봉 1992-04-18, 재개봉 2014-12-04 · 2026-01-28. 2026-01-28 재개봉은 씨네21과 오마이뉴스(2023-01-26) 표기를 따랐고 KOBIS 개별 페이지에서는 확인하지 못했습니다.</li>
+          <li><strong>발행 전 할 일</strong>: 지금은 비공개 미리보기 전용입니다 — <code>meta robots</code>·<code>googlebot</code> <code>noindex, nofollow, noarchive</code>, <code>robots.txt</code>의 <code>Disallow: /review-</code> 유지, <code>app.js</code> 정식 기사 목록·<code>sitemap.xml</code>·<code>feed.xml</code>에는 넣지 않았습니다. 정식 발행 때 영화 섹션 목록과 <code>article/</code> 단건 페이지, <code>sitemap.xml</code>을 함께 반영합니다.</li>
+        </ul>
+      </div>
+
+      <!-- ================= 검수 자료 부록 ================= -->
+      <div class="facthead" id="factcheck">
+        <h3>검수 자료 — 사실 검증표</h3>
+        <p>아래 표는 기사에 쓴 항목을 2026년 12월 28일 17시 무렵 루브르 박물관 컬렉션 사이트·Wikimedia Commons·KMDb·씨네21·한국영상자료원(KOFIC)·영문 위키백과·신동아·서울신문·문화일보에서 직접 열어 확인한 기록이다. 상태 표시는 <span class="st st--ok">확인</span> 1차 자료에서 확인, <span class="st st--warn">차이</span> 출처·영화 장면과 원고 서술이 갈림을 뜻한다. 검토용 부록이며 발행 지면 본문에는 싣지 않는다.</p>
+      </div>
+
+      <div class="tablewrap tablewrap--fact">
+        <table class="fact">
+          <caption>사실 검증표 (확인일 2026-12-28, 17:05~17:15 KST)</caption>
+          <thead>
+            <tr>
+              <th scope="col">#</th>
+              <th scope="col">항목</th>
+              <th scope="col">1차 출처 (열람 URL) · 확인 일시</th>
+              <th scope="col">확인 내용</th>
+              <th scope="col">상태 · 미확인 사항</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="grp"><th colspan="5">공통 · 확인 방법</th></tr>
+            <tr>
+              <td>1</td>
+              <td>확인일 · 확인 방법</td>
+              <td><a href="https://collections.louvre.fr/ark:/53355/cl010062020" rel="nofollow noopener" target="_blank">Louvre cl010062020</a> · <a href="https://commons.wikimedia.org/wiki/File:Self_portrait_at_the_easel,_Rembrandt_van_Rijn,_1660,_Louvre,_Paris.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a> · <a href="https://www.kmdb.or.kr/db/kor/detail/movie/F/04324" rel="nofollow noopener" target="_blank">KMDb F/04324</a> · <a href="https://cine21.com/movie/info/?movie_id=961" rel="nofollow noopener" target="_blank">씨네21 961</a> · <a href="https://www.koreafilm.or.kr/movie/PM_003290" rel="nofollow noopener" target="_blank">KOFIC PM_003290</a> · 12-28 17:05~17:15 직접 열람</td>
+              <td>그림 정보·영화 정보·본문 서술을 위 1차 출처에서 항목별로 대조했다. 검색 요약만으로 확정하지 않았다.</td>
+              <td><span class="st st--ok">확인</span></td>
+            </tr>
+            <tr class="grp"><th colspan="5">영화 〈퐁네프의 연인들〉</th></tr>
+            <tr>
+              <td>2</td>
+              <td>제목 · 원제</td>
+              <td><a href="https://www.kmdb.or.kr/db/kor/detail/movie/F/04324" rel="nofollow noopener" target="_blank">KMDb F/04324</a> · <a href="https://cine21.com/movie/info/?movie_id=961" rel="nofollow noopener" target="_blank">씨네21 961</a> · <a href="https://www.koreafilm.or.kr/movie/PM_003290" rel="nofollow noopener" target="_blank">KOFIC PM_003290</a> · 12-28 17:06</td>
+              <td>퐁네프의 연인들 / Les Amants du Pont-Neuf (영문 제목 The Lovers on the Bridge) — 세 곳 일치</td>
+              <td><span class="st st--ok">확인</span></td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td>감독 · 각본</td>
+              <td><a href="https://www.kmdb.or.kr/db/kor/detail/movie/F/04324" rel="nofollow noopener" target="_blank">KMDb F/04324</a> · <a href="https://cine21.com/movie/info/?movie_id=961" rel="nofollow noopener" target="_blank">씨네21 961</a> · 12-28 17:06</td>
+              <td>레오 까락스 (Leos Carax) 감독·각본. KOFIC은 ‘레오 카락스’로 표기</td>
+              <td><span class="st st--ok">확인</span></td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td>출연</td>
+              <td><a href="https://cine21.com/movie/info/?movie_id=961" rel="nofollow noopener" target="_blank">씨네21 961</a> · <a href="https://www.kmdb.or.kr/db/kor/detail/movie/F/04324" rel="nofollow noopener" target="_blank">KMDb F/04324</a> · 12-28 17:06</td>
+              <td>줄리엣 비노쉬(미셸) · 드니 라방(알렉스) · 클라우스 미하엘 그뤼버(한스) — 씨네21은 ‘미쉘’, KMDb는 ‘미셸’로 표기(지면 표기는 원고에 맞춰 ‘미셸’)</td>
+              <td><span class="st st--ok">확인</span></td>
+            </tr>
+            <tr>
+              <td>5</td>
+              <td>제작국 · 연도 · 상영시간</td>
+              <td><a href="https://www.kmdb.or.kr/db/kor/detail/movie/F/04324" rel="nofollow noopener" target="_blank">KMDb F/04324</a> · <a href="https://cine21.com/movie/info/?movie_id=961" rel="nofollow noopener" target="_blank">씨네21 961</a> · <a href="https://www.koreafilm.or.kr/movie/PM_003290" rel="nofollow noopener" target="_blank">KOFIC PM_003290</a> · 12-28 17:06</td>
+              <td>프랑스 · 1991년 · 125분 — 네 곳(영문 위키백과 포함) 일치</td>
+              <td><span class="st st--ok">확인</span></td>
+            </tr>
+            <tr>
+              <td>6</td>
+              <td>관람등급</td>
+              <td><a href="https://www.kmdb.or.kr/db/kor/detail/movie/F/04324" rel="nofollow noopener" target="_blank">KMDb 심의정보</a> · <a href="https://cine21.com/movie/info/?movie_id=961" rel="nofollow noopener" target="_blank">씨네21 961</a> · 12-28 17:06</td>
+              <td>1992-04-09 제92-96호 고등학생이상관람가 → 2014-11-12 심의번호 2014-MF01239, 19세관람가(청소년관람불가). 씨네21 “청소년 관람불가”</td>
+              <td><span class="st st--ok">확인</span></td>
+            </tr>
+            <tr>
+              <td>7</td>
+              <td>국내 개봉 · 재개봉</td>
+              <td><a href="https://www.kmdb.or.kr/db/kor/detail/movie/F/04324" rel="nofollow noopener" target="_blank">KMDb F/04324</a> · <a href="https://cine21.com/movie/info/?movie_id=961" rel="nofollow noopener" target="_blank">씨네21 961</a> · 12-28 17:06</td>
+              <td>1992-04-18 개봉 · 2014-12-04 재개봉 · 2026-01-28 재개봉(씨네21). 2026년 재개봉은 오마이뉴스 2023-01-26 기사에 4K 복원판 두 번째 재개봉 예고로 소개됨</td>
+              <td><span class="st st--ok">확인</span></td>
+            </tr>
+            <tr>
+              <td>8</td>
+              <td>수입 · 배급사</td>
+              <td><a href="https://www.kmdb.or.kr/db/kor/detail/movie/F/04324" rel="nofollow noopener" target="_blank">KMDb</a> · <a href="https://cine21.com/movie/info/?movie_id=961" rel="nofollow noopener" target="_blank">씨네21</a> · 12-28 17:06</td>
+              <td>KMDb: 수입사 화진영화㈜, 오드(AUD) 재개봉 / 씨네21: 배급·수입 M&amp;M 인터내셔널 / 오마이뉴스 2023-01-26: 수입·배급 엠엔엠인터내셔널㈜</td>
+              <td><span class="st st--warn">차이</span> 연도별 표기가 다름 — 표에는 적지 않음</td>
+            </tr>
+            <tr class="grp"><th colspan="5">그림 — 렘브란트 〈화판 앞의 화가의 초상〉</th></tr>
+            <tr>
+              <td>9</td>
+              <td>작품 제목 · 제작 연도</td>
+              <td><a href="https://collections.louvre.fr/ark:/53355/cl010062020" rel="nofollow noopener" target="_blank">Louvre collections cl010062020</a> · 12-28 17:05</td>
+              <td>Autoportrait au chevalet et à l'appui-main de peintre — 3e quart du XVIIe siècle (1660)</td>
+              <td><span class="st st--ok">확인</span></td>
+            </tr>
+            <tr>
+              <td>10</td>
+              <td>작가 · 생몰년</td>
+              <td><a href="https://collections.louvre.fr/ark:/53355/cl010062020" rel="nofollow noopener" target="_blank">Louvre collections</a> · 12-28 17:05</td>
+              <td>Rembrandt, Harmensz. van Rijn (Leyde, 1606 – Amsterdam, 1669), Pays-Bas</td>
+              <td><span class="st st--ok">확인</span></td>
+            </tr>
+            <tr>
+              <td>11</td>
+              <td>재료 · 크기</td>
+              <td><a href="https://collections.louvre.fr/ark:/53355/cl010062020" rel="nofollow noopener" target="_blank">Louvre collections</a> · 12-28 17:05</td>
+              <td>huile sur toile · H 1,11 m × L 0,85 m (T. H. 1,11 ; L. 0,90 — 왼쪽에 4cm 덧붙음) → 캡션에 111×85cm로 적음</td>
+              <td><span class="st st--ok">확인</span></td>
+            </tr>
+            <tr>
+              <td>12</td>
+              <td>소장 · 재고번호 · 전시 위치</td>
+              <td><a href="https://collections.louvre.fr/ark:/53355/cl010062020" rel="nofollow noopener" target="_blank">Louvre collections</a> · 12-28 17:05</td>
+              <td>Musée du Louvre, Département des Peintures · INV 1747 ; MR 936 · Salle 844, Aile Richelieu, Niveau 2 · 1671년경 루이 14세가 구입</td>
+              <td><span class="st st--ok">확인</span></td>
+            </tr>
+            <tr>
+              <td>13</td>
+              <td>이미지 파일 · 라이선스</td>
+              <td><a href="https://commons.wikimedia.org/wiki/File:Self_portrait_at_the_easel,_Rembrandt_van_Rijn,_1660,_Louvre,_Paris.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons 파일 문서</a> · 12-28 17:05</td>
+              <td>File:Self portrait at the easel, Rembrandt van Rijn, 1660, Louvre, Paris.jpg — 1275×1584, License: Public domain (Copyrighted: False). 내려받아 <code>assets/rembrandt-selfportrait-easel-1660.jpg</code>로 저장하고 <code>read_file</code>로 열어 흰 작업모·작업복·이젤·붓·팔레트 확인</td>
+              <td><span class="st st--ok">확인</span></td>
+            </tr>
+            <tr>
+              <td>14</td>
+              <td>자화상 100여 점</td>
+              <td><a href="https://en.wikipedia.org/wiki/Self-portraits_by_Rembrandt" rel="nofollow noopener" target="_blank">영문 위키백과 Self-portraits by Rembrandt</a> · 12-28 17:07</td>
+              <td>“Rembrandt created approaching one hundred self-portraits including over forty paintings” — 원고 “100여 점의 자화상”과 부합</td>
+              <td><span class="st st--ok">확인</span></td>
+            </tr>
+            <tr>
+              <td>15</td>
+              <td>‘빛과 그림자의 화가’</td>
+              <td><a href="https://www.seoul.co.kr/news/editOpinion/opinion/lmo-art/2026/11/30/20261130025001" rel="nofollow noopener" target="_blank">서울신문 2026-11-29</a> · 12-28 17:08</td>
+              <td>렘브란트의 명암법(키아로스쿠로)·빛과 어둠의 표현을 해설. ‘빛과 그림자의 화가’는 원고 표현 그대로 둠</td>
+              <td><span class="st st--ok">확인</span></td>
+            </tr>
+            <tr class="grp"><th colspan="5">원고 서술 · 영화 장면 대조</th></tr>
+            <tr>
+              <td>16</td>
+              <td>퐁네프 다리 — 파리의 가장 오래된 다리</td>
+              <td><a href="https://www.koreafilm.or.kr/movie/PM_003290" rel="nofollow noopener" target="_blank">KOFIC PM_003290</a> · 12-28 17:06</td>
+              <td>KOFIC 줄거리: “센 강의 가장 오래된 퐁네프다리에서 만난 불우한 연인에 대한 이야기”</td>
+              <td><span class="st st--ok">확인</span></td>
+            </tr>
+            <tr>
+              <td>17</td>
+              <td>루브르 야간 관람 — 데려가는 사람</td>
+              <td><a href="https://shindonga.donga.com/Series/article/all/13/105359/1" rel="nofollow noopener" target="_blank">신동아 2006-04-11</a> · <a href="https://en.wikipedia.org/wiki/Les_Amants_du_Pont-Neuf" rel="nofollow noopener" target="_blank">영문 위키백과</a> · 12-28 17:09</td>
+              <td>신동아: “미셸과 한스는 늦은 밤 박물관을 찾아간다. 한스가 미셸을 목말태우고 미셸은 촛불을 든 채 렘브란트의 자화상을 감상한다.” 영문 위키: Hans가 옛 생활을 이용해 미셸의 꿈을 돕는다. The Fifth Desk·Cineaste(2017)도 “Hans takes/spirits Michèle into the Louvre”</td>
+              <td><span class="st st--warn">차이</span> 원고는 “알렉스가 … 촛불을 들어 준다” — 검수 메모 참조</td>
+            </tr>
+            <tr>
+              <td>18</td>
+              <td>한스 — 전직 미술관 경비원</td>
+              <td><a href="https://www.seoul.co.kr/news/editOpinion/opinion/lmo-art/2026/11/30/20261130025001" rel="nofollow noopener" target="_blank">서울신문 2026-11-29</a> · <a href="https://www.rte.ie/culture/2018/0815/985258-the-films-that-made-me-les-amants-du-pont-neuf/" rel="nofollow noopener" target="_blank">RTE 2018-08-15</a> · 12-28 17:09</td>
+              <td>서울신문: “경비원으로 일했던 한스의 도움을 받아 밤의 루브르박물관에 몰래 들어간다” · RTE: “former Louvre security guard Hans”</td>
+              <td><span class="st st--ok">확인</span> ‘동료’ 표현은 검수 메모 참조</td>
+            </tr>
+            <tr>
+              <td>19</td>
+              <td>촛불 · 불빛</td>
+              <td><a href="https://shindonga.donga.com/Series/article/all/13/105359/1" rel="nofollow noopener" target="_blank">신동아</a> · <a href="https://movie-locations.com/movies/a/Amants-Du-Pont-Neuf.php" rel="nofollow noopener" target="_blank">movie-locations.com</a> · 12-28 17:10</td>
+              <td>신동아 “촛불을 든 채”, movie-locations “with a cigarette lighter”, 서울신문 “작은 불빛에 의지해”</td>
+              <td><span class="st st--warn">차이</span> 촛불·라이터 표기가 갈림</td>
+            </tr>
+            <tr>
+              <td>20</td>
+              <td>북유럽 · 네덜란드</td>
+              <td><a href="https://collections.louvre.fr/ark:/53355/cl010062020" rel="nofollow noopener" target="_blank">Louvre collections</a> · 12-28 17:05</td>
+              <td>Louvre 표기: Pays-Bas, École de (네덜란드)</td>
+              <td><span class="st st--warn">차이</span> 원고 “북유럽의 거장” — 그대로 두고 검수 메모에 기록</td>
+            </tr>
+            <tr class="grp"><th colspan="5">원고 · 편집</th></tr>
+            <tr>
+              <td>21</td>
+              <td>제목 · 부제</td>
+              <td>plan.md 제목안</td>
+              <td>“빛과 그림자 사이, 다리 위의 연인들 — 〈퐁네프의 연인들〉”, 부제 “1991 · 레오 까락스 (Les Amants du Pont-Neuf)” — 그대로</td>
+              <td><span class="st st--ok">확인</span></td>
+            </tr>
+            <tr>
+              <td>22</td>
+              <td>본문 5문단</td>
+              <td>plan.md 승인 개고 원고</td>
+              <td>보내주신 5문단 그대로(문장·따옴표·띄어쓰기 수정 없음, 축약 없음). 형광펜(mark.hl) 2곳과 그림·캡션만 더함</td>
+              <td><span class="st st--ok">확인</span></td>
+            </tr>
+            <tr>
+              <td>23</td>
+              <td>비공개 미리보기 · 검색 수집 차단</td>
+              <td><code>review-pontneuf-20261228/index.html</code> · <code>robots.txt</code> · <code>sitemap.xml</code> · <code>app.js</code></td>
+              <td><code>meta robots</code>·<code>googlebot</code>: <code>noindex, nofollow, noarchive</code>, <code>referrer</code>: <code>no-referrer</code>. <code>robots.txt</code>의 <code>Disallow: /review-</code> 유지. <code>sitemap.xml</code>·<code>app.js</code>·<code>feed.xml</code>은 손대지 않았고 이 경로가 없음</td>
+              <td><span class="st st--ok">확인</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+  </main>
+
+  <footer class="reviewfoot">시선마루 · 사전 검토용 원고 (비공개 미리보기) · review-pontneuf-20261228</footer>
+</body>
+</html>
