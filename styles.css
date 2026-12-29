@@ -2594,3 +2594,64 @@ mark.hl {
 /* ---------- 2026-12-28 정식 발행: 영화 칼럼 《퐁네프의 연인들》 — 렘브란트 자화상(세로)을 자르지 않고 절반 폭으로 ---------- */
 .article__figure--portrait img { aspect-ratio: auto; object-fit: contain; max-width: min(100%, 460px); margin-inline: auto; }
 .article__figure--portrait figcaption { text-align: center; }
+
+/* ---------- 2026-12-30 정식 발행: 「해가 트는 자리, 2027 정미년 해돋이 명소」 — 서울 15곳 표·날씨 표·취소 안내 상자 ---------- */
+.article__body .alert {
+  margin: 0 0 1.35em; padding: 14px 16px;
+  border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 12px;
+  background: var(--paper-2); color: var(--ink-2);
+  font-size: .93em; line-height: 1.7;
+}
+.article__body .alert strong { color: var(--accent-ink); font-weight: 800; margin-right: .2em; }
+.article__body table.overview--seoul { min-width: 700px; table-layout: fixed; }
+.article__body table.overview--seoul th,
+.article__body table.overview--seoul td { padding: 10px 9px; }
+.article__body table.overview--seoul thead th { white-space: normal; }
+.article__body table.overview--seoul > * > tr > :nth-child(1) { width: 20%; }
+.article__body table.overview--seoul > * > tr > :nth-child(2) { width: 22%; }
+.article__body table.overview--seoul > * > tr > :nth-child(4) { width: 15%; }
+.article__body table.overview--seoul td.ymin { white-space: nowrap; font-variant-numeric: tabular-nums; font-weight: 700; color: var(--ink); }
+.article__body table.overview--seoul td:last-child { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.article__body table.overview--weather { min-width: 0; table-layout: fixed; }
+.article__body table.overview--weather th,
+.article__body table.overview--weather td { padding: 10px 9px; }
+.article__body table.overview--weather thead th { white-space: normal; }
+.article__body table.overview--weather > * > tr > :nth-child(1) { width: 15%; }
+.article__body table.overview--weather > * > tr > :nth-child(2) { width: 10%; }
+.article__body table.overview--weather > * > tr > :nth-child(3) { width: 19%; }
+.article__body table.overview--weather > * > tr > :nth-child(4) { width: 11%; }
+.article__body table.overview--weather > * > tr > :nth-child(5) { width: 29%; }
+.article__body table.overview--weather > * > tr > :nth-child(6) { width: 16%; }
+.article__body table.overview--weather td.ymin { white-space: nowrap; font-variant-numeric: tabular-nums; font-weight: 700; color: var(--ink); }
+.article__body table.overview--seoul tbody th .sub,
+.article__body table.overview--weather tbody th .sub { display: block; margin-top: 2px; color: var(--ink-3); font-size: .8em; font-weight: 500; }
+@media (max-width: 640px) {
+  .article__body .tablewrap--stack { overflow: visible; border: 0; border-radius: 0; }
+  .article__body .tablewrap--stack table.overview { display: block; min-width: 0; table-layout: auto; }
+  .article__body .tablewrap--stack table.overview th,
+  .article__body .tablewrap--stack table.overview td { padding: 0; }
+  .article__body .tablewrap--stack table.overview caption { display: block; width: 100%; max-width: 100%; padding: 0 0 10px; }
+  .article__body .tablewrap--stack table.overview tbody { display: block; }
+  .article__body .tablewrap--stack table.overview tbody tr {
+    display: block; margin-bottom: 10px; padding: 4px 15px 10px;
+    background: var(--paper-2); border: 1px solid var(--line); border-radius: 12px;
+  }
+  .article__body .tablewrap--stack table.overview tbody th {
+    display: block; width: 100%; padding: 12px 0 8px;
+    border-bottom: 1px solid var(--line); font-size: calc(.98rem * var(--reader-fs));
+  }
+  .article__body .tablewrap--stack table.overview tbody td {
+    display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 8px;
+    width: 100%; padding: 7px 0 0; border: 0; text-align: left;
+    font-size: calc(.88rem * var(--reader-fs)); line-height: 1.55;
+  }
+  .article__body .tablewrap--stack table.overview tbody td::before {
+    content: attr(data-label); float: none; display: block;
+    width: auto; margin: 0; padding: 0; text-align: left;
+    color: var(--ink-3); font-weight: 700; font-size: calc(.76rem * var(--reader-fs)); line-height: 1.7;
+  }
+  .article__body .tablewrap--stack table.overview tbody td.ymin,
+  .article__body .tablewrap--stack table.overview tbody td:last-child { white-space: normal; }
+  .article__body .tablewrap--stack table.overview tbody tr:last-child { border-bottom: 1px solid var(--line); }
+  .article__body .tablewrap--stack table.overview tbody tr:last-child td { border-bottom: 0; }
+}
