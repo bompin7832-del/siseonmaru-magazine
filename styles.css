@@ -2595,7 +2595,7 @@ mark.hl {
 .article__figure--portrait img { aspect-ratio: auto; object-fit: contain; max-width: min(100%, 460px); margin-inline: auto; }
 .article__figure--portrait figcaption { text-align: center; }
 
-/* ---------- 2026-12-30 정식 발행: 「해가 트는 자리, 2027 정미년 해돋이 명소」 — 서울 15곳 표·날씨 표·취소 안내 상자 ---------- */
+/* ---------- 2026-12-30 정식 발행: 「동이 트는 자리, 2027 정미년 해돋이 명소」 — 서울 15곳 표·날씨 표·취소 안내 상자 ---------- */
 .article__body .alert {
   margin: 0 0 1.35em; padding: 14px 16px;
   border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 12px;
