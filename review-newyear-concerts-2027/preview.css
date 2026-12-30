@@ -444,3 +444,225 @@
   .article__body .pv-src { margin-top: -.5em; }
   .article__body table.overview--ny tbody td { word-break: normal; }
 }
+
+/* =========================================================
+   2026-12-31 · 「한눈에 보는 1월 문화달력」(인터랙티브)
+   표지 카드와 같은 한지·아이보리(#FAF7F2) + 먹색(#1E1C1A) + 버건디(#B33A2E)
+   · 신년음악회 ● #B33A2E · 공연·가족 ● #2F4F7F · 전시·오픈 ● #3A6B4F
+   ========================================================= */
+.nycal {
+  --ny-paper: #FAF7F2;
+  --ny-paper-2: #F2ECE1;
+  --ny-card: #FFFFFF;
+  --ny-ink: #1E1C1A;
+  --ny-ink-2: #4B453E;
+  --ny-ink-3: #7B7368;
+  --ny-line: #E2D9CA;
+  --ny-line-soft: #EDE6DA;
+  --ny-burgundy: #B33A2E;
+  --ny-burgundy-soft: #F7E7E4;
+  --ny-navy: #2F4F7F;
+  --ny-navy-soft: #E8EDF5;
+  --ny-green: #3A6B4F;
+  --ny-green-soft: #E6EFE8;
+  position: relative;
+  margin: 0 0 1.6em;
+  padding: clamp(14px, 2.2vw, 24px) clamp(12px, 2.2vw, 22px) clamp(14px, 2.2vw, 20px);
+  background: var(--ny-paper);
+  border: 1px solid var(--ny-line);
+  border-radius: 18px;
+  font-family: var(--sans);
+  font-size: .88rem;
+  line-height: 1.55;
+  letter-spacing: -.01em;
+  color: var(--ny-ink);
+  scroll-margin-top: 16px;
+}
+.nycal__rule { width: 28px; height: 3px; border-radius: 2px; background: var(--ny-burgundy); margin: 0 0 10px; }
+.nycal__kicker {
+  font-family: var(--sans); font-size: .68rem; font-weight: 800; letter-spacing: .14em;
+  color: var(--ny-burgundy); margin: 0 0 3px;
+}
+.article__body .nycal__title {
+  font-family: var(--display); font-weight: 800;
+  font-size: clamp(1.05rem, .98rem + .5vw, 1.3rem); line-height: 1.45; letter-spacing: -.03em;
+  color: var(--ny-ink); margin: 0 0 6px; padding: 0; border: 0; word-break: keep-all;
+}
+.nycal__lead { font-size: .82rem; line-height: 1.7; color: var(--ny-ink-2); margin: 0; word-break: keep-all; }
+
+/* 범례 겸 필터 칩 */
+.nycal__toolbar {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 6px 12px; margin: 12px 0 8px;
+}
+.nycal__chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.article__body .nycal__chip {
+  display: inline-flex; align-items: center; gap: 6px; min-height: 34px;
+  padding: 4px 12px 5px; border-radius: 999px; border: 1px solid var(--ny-line);
+  background: #fff; color: var(--ny-ink-2);
+  font-family: var(--sans); font-size: .78rem; font-weight: 700; line-height: 1.2;
+  white-space: nowrap; cursor: pointer; text-decoration: none;
+  transition: background .15s, border-color .15s, color .15s;
+  -webkit-tap-highlight-color: transparent;
+}
+.article__body .nycal__chip:hover { border-color: var(--ny-ink-3); }
+.article__body .nycal__chip:focus-visible { outline: 2px solid var(--ny-burgundy); outline-offset: 2px; }
+.article__body .nycal__chip[aria-pressed="true"] { background: var(--ny-ink); border-color: var(--ny-ink); color: #fff; }
+.nycal__chip[aria-pressed="true"] .nycal__dot { box-shadow: 0 0 0 1.5px rgba(255, 255, 255, .75); }
+.nycal__legendnote { font-size: .72rem; color: var(--ny-ink-3); margin: 0; }
+
+/* 점 */
+.nycal__dot { display: inline-block; width: 6px; height: 6px; border-radius: 50%; flex: 0 0 auto; }
+.nycal__dot--music { background: var(--ny-burgundy); }
+.nycal__dot--stage { background: var(--ny-navy); }
+.nycal__dot--exp { background: var(--ny-green); }
+.nycal__chip .nycal__dot { width: 8px; height: 8px; }
+.nycal__grouphead .nycal__dot { width: 7px; height: 7px; }
+
+/* 달력 격자 */
+.nycal__grid { display: grid; gap: 3px; font-family: var(--sans); font-size: .84rem; line-height: 1; }
+.nycal__rows { display: grid; gap: 3px; }
+.nycal__row { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 3px; }
+.nycal__wdh { padding: 2px 0 3px; text-align: center; font-size: .72rem; font-weight: 700; color: var(--ny-ink-3); line-height: 1.2; }
+.nycal__cell { min-width: 0; height: 46px; }
+.nycal__cell--blank { border-radius: 11px; background: rgba(30, 28, 26, .03); }
+.article__body .nycal__day {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px;
+  width: 100%; height: 46px; min-height: 46px; padding: 4px 0 3px;
+  border: 1px solid var(--ny-line-soft); border-radius: 11px; background: #fff;
+  color: var(--ny-ink); font-family: var(--sans); font-size: .84rem; font-weight: 700; line-height: 1;
+  cursor: pointer; transition: background .15s, border-color .15s, box-shadow .15s;
+  -webkit-tap-highlight-color: transparent;
+}
+.article__body .nycal__day:hover { border-color: var(--ny-line); background: #FDFBF7; }
+.article__body .nycal__day:focus-visible { outline: 2px solid var(--ny-burgundy); outline-offset: 1px; }
+.nycal__num { font-variant-numeric: tabular-nums; }
+.nycal__dots { display: flex; align-items: center; justify-content: center; gap: 3px; height: 6px; }
+.nycal__day .nycal__dot { transition: opacity .15s; }
+.article__body .nycal__day[aria-current="true"] {
+  background: var(--ny-burgundy-soft); border-color: var(--ny-burgundy);
+  box-shadow: inset 0 0 0 1px var(--ny-burgundy);
+}
+.nycal__day[aria-current="true"] .nycal__num { color: var(--ny-burgundy); }
+.nycal__day.is-muted { background: #FCFAF6; }
+.nycal__day.is-muted .nycal__num { color: #BDB5A8; }
+.nycal__day.is-muted .nycal__dot { opacity: .22; }
+.nycal[data-filter="music"] .nycal__day .nycal__dot:not(.nycal__dot--music),
+.nycal[data-filter="stage"] .nycal__day .nycal__dot:not(.nycal__dot--stage),
+.nycal[data-filter="exp"] .nycal__day .nycal__dot:not(.nycal__dot--exp) { opacity: .14; }
+.nycal[data-filter="music"] .nycal__day.is-muted .nycal__dot,
+.nycal[data-filter="stage"] .nycal__day.is-muted .nycal__dot,
+.nycal[data-filter="exp"] .nycal__day.is-muted .nycal__dot { opacity: .14; }
+
+/* 선택한 날 일정 패널 */
+.nycal__panel {
+  margin-top: 10px; padding: clamp(12px, 1.8vw, 18px) clamp(12px, 1.8vw, 18px) clamp(12px, 1.8vw, 16px);
+  background: var(--ny-card); border: 1px solid var(--ny-line); border-radius: 14px;
+}
+.nycal__panelhead {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 8px;
+  padding-bottom: 9px; margin-bottom: 10px; border-bottom: 1px solid var(--ny-line-soft);
+}
+.nycal__date { margin: 0; font-family: var(--display); font-weight: 800; font-size: 1.1rem; letter-spacing: -.02em; color: var(--ny-ink); line-height: 1.3; }
+.nycal__wd { font-weight: 700; font-size: .92rem; color: var(--ny-burgundy); margin-left: 2px; }
+.nycal__count { margin: 0; font-size: .74rem; font-weight: 700; color: var(--ny-ink-3); white-space: nowrap; }
+
+.nycal__group + .nycal__group { margin-top: 12px; }
+.nycal__grouphead {
+  display: flex; align-items: center; gap: 6px; margin: 0 0 6px;
+  font-size: .73rem; font-weight: 800; letter-spacing: .02em; color: var(--ny-ink-2);
+}
+.nycal__grouphead em { font-style: normal; font-weight: 700; color: var(--ny-ink-3); }
+.nycal__list { display: grid; gap: 7px; }
+
+.article__body .nycal a.nycal__ev {
+  display: block; padding: 9px 11px 10px 12px; border-radius: 11px;
+  background: var(--ny-paper); border: 1px solid var(--ny-line-soft); border-left: 3px solid var(--ny-ink-3);
+  color: var(--ny-ink); text-decoration: none; word-break: keep-all; overflow-wrap: anywhere;
+  transition: border-color .15s, background .15s;
+}
+.article__body .nycal a.nycal__ev:hover { background: #fff; border-color: var(--ny-line); }
+.article__body .nycal a.nycal__ev:focus-visible { outline: 2px solid var(--ny-burgundy); outline-offset: 2px; }
+.article__body .nycal a.nycal__ev--music { border-left-color: var(--ny-burgundy); }
+.article__body .nycal a.nycal__ev--stage { border-left-color: var(--ny-navy); }
+.article__body .nycal a.nycal__ev--exp { border-left-color: var(--ny-green); }
+.nycal__evtop { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; margin-bottom: 5px; }
+.nycal__time {
+  display: inline-block; padding: 2px 7px 3px; border-radius: 6px;
+  background: var(--ny-ink); color: #fff; font-size: .71rem; font-weight: 700;
+  font-variant-numeric: tabular-nums; letter-spacing: .01em; line-height: 1.25;
+}
+.nycal__tag {
+  display: inline-block; padding: 1px 7px 2px; border-radius: 999px;
+  font-size: .66rem; font-weight: 800; line-height: 1.4; border: 1px solid var(--ny-line);
+  background: var(--ny-paper-2); color: var(--ny-ink-2);
+}
+.nycal__tag--open { background: var(--ny-burgundy-soft); border-color: transparent; color: var(--ny-burgundy); }
+.nycal__tag--close { background: var(--ny-green-soft); border-color: transparent; color: var(--ny-green); }
+.nycal__tag--book { background: var(--ny-green-soft); border-color: transparent; color: var(--ny-green); }
+.nycal__tag--en { background: var(--ny-navy-soft); border-color: transparent; color: var(--ny-navy); }
+.nycal__evtitle { display: block; font-size: .88rem; font-weight: 800; line-height: 1.45; color: var(--ny-ink); letter-spacing: -.02em; }
+.nycal__evmeta { display: block; margin-top: 3px; font-size: .77rem; line-height: 1.5; color: var(--ny-ink-2); }
+.nycal__evnote { display: block; margin-top: 1px; font-size: .75rem; line-height: 1.5; color: var(--ny-ink-3); }
+.nycal__evsub { display: block; margin-top: 2px; font-size: .73rem; font-weight: 700; line-height: 1.5; color: var(--ny-navy); }
+.nycal__evgo { display: block; margin-top: 6px; font-size: .72rem; font-weight: 800; color: var(--ny-burgundy); letter-spacing: .01em; }
+
+.article__body .nycal a.nycal__notice {
+  display: block; margin: 0 0 10px; padding: 9px 11px 10px; border-radius: 11px;
+  background: var(--ny-paper-2); border: 1px dashed var(--ny-line);
+  color: var(--ny-ink); text-decoration: none; word-break: keep-all;
+}
+.nycal__noticetop { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.nycal__noticetag {
+  display: inline-block; padding: 1px 7px 2px; border-radius: 999px; background: var(--ny-ink);
+  color: #fff; font-size: .64rem; font-weight: 800; letter-spacing: .04em;
+}
+.nycal__noticetitle { font-size: .8rem; font-weight: 800; color: var(--ny-ink); }
+.nycal__noticetext { display: block; margin-top: 4px; font-size: .75rem; line-height: 1.6; color: var(--ny-ink-2); }
+
+.nycal__empty { padding: 10px 2px 6px; }
+.nycal__emptytitle { margin: 0 0 5px; font-size: .84rem; font-weight: 700; color: var(--ny-ink-2); line-height: 1.55; }
+.nycal__emptysub { margin: 0; font-size: .76rem; line-height: 1.65; color: var(--ny-ink-3); }
+.nycal__emptysub strong { color: var(--ny-ink-2); }
+
+/* 이달 내내 열리는 장기 전시 */
+.nycal__ongoing { margin-top: 10px; border: 1px solid var(--ny-line); border-radius: 12px; background: var(--ny-card); }
+.nycal__ongoing summary {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 2px 8px;
+  padding: 10px 12px; cursor: pointer; list-style: none;
+  font-family: var(--sans); font-size: .8rem; font-weight: 700; color: var(--ny-ink-2);
+  -webkit-tap-highlight-color: transparent;
+}
+.nycal__ongoing summary::-webkit-details-marker { display: none; }
+.nycal__ongoing summary::after { content: "+"; margin-left: auto; font-size: 1rem; font-weight: 700; color: var(--ny-ink-3); line-height: 1; }
+.nycal__ongoing[open] summary::after { content: "−"; }
+.nycal__ongoing summary:focus-visible { outline: 2px solid var(--ny-burgundy); outline-offset: 2px; border-radius: 12px; }
+.nycal__ongoingsub { font-size: .72rem; font-weight: 600; color: var(--ny-ink-3); }
+.article__body .nycal__onglist { margin: 0; padding: 0 12px 2px; border-top: 1px solid var(--ny-line-soft); list-style: none; }
+.nycal__ong { display: block; padding: 8px 0; border-bottom: 1px solid var(--ny-line-soft); font-family: var(--sans); }
+.nycal__ong:last-child { border-bottom: 0; }
+.article__body .nycal__ongtitle { display: block; font-size: .82rem; font-weight: 700; color: var(--ny-ink); text-decoration: none; }
+.article__body .nycal__ongtitle:hover { color: var(--ny-burgundy); text-decoration: underline; text-underline-offset: 3px; }
+.nycal__ongmeta { display: block; font-size: .74rem; line-height: 1.55; color: var(--ny-ink-2); }
+.nycal__ongclosed { display: block; font-size: .72rem; line-height: 1.55; color: var(--ny-ink-3); }
+.nycal__ongnote { margin: 0; padding: 8px 12px 10px; border-top: 1px solid var(--ny-line-soft); font-size: .72rem; line-height: 1.6; color: var(--ny-ink-3); word-break: keep-all; }
+
+.nycal__note { margin: 10px 2px 0; font-size: .72rem; line-height: 1.65; color: var(--ny-ink-3); word-break: keep-all; }
+.nycal__note + .nycal__note { margin-top: 4px; }
+
+/* 목차의 바로가기 */
+.pv-toc__sub { margin: 1px 0 2px 1.85em; }
+.pv-toc__sub a { font-size: .78rem; color: var(--accent-ink); font-weight: 600; }
+
+@media (min-width: 641px) {
+  .nycal__cell { height: 54px; }
+  .article__body .nycal__day { height: 54px; font-size: .9rem; gap: 6px; }
+}
+@media (max-width: 640px) {
+  .nycal { margin: 0 0 1.3em; padding: 13px 10px 12px; border-radius: 14px; }
+  .nycal__grid, .nycal__rows, .nycal__row { gap: 2px; }
+  .nycal__legendnote { font-size: .7rem; }
+  .nycal__panel { padding: 11px 10px 12px; border-radius: 12px; }
+  .nycal__date { font-size: 1.04rem; }
+  .nycal__evtitle { font-size: .86rem; }
+}

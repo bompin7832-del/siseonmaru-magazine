@@ -27,7 +27,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap">
 <link rel="stylesheet" href="styles.css?v=newyear-concerts-2027">
-<link rel="stylesheet" href="preview.css?v=newyear-concerts-2027-cover">
+<link rel="stylesheet" href="preview.css?v=newyear-concerts-2027-cal">
 </head>
 <body>
 <a class="skip-link" href="#main">본문 바로가기</a>
@@ -92,7 +92,7 @@
         <nav class="pv-toc" aria-label="이 미리보기 목차">
           <p class="pv-toc__title">이 글의 차례</p>
           <ol>
-            <li><a href="#overview"><span class="pv-toc__no">01</span> 한눈에 보기 — 1월의 흐름과 예매 달력</a></li>
+            <li><a href="#overview"><span class="pv-toc__no">01</span> 한눈에 보기 — 1월의 흐름과 예매 달력</a><p class="pv-toc__sub"><a href="#month-calendar">한눈에 보는 1월 달력 바로 보기 ↓</a></p></li>
             <li><a href="#newyear"><span class="pv-toc__no">02</span> 신년음악회 11편 — 비교표와 공연별 해설</a></li>
             <li><a href="#stage"><span class="pv-toc__no">03</span> 전통·가족·뮤지컬·연극 9편</a></li>
             <li><a href="#exhibition"><span class="pv-toc__no">04</span> 겨울 전시 9편 — 미술관·박물관</a></li>
@@ -124,6 +124,50 @@
         <p class="pv-summary"><strong>한 줄 요약</strong> — 1월 1일에는 미술관이 대부분 닫고, 1월 6~9일에 신년음악회가 몰린다. 가장 싼 무대는 1월 6일 예술의전당 신년음악회(전석 1만 원)와 1월 7일 ‘누구나 클래식’(1천 원~1만 원 선택제), 가장 비싼 좌석은 1월 18일 조수미 공연 R석 22만 원이다. 예약의 분기점은 12월 30일 밤(누구나 클래식 사전 신청 마감)과 1월 1일 오전 10시(국립중앙박물관 1월 후반 티켓 오픈)다.</p>
 
         <p>표는 세 갈래다 — <a href="#newyear">신년음악회 11편</a>, <a href="#stage">전통·가족·뮤지컬·연극 9편</a>, <a href="#exhibition">겨울 전시 9편</a>.</p>
+
+        <!-- 2026-12-31 · 한눈에 보는 1월 문화달력 (인터랙티브 · calendar.js) -->
+        <section class="nycal" id="month-calendar" aria-labelledby="nycalTitle" data-filter="all">
+          <div class="nycal__rule" aria-hidden="true"></div>
+          <p class="nycal__kicker">한눈에 보는 1월 달력</p>
+          <h3 class="nycal__title" id="nycalTitle">2027년 1월 — 날짜를 누르면 그날의 무대와 전시가 열립니다</h3>
+          <p class="nycal__lead">신년음악회·공연·전시 개막과 예매 일정을 달력 하나에 모았습니다. 점이 찍힌 날짜를 눌러 보세요.</p>
+
+          <div class="nycal__toolbar">
+            <div class="nycal__chips" role="group" aria-label="일정 갈래로 거르기">
+              <button type="button" class="nycal__chip" data-filter="all" aria-pressed="true">전체</button>
+              <button type="button" class="nycal__chip" data-filter="music" aria-pressed="false"><span class="nycal__dot nycal__dot--music" aria-hidden="true"></span>신년음악회</button>
+              <button type="button" class="nycal__chip" data-filter="stage" aria-pressed="false"><span class="nycal__dot nycal__dot--stage" aria-hidden="true"></span>공연·가족</button>
+              <button type="button" class="nycal__chip" data-filter="exp" aria-pressed="false"><span class="nycal__dot nycal__dot--exp" aria-hidden="true"></span>전시·오픈</button>
+            </div>
+            <p class="nycal__legendnote">날짜를 누르면 그날 열리는 공연·전시가 아래에 펼쳐집니다</p>
+          </div>
+
+          <div class="nycal__grid" id="nycalTable" role="grid" aria-label="2027년 1월 달력">
+            <div class="nycal__row nycal__row--head" role="row">
+              <span class="nycal__wdh" role="columnheader"><span class="visually-hidden">일요일</span><span aria-hidden="true">일</span></span>
+              <span class="nycal__wdh" role="columnheader"><span class="visually-hidden">월요일</span><span aria-hidden="true">월</span></span>
+              <span class="nycal__wdh" role="columnheader"><span class="visually-hidden">화요일</span><span aria-hidden="true">화</span></span>
+              <span class="nycal__wdh" role="columnheader"><span class="visually-hidden">수요일</span><span aria-hidden="true">수</span></span>
+              <span class="nycal__wdh" role="columnheader"><span class="visually-hidden">목요일</span><span aria-hidden="true">목</span></span>
+              <span class="nycal__wdh" role="columnheader"><span class="visually-hidden">금요일</span><span aria-hidden="true">금</span></span>
+              <span class="nycal__wdh" role="columnheader"><span class="visually-hidden">토요일</span><span aria-hidden="true">토</span></span>
+            </div>
+            <div class="nycal__rows" id="nycalBody" role="rowgroup" aria-label="날짜"></div>
+          </div>
+
+          <div class="nycal__panel" id="nycalPanel" aria-live="polite">
+            <p class="nycal__empty"><span class="nycal__emptytitle">달력이 곧 열립니다…</span></p>
+          </div>
+
+          <details class="nycal__ongoing" id="nycalOngoing">
+            <summary>이달 내내 열리는 장기 전시 6편 <span class="nycal__ongoingsub">휴관일·관람료 보기</span></summary>
+            <ul class="nycal__onglist" id="nycalOngoingList"></ul>
+            <p class="nycal__ongnote">한가람미술관 세 전시는 개막일(1월 22일·23일·28일)부터 달력에 점으로 표시됩니다. 장기 전시는 휴관일만 이 안내에서 확인합니다.</p>
+          </details>
+
+          <p class="nycal__note">2026년 12월 30일 공식 페이지에서 확인한 일정만 달력에 담았습니다. 점은 개막·특별 일정·주말·예매 중심으로 찍었고, 날짜를 누르면 그날 열리는 공연과 전시를 모두 보여 줍니다. 세부 일정은 각 기관 공지에 따라 바뀔 수 있습니다.</p>
+          <noscript><p class="nycal__note">이 달력은 자바스크립트로 동작합니다. 바로 아래 표 4 ‘1월의 예매 달력’과 공연별 해설을 참고하세요.</p></noscript>
+        </section>
 
         <div class="tablewrap tablewrap--ny">
           <table class="overview overview--ny overview--ny-book">
@@ -889,6 +933,7 @@
     </article>
   </div>
 </main>
+<script src="calendar.js?v=newyear-concerts-2027-cal"></script>
 <script>
 (function () {
   var toast = document.getElementById('shareToast');
