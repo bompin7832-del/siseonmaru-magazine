@@ -3250,3 +3250,30 @@ mark.hl {
   .article__body table.overview--ny.overview--tg-photo tbody th code { font-size: .92em; word-break: break-all; }
   .article__body table.overview--ny.overview--tg-photo td > .c2027-v { word-break: break-word; overflow-wrap: anywhere; }
 }
+
+/* =====================================================================
+   2026-12-31 · 전통연희단 잔치마당 서광일 대표 인터뷰 (interview-janchimadang-20261231)
+   미리보기 preview.css 에서 기사 본문에 쓰는 규칙만 옮겼습니다.
+   ===================================================================== */
+/* 원본 폭이 좁은 사진은 원본 크기 이상 늘리지 않는다 */
+.article__body .figure--inline.figure--photo.figure--narrow { max-width: 602px; margin-left: auto; margin-right: auto; }
+.article__body .figure--inline.figure--photo.figure--narrow img { width: 100%; height: auto; }
+/* 문답 뒤 인용구 — 절 끝 여백을 살짝 줄여 다음 절과 붙지 않게 */
+.article__body .qa + .pullquote { margin-top: 1.5em; }
+/* 대표님 감사 인사 */
+.article__body .thanks {
+  margin: 2.4em 0 0;
+  padding-top: 1.5em;
+  border-top: 1px solid var(--line);
+  color: var(--ink);
+}
+.article__body .thanks p { margin: 0 0 .4em; }
+.article__body .thanks-sign {
+  margin: 1.2em 0 0;
+  font-size: .95rem;
+  font-weight: 700;
+  color: var(--ink-2);
+  letter-spacing: -.01em;
+}
+/* 대표 사진 — 자르지 않고 원래 비율 그대로 */
+.article__figure--photo img { aspect-ratio: auto; object-fit: contain; }
