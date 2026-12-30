@@ -1,0 +1,963 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <meta name="googlebot" content="noindex, nofollow, noarchive" />
+  <meta name="referrer" content="no-referrer" />
+  <title>《인사이드 르윈》 — 나는 고양이로소이다 — 시선마루 (비공개 검토용)</title>
+  <meta name="description" content="시선마루 비공개 검토용 미리보기 — 《인사이드 르윈》 나는 고양이로소이다. 조엘 코엔·에단 코엔의 2013년 작 〈인사이드 르윈〉." />
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap" />
+  <style>
+    :root {
+      --paper: #fffefc;
+      --paper-2: #f8f6f2;
+      --paper-3: #f3efe8;
+      --line: #e7e2d9;
+      --ink: #14161a;
+      --ink-2: #3f454d;
+      --ink-3: #6f7681;
+      --accent: #e0553f;
+      --accent-ink: #c2412c;
+      --accent-soft: #fdeeea;
+      --band-bg: #fbf4ee;
+      --band-ink: #8a4a35;
+      --band-line: #efdccf;
+      --font: "Pretendard", "Pretendard Variable", "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Segoe UI", sans-serif;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #151513;
+        --paper-2: #1d1c19;
+        --paper-3: #24221d;
+        --line: #302e28;
+        --ink: #f0efe9;
+        --ink-2: #c9c7bd;
+        --ink-3: #9a978d;
+        --accent: #e97460;
+        --accent-ink: #f08a76;
+        --accent-soft: #33201c;
+        --band-bg: #221b16;
+        --band-ink: #dcae97;
+        --band-line: #3a2c23;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--font);
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+      -webkit-text-size-adjust: 100%;
+      word-break: keep-all;
+      overflow-wrap: anywhere;
+    }
+
+    ::selection { background: #ffe1d6; color: #14161a; }
+
+    .reviewband {
+      border-bottom: 1px solid var(--band-line);
+      background: var(--band-bg);
+      color: var(--band-ink);
+      padding: 8px 16px calc(8px + env(safe-area-inset-top, 0px));
+      padding-top: calc(8px + env(safe-area-inset-top, 0px));
+      text-align: center;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: .04em;
+      line-height: 1.5;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+    }
+
+    .reviewband__dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 999px;
+      background: var(--accent);
+      flex: 0 0 auto;
+    }
+
+    .reviewband a { color: inherit; }
+
+    .masthead {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 22px 20px 0;
+      display: flex;
+      align-items: baseline;
+      gap: 9px;
+    }
+
+    .masthead__word {
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: -.04em;
+      color: var(--ink);
+      line-height: 1;
+    }
+
+    .masthead__tag {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .02em;
+      color: var(--ink-3);
+    }
+
+    .masthead__rule {
+      flex: 1 1 auto;
+      height: 1px;
+      background: var(--line);
+      align-self: center;
+    }
+
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 22px 20px calc(44px + env(safe-area-inset-bottom, 0px));
+    }
+
+    .kicker {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .01em;
+      color: var(--accent-ink);
+      background: var(--accent-soft);
+      padding: 4px 11px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: clamp(25px, 5.4vw, 36px);
+      line-height: 1.3;
+      letter-spacing: -.03em;
+      margin: 0 0 12px;
+      font-weight: 800;
+      color: var(--ink);
+    }
+
+    .dek {
+      font-size: clamp(15px, 2.2vw, 17px);
+      line-height: 1.55;
+      color: var(--ink-2);
+      margin: 0 0 16px;
+      font-weight: 500;
+    }
+
+    .byline {
+      font-size: 13px;
+      color: var(--ink-3);
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 22px;
+    }
+
+    .byline .dot { margin: 0 .45em; color: var(--ink-3); opacity: .6; }
+
+    .summary-box {
+      background: var(--paper-2);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin: 0 0 26px;
+    }
+
+    .summary-box__title {
+      font-size: 12.5px;
+      font-weight: 800;
+      letter-spacing: .04em;
+      color: var(--accent-ink);
+      margin: 0 0 8px;
+    }
+
+    .summary-box ul {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 14.5px;
+      line-height: 1.62;
+      color: var(--ink-2);
+    }
+
+    .summary-box li + li { margin-top: 6px; }
+    .summary-box li::marker { color: var(--accent); }
+
+    article p {
+      font-size: 16.5px;
+      line-height: 1.82;
+      margin: 0 0 20px;
+      color: var(--ink);
+      letter-spacing: -.005em;
+    }
+
+    article p a { color: var(--accent-ink); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+
+    figure {
+      margin: 26px 0;
+    }
+
+    figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+      background: var(--paper-3);
+    }
+
+    figcaption {
+      margin-top: 9px;
+      font-size: 12.5px;
+      line-height: 1.55;
+      color: var(--ink-3);
+    }
+
+    figcaption .cap { color: var(--ink-2); }
+    figcaption .credit { opacity: .78; margin-left: .15em; }
+
+    .figure--inline {
+      margin: 30px auto 32px;
+      max-width: 560px;
+    }
+
+    .figure--inline img {
+      border: 1px solid var(--line);
+    }
+
+    h3 {
+      font-size: 16.5px;
+      font-weight: 800;
+      letter-spacing: -.01em;
+      margin: 34px 0 14px;
+      padding-top: 22px;
+      border-top: 1px solid var(--line);
+      color: var(--ink);
+      scroll-margin-top: 16px;
+    }
+
+    .spec {
+      background: var(--paper-2);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 6px 18px;
+      margin: 0 0 22px;
+    }
+
+    .spec__row {
+      display: grid;
+      grid-template-columns: 92px minmax(0, 1fr);
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 14.5px;
+      line-height: 1.58;
+      color: var(--ink);
+    }
+
+    .spec__row:last-child { border-bottom: none; }
+
+    .spec__key {
+      font-weight: 700;
+      color: var(--ink-3);
+      font-size: 13.5px;
+      padding-top: 1px;
+    }
+
+    .spec--film .spec__row { grid-template-columns: 100px minmax(0, 1fr); }
+    .spec__row .sub { display: block; color: var(--ink-3); font-size: 12.5px; line-height: 1.5; margin-top: 2px; }
+
+    @media (max-width: 640px) {
+      .spec--film .spec__row { grid-template-columns: 78px minmax(0, 1fr); gap: 10px; font-size: 14px; }
+    }
+
+    .note {
+      font-size: 13.5px !important;
+      line-height: 1.65 !important;
+      color: var(--ink-3) !important;
+      background: var(--paper-2);
+      border: 1px solid var(--line);
+      padding: 13px 16px;
+      border-radius: 12px;
+      margin-top: 22px;
+    }
+
+    .sign {
+      font-size: 13.5px !important;
+      color: var(--ink-3) !important;
+      text-align: right;
+      margin-top: 14px;
+      margin-bottom: 0 !important;
+    }
+
+    .sources {
+      margin: 10px 0 0;
+      padding: 0;
+      list-style: none;
+      font-size: 12.5px;
+      line-height: 1.7;
+      color: var(--ink-3);
+    }
+
+    .sources li { margin-bottom: 4px; }
+    .sources a { color: var(--accent-ink); text-decoration: none; word-break: break-all; }
+    .sources a:hover { text-decoration: underline; }
+
+    .editnote {
+      margin-top: 30px;
+      border: 1px dashed var(--band-line);
+      background: var(--band-bg);
+      color: var(--band-ink);
+      border-radius: 14px;
+      padding: 16px 18px;
+      font-size: 13px;
+      line-height: 1.7;
+      scroll-margin-top: 16px;
+    }
+
+    .editnote h4 {
+      margin: 0 0 8px;
+      font-size: 12.5px;
+      font-weight: 800;
+      letter-spacing: .04em;
+    }
+
+    .editnote ul { margin: 0; padding-left: 17px; }
+    .editnote li + li { margin-top: 5px; }
+    .editnote strong { color: var(--ink-2); }
+
+    .facthead {
+      margin: 46px 0 10px;
+      padding-top: 22px;
+      border-top: 2px solid var(--ink);
+      scroll-margin-top: 16px;
+    }
+
+    .facthead h3 {
+      margin: 0 0 8px;
+      padding: 0;
+      border: 0;
+      font-size: 19px;
+    }
+
+    .facthead p {
+      font-size: 13.5px !important;
+      color: var(--ink-3);
+      margin: 0 0 14px;
+    }
+
+    .tablewrap {
+      margin: 0 0 26px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .tablewrap--fact { margin-top: 16px; }
+
+    table.fact {
+      width: 100%;
+      min-width: 960px;
+      border-collapse: collapse;
+      font-size: 12.5px;
+      line-height: 1.55;
+    }
+
+    table.fact caption {
+      caption-side: top;
+      text-align: left;
+      font-size: 12.5px;
+      font-weight: 800;
+      letter-spacing: .04em;
+      color: var(--accent-ink);
+      padding: 13px 16px 0;
+    }
+
+    table.fact th,
+    table.fact td {
+      padding: 9px 10px;
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+      color: var(--ink-2);
+    }
+
+    table.fact thead th {
+      background: var(--paper-2);
+      color: var(--ink-3);
+      font-size: 12px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    table.fact tr.grp th {
+      background: var(--paper-3);
+      color: var(--ink);
+      font-size: 12.5px;
+      font-weight: 800;
+      letter-spacing: .02em;
+      padding: 8px 10px;
+    }
+
+    table.fact td:first-child { white-space: nowrap; color: var(--ink-3); font-variant-numeric: tabular-nums; }
+    table.fact td:nth-child(2) { font-weight: 700; color: var(--ink); width: 17%; }
+    table.fact td:nth-child(3) { width: 27%; }
+    table.fact td:nth-child(4) { width: 31%; }
+    table.fact a { color: var(--accent-ink); word-break: break-all; }
+    table.fact tr:last-child td { border-bottom: none; }
+
+    .st { display: inline-block; font-weight: 800; font-size: 11px; padding: 1px 6px; border-radius: 999px; white-space: nowrap; }
+    .st--ok { background: #e6f4ec; color: #1c6b45; }
+    .st--warn { background: #fdf0dc; color: #8a5300; }
+    .st--unk { background: #f1ece4; color: #6b5a43; }
+    @media (prefers-color-scheme: dark) {
+      .st--ok { background: #1c3328; color: #8bd3ae; }
+      .st--warn { background: #3a2c14; color: #e7b867; }
+      .st--unk { background: #2c2820; color: #b3a68f; }
+    }
+
+    footer.reviewfoot {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0 20px calc(36px + env(safe-area-inset-bottom, 0px));
+      font-size: 12px;
+      color: var(--ink-3);
+      text-align: center;
+      letter-spacing: .02em;
+    }
+
+    /* ===== 영화 칼럼 규칙 (정식 영화 칼럼·review-incendies-20261226과 같은 규칙) ===== */
+    mark.hl {
+      background: linear-gradient(180deg, transparent 42%, rgba(254, 240, 138, .92) 42%, rgba(254, 240, 138, .92) 92%, transparent 92%);
+      color: inherit;
+      padding: 0 3px;
+      border-radius: 2px;
+    }
+    @media (prefers-color-scheme: dark) {
+      mark.hl { background: linear-gradient(180deg, transparent 42%, rgba(180, 146, 40, .62) 42%, rgba(180, 146, 40, .62) 92%, transparent 92%); }
+    }
+
+
+    /* ===== 포스터 — review-incendies-20261226·정식 영화 칼럼 규격 ===== */
+    figure.figure--poster {
+      float: right;
+      width: min(42%, 300px);
+      margin: 4px 0 1.3em clamp(18px, 2.4vw, 28px);
+    }
+    figure.figure--poster img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      border: 1px solid var(--line);
+      background: var(--paper-2);
+    }
+    figure.figure--poster figcaption {
+      margin-top: 8px;
+      padding-top: 7px;
+      border-top: 1px solid var(--line);
+      font-size: 12.5px;
+    }
+    figure.figure--poster .credit { display: block; margin-top: 2px; font-size: 11.5px; letter-spacing: .02em; }
+    .figure--inline.figure--inline-poster { max-width: 400px; }
+
+    @media (max-width: 640px) {
+      figure.figure--poster { float: none; width: 100%; max-width: 280px; margin: 0 auto 22px; }
+    }
+
+    /* ===== 기사 하단 퍼가기(공유) — 정식 기사 페이지와 같은 모양 ===== */
+    .sharebar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+                gap: 14px 22px; margin: 28px 0 0; padding: 20px 22px;
+                border: 1px solid #f2d3ca; border-radius: 16px;
+                background: linear-gradient(180deg, #fff 0%, #fff8f6 100%); }
+    .sharebar__text { flex: 1 1 260px; min-width: 0; }
+    .sharebar__kicker { margin: 0; font-size: 12px; font-weight: 700; letter-spacing: .14em; color: #c2412c; }
+    .sharebar__title { margin: 6px 0 0; font-size: 17px; font-weight: 800; line-height: 1.45; letter-spacing: -.02em; color: #241f1c; }
+    .sharebar__desc { margin: 4px 0 0; font-size: 13.5px; line-height: 1.7; color: #4f4842; }
+    .sharebar__actions { display: flex; flex-wrap: wrap; gap: 8px; }
+    .sharebtn { display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+                min-height: 44px; padding: 0 18px; border: 1px solid #e6e9ee; border-radius: 999px;
+                background: #fff; font: inherit; font-size: 14px; font-weight: 700; color: #3b3640;
+                cursor: pointer; white-space: nowrap; }
+    .sharebtn:hover { border-color: #d3d9e2; box-shadow: 0 2px 10px -4px rgba(17, 19, 23, .1); }
+    .sharebtn--primary { border-color: transparent; background: #16130f; color: #fff; }
+    .sharebtn--primary:hover { background: #e0553f; color: #fff; }
+    .sharebtn.is-done { border-color: transparent; background: #fdeeea; color: #c2412c; }
+    .sharebar__url { flex: 1 1 100%; margin: 0; padding-top: 10px; border-top: 1px solid #f0e2dd;
+                     font-size: 12px; color: #6b625b; overflow-wrap: anywhere; }
+    .sharebar__url code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .95em; color: #3d3630; word-break: break-all; }
+    .toast { position: fixed; left: 50%; bottom: max(24px, env(safe-area-inset-bottom)); transform: translate(-50%, 10px);
+             z-index: 20; max-width: min(520px, calc(100% - 32px)); padding: 11px 18px; border-radius: 999px;
+             background: #16130f; color: #fff; text-align: center; font-size: 13.5px; font-weight: 500;
+             opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .2s, transform .28s, visibility .2s; }
+    .toast.is-on { opacity: 1; visibility: visible; transform: translate(-50%, 0); }
+    @media (max-width: 560px) {
+      .sharebar { padding: 16px; gap: 12px; }
+      .sharebar__actions { flex: 1 1 100%; }
+      .sharebtn { flex: 1 1 0; }
+    }
+    @media (prefers-color-scheme: dark) {
+      .sharebar { background: #1d1c19; border-color: #3a2c23; }
+      .sharebar__title { color: var(--ink); }
+      .sharebar__desc, .sharebar__url { color: var(--ink-2); }
+      .sharebtn { background: #24221d; border-color: #3a3832; color: var(--ink); }
+      .sharebtn--primary { background: #f0efe9; color: #151513; }
+      .sharebar__url code { color: var(--ink-2); }
+    }
+  </style>
+</head>
+<body>
+  <div class="reviewband" role="note">
+    <span class="reviewband__dot" aria-hidden="true"></span>
+    <span>시선마루 · 사전 검토용 원고 (비공개 미리보기) · <a href="#editnote">검수 메모 ↓</a> · <a href="#factcheck">사실 검증표 ↓</a> · 정식 발행 전 · 검색 수집 차단(noindex)</span>
+  </div>
+
+  <header class="masthead">
+    <span class="masthead__word">시선마루</span>
+    <span class="masthead__tag">문화예술정보지</span>
+    <span class="masthead__rule" aria-hidden="true"></span>
+  </header>
+
+  <main class="wrap">
+    <span class="kicker">최하진의 영화인문학 · 칼럼</span>
+    <h1>《인사이드 르윈》 — 나는 고양이로소이다</h1>
+    <p class="dek">2013 · 조엘 코엔, 에단 코엔 (Inside Llewyn Davis)</p>
+    <div class="byline">글 · 최하진 발행인 (편집 정리 AI 지원)<span class="dot">·</span>2026. 12. 30.<span class="dot">·</span>정보 확인 12. 30. 14시<span class="dot">·</span>읽는 시간 3분</div>
+
+    <section class="summary-box" aria-label="한눈에 보기">
+      <div class="summary-box__title">한눈에 보기</div>
+      <ul>
+        <li>《인사이드 르윈》(Inside Llewyn Davis, 2013) — 미국·프랑스 · 105분 · 조엘 코엔·에단 코엔 감독·각본. 오스카 아이작이 1961년 뉴욕 그리니치빌리지의 무명 포크 가수 르윈 데이비스를 연기했다. 2014년 1월 29일 국내 개봉, 2026년 12월 2일 4K 리마스터링으로 재개봉했다.</li>
+        <li>하룻밤 잘 자면 되겠거니 했는데…. 지인들의 거실 소파를 전전하는 르윈에게는 연락할 집 주소도, 팔리는 음반도 없다. 작은 클럽 ‘가스등’에서 노래하는 남자의 삶은 길을 잃은 것처럼 보인다.</li>
+        <li>고파인 교수 댁에서 실수로 데리고 나온 고양이 ‘율리시스’와 르윈의 발길을 스쳐 가는 길고양이 — <mark class="hl">겉모습은 닮았지만 두 고양이의 삶은 전혀 다르다.</mark> 길 위의 삶을 살아가는 길고양이와 르윈은 닮았다.</li>
+        <li>‘Hang Me, Oh Hang Me’, ‘500 Miles’, ‘Fare Thee Well (Dink’s Song)’ — 르윈의 내일을 걱정하게 만드는 이야기 속에서, 그 노래들은 이상하리만치 큰 위안을 건넨다.</li>
+      </ul>
+    </section>
+
+    <article>
+      <div class="spec spec--film">
+        <div class="spec__row"><div class="spec__key">제목 · 원제</div><div>인사이드 르윈 <span class="sub">Inside Llewyn Davis · 2013</span></div></div>
+        <div class="spec__row"><div class="spec__key">감독 · 각본</div><div>조엘 코엔 · 에단 코엔 <span class="sub">Joel Coen · Ethan Coen</span></div></div>
+        <div class="spec__row"><div class="spec__key">출연</div><div>오스카 아이작 · 캐리 멀리건 · 저스틴 팀버레이크 · 존 굿맨 <span class="sub">르윈 데이비스 · 진 · 짐 · 롤랜드 터너 역</span></div></div>
+        <div class="spec__row"><div class="spec__key">제작국 · 연도</div><div>미국 · 프랑스 · 2013년</div></div>
+        <div class="spec__row"><div class="spec__key">상영시간</div><div>105분 <span class="sub">KOBIS 104분 34초 · 씨네21 104분</span></div></div>
+        <div class="spec__row"><div class="spec__key">관람등급</div><div>15세이상관람가 <span class="sub">2013년 12월 13일 등급분류 · 심의번호 2013-MF00944</span></div></div>
+        <div class="spec__row"><div class="spec__key">국내 개봉</div><div>2014년 1월 29일 · 2026년 12월 2일 4K 리마스터링 재개봉 <span class="sub">재개봉은 CGV 단독 상영</span></div></div>
+        <div class="spec__row"><div class="spec__key">배급 · 수입</div><div>㈜블루미지 (2014년 개봉) · ㈜안다미로 · ㈜더타이틀 (2026년 재개봉) <span class="sub">2014년 포스터 — 수입·제공 ㈜블루미지 · 공동제공 이수창업투자㈜ / 2026년 포스터 — 수입 ㈜안다미로 · 제공 ㈜더타이틀 · 공동배급 ㈜안다미로·㈜더타이틀</span></div></div>
+        <div class="spec__row"><div class="spec__key">바탕이 된 책</div><div>데이브 반 롱크 회고록 《The Mayor of MacDougal Street》 <span class="sub">2005 · 일라이자 월드와 함께 쓴 회고록 · 반 롱크는 2002년 별세</span></div></div>
+      </div>
+
+      <figure class="figure figure--poster">
+        <img src="../assets/posters/movie-llewyn.jpg" alt="영화 《인사이드 르윈》 2026년 4K 리마스터링 재개봉 공식 포스터 — 뉴욕 거리를 고양이를 안고 기타 케이스를 든 남자가 걸어가고, 뒤로 'GASLIGHT POETRY CAFE' 간판이 보인다. 아래에 '4K 리마스터링', '인사이드 르윈', '12월 2일 CGV 단독 개봉'." width="800" height="1143" />
+        <figcaption><span class="cap">4K 리마스터링 재개봉 공식 포스터(2026. 12. 2. CGV 단독). 뉴욕의 골목, 고양이를 안은 채 기타 케이스를 든 르윈 — 뒤로 ‘GASLIGHT POETRY CAFE’ 간판이 보인다.</span> <span class="credit">포스터 · 수입 ㈜안다미로 · 제공 ㈜더타이틀 · 공동배급 ㈜안다미로·㈜더타이틀 · KOBIS</span></figcaption>
+      </figure>
+
+      <p>“하룻밤 잘 자면 되겠거니 했는데….”</p>
+
+      <p>포크송 가수 르윈 데이비스에게는 연락을 받을 집 주소가 없다. 지인들의 거실 소파를 전전하며 잠을 청하는 그에게, 매일 아침은 어쩌면 그날 저녁의 잠자리를 찾아 나서는 시간이기도 하다. 르윈을 연기한 오스카 아이삭은 줄리어드 음대를 나온 재원으로 밴드에서 기타와 보컬을 맡았던 이력이 있다. 데이브 반 롱크의 유명한 포크 곡 ‘Hang Me, Oh Hang Me’는 그의 목소리를 거쳐 르윈의 노래로 다시 태어난다.</p>
+
+      <p>작은 클럽 ‘가스등’에서 노래하는 남자, 르윈의 삶은 길을 잃은 것처럼 보인다. 도시의 어두운 골목길에서 통기타 하나를 들고 노래하던 그의 모습은 《서칭 포 슈가맨》의 로드리게즈를 떠올리게 한다. 도시의 뒤안길에서 기타를 메고 노래하던 그들은 과연 어디로 가고 있는 것일까.</p>
+
+      <p>영화에는 두 마리의 고양이가 등장한다. 고파인 교수 댁에서 실수로 데리고 나온 고양이 ‘율리시스’, 그리고 르윈의 발길을 스쳐 가는 길고양이다. 어쩌다 율리시스를 잃어버린 르윈은 비슷하게 생긴 길고양이를 율리시스로 착각해 교수 댁에 데려다준다. <mark class="hl">겉모습은 닮았지만 두 고양이의 삶은 전혀 다르다.</mark> 율리시스는 제 스스로 집을 찾아 돌아오지만, 차 안에 남겨졌다가 거리를 헤매는 길고양이, 그리고 끝내 차에 치여 다리를 절룩이며 어둠 속으로 사라지는 집 없는 고양이는 어디로 갔을까. 길 위의 삶을 살아가는 길고양이와 르윈은 닮았다. 그래서인지 르윈은 길고양이를 애써 외면하거나, 먼발치에서 그저 묵묵히 바라볼 뿐이다.</p>
+
+      <p>로드무비이자 음악 영화인 이 작품은 1950년대 후반과 60년대 초반 뉴욕의 포크 음악을 품고 있다. 밥 딜런이 등장하기 전, 기성세대의 문화와 관습을 거부하던 ‘비트족’의 공기에 귀를 기울이던 코엔 형제는 포크 뮤지션 데이브 반 롱크가 그 시기를 회고한 자서전 《The Mayor of MacDougal Street》를 읽고 영화를 만들기로 결심했다고 한다. 그렇게 기타를 들고 고양이와 겨울 도시를 배회하는 가난한 거리의 음악가, 르윈 데이비스가 태어났다.</p>
+
+      <figure class="figure figure--inline figure--inline-poster">
+        <img src="../assets/posters/movie-llewyn-2014.jpg" alt="영화 《인사이드 르윈》 2014년 국내 개봉 공식 포스터 — 뉴욕 거리를 고양이를 안고 걸어가는 남자, 뒤로 'GASLIGHT POETRY CAFE' 간판이 보인다. 위에 '기타 하나, 고양이 한 마리… 뉴욕의 겨울을 노래한다', 아래에 '인사이드 르윈', '2014년 1월 29일, 전세계가 극찬한 코엔형제의 첫 음악영화'." width="800" height="1140" loading="lazy" decoding="async" />
+        <figcaption><span class="cap">2014년 국내 개봉 당시 공식 포스터. “기타 하나, 고양이 한 마리… 뉴욕의 겨울을 노래한다” — “2014년 1월 29일, 전세계가 극찬한 코엔형제의 첫 음악영화”.</span> <span class="credit">포스터 · 수입·제공 ㈜블루미지 · 공동제공 이수창업투자㈜ · KOBIS</span></figcaption>
+      </figure>
+
+      <p>할리우드를 대표하는 코엔 형제는 전작 《노인을 위한 나라는 없다》에서도 관객의 바람을 외면한 채 냉정한 현실을 날것 그대로 드러냈다. 현실이란 포장 가능한 선물이 아니라 그저 눈앞에 닥친 실제일 뿐이라는 사실이, 르윈의 겨울에서도 새삼스럽게 와닿는다.</p>
+
+      <p>길거리 가수 르윈에게 내일은 있을까. 그는 언제까지 기타를 치고 노래를 부를 수 있을지, 문득 연민이 생긴다. 언젠가는 그에게도 돌아갈 집과 가족이 생길까.</p>
+
+      <p>1960년대 초 뉴욕의 공기를 고스란히 담은 이 영화에는 ‘Hang Me, Oh Hang Me’와 ‘500 Miles’, 수많은 포크 뮤지션들이 불렀던 ‘Fare Thee Well (Dink’s Song)’이 흐른다. 아이러니하게도 르윈의 내일을 걱정하게 만드는 이야기 속에서, 귀에 감기는 그 노래들은 이상하리만치 큰 위안을 건넨다. <mark class="hl">어쩌면 내일은 오늘과는 다를 것이라는 소박한 믿음, 어쩌면 괜찮아질지도 모른다는 생각은 하루를 버티게 하는 힘이 되기도 한다.</mark> 그 불가해한 용기를 조용히 나누어 주는 영화다.</p>
+
+      <h3 id="sources">출처와 확인</h3>
+      <ul class="sources">
+        <li>한국영화데이터베이스(KMDb) — 「인사이드 르윈」 (F/31073) · <a href="https://www.kmdb.or.kr/db/kor/detail/movie/F/31073" rel="nofollow noopener" target="_blank">kmdb.or.kr (F/31073)</a></li>
+        <li>영화관입장권통합전산망(KOBIS) — 「인사이드 르윈」 (영화코드 20133585 · 포스터 9건) · <a href="https://www.kobis.or.kr/kobis/business/mast/mvie/searchMovieDtl.do?code=20133585" rel="nofollow noopener" target="_blank">kobis.or.kr (code=20133585)</a></li>
+        <li>씨네21 — 「인사이드 르윈」 상세정보 (movie_id=39253) · <a href="https://cine21.com/movie/info/?movie_id=39253" rel="nofollow noopener" target="_blank">cine21.com (movie_id=39253)</a></li>
+        <li>위키백과 (영문) — Inside Llewyn Davis · <a href="https://en.wikipedia.org/wiki/Inside_Llewyn_Davis" rel="nofollow noopener" target="_blank">en.wikipedia.org</a></li>
+        <li>위키백과 (영문) — Inside Llewyn Davis (soundtrack) · <a href="https://en.wikipedia.org/wiki/Inside_Llewyn_Davis_(soundtrack)" rel="nofollow noopener" target="_blank">en.wikipedia.org</a></li>
+        <li>Nonesuch Records — Inside Llewyn Davis: Original Soundtrack Recording (수록곡·작곡 크레딧) · <a href="https://www.nonesuch.com/albums/inside-llewyn-davis-original-soundtrack-recording" rel="nofollow noopener" target="_blank">nonesuch.com</a></li>
+        <li>위키백과 (영문) — Oscar Isaac · <a href="https://en.wikipedia.org/wiki/Oscar_Isaac" rel="nofollow noopener" target="_blank">en.wikipedia.org</a></li>
+        <li>Esquire — Oscar Isaac Interview (2013. 12. 6.) · <a href="https://www.esquire.com/entertainment/movies/interviews/a26275/oscar-isaac-interview/" rel="nofollow noopener" target="_blank">esquire.com</a></li>
+        <li>Tribeca — Oscar Isaac Has Been Singing Long Before ‘Inside Llewyn Davis’ (2013. 12. 3.) · <a href="https://tribecafilm.com/news/oscar-isaac-inside-llewyn-davis-singing-ten-years-nightlab" rel="nofollow noopener" target="_blank">tribecafilm.com</a></li>
+        <li>Elijah Wald — The Mayor of MacDougal Street (Dave Van Ronk 회고록 안내) · <a href="https://elijahwald.com/vanronk.html" rel="nofollow noopener" target="_blank">elijahwald.com/vanronk.html</a></li>
+        <li>Elijah Wald — “Hang Me, Oh Hang Me” (Old Friends: A Songobiography) · <a href="https://www.elijahwald.com/songblog/hang-me/" rel="nofollow noopener" target="_blank">elijahwald.com/songblog/hang-me</a></li>
+        <li>위키백과 (영문) — Dave Van Ronk · <a href="https://en.wikipedia.org/wiki/Dave_Van_Ronk" rel="nofollow noopener" target="_blank">en.wikipedia.org</a></li>
+        <li>위키백과 (영문) — The Gaslight Café · <a href="https://en.wikipedia.org/wiki/The_Gaslight_Caf%C3%A9" rel="nofollow noopener" target="_blank">en.wikipedia.org</a></li>
+        <li>The-Solute — Inside the Songs of INSIDE LLEWYN DAVIS (Side A) (2014. 9. 4.) · <a href="https://www.the-solute.com/inside-the-songs-of-inside-llewyn-davis-side-a/" rel="nofollow noopener" target="_blank">the-solute.com</a></li>
+        <li>위키백과 (영문) — Searching for Sugar Man · <a href="https://en.wikipedia.org/wiki/Searching_for_Sugar_Man" rel="nofollow noopener" target="_blank">en.wikipedia.org</a></li>
+        <li>위키백과 (영문) — No Country for Old Men (film) · <a href="https://en.wikipedia.org/wiki/No_Country_for_Old_Men_(film)" rel="nofollow noopener" target="_blank">en.wikipedia.org</a></li>
+        <li>연합뉴스 — 「코엔 형제 '인사이드 르윈', 내달 12년 만에 재개봉」 (2026. 11. 4.) · <a href="https://www.yna.co.kr/view/AKR20261104053400005" rel="nofollow noopener" target="_blank">yna.co.kr</a></li>
+        <li>세계일보 — 유선아의 취미는 영화 「르윈은 왜 고양이를 버렸을까」 (2026. 12. 24.) · <a href="https://www.segye.com/newsView/20261224515407" rel="nofollow noopener" target="_blank">segye.com</a></li>
+      </ul>
+
+      <p class="note">이 기사는 2026년 12월 30일, 한국영화데이터베이스(KMDb)·영화관입장권통합전산망(KOBIS)·씨네21의 작품 정보와 영문 위키백과, Nonesuch Records의 사운드트랙 안내를 직접 열어 확인한 내용으로 정리했습니다. 포스터는 KOBIS에 공개된 2026년 4K 리마스터링 재개봉 포스터와 2014년 국내 개봉 포스터를 내려받아 실었습니다. 국내 개봉·재개봉 일정과 등급은 확인일 기준입니다.</p>
+
+      <p class="sign">— 발행인 최하진 (편집 정리 AI 지원)</p>
+
+      <section class="sharebar" aria-label="이 기사 퍼가기">
+        <div class="sharebar__text">
+          <p class="sharebar__kicker">퍼가기</p>
+          <p class="sharebar__title">이 기사를 다른 분에게도 전해 주세요</p>
+          <p class="sharebar__desc">카카오톡·메신저로 보내거나, 아래 기사 주소를 복사해 붙여 넣으세요.</p>
+        </div>
+        <div class="sharebar__actions">
+          <button class="sharebtn sharebtn--primary" type="button" data-share="native" data-title="시선마루 · 《인사이드 르윈》 — 나는 고양이로소이다" data-text="2013 · 조엘 코엔, 에단 코엔 (Inside Llewyn Davis)" data-url="https://siseonmaru.com/review-llewyn-20261230/">
+            <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 10.5V2m0 0L4.8 5.2M8 2l3.2 3.2M2.5 9.5v3a1 1 0 0 0 1 1h9a1 1 0 0 0 1-1v-3" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span data-share-label>공유하기</span>
+          </button>
+          <button class="sharebtn" type="button" data-share="copy" data-url="https://siseonmaru.com/review-llewyn-20261230/">
+            <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path d="M6.5 9.5a3 3 0 0 0 4.2 0l2.3-2.3a3 3 0 0 0-4.2-4.2l-1 1M9.5 6.5a3 3 0 0 0-4.2 0L3 8.8a3 3 0 0 0 4.2 4.2l1-1" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round"/></svg>
+            <span data-share-label>링크 복사</span>
+          </button>
+        </div>
+        <p class="sharebar__url">미리보기 주소 <code>https://siseonmaru.com/review-llewyn-20261230/</code> · 정식 발행 시 기사 주소로 바꿉니다.</p>
+      </section>
+      <div class="toast" id="shareToast" role="status" aria-live="polite"></div>
+
+      <div class="editnote" id="editnote">
+        <h4>검수 메모 — 최하진 님께 (발행 시 삭제)</h4>
+        <ul>
+          <li><strong>제목 · 부제</strong>: 제목안 그대로 《인사이드 르윈》 — 나는 고양이로소이다로 실었고, 부제(덱)는 “2013 · 조엘 코엔, 에단 코엔 (Inside Llewyn Davis)”입니다. 직전 《퐁네프의 연인들》 칼럼의 “1991 · 레오 까락스 (Les Amants du Pont-Neuf)” 형식을 따랐습니다.</li>
+          <li><strong>본문</strong>: 보내주신 8문단을 문장·따옴표·띄어쓰기 한 글자도 고치지 않고 그대로 실었습니다(임의 축약 없음). 지면 표시로 형광펜 두 곳만 더했습니다 — 4문단 “겉모습은 닮았지만 두 고양이의 삶은 전혀 다르다.”, 마지막 문단 “어쩌면 내일은 오늘과는 다를 것이라는 소박한 믿음, 어쩌면 괜찮아질지도 모른다는 생각은 하루를 버티게 하는 힘이 되기도 한다.”</li>
+          <li><strong>포스터 2점</strong>: KOBIS에 공개된 공식 포스터입니다. ① <strong>2026년 4K 리마스터링 재개봉 포스터</strong>(원본 4961×7087)를 800×1143로 줄여 <code>assets/posters/movie-llewyn.jpg</code>로 넣고 작품 정보 아래에 오른쪽 띄움으로 실었습니다. 캡션·출처에 포스터 하단 표기 그대로 “수입 ㈜안다미로 · 제공 ㈜더타이틀 · 공동배급 ㈜안다미로·㈜더타이틀”을 적었습니다. ② <strong>2014년 국내 개봉 포스터</strong>(원본 1611×2296)를 800×1140로 줄여 <code>assets/posters/movie-llewyn-2014.jpg</code>로 넣고 5문단 뒤에 인라인으로 실었습니다. “수입·제공 ㈜블루미지 · 공동제공 이수창업투자㈜”(포스터 하단 표기). 다른 포스터(일러스트 포스터·앙상블 포스터 등)로 바꾸실 수 있습니다.</li>
+          <li><strong>확인 요청 1 — “데이브 반 롱크의 유명한 포크 곡 ‘Hang Me, Oh Hang Me’”</strong>: 이 곡은 원래 작자 미상의 미국 전통 민요입니다. 반 롱크가 1963년 음반 《Folksinger》에 수록해 널리 알려졌고, 영화의 편곡은 그 녹음에 거의 그대로 기대어 있습니다(오스카 아이작·T 본 버넷 편곡). 원고는 그대로 두었으니 “데이브 반 롱크가 불러 널리 알려진 전통 민요” 쪽으로 다듬을지 정해 주십시오.</li>
+          <li><strong>확인 요청 2 — ‘500 Miles’</strong>: 곡 이름은 ‘Five Hundred Miles’(헤디 웨스트 작곡, 영화에서는 저스틴 팀버레이크·캐리 멀리건·스타크 샌즈가 노래)입니다. 지면 표기대로 ‘500 Miles’로 두었습니다.</li>
+          <li><strong>확인 요청 3 — “고파인 교수”</strong>: 영문 성은 Gorfein입니다. 세계일보 칼럼(2026. 12. 24.) 등 국내 기사는 ‘고파인’, 나무위키 등 일부 문서는 ‘골파인’으로 적습니다. 원고대로 ‘고파인’으로 두었습니다.</li>
+          <li><strong>확인 요청 4 — “1950년대 후반과 60년대 초반 뉴욕의 포크 음악”·“1960년대 초 뉴욕의 공기”</strong>: 영화의 배경은 1961년 2월입니다. 원고 그대로 두었습니다.</li>
+          <li><strong>확인 요청 5 — “밥 딜런이 등장하기 전”</strong>: 영화 마지막 장면에 젊은 밥 딜런이 ‘가스등’ 무대에 오릅니다. ‘딜런이 나오기 이전의 시대’라는 뜻으로 읽히도록 그대로 두었습니다.</li>
+          <li><strong>확인 요청 6 — “《The Mayor of MacDougal Street》를 읽고 영화를 만들기로 결심했다”</strong>: 코엔 형제는 반 롱크가 게르데스 포크 시티 앞에서 얻어맞던 일화에서 출발해, 이 회고록(2005년 출간 · 일라이자 월드 공저)에서 시대의 공기와 몇몇 장면을 가져왔습니다. 원고 그대로 두었습니다.</li>
+          <li><strong>작품 정보</strong>: KMDb·KOBIS·씨네21에서 확인한 값으로 표를 채웠습니다 — 미국·프랑스 · 2013년 · 15세이상관람가(2013-12-13, 2013-MF00944) · 국내 개봉 2014-01-29 · 2026-12-02 4K 리마스터링 재개봉(CGV 단독) · 상영시간 105분(KMDb, KOBIS 104분 34초·씨네21 104분). 배급·수입은 연도별 표기가 갈려 2014년·2026년 포스터 표기를 함께 적었습니다.</li>
+          <li><strong>발행 전 할 일</strong>: 지금은 비공개 미리보기 전용입니다 — <code>meta robots</code>·<code>googlebot</code> <code>noindex, nofollow, noarchive</code>, <code>robots.txt</code>의 <code>Disallow: /review-</code> 유지, <code>app.js</code> 정식 기사 목록·<code>sitemap.xml</code>에는 넣지 않았습니다. 정식 발행 때 「최하진의 영화인문학」 목록과 <code>article/</code> 단건 페이지, <code>sitemap.xml</code>을 함께 반영하고, 포스터 게재 안내는 기존 영화 칼럼 방침대로 진행합니다.</li>
+        </ul>
+      </div>
+
+      <!-- ================= 검수 자료 부록 ================= -->
+      <div class="facthead" id="factcheck">
+        <h3>검수 자료 — 사실 검증표</h3>
+        <p>아래 표는 기사에 쓴 항목을 2026년 12월 30일 14시~15시 무렵 KMDb·KOBIS·씨네21·영문 위키백과·Nonesuch Records·언론 보도에서 직접 열어 확인한 기록이다. 상태 표시는 <span class="st st--ok">확인</span> 1차 자료에서 확인, <span class="st st--warn">차이</span> 출처·영화 장면과 원고 서술이 갈림을 뜻한다. 검토용 부록이며 발행 지면 본문에는 싣지 않는다.</p>
+      </div>
+
+      <div class="tablewrap tablewrap--fact">
+        <table class="fact">
+          <caption>사실 검증표 (확인일 2026-12-30, 14:40~15:00 KST)</caption>
+          <thead>
+            <tr>
+              <th scope="col">#</th>
+              <th scope="col">항목</th>
+              <th scope="col">1차 출처 (열람 URL) · 확인 일시</th>
+              <th scope="col">확인 내용</th>
+              <th scope="col">상태 · 미확인 사항</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="grp"><th colspan="5">공통 · 확인 방법</th></tr>
+            <tr>
+              <td>1</td>
+              <td>확인일 · 확인 방법</td>
+              <td><a href="https://www.kmdb.or.kr/db/kor/detail/movie/F/31073" rel="nofollow noopener" target="_blank">KMDb F/31073</a> · <a href="https://www.kobis.or.kr/kobis/business/mast/mvie/searchMovieDtl.do?code=20133585" rel="nofollow noopener" target="_blank">KOBIS 20133585</a> · <a href="https://cine21.com/movie/info/?movie_id=39253" rel="nofollow noopener" target="_blank">씨네21 39253</a> · <a href="https://en.wikipedia.org/wiki/Inside_Llewyn_Davis" rel="nofollow noopener" target="_blank">Wikipedia</a> · <a href="https://www.nonesuch.com/albums/inside-llewyn-davis-original-soundtrack-recording" rel="nofollow noopener" target="_blank">Nonesuch</a> · 12-30 14:40~15:00 직접 열람</td>
+              <td>작품 정보·포스터·본문 서술을 위 1차 출처에서 항목별로 대조했다. 검색 요약만으로 확정하지 않았다.</td>
+              <td><span class="st st--ok">확인</span></td>
+            </tr>
+            <tr class="grp"><th colspan="5">영화 《인사이드 르윈》</th></tr>
+            <tr>
+              <td>2</td>
+              <td>제목 · 원제</td>
+              <td><a href="https://www.kmdb.or.kr/db/kor/detail/movie/F/31073" rel="nofollow noopener" target="_blank">KMDb F/31073</a> · <a href="https://cine21.com/movie/info/?movie_id=39253" rel="nofollow noopener" target="_blank">씨네21 39253</a> · <a href="https://www.kobis.or.kr/kobis/business/mast/mvie/searchMovieDtl.do?code=20133585" rel="nofollow noopener" target="_blank">KOBIS 20133585</a> · 12-30 14:40</td>
+              <td>인사이드 르윈 / Inside Llewyn Davis (2013). KOBIS 영문 표기는 ‘Inside Lewyn Davis’로도 병기</td>
+              <td><span class="st st--ok">확인</span></td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td>감독 · 각본</td>
+              <td><a href="https://www.kmdb.or.kr/db/kor/detail/movie/F/31073" rel="nofollow noopener" target="_blank">KMDb F/31073</a> · <a href="https://cine21.com/movie/info/?movie_id=39253" rel="nofollow noopener" target="_blank">씨네21 39253</a> · 12-30 14:40</td>
+              <td>조엘 코엔 · 에단 코엔 (Joel Coen · Ethan Coen) 감독·각본. 영문 위키백과는 제작·편집도 두 형제로 적음</td>
+              <td><span class="st st--ok">확인</span></td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td>출연</td>
+              <td><a href="https://cine21.com/movie/info/?movie_id=39253" rel="nofollow noopener" target="_blank">씨네21 39253</a> · <a href="https://en.wikipedia.org/wiki/Inside_Llewyn_Davis" rel="nofollow noopener" target="_blank">Wikipedia</a> · 12-30 14:41</td>
+              <td>오스카 아이작(르윈 데이비스) · 캐리 멀리건(진 버키) · 저스틴 팀버레이크(짐 버키) · 존 굿맨(롤랜드 터너). 그 외 가렛 헤드룬드(조니 파이브) · F. 머레이 에이브라함(버드 그로스먼) · 아담 드라이버(알 코디)</td>
+              <td><span class="st st--ok">확인</span></td>
+            </tr>
+            <tr>
+              <td>5</td>
+              <td>제작국 · 연도</td>
+              <td><a href="https://www.kobis.or.kr/kobis/business/mast/mvie/searchMovieDtl.do?code=20133585" rel="nofollow noopener" target="_blank">KOBIS 20133585</a> · <a href="https://www.kmdb.or.kr/db/kor/detail/movie/F/31073" rel="nofollow noopener" target="_blank">KMDb</a> · 12-30 14:40</td>
+              <td>미국 · 프랑스 · 2013년(제작연도 2013). 영문 위키백과는 영국을 더해 미국·프랑스·영국으로 표기</td>
+              <td><span class="st st--ok">확인</span></td>
+            </tr>
+            <tr>
+              <td>6</td>
+              <td>상영시간</td>
+              <td><a href="https://www.kobis.or.kr/kobis/business/mast/mvie/searchMovieDtl.do?code=20133585" rel="nofollow noopener" target="_blank">KOBIS</a> · <a href="https://www.kmdb.or.kr/db/kor/detail/movie/F/31073" rel="nofollow noopener" target="_blank">KMDb</a> · <a href="https://cine21.com/movie/info/?movie_id=39253" rel="nofollow noopener" target="_blank">씨네21</a> · 12-30 14:40</td>
+              <td>KOBIS 104분 34초 · KMDb 105분 · 씨네21 104분 — 지면 표는 KMDb 기준 ‘105분’으로 적고 아래에 셋을 병기</td>
+              <td><span class="st st--warn">차이</span> 출처별 1분 이내 차이</td>
+            </tr>
+            <tr>
+              <td>7</td>
+              <td>관람등급</td>
+              <td><a href="https://www.kmdb.or.kr/db/kor/detail/movie/F/31073" rel="nofollow noopener" target="_blank">KMDb 심의정보</a> · <a href="https://www.kobis.or.kr/kobis/business/mast/mvie/searchMovieDtl.do?code=20133585" rel="nofollow noopener" target="_blank">KOBIS 등급분류</a> · 12-30 14:40</td>
+              <td>등급분류일자 2013-12-13 · 등급분류번호 2013-MF00944 · 15세이상관람가 · 상영시간 105분</td>
+              <td><span class="st st--ok">확인</span></td>
+            </tr>
+            <tr>
+              <td>8</td>
+              <td>국내 개봉 · 재개봉</td>
+              <td><a href="https://www.kobis.or.kr/kobis/business/mast/mvie/searchMovieDtl.do?code=20133585" rel="nofollow noopener" target="_blank">KOBIS</a> · <a href="https://www.kmdb.or.kr/db/kor/detail/movie/F/31073" rel="nofollow noopener" target="_blank">KMDb</a> · <a href="https://www.yna.co.kr/view/AKR20261104053400005" rel="nofollow noopener" target="_blank">연합뉴스 2026-11-04</a> · 12-30 14:42</td>
+              <td>2014-01-29 개봉 · 2026-12-02 4K 리마스터링 재개봉. KMDb 심의정보에 ‘2026-12-02 (4K 리마스터링 재개봉)’, 연합뉴스 “‘인사이드 르윈’(2013)이 다음 달 2일 4K 리마스터링 버전으로 CGV에서 재개봉”</td>
+              <td><span class="st st--ok">확인</span></td>
+            </tr>
+            <tr>
+              <td>9</td>
+              <td>배급 · 수입</td>
+              <td><a href="https://cine21.com/movie/info/?movie_id=39253" rel="nofollow noopener" target="_blank">씨네21 39253</a> · <a href="https://www.kobis.or.kr/kobis/business/mast/mvie/searchMovieDtl.do?code=20133585" rel="nofollow noopener" target="_blank">KOBIS 영화사</a> · 2014·2026년 포스터 하단 표기 · 12-30 14:41</td>
+              <td>2014년 포스터 — ‘수입/제공 ㈜블루미지 · 공동제공 이수창업투자㈜’ / 씨네21 — 배급 ㈜블루미지, 수입 ㈜영화사 안다미로, 제공 ㈜더타이틀, 공동배급 ㈜영화사 안다미로·㈜더타이틀 / 2026년 포스터 — ‘수입 ㈜안다미로 · 제공 ㈜더타이틀 · 공동배급 ㈜안다미로·㈜더타이틀’ / KOBIS 배급사 (주)영화사 안다미로·(주)더타이틀·(주)왓챠·블루미지</td>
+              <td><span class="st st--warn">차이</span> 출처별 병기 범위가 다름 — 연도별 포스터 표기를 지면에 적음</td>
+            </tr>
+            <tr>
+              <td>10</td>
+              <td>수상</td>
+              <td><a href="https://www.kmdb.or.kr/db/kor/detail/movie/F/31073" rel="nofollow noopener" target="_blank">KMDb 수상내역</a> · <a href="https://www.yna.co.kr/view/AKR20261104053400005" rel="nofollow noopener" target="_blank">연합뉴스</a> · 12-30 14:43</td>
+              <td>제66회 칸 영화제(2013) 심사위원대상(에단 코엔·조엘 코엔). 그 외 LA비평가협회상 음악상, 뉴욕비평가협회상 촬영상, 전미비평가협회상 작품·감독·남우주연·촬영상. 아카데미 촬영·음향상 후보(위키백과)</td>
+              <td><span class="st st--ok">확인</span></td>
+            </tr>
+            <tr>
+              <td>11</td>
+              <td>바탕이 된 책</td>
+              <td><a href="https://elijahwald.com/vanronk.html" rel="nofollow noopener" target="_blank">elijahwald.com/vanronk</a> · <a href="https://en.wikipedia.org/wiki/Dave_Van_Ronk" rel="nofollow noopener" target="_blank">Wikipedia — Dave Van Ronk</a> · 12-30 14:44</td>
+              <td>《The Mayor of MacDougal Street》 — 데이브 반 롱크(1936~2002)가 일라이자 월드와 함께 쓴 회고록. 2002년 별세 뒤 2005년 Da Capo Press 출간. 영문 위키백과 “Anecdotes from the book were used as a source for the film Inside Llewyn Davis”</td>
+              <td><span class="st st--ok">확인</span></td>
+            </tr>
+            <tr class="grp"><th colspan="5">포스터 · 이미지</th></tr>
+            <tr>
+              <td>12</td>
+              <td>2026년 4K 리마스터링 재개봉 포스터</td>
+              <td><a href="https://www.kobis.or.kr/kobis/business/mast/mvie/searchMovieDtl.do?code=20133585" rel="nofollow noopener" target="_blank">KOBIS 20133585 포스터 9건</a> 중 첫 번째(2026/11 등록) · 원본 4961×7087 · 12-30 14:44</td>
+              <td>800×1143로 줄여 <code>assets/posters/movie-llewyn.jpg</code>로 저장. read_file로 열어 확인 — 상단 ‘제66회 칸영화제 심사위원 대상 · 조엘 &amp; 에단 코엔 감독 첫 음악 영화’, ‘GASLIGHT POETRY CAFE’ 간판, 하단 ‘4K 리마스터링 · 인사이드 르윈 · 12월 2일 CGV 단독 개봉 · 수입 ㈜안다미로 제공 ㈜더타이틀 공동배급 ㈜안다미로 ㈜더타이틀’</td>
+              <td><span class="st st--ok">확인</span></td>
+            </tr>
+            <tr>
+              <td>13</td>
+              <td>2014년 국내 개봉 포스터</td>
+              <td><a href="https://www.kobis.or.kr/kobis/business/mast/mvie/searchMovieDtl.do?code=20133585" rel="nofollow noopener" target="_blank">KOBIS 20133585 포스터 9건</a> 중 2013/12 등록분 · 원본 1611×2296 · 12-30 14:44</td>
+              <td>800×1140로 줄여 <code>assets/posters/movie-llewyn-2014.jpg</code>로 저장. read_file로 열어 확인 — ‘기타 하나, 고양이 한 마리… 뉴욕의 겨울을 노래한다’, ‘2014년 1월 29일, 전세계가 극찬한 코엔형제의 첫 음악영화’, 하단 ‘수입/제공 (주)블루미지 · 공동제공 이수창업투자(주) · 15세 이상 관람가’</td>
+              <td><span class="st st--ok">확인</span></td>
+            </tr>
+            <tr class="grp"><th colspan="5">원고 서술 · 영화 장면 대조</th></tr>
+            <tr>
+              <td>14</td>
+              <td>오스카 아이작 — 줄리어드 음대</td>
+              <td><a href="https://en.wikipedia.org/wiki/Oscar_Isaac" rel="nofollow noopener" target="_blank">Wikipedia — Oscar Isaac</a> · 12-30 14:45</td>
+              <td>“Isaac graduated from Juilliard with a Bachelor of Fine Arts degree in 2005.” 연기 전공(BFA)이며 음악 전공은 아님 — ‘줄리어드 음대를 나온 재원’은 ‘줄리어드 출신’의 뜻으로 읽힘</td>
+              <td><span class="st st--ok">확인</span> 표현 메모</td>
+            </tr>
+            <tr>
+              <td>15</td>
+              <td>오스카 아이작 — 밴드에서 기타와 보컬</td>
+              <td><a href="https://www.esquire.com/entertainment/movies/interviews/a26275/oscar-isaac-interview/" rel="nofollow noopener" target="_blank">Esquire 2013-12-06</a> · <a href="https://tribecafilm.com/news/oscar-isaac-inside-llewyn-davis-singing-ten-years-nightlab" rel="nofollow noopener" target="_blank">Tribeca 2013-12-03</a> · 12-30 14:45</td>
+              <td>마이애미에서 결성한 스카 펑크 밴드 Blinking Underdogs에서 리드 보컬·기타. “sang lead vocals and played the guitar”</td>
+              <td><span class="st st--ok">확인</span></td>
+            </tr>
+            <tr>
+              <td>16</td>
+              <td>‘Hang Me, Oh Hang Me’</td>
+              <td><a href="https://www.nonesuch.com/albums/inside-llewyn-davis-original-soundtrack-recording" rel="nofollow noopener" target="_blank">Nonesuch 사운드트랙 1번</a> · <a href="https://www.elijahwald.com/songblog/hang-me/" rel="nofollow noopener" target="_blank">Elijah Wald songobiography</a> · <a href="https://www.the-solute.com/inside-the-songs-of-inside-llewyn-davis-side-a/" rel="nofollow noopener" target="_blank">The-Solute</a> · 12-30 14:46</td>
+              <td>작자 미상의 미국 전통 민요(Traditional). 반 롱크가 1963년 음반 《Folksinger》에 수록해 널리 알려졌고, 영화 버전은 반 롱크 녹음에 거의 그대로 기대어 편곡(오스카 아이작·T 본 버넷 편곡)</td>
+              <td><span class="st st--warn">차이</span> 원고 “데이브 반 롱크의 유명한 포크 곡” — 원곡은 전통 민요 (검수 메모 4)</td>
+            </tr>
+            <tr>
+              <td>17</td>
+              <td>‘가스등’</td>
+              <td><a href="https://en.wikipedia.org/wiki/The_Gaslight_Caf%C3%A9" rel="nofollow noopener" target="_blank">Wikipedia — The Gaslight Café</a> · <a href="https://www.songfacts.com/facts/oscar-isaac/hang-me-oh-hang-me" rel="nofollow noopener" target="_blank">Songfacts</a> · 12-30 14:46</td>
+              <td>1958년 문을 연 뉴욕 그리니치빌리지의 카페 Gaslight Café. 영화 첫 장면도 이 클럽 무대에서 ‘Hang Me, Oh Hang Me’를 부르는 르윈</td>
+              <td><span class="st st--ok">확인</span></td>
+            </tr>
+            <tr>
+              <td>18</td>
+              <td>《서칭 포 슈가맨》의 로드리게즈</td>
+              <td><a href="https://en.wikipedia.org/wiki/Searching_for_Sugar_Man" rel="nofollow noopener" target="_blank">Wikipedia — Searching for Sugar Man</a> · 12-30 14:46</td>
+              <td>2012년 다큐멘터리(말릭 벤젤룰 감독), 멕시코계 미국인 싱어송라이터 식스토 로드리게스를 찾아 나서는 이야기</td>
+              <td><span class="st st--ok">확인</span></td>
+            </tr>
+            <tr>
+              <td>19</td>
+              <td>고양이 ‘율리시스’ · 고파인 교수</td>
+              <td><a href="https://en.wikipedia.org/wiki/Inside_Llewyn_Davis" rel="nofollow noopener" target="_blank">Wikipedia 줄거리·출연진</a> · <a href="https://www.segye.com/newsView/20261224515407" rel="nofollow noopener" target="_blank">세계일보 2026-12-24</a> · 12-30 14:47</td>
+              <td>고파인 부부(미치·릴리언 고파인, Mitch &amp; Lillian Gorfein)의 고양이 이름이 Ulysses. 국내 표기는 ‘고파인’(세계일보 등)과 ‘골파인’(나무위키 등)으로 갈림 — 원고대로 ‘고파인’</td>
+              <td><span class="st st--ok">확인</span> 표기 메모</td>
+            </tr>
+            <tr>
+              <td>20</td>
+              <td>율리시스 — 스스로 집을 찾아 돌아옴</td>
+              <td><a href="https://en.wikipedia.org/wiki/Inside_Llewyn_Davis" rel="nofollow noopener" target="_blank">Wikipedia 줄거리</a> · 12-30 14:47</td>
+              <td>“Llewyn is amazed to see that their actual cat, Ulysses, found his way home.”</td>
+              <td><span class="st st--ok">확인</span></td>
+            </tr>
+            <tr>
+              <td>21</td>
+              <td>길고양이 — 차에 남겨지고, 치여 다리를 절룩임</td>
+              <td><a href="https://en.wikipedia.org/wiki/Inside_Llewyn_Davis" rel="nofollow noopener" target="_blank">Wikipedia 줄거리</a> · 12-30 14:47</td>
+              <td>르윈은 차를 두고 떠나며 고양이를 차 안에 남겨 둠. “Driving while the car owner sleeps, he hits a ginger cat; it limps into the woods as Llewyn watches from afar.”</td>
+              <td><span class="st st--ok">확인</span></td>
+            </tr>
+            <tr>
+              <td>22</td>
+              <td>“밥 딜런이 등장하기 전” · 배경 연도</td>
+              <td><a href="https://en.wikipedia.org/wiki/Inside_Llewyn_Davis" rel="nofollow noopener" target="_blank">Wikipedia</a> · <a href="https://cine21.com/movie/info/?movie_id=39253" rel="nofollow noopener" target="_blank">씨네21 시놉시스</a> · 12-30 14:48</td>
+              <td>영화 배경은 1961년 2월(“In February 1961…”). 마지막 장면에서 젊은 밥 딜런(벤 파이크)이 가스등 무대에 오름</td>
+              <td><span class="st st--ok">확인</span></td>
+            </tr>
+            <tr>
+              <td>23</td>
+              <td>“《The Mayor of MacDougal Street》를 읽고 영화를 만들기로 결심”</td>
+              <td><a href="https://en.wikipedia.org/wiki/Inside_Llewyn_Davis" rel="nofollow noopener" target="_blank">Wikipedia — Sources</a> · <a href="https://elijahwald.com/vanronk.html" rel="nofollow noopener" target="_blank">Elijah Wald</a> · 12-30 14:48</td>
+              <td>코엔 형제는 반 롱크가 게르데스 포크 시티 앞에서 얻어맞던 일화에서 출발해, 이 회고록(2005)을 바탕으로 시대의 공기와 몇몇 장면을 가져옴 — “One source for the film was Van Ronk's posthumously published memoir”</td>
+              <td><span class="st st--ok">확인</span> 표현 메모</td>
+            </tr>
+            <tr>
+              <td>24</td>
+              <td>《노인을 위한 나라는 없다》</td>
+              <td><a href="https://en.wikipedia.org/wiki/No_Country_for_Old_Men_(film)" rel="nofollow noopener" target="_blank">Wikipedia — No Country for Old Men (film)</a> · 12-30 14:48</td>
+              <td>2007년, 조엘·에단 코엔 감독·각본, 코맥 매카시 소설 원작, 아카데미 작품상 등 4개 부문 수상</td>
+              <td><span class="st st--ok">확인</span></td>
+            </tr>
+            <tr>
+              <td>25</td>
+              <td>‘500 Miles’</td>
+              <td><a href="https://www.nonesuch.com/albums/inside-llewyn-davis-original-soundtrack-recording" rel="nofollow noopener" target="_blank">Nonesuch 사운드트랙 4번</a> · 12-30 14:48</td>
+              <td>정식 곡명은 ‘Five Hundred Miles’(헤디 웨스트 작곡). 저스틴 팀버레이크·캐리 멀리건·스타크 샌즈가 노래</td>
+              <td><span class="st st--warn">차이</span> 곡명 표기 — 지면 ‘500 Miles’ (검수 메모 5)</td>
+            </tr>
+            <tr>
+              <td>26</td>
+              <td>‘Fare Thee Well (Dink’s Song)’</td>
+              <td><a href="https://www.nonesuch.com/albums/inside-llewyn-davis-original-soundtrack-recording" rel="nofollow noopener" target="_blank">Nonesuch 사운드트랙 2번·12번</a> · 12-30 14:48</td>
+              <td>전통 민요(Dink’s Song). 오스카 아이작·마커스 멈퍼드 듀엣(2번)과 오스카 아이작 솔로(12번) 두 버전</td>
+              <td><span class="st st--ok">확인</span></td>
+            </tr>
+            <tr>
+              <td>27</td>
+              <td>‘비트족’ · 1950~60년대 뉴욕 포크</td>
+              <td><a href="https://en.wikipedia.org/wiki/Inside_Llewyn_Davis" rel="nofollow noopener" target="_blank">Wikipedia</a> · 12-30 14:49</td>
+              <td>1961년 그리니치빌리지가 배경. 르윈과 시카고로 동행하는 인물이 비트 시인 조니 파이브(가렛 헤드룬드). “Set in 1961 … New York City's Greenwich Village”</td>
+              <td><span class="st st--ok">확인</span></td>
+            </tr>
+            <tr class="grp"><th colspan="5">원고 · 편집</th></tr>
+            <tr>
+              <td>28</td>
+              <td>제목 · 부제</td>
+              <td>plan.md 제목안</td>
+              <td>“《인사이드 르윈》 — 나는 고양이로소이다”, 덱 “2013 · 조엘 코엔, 에단 코엔 (Inside Llewyn Davis)” — 그대로</td>
+              <td><span class="st st--ok">확인</span></td>
+            </tr>
+            <tr>
+              <td>29</td>
+              <td>본문 8문단</td>
+              <td>plan.md 승인 확정 본문</td>
+              <td>문장·따옴표·띄어쓰기 수정 없음, 축약 없음. 형광펜(mark.hl) 2곳과 포스터 2점·캡션만 더함</td>
+              <td><span class="st st--ok">확인</span></td>
+            </tr>
+            <tr>
+              <td>30</td>
+              <td>비공개 미리보기 · 검색 수집 차단</td>
+              <td><code>review-llewyn-20261230/index.html</code> · <code>robots.txt</code> · <code>sitemap.xml</code> · <code>app.js</code></td>
+              <td><code>meta robots</code>·<code>googlebot</code>: <code>noindex, nofollow, noarchive</code>, <code>referrer</code>: <code>no-referrer</code>. <code>robots.txt</code>의 <code>Disallow: /review-</code> 유지. <code>sitemap.xml</code>·<code>app.js</code>·<code>index.html</code>·<code>article/</code>은 손대지 않았고 이 경로가 없음</td>
+              <td><span class="st st--ok">확인</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+  </main>
+
+  <footer class="reviewfoot">시선마루 · 사전 검토용 원고 (비공개 미리보기) · review-llewyn-20261230</footer>
+
+  <script>
+  (function () {
+    var toast = document.getElementById('shareToast');
+    var timer = null;
+    function say(msg) {
+      if (!toast) return;
+      toast.textContent = msg;
+      toast.classList.add('is-on');
+      clearTimeout(timer);
+      timer = setTimeout(function () { toast.classList.remove('is-on'); }, 2800);
+    }
+    function legacyCopy(text) {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.cssText = 'position:fixed;top:-1000px;left:0;opacity:0;';
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (err) { ok = false; }
+      document.body.removeChild(ta);
+      return ok;
+    }
+    function copyLink(url, btn) {
+      function done(ok) {
+        if (!ok) {
+          say('링크를 자동으로 복사하지 못했어요. 주소창의 주소를 복사해 주세요.');
+          return;
+        }
+        say('기사 링크를 복사했어요. 카톡이나 메시지에 붙여 넣으세요.');
+        if (!btn) return;
+        var label = btn.querySelector('[data-share-label]');
+        var prev = label ? label.textContent : '';
+        btn.classList.add('is-done');
+        if (label) label.textContent = '복사했어요';
+        setTimeout(function () {
+          btn.classList.remove('is-done');
+          if (label) label.textContent = prev || '링크 복사';
+        }, 2400);
+      }
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(url).then(function () { done(true); }, function () { done(legacyCopy(url)); });
+      } else {
+        done(legacyCopy(url));
+      }
+    }
+    Array.prototype.forEach.call(document.querySelectorAll('.sharebtn'), function (btn) {
+      btn.addEventListener('click', function () {
+        var url = btn.getAttribute('data-url');
+        var kind = btn.getAttribute('data-share');
+        var copyBtn = document.querySelector('.sharebtn[data-share="copy"]') || btn;
+        if (kind === 'native' && typeof navigator.share === 'function') {
+          navigator.share({
+            title: btn.getAttribute('data-title') || document.title,
+            text: btn.getAttribute('data-text') || '',
+            url: url
+          }).then(function () {}, function (err) {
+            if (err && (err.name === 'AbortError' || err.code === 20)) return;
+            copyLink(url, copyBtn);
+          });
+        } else if (kind === 'native') {
+          copyLink(url, copyBtn);
+        } else {
+          copyLink(url, btn);
+        }
+      });
+    });
+  })();
+  </script>
+</body>
+</html>
