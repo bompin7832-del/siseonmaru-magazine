@@ -106,6 +106,12 @@
   figure img { display: block; width: 100%; height: auto; border-radius: 12px; background: #eae4db; }
   figcaption { margin-top: 8px; font-size: 13px; line-height: 1.65; color: #4f4842; }
   figcaption .credit { color: #6b625b; }
+  figure.figure--video { max-width: 380px; width: 100%; margin: 22px auto; }
+  figure.figure--video video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; object-fit: cover;
+    border-radius: 14px; background: #111; box-shadow: 0 10px 28px rgba(0, 0, 0, .12); }
+  figure.figure--video figcaption { text-align: center; }
+  figure.figure--video figcaption .credit { display: block; margin-top: 2px; font-size: 12px; }
+  @media (max-width: 480px) { figure.figure--video { max-width: min(360px, 100%); } }
   .summary { margin: 26px 0; padding: 18px 20px; border-radius: 12px; background: #fff; border: 1px solid #ece4d9; }
   .summary h2 { margin: 0 0 10px; font-size: 13px; letter-spacing: .06em; color: #E0553F; }
   .summary ul { margin: 0; padding-left: 18px; font-size: 15px; }
@@ -247,6 +253,11 @@
 <section class="summary"><h2>한눈에 보기</h2><ul><li>1992년 인천에서 창단한 전통연희단 잔치마당이 2027년 창단 35주년을 맞는다. 서광일 대표는 ‘전통의 창조적 계승’을 30여 년 지켜 왔다.</li><li>가족 국악극 〈금다래꿍〉은 황해도 황주의 금달래봉 설화와 서도민요 ‘금다래꿍’을 모티브로 2017년 제작했다. 사물놀이·남사당놀이와 어린이 관객의 무대 참여를 결합했다.</li><li>2026년 5월 베트남 하노이·호치민에서 〈금다래꿍〉을 네 차례 공연했다. 전체 관객의 90% 이상이 현지인이었고, 한국어를 모르는 아이들이 장단에 맞춰 박수를 치고 추임새를 외쳤다.</li><li>2010년 인천 문화예술 분야 1호 사회적기업으로 인증받았다. 2027년에는 지역유통 지원사업에 선정된 세 작품을 전국 무대에 올리고 리투아니아·미국 진출을 준비한다.</li></ul></section>
     <div class="article__body">
 <p class="lede" id="intro">1992년 인천에서 창단한 전통연희단 잔치마당이 2027년 창단 35주년을 맞는다. 풍물과 사물놀이, 탈춤과 남사당놀이를 아이들의 눈높이에 맞춰 무대에 올려 온 30여 년이다. 서광일 대표가 ‘K-컬처의 원류는 국악’에서 시작해 가족 국악극 〈금다래꿍〉, 2026년 베트남 공연, 그리고 2027년의 계획까지 여섯 가지 물음에 답한 원고를 그대로 싣는다.</p>
+
+<figure class="figure figure--inline figure--video">
+  <video controls playsinline preload="metadata" poster="/assets/interview-janchimadang-reel-poster.jpg" width="1080" height="1920" aria-label="23초 소개 영상 — 전통연희단 잔치마당 서광일 대표 인터뷰"><source src="/assets/interview-janchimadang-reel.mp4" type="video/mp4"></video>
+  <figcaption>23초 소개 영상 · 전통연희단 잔치마당 서광일 대표 인터뷰 <span class="credit">사진 · 전통연희단 잔치마당 제공</span></figcaption>
+</figure>
 
 <figure class="figure figure--inline figure--photo">
   <img src="/assets/interview-janchimadang-01.jpg" alt="가족 국악극 〈금다래꿍〉 공연 장면 — 노란 호랑이 탈을 쓴 배우가 꽹과리를 들고, 얼룩무늬 탈을 쓴 배우가 북을 앞에 두고 무대 위에 서 있다" width="1200" height="800" decoding="async">
