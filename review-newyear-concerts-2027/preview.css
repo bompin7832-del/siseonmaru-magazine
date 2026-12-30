@@ -384,28 +384,30 @@
 /* =========================================================
    2026-12-30 · 2027년 1월 서울 신년 공연·문화예술 일정 모음
    ========================================================= */
-/* 비교표 — 열 폭을 정해 두어 긴 이름이 칸을 밀어내지 않게 */
-.article__body table.overview--ny-music > * > tr > :nth-child(1) { width: 13%; }
-.article__body table.overview--ny-music > * > tr > :nth-child(2) { width: 31%; }
-.article__body table.overview--ny-music > * > tr > :nth-child(3) { width: 15%; }
-.article__body table.overview--ny-music > * > tr > :nth-child(4) { width: 18%; }
-.article__body table.overview--ny-music > * > tr > :nth-child(5) { width: 23%; }
+/* 비교표 — 열 폭을 정해 두어 긴 이름이 칸을 밀어내지 않게 (좁은 화면에서는 overview--ny의 카드 규칙이 우선) */
+@media (min-width: 641px) {
+  .article__body table.overview--ny-music > * > tr > :nth-child(1) { width: 13%; }
+  .article__body table.overview--ny-music > * > tr > :nth-child(2) { width: 31%; }
+  .article__body table.overview--ny-music > * > tr > :nth-child(3) { width: 15%; }
+  .article__body table.overview--ny-music > * > tr > :nth-child(4) { width: 18%; }
+  .article__body table.overview--ny-music > * > tr > :nth-child(5) { width: 23%; }
+  .article__body table.overview--ny-stage > * > tr > :nth-child(1) { width: 25%; }
+  .article__body table.overview--ny-stage > * > tr > :nth-child(2) { width: 22%; }
+  .article__body table.overview--ny-stage > * > tr > :nth-child(3) { width: 15%; }
+  .article__body table.overview--ny-stage > * > tr > :nth-child(4) { width: 17%; }
+  .article__body table.overview--ny-stage > * > tr > :nth-child(5) { width: 21%; }
+  .article__body table.overview--ny-exh > * > tr > :nth-child(1) { width: 22%; }
+  .article__body table.overview--ny-exh > * > tr > :nth-child(2) { width: 15%; }
+  .article__body table.overview--ny-exh > * > tr > :nth-child(3) { width: 20%; }
+  .article__body table.overview--ny-exh > * > tr > :nth-child(4) { width: 20%; }
+  .article__body table.overview--ny-exh > * > tr > :nth-child(5) { width: 23%; }
+  .article__body table.overview--ny-book > * > tr > :nth-child(1) { width: 16%; }
+  .article__body table.overview--ny-book > * > tr > :nth-child(2) { width: 31%; }
+  .article__body table.overview--ny-book > * > tr > :nth-child(3) { width: 53%; }
+}
 
-.article__body table.overview--ny-stage > * > tr > :nth-child(1) { width: 25%; }
-.article__body table.overview--ny-stage > * > tr > :nth-child(2) { width: 22%; }
-.article__body table.overview--ny-stage > * > tr > :nth-child(3) { width: 15%; }
-.article__body table.overview--ny-stage > * > tr > :nth-child(4) { width: 17%; }
-.article__body table.overview--ny-stage > * > tr > :nth-child(5) { width: 21%; }
-
-.article__body table.overview--ny-exh > * > tr > :nth-child(1) { width: 22%; }
-.article__body table.overview--ny-exh > * > tr > :nth-child(2) { width: 15%; }
-.article__body table.overview--ny-exh > * > tr > :nth-child(3) { width: 20%; }
-.article__body table.overview--ny-exh > * > tr > :nth-child(4) { width: 20%; }
-.article__body table.overview--ny-exh > * > tr > :nth-child(5) { width: 23%; }
-
-.article__body table.overview--ny-book > * > tr > :nth-child(1) { width: 16%; }
-.article__body table.overview--ny-book > * > tr > :nth-child(2) { width: 31%; }
-.article__body table.overview--ny-book > * > tr > :nth-child(3) { width: 53%; }
+/* 좁은 화면 카드 안의 값은 한 덩어리로 둔다 */
+.article__body table.overview--ny td > .c2027-v { display: block; min-width: 0; }
 
 /* 본문 표 첫 칸(th)은 줄바꿈을 살리고 */
 .article__body table.overview--ny tbody th { font-size: .84rem; line-height: 1.5; word-break: keep-all; }
