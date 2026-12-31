@@ -3651,3 +3651,69 @@ mark.hl {
 .feat__link:hover .feat__media--cover img,
 .wide__link:hover .wide__media--cover img,
 .spot:hover .spot__media--cover img { transform: none; }
+
+/* ═══════════════════════════════════════════════════════════
+   2026-12-31 · 영유아 특집 축약판 + 버건디 링크 버튼 (tc-*)
+   ═══════════════════════════════════════════════════════════ */
+.article__body .tc-lead { margin: 0 0 1.15em; font-size: 1.06rem; line-height: 1.8; font-weight: 500; color: var(--tg-ink, #1E1C1A); word-break: keep-all; }
+
+.article__body .tc-tablewrap { margin: 10px 0 14px; }
+.article__body table.tc-table { width: 100%; table-layout: fixed; border-collapse: separate; border-spacing: 0; border: 1px solid var(--tg-line, #DDD5C7); border-radius: 10px; overflow: hidden; font-family: var(--sans); font-size: 13.5px; line-height: 1.55; }
+.article__body table.tc-table th,
+.article__body table.tc-table td { padding: 9px 5px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--tg-line, #DDD5C7); word-break: keep-all; overflow-wrap: anywhere; }
+.article__body table.tc-table thead th { background: #8E2430; color: #fff; font-weight: 700; font-size: 12px; letter-spacing: -.01em; border-bottom: 0; }
+.article__body table.tc-table tbody th { background: #FAF7F2; color: var(--tg-ink, #1E1C1A); font-weight: 800; font-size: 12.5px; }
+.article__body table.tc-table tbody td { color: var(--tg-ink-2, #4B453E); }
+.article__body table.tc-table tbody tr:last-child th,
+.article__body table.tc-table tbody tr:last-child td { border-bottom: 0; }
+.article__body table.tc-table > * > tr > :nth-child(1) { width: 26%; }
+.article__body table.tc-table > * > tr > :nth-child(2) { width: 26%; }
+.article__body table.tc-table > * > tr > :nth-child(3) { width: 24%; }
+.article__body table.tc-table > * > tr > :nth-child(4) { width: 24%; }
+
+.article__body .tc-tipbox { margin: 14px 0 6px; padding: 13px 15px; border: 1px solid var(--tg-line, #DDD5C7); border-left: 4px solid #8E2430; border-radius: 0 12px 12px 0; background: var(--tg-paper, #FAF7F2); }
+.article__body .tc-tipbox__title { margin: 0 0 6px; font-family: var(--sans); font-size: .98rem; font-weight: 800; color: #8E2430; }
+.article__body .tc-tipbox ul { margin: 0; padding-left: 1.05em; display: grid; gap: 4px; }
+.article__body .tc-tipbox li { font-family: var(--sans); font-size: .97rem; line-height: 1.65; color: var(--tg-ink-2, #4B453E); word-break: keep-all; }
+.article__body .tc-tipbox li strong { color: var(--tg-ink, #1E1C1A); font-weight: 800; }
+
+.article__body .tc-card { margin: 0 0 20px; padding: 18px 16px 17px; border: 1px solid var(--tg-line, #DDD5C7); border-radius: 14px; background: #fff; box-shadow: 0 3px 10px -8px rgba(30, 28, 26, .28); }
+.article__body .tc-card h3 { margin: 0 0 8px; padding: 0; font-family: var(--sans); font-size: 1.16rem; line-height: 1.42; font-weight: 800; letter-spacing: -.02em; color: var(--tg-ink, #1E1C1A); word-break: keep-all; }
+.article__body .tc-card__lead { margin: 0 0 10px; font-size: 1.02rem; line-height: 1.68; color: var(--tg-ink, #1E1C1A); word-break: keep-all; }
+.article__body .tc-facts { margin: 0 0 10px; padding: 0; list-style: none; display: grid; gap: 4px; }
+.article__body .tc-facts li { font-size: .98rem; line-height: 1.6; color: var(--tg-ink-2, #4B453E); word-break: keep-all; }
+.article__body .tc-facts li b { display: inline-block; margin-right: 5px; color: #8E2430; font-weight: 800; font-size: .92em; }
+.article__body .tc-tip { margin: 10px 0 12px; padding: 11px 13px; border: 1px solid #EBD9B4; border-radius: 9px; background: #FBF4E4; font-size: .98rem; line-height: 1.65; color: var(--tg-ink, #1E1C1A); word-break: keep-all; }
+.article__body .tc-tip b { color: #8E2430; font-weight: 800; }
+
+.article__body .tc-links { display: flex; flex-wrap: wrap; gap: 9px; margin: 6px 0 0; }
+.article__body a.tc-link-btn { display: inline-flex; align-items: center; justify-content: center; gap: 4px; min-height: 40px; padding: 8px 14px; border-radius: 8px; background: #8E2430; border: 1.5px solid #8E2430; color: #FFFFFF; font-family: var(--sans); font-weight: 700; font-size: 14px; line-height: 1.2; letter-spacing: -.01em; text-decoration: none; word-break: keep-all; box-shadow: 0 2px 6px -3px rgba(142, 36, 48, .45); }
+.article__body a.tc-link-btn::after { content: "↗"; font-size: 13px; font-weight: 800; line-height: 1; }
+.article__body a.tc-link-btn:hover,
+.article__body a.tc-link-btn:focus-visible { background: #731C26; border-color: #731C26; color: #FFFFFF; text-decoration: none; }
+.article__body a.tc-link-btn--ghost { background: #FFFFFF; color: #8E2430; box-shadow: none; }
+.article__body a.tc-link-btn--ghost:hover,
+.article__body a.tc-link-btn--ghost:focus-visible { background: #FBF0F1; color: #731C26; border-color: #731C26; }
+
+.article__body .tc-callout { margin: 8px 0 4px; padding: 14px 16px; border-radius: 10px; background: var(--tg-red-soft, #F8E7E2); color: var(--tg-red, #B33A2E); font-size: 1rem; line-height: 1.6; font-weight: 700; word-break: keep-all; }
+.article__body .tc-callout strong { color: #8E2430; font-weight: 800; }
+
+
+/* 좁은 화면에서도 tc-table은 네 칸 비교표 그대로 보여 줍니다 */
+@media (max-width: 640px) {
+  .article__body table.tc-table { display: table; width: 100%; min-width: 0; table-layout: fixed; font-size: 13.5px; }
+  .article__body table.tc-table thead { display: table-header-group; }
+  .article__body table.tc-table tbody { display: table-row-group; }
+  .article__body table.tc-table tr { display: table-row; padding: 0; border: 0; }
+  .article__body table.tc-table th,
+  .article__body table.tc-table td { display: table-cell; width: auto; padding: 9px 5px; border-bottom: 1px solid var(--tg-line, #DDD5C7); }
+  .article__body table.tc-table thead th { font-size: 13px; }
+  .article__body table.tc-table tbody th { font-size: 13.5px; }
+  .article__body table.tc-table tbody tr:last-child th,
+  .article__body table.tc-table tbody tr:last-child td { border-bottom: 0; }
+}
+@media (max-width: 360px) {
+  .article__body table.tc-table { font-size: 12px; }
+  .article__body table.tc-table th,
+  .article__body table.tc-table td { padding: 7px 4px; }
+}
