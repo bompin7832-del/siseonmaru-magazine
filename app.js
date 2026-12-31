@@ -1975,7 +1975,7 @@
   var ARTICLES = [
     {
       id: "classic-60s-20270101",
-      card: "assets/classic-60s-20270101-lead.jpg",
+      card: "assets/classic-60s-20270101-card.jpg",
       cat: "education",
       catLabel: "교육",
       subtag: "2027 신년 추천도서 20선",
