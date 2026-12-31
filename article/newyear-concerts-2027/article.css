@@ -455,8 +455,8 @@
   --ny-paper-2: #F2ECE1;
   --ny-card: #FFFFFF;
   --ny-ink: #1E1C1A;
-  --ny-ink-2: #4B453E;
-  --ny-ink-3: #7B7368;
+  --ny-ink-2: #3E342D;
+  --ny-ink-3: #5A5046;
   --ny-line: #E2D9CA;
   --ny-line-soft: #EDE6DA;
   --ny-burgundy: #B33A2E;
@@ -545,7 +545,7 @@
 }
 .nycal__day[aria-current="true"] .nycal__num { color: var(--ny-burgundy); }
 .nycal__day.is-muted { background: #FCFAF6; }
-.nycal__day.is-muted .nycal__num { color: #BDB5A8; }
+.nycal__day.is-muted .nycal__num { color: #8f8678; }
 .nycal__day.is-muted .nycal__dot { opacity: .22; }
 .nycal[data-filter="music"] .nycal__day .nycal__dot:not(.nycal__dot--music),
 .nycal[data-filter="stage"] .nycal__day .nycal__dot:not(.nycal__dot--stage),

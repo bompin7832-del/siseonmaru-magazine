@@ -12,10 +12,10 @@
   --paper-2: #f7f8fa;   /* 섹션 띠·카드 바탕 */
   --paper-3: #eff1f5;   /* 살짝 더 진한 회색 */
   /* 먹색 — 2026. 12. 18. 가독성 개선: 연한 회색을 걷어내고 짙게 */
-  --ink: #0a0b0d;
-  --ink-2: #1e2228;
-  --ink-3: #3f454f;
-  --ink-4: #5f6672;
+  --ink: #12100e;
+  --ink-2: #1b1714;
+  --ink-3: #3e3630;
+  --ink-4: #4b413a;
   --line: #e6e9ee;
   --line-soft: #eff1f5;
 
@@ -136,7 +136,7 @@ ul, ol { padding: 0; list-style: none; }
   font-family: inherit; font-size: .95rem; letter-spacing: -.01em; color: var(--ink);
 }
 .search__input:focus { outline: none; }
-.search__input::placeholder { color: #6a7078; letter-spacing: -.01em; }
+.search__input::placeholder { color: #5a5550; letter-spacing: -.01em; }
 .search__input::-webkit-search-cancel-button,
 .search__input::-webkit-search-decoration { -webkit-appearance: none; appearance: none; }
 .search__clear {
@@ -2036,11 +2036,11 @@ mark.hl {
 }
 .adslot__label { display: flex; align-items: center; gap: 8px; padding-bottom: 10px; border-bottom: 1px dashed #cfd6e0; }
 .adslot__tag {
-  padding: 2px 7px 3px; border-radius: 4px; background: #e6ebf2; color: #4c5666;
+  padding: 2px 7px 3px; border-radius: 4px; background: #e6ebf2; color: #3a4350;
   font-size: .62rem; font-weight: 800; letter-spacing: .14em;
 }
-.adslot__labeltext { font-size: .7rem; font-weight: 700; letter-spacing: .04em; color: #5d6775; }
-.adslot__labelnote { margin-left: auto; font-size: .68rem; color: #8a93a1; }
+.adslot__labeltext { font-size: .7rem; font-weight: 700; letter-spacing: .04em; color: #454e5b; }
+.adslot__labelnote { margin-left: auto; font-size: .68rem; color: #566070; }
 .adslot__body {
   display: grid; grid-template-columns: minmax(0, 1fr) 190px;
   gap: clamp(14px, 2vw, 28px); align-items: stretch; padding-top: 15px;
@@ -2072,7 +2072,7 @@ mark.hl {
 }
 .adslot__mark { font-size: 1.9rem; font-weight: 800; letter-spacing: .06em; line-height: 1; color: #fff; }
 .adslot__paneltext { font-size: .58rem; font-weight: 700; letter-spacing: .18em; color: rgba(255, 255, 255, .6); line-height: 1.6; }
-.adslot__note { margin-top: 12px; font-size: .69rem; line-height: 1.6; color: #7c8593; }
+.adslot__note { margin-top: 12px; font-size: .69rem; line-height: 1.6; color: #565e6b; }
 
 @media (max-width: 720px) {
   .adslot__body { grid-template-columns: 1fr; }
@@ -2866,8 +2866,8 @@ mark.hl {
   --tg-paper: #FAF7F2;
   --tg-paper-2: #F2ECE1;
   --tg-ink: #1E1C1A;
-  --tg-ink-2: #4B453E;
-  --tg-ink-3: #7B7368;
+  --tg-ink-2: #3E342D;
+  --tg-ink-3: #5A5046;
   --tg-line: #DDD5C7;
   --tg-red: #B33A2E;
   --tg-red-soft: #F8E7E2;

@@ -47,7 +47,7 @@
     "https://siseonmaru.com/assets/siseonmaru-maru-kkachi-sunrise-20270101-poster.jpg"
   ],
   "datePublished": "2027-01-01T00:00:00+09:00",
-  "dateModified": "2027-01-01T05:33:00+09:00",
+  "dateModified": "2027-01-01T05:55:00+09:00",
   "inLanguage": "ko-KR",
   "articleSection": "신년사",
   "keywords": [
@@ -83,36 +83,39 @@
   .card { max-width: 720px; margin: 0 auto; padding: 34px 22px 72px; }
   .brand { display: flex; align-items: baseline; gap: 10px; margin: 0 0 26px;
            font-size: 15px; font-weight: 800; color: #1e1c1a; text-decoration: none; }
-  .brand span { font-size: 12px; font-weight: 600; color: #5a534d; letter-spacing: .04em; }
+  .brand span { font-size: 12px; font-weight: 600; color: #443d38; letter-spacing: .04em; }
   .kicker { margin: 0 0 12px; color: #B33A2E; font-size: 13px; font-weight: 700; letter-spacing: .08em; }
   h1 { margin: 0 0 14px; font-family: "Noto Serif KR", "Noto Serif CJK KR", "Nanum Myeongjo", serif;
        font-size: clamp(26px, 4.6vw, 34px); line-height: 1.34; letter-spacing: -.02em; }
-  .dek { margin: 0 0 18px; font-size: 17px; line-height: 1.7; color: #312b26; }
-  .byline { margin: 0 0 10px; font-size: 13.5px; color: #4f4842; }
+  .dek { margin: 0 0 18px; font-size: 17px; line-height: 1.7; color: #3e342d; }
+  .byline { margin: 0 0 10px; font-size: 13.5px; color: #3a332d; }
   .byline span + span::before { content: " · "; }
   .byline time { font-variant-numeric: tabular-nums; }
   article p { margin: 0 0 16px; font-family: "Noto Serif KR", "Noto Serif CJK KR", "Nanum Myeongjo", serif;
-              font-size: 17px; line-height: 1.98; color: #2a2724; }
-  article p.verse { text-align: center; font-weight: 600; color: #1e1c1a; }
-  article p.sign { margin-top: 24px; text-align: right; font-size: 15px; color: #1e1c1a; }
+              font-size: 17px; line-height: 1.98; color: #1d1815; }
+  article p.quote { margin: 24px 0 26px; padding: 20px 22px 20px 24px; border-left: 3px solid #9e2f26; border-radius: 4px 14px 14px 4px;
+                    background: #f4ece0; box-shadow: inset 0 1px 0 rgba(255, 255, 255, .6);
+                    font-size: 18px; font-weight: 600; line-height: 1.8; letter-spacing: -.008em; color: #1d1815; word-break: keep-all; }
+  article p.quote .q-line { display: block; }
+  article p.sign { margin-top: 24px; text-align: right; font-size: 15px; color: #3e342d; }
   .sharebar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
               gap: 14px 22px; margin: 32px 0 0; padding: 20px 22px;
               border: 1px solid #eadfd3; border-radius: 16px; background: #fffdf9; }
   .sharebar__text { flex: 1 1 260px; min-width: 0; }
   .sharebar__kicker { margin: 0; font-size: 12px; font-weight: 700; letter-spacing: .14em; color: #B33A2E; }
   .sharebar__title { margin: 6px 0 0; font-size: 17px; font-weight: 800; line-height: 1.45; letter-spacing: -.02em; color: #1e1c1a; }
-  .sharebar__desc { margin: 4px 0 0; font-size: 13.5px; line-height: 1.7; color: #4f4842; }
+  .sharebar__desc { margin: 4px 0 0; font-size: 13.5px; line-height: 1.7; color: #3a332d; }
   .sharebar__actions { display: flex; flex-wrap: wrap; gap: 8px; }
   .sharebtn { display: inline-flex; align-items: center; justify-content: center; gap: 7px;
               min-height: 44px; padding: 0 18px; border: 1px solid #e6e0d6; border-radius: 999px;
-              background: #fff; font: inherit; font-size: 14px; font-weight: 700; color: #3b3640;
+              background: #fff; font: inherit; font-size: 14px; font-weight: 700; color: #2e2a32;
               cursor: pointer; white-space: nowrap; }
   .sharebtn--primary { border-color: transparent; background: #1e1c1a; color: #fff; }
   .sharebtn--primary:hover { background: #B33A2E; color: #fff; }
   .sharebtn.is-done { border-color: transparent; background: #f7e7e4; color: #B33A2E; }
   .sharebar__url { flex: 1 1 100%; margin: 0; padding-top: 10px; border-top: 1px solid #f0e6dc;
-                   font-size: 12px; color: #6b625b; overflow-wrap: anywhere; }
-  .sharebar__url code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .95em; color: #3d3630; word-break: break-all; }
+                   font-size: 12px; color: #4a413a; overflow-wrap: anywhere; }
+  .sharebar__url code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .95em; color: #2c2723; word-break: break-all; }
   .toast { position: fixed; left: 50%; bottom: max(24px, env(safe-area-inset-bottom)); transform: translate(-50%, 10px);
            z-index: 20; max-width: min(520px, calc(100% - 32px)); padding: 11px 18px; border-radius: 999px;
            background: #16130f; color: #fff; text-align: center; font-size: 13.5px; font-weight: 500;
@@ -141,7 +144,7 @@
     </p>
     <p>독자 여러분, 새해 복 많이 받으세요.</p>
     <p>2027년은 정미년(丁未年), '붉은 양의 해'입니다. 따뜻한 불과 땅의 기운이 만나 내면의 온기를 지키고, 온화하지만 끈기 있게 제 길을 여는 해라고 합니다.</p>
-    <p class="verse">"달팽이는 기어서 / 굼벵이는 굴렀는데 / 한날한시 새해 첫날에 도착했다."</p>
+    <p class="quote"><span class="q-line">“달팽이는 기어서 /</span><span class="q-line">굼벵이는 굴렀는데 /</span><span class="q-line">한날한시 새해 첫날에 도착했다.”</span></p>
     <p>반칠환 시인의 〈새해 첫 기적〉 속 한 구절처럼, 저마다의 걸음으로 2027년 새해 첫날에 도착한 기적을 이루신 모든 분들께 축하의 인사를 드립니다.</p>
     <p>AI라는 거대한 파고 앞에 서 있는 우리는 두려워하지도, 피하지도 않을 것입니다. 변화를 받아들이고 넘어설 때, 오히려 더 큰 나를 만들어 갈 수 있습니다.</p>
     <p>이럴 때일수록 휴머니즘, 셰익스피어, 인간 같은 단어가 다시 힘을 얻습니다. 세계 3대 디스토피아 작품으로 꼽히는 조지 오웰의 《1984》와 올더스 헉슬리의 《멋진 신세계》는 이미 오래전에 미래를 내다보았습니다. 기술이 진보하고 문명이 발달할수록 가장 인간적인 것, 가족과 사랑 같은 것들이 결국 가장 소중한 가치로 남는다는 사실을요.</p>
