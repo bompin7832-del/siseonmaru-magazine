@@ -2497,6 +2497,59 @@ mark.hl {
   .launch__title { letter-spacing: -.03em; }
 }
 
+/* ---------- 2027-01-01 새해 신년사 — 1면 (한지 · 먹 · 버건디) ---------- */
+.newyear { padding: clamp(18px, 2.4vw, 30px) 0 0; }
+.newyear__card {
+  position: relative; overflow: hidden;
+  padding: clamp(24px, 3.2vw, 46px) clamp(18px, 3.2vw, 46px) clamp(22px, 3vw, 40px);
+  border-radius: var(--r-xl);
+  background: linear-gradient(180deg, #faf7f2 0%, #f6f1e8 100%);
+  border: 1px solid #e6ddd0;
+  box-shadow: var(--shadow-sm);
+}
+.newyear__card::before {
+  content: ""; position: absolute; left: 0; right: 0; top: 0; height: 5px;
+  background: linear-gradient(90deg, #b33a2e 0 72px, #1e1c1a 72px 100%);
+}
+.newyear__head { text-align: center; padding-bottom: clamp(14px, 1.8vw, 20px); border-bottom: 1px solid #ddd2c1; }
+.newyear__kicker {
+  margin: 0; font-size: .78rem; font-weight: 800; letter-spacing: .16em; color: #b33a2e;
+}
+.newyear__kicker .sep { color: #a89983; margin: 0 .45em; font-weight: 600; }
+.newyear__title {
+  margin: clamp(8px, 1.2vw, 14px) 0 0;
+  font-family: "Noto Serif KR", "Noto Serif CJK KR", "Nanum Myeongjo", "AppleMyungjo", var(--sans);
+  font-weight: 700; letter-spacing: -.03em; line-height: 1.24;
+  font-size: clamp(1.9rem, 1.3rem + 2.3vw, 2.9rem);
+  color: #1e1c1a; word-break: keep-all;
+}
+.newyear__dek {
+  margin: clamp(8px, 1vw, 12px) 0 0;
+  font-family: "Noto Serif KR", "Noto Serif CJK KR", "Nanum Myeongjo", "AppleMyungjo", var(--sans);
+  font-size: clamp(.92rem, .84rem + .35vw, 1.04rem); line-height: 1.7; color: var(--ink-2);
+  letter-spacing: -.01em; word-break: keep-all;
+}
+.newyear__body { max-width: 740px; margin: 0 auto; padding-top: clamp(18px, 2.4vw, 30px); }
+.newyear__body p {
+  margin: 0 0 1.05em;
+  font-family: "Noto Serif KR", "Noto Serif CJK KR", "Nanum Myeongjo", "AppleMyungjo", var(--sans);
+  font-size: clamp(.98rem, .93rem + .22vw, 1.08rem); line-height: 2.02;
+  color: var(--ink-2); letter-spacing: -.012em; word-break: keep-all;
+}
+.newyear__body .newyear__verse {
+  text-align: center; font-weight: 600; color: #1e1c1a; padding: 0 .5em;
+}
+.newyear__body .sign {
+  margin: 1.4em 0 0; text-align: right; font-size: .95rem; line-height: 1.6;
+  color: #1e1c1a; letter-spacing: .01em;
+}
+.newyear__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin-top: clamp(16px, 2vw, 24px); }
+@media (max-width: 640px) {
+  .newyear__card { border-radius: var(--r-lg); }
+  .newyear__body p { line-height: 1.94; }
+  .newyear__title { letter-spacing: -.03em; }
+}
+
 /* ---------- 2026-12-24 국립발레단 〈호두까기인형〉 공식 포스터 (기사 안, 세로형) ---------- */
 .article__body .figure--inline.figure--stage.figure--stageposter {
   max-width: 420px; margin: 1.9em auto 1.7em;
