@@ -3890,3 +3890,93 @@ mark.hl {
   .article__body table.tc-table th,
   .article__body table.tc-table td { padding: 7px 4px; }
 }
+
+
+/* =========================================================
+   2027-01-01 새 꼭지 3 — 부산·경남 · 외부 초대석 · 독자투고란
+   - 상단 탭의 세 꼭지는 기사 섹션과 구분되는 버건디 글씨(.tab--new)
+   - 누르면 빈 목록 대신 한지 바탕 안내 카드(.gyochi) 한 장
+   ========================================================= */
+.tab--new { color: #9e2f26; }
+.tab--new:hover { color: #7d231c; background: #fbf1ee; }
+.tab--new[aria-selected="true"] { color: #fff; background: var(--ink); }
+
+.cardgrid--intro { grid-template-columns: minmax(0, 1fr); }
+.gyochi {
+  position: relative; overflow: hidden; min-width: 0;
+  padding: clamp(26px, 3.2vw, 46px) clamp(20px, 3.2vw, 46px) clamp(20px, 2.6vw, 34px);
+  border-radius: var(--r-xl);
+  background: linear-gradient(180deg, #faf7f2 0%, #f6f1e8 100%);
+  border: 1px solid #e6ddd0;
+  box-shadow: var(--shadow-sm);
+}
+.gyochi::before {
+  content: ""; position: absolute; left: 0; right: 0; top: 0; height: 5px;
+  background: linear-gradient(90deg, #b33a2e 0 72px, #1e1c1a 72px 100%);
+}
+.gyochi__kicker { margin: 0; font-size: .78rem; font-weight: 800; letter-spacing: .16em; color: #b33a2e; }
+.gyochi__title {
+  margin: clamp(8px, 1.2vw, 14px) 0 0; max-width: 24em;
+  font-family: "Noto Serif KR", "Noto Serif CJK KR", "Nanum Myeongjo", "AppleMyungjo", var(--sans);
+  font-weight: 700; letter-spacing: -.03em; line-height: 1.36;
+  font-size: clamp(1.5rem, 1.05rem + 1.7vw, 2.2rem); color: #1e1c1a; word-break: keep-all;
+}
+.gyochi__grid {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(248px, 300px);
+  gap: clamp(18px, 3vw, 44px); align-items: start;
+  margin-top: clamp(16px, 2.2vw, 26px); padding-top: clamp(16px, 2.2vw, 24px);
+  border-top: 1px solid #ddd2c1;
+}
+.gyochi__text { min-width: 0; }
+.gyochi__text p {
+  margin: 0 0 .95em;
+  font-family: "Noto Serif KR", "Noto Serif CJK KR", "Nanum Myeongjo", "AppleMyungjo", var(--sans);
+  font-size: clamp(.96rem, .92rem + .22vw, 1.06rem); line-height: 1.95;
+  letter-spacing: -.01em; color: #1d1815; word-break: keep-all;
+}
+.gyochi__text p:last-child { margin-bottom: 0; }
+.gyochi__facts { display: grid; gap: 9px; margin: 16px 0 0; }
+.gyochi__fact { display: grid; grid-template-columns: 46px minmax(0, 1fr); gap: 10px; align-items: start; }
+.gyochi__fact dt { font-size: .8rem; font-weight: 800; color: #9e2f26; line-height: 1.75; }
+.gyochi__fact dd { margin: 0; font-size: .93rem; line-height: 1.75; color: #1d1815; word-break: keep-all; }
+.gyochi__fact dd strong { font-weight: 800; color: #1e1c1a; }
+.gyochi__contact {
+  display: grid; gap: 4px; padding: 18px 20px 20px;
+  border-radius: 4px 16px 16px 4px; border-left: 3px solid #9e2f26;
+  background: #f4ece0; box-shadow: inset 0 1px 0 rgba(255, 255, 255, .6);
+}
+.gyochi__contact-label { margin: 0; font-size: .72rem; font-weight: 800; letter-spacing: .14em; color: #9e2f26; }
+.gyochi__mail {
+  margin-top: 4px;
+  font-family: "Noto Serif KR", "Noto Serif CJK KR", "Nanum Myeongjo", "AppleMyungjo", var(--sans);
+  font-size: clamp(1rem, .95rem + .3vw, 1.12rem); font-weight: 700; color: #1e1c1a;
+  letter-spacing: -.01em; word-break: break-all;
+}
+.gyochi__mail:hover { color: #9e2f26; text-decoration: underline; text-underline-offset: 3px; }
+.gyochi__tel { margin: 0; font-size: .86rem; color: #3e342d; }
+.gyochi__tel a { font-weight: 800; color: #1e1c1a; font-variant-numeric: tabular-nums; }
+.gyochi__tel a:hover { color: #9e2f26; }
+.gyochi__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin-top: 12px; }
+.gyochi__cta {
+  display: inline-flex; align-items: center; gap: 4px; min-height: 42px; padding: 10px 18px;
+  border-radius: 999px; background: #1e1c1a; color: #fff; font-family: inherit;
+  font-size: .88rem; font-weight: 700; letter-spacing: -.01em; cursor: pointer;
+  transition: background .18s var(--ease), transform .18s var(--ease);
+}
+.gyochi__cta:hover { background: #b33a2e; transform: translateY(-1px); }
+.gyochi__ghost { font-size: .82rem; font-weight: 700; color: #9e2f26; text-decoration: underline; text-underline-offset: 3px; }
+.gyochi__ghost:hover { color: #7d231c; }
+.gyochi__note {
+  margin: clamp(16px, 2vw, 22px) 0 0; padding-top: 12px; border-top: 1px dashed #d8ccb9;
+  font-size: .8rem; line-height: 1.7; color: #3e342d; word-break: keep-all;
+}
+@media (max-width: 760px) {
+  .gyochi { border-radius: var(--r-lg); padding-left: 18px; padding-right: 18px; }
+  .gyochi__grid { grid-template-columns: minmax(0, 1fr); }
+  .gyochi__contact { border-radius: 4px 14px 14px 4px; }
+  .gyochi__cta { width: 100%; justify-content: center; }
+}
+/* 섹션 전체 목록 안의 새 꼭지 링크 · 지면 목차 아래 한 줄 */
+.secindex__soon strong a { color: #1e1c1a; text-decoration: underline; text-underline-offset: 3px; }
+.secindex__soon strong a:hover { color: var(--accent-ink); }
+.tocblock__foot--gyochi { margin-top: 6px; padding-top: 0; border-top: 0; }

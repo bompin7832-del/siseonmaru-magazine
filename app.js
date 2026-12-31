@@ -16,11 +16,18 @@
     travel: '여행·일상',
     people: '인물',
     education: '교육',
-    column: '칼럼'
+    column: '칼럼',
+    /* 2027-01-01 새로 여는 세 꼭지 — 기사가 아니라 지면 안내 카드로 열려 있습니다 */
+    busan: '부산·경남',
+    guest: '외부 초대석',
+    reader: '독자투고란'
   };
 
   /* 지면 순서 — 탭과 같은 차례를 씁니다 */
-  var CAT_ORDER = ['stage', 'movie', 'space', 'travel', 'people', 'education', 'column'];
+  var CAT_ORDER = ['stage', 'movie', 'space', 'travel', 'people', 'education', 'column', 'busan', 'guest', 'reader'];
+
+  /* 기사 섹션 7개와 구분되는 새 꼭지 3개 */
+  var GYOCHI_ORDER = ['busan', 'guest', 'reader'];
 
   /* 지난 주소(#/category/info·event 등)로 들어온 독자를 새 섹션으로 이어 줍니다 */
   var LEGACY_CAT = {
@@ -3131,6 +3138,62 @@
     { key: 'column', label: '칼럼', desc: '발행인의 시선 — 창간사와 책 이야기' }
   ];
 
+  /* ---------------------------------------------------------
+     2027-01-01 새로 여는 세 꼭지 — 부산·경남 / 외부 초대석 / 독자투고란
+     아직 기사가 없는 지면은 빈 목록 대신 이 안내 카드 한 장으로 엽니다.
+     (없는 기사를 지어 넣지 않습니다 — 기사 31편의 섹션·건수는 그대로)
+     --------------------------------------------------------- */
+  var GYOCHI = {
+    busan: {
+      label: '부산·경남',
+      kicker: '새 꼭지 · 부산·경남',
+      title: '부산·경남의 무대와 골목을<br>이 자리에서 전합니다',
+      status: '부산·경남 · 새 꼭지 — 지역의 소식을 기다립니다',
+      paras: [
+        '부산·경남의 공연·전시·책방·지역 예술 현장을 담는 자리입니다.',
+        '부산·경남에서 열리는 공연과 전시, 동네 책방과 작은 문화 공간, 그 곁을 지키는 예술가의 이야기를 전해 주세요. 소식 제보나 현장 기고는 maru@siseonmaru.com으로 보내 주시면 됩니다.'
+      ],
+      facts: [],
+      note: '첫 지면을 준비하고 있습니다. 보내 주신 소식은 편집부가 확인한 뒤 취재·게재 여부를 회신드립니다.',
+      mailSubject: '[시선마루 부산·경남 제보]',
+      cta: '제보 · 기고 보내기'
+    },
+    guest: {
+      label: '외부 초대석',
+      kicker: '새 꼭지 · 외부 초대석',
+      title: '각 분야의 목소리를<br>이 자리에 초대합니다',
+      status: '외부 초대석 · 새 꼭지 — 기고 문의를 받습니다',
+      paras: [
+        '각 분야의 예술가·기획자·연구자·교육자를 초대해 그분의 시선과 목소리를 싣는 자리입니다.',
+        '현장에서 쌓아 온 경험과 생각을 글로 담아 보내 주시면 편집부가 정리해 소개합니다. 기고 문의는 maru@siseonmaru.com으로 열려 있습니다.'
+      ],
+      facts: [],
+      note: '첫 초대석을 준비하고 있습니다. 초대하고 싶은 분이나 직접 쓰실 원고가 있으면 편집부로 알려 주세요.',
+      mailSubject: '[시선마루 외부 초대석 문의]',
+      cta: '기고 문의 보내기'
+    },
+    reader: {
+      label: '독자투고란',
+      kicker: '새 꼭지 · 독자투고란',
+      title: '독자 여러분의 관람기와 서평을<br>기다립니다',
+      status: '독자투고란 · 새 꼭지 — 투고를 기다립니다',
+      paras: [
+        '독자 여러분의 관람기·서평·동네 문화 공간 제보를 기다립니다.',
+        '나이도, 전공도, 경력도 묻지 않습니다. 전시와 공연, 책, 여행, 일상의 공간에서 본 이야기를 자유롭게 보내 주세요. 짧은 글 한 편, 사진 몇 장도 좋습니다.'
+      ],
+      facts: [
+        ['대상', '나이·전공·경력과 상관없이 <strong>누구나</strong>'],
+        ['주제', '관람기·서평·동네 문화 공간 제보 — 문화·예술·전시·공연·여행·일상의 공간'],
+        ['분량', '제한 없음. 짧은 후기 한 편, 사진 몇 장도 좋습니다'],
+        ['고료', '원고가 채택되어 발행되면 <strong>소정의 고료</strong>']
+      ],
+      note: '보내실 곳은 1면 아래 「시선마루 독자 투고」 안내와 같습니다 — maru@siseonmaru.com · 02-2039-5665',
+      mailSubject: '[시선마루 투고] ',
+      cta: '투고 안내 · 보내는 곳',
+      apply: true
+    }
+  };
+
   var SECTION_OF = {
     'movie-eternal-sunshine-20261231': 'movie',
     'newyear-family-2027': 'travel',
@@ -3197,6 +3260,37 @@
       '<p class="soon__desc">' + PEOPLE_SOON.desc + '</p>' +
       '<p class="soon__meta">' + PEOPLE_SOON.meta + '</p>' +
       '</div>';
+  }
+
+  /* 새 꼭지 안내 카드 — 한지 바탕 · 먹색 활자 · 버건디 포인트 (1면 신년사 카드와 같은 결) */
+  function gyochiHTML(key) {
+    var g = GYOCHI[key];
+    if (!g) return '';
+    var mailto = 'mailto:maru@siseonmaru.com?subject=' + encodeURIComponent(g.mailSubject);
+    var paras = g.paras.map(function (p) { return '<p>' + p + '</p>'; }).join('');
+    var facts = (g.facts && g.facts.length)
+      ? '<dl class="gyochi__facts">' + g.facts.map(function (f) {
+          return '<div class="gyochi__fact"><dt>' + f[0] + '</dt><dd>' + f[1] + '</dd></div>';
+        }).join('') + '</dl>'
+      : '';
+    var actions = g.apply
+      ? '<button class="gyochi__cta" type="button" data-open="apply">' + g.cta + ' <span aria-hidden="true">→</span></button>' +
+        '<a class="gyochi__ghost" href="' + mailto + '">바로 메일 보내기</a>'
+      : '<a class="gyochi__cta" href="' + mailto + '">' + g.cta + ' <span aria-hidden="true">→</span></a>';
+    return '<article class="gyochi" aria-labelledby="gyochiTitle-' + key + '">' +
+      '<p class="gyochi__kicker">' + g.kicker + '</p>' +
+      '<h2 class="gyochi__title" id="gyochiTitle-' + key + '">' + g.title + '</h2>' +
+      '<div class="gyochi__grid">' +
+        '<div class="gyochi__text">' + paras + facts + '</div>' +
+        '<aside class="gyochi__contact" aria-label="보내실 곳">' +
+          '<p class="gyochi__contact-label">보내실 곳</p>' +
+          '<a class="gyochi__mail" href="' + mailto + '">maru@siseonmaru.com</a>' +
+          '<p class="gyochi__tel">전화 문의 <a href="tel:0220395665">02-2039-5665</a></p>' +
+          '<div class="gyochi__actions">' + actions + '</div>' +
+        '</aside>' +
+      '</div>' +
+      '<p class="gyochi__note">' + g.note + '</p>' +
+      '</article>';
   }
 
   function byId(id) {
@@ -3761,6 +3855,11 @@
       '<div class="toc">' + cols + '</div>' +
       '<p class="tocblock__foot">특집은 1면 위 특집 배너에 따로 모았습니다. ' +
         '<a href="#/article/newyear-family-2027">이번 호 특집 — 2027 신년특집, 한겨울 세대가 함께 걷는 서울</a></p>' +
+      '<p class="tocblock__foot tocblock__foot--gyochi">새로 여는 세 꼭지 — ' +
+        GYOCHI_ORDER.map(function (k) {
+          return '<a href="#/category/' + k + '">' + GYOCHI[k].label + '</a>';
+        }).join(' · ') +
+        ' — 지역의 소식과 바깥의 목소리, 독자의 글을 기다립니다.</p>' +
       '</div>';
   }
 
@@ -3792,7 +3891,7 @@
      섹션별 전체 기사 목록 — 상단 내비의 「섹션 전체 목록」
      --------------------------------------------------------- */
   function sectionsIndexHTML() {
-    return SECTION_INFO.map(function (s) {
+    var articles = SECTION_INFO.map(function (s) {
       var list = sectionCards(s.key);
       var rows = list.length
         ? list.map(function (a, i) {
@@ -3817,6 +3916,22 @@
         '</header>' +
         '<ol class="secindex__list">' + rows + '</ol></section>';
     }).join('');
+
+    /* 2027-01-01 새로 여는 세 꼭지 — 기사는 아직 없고, 누르면 안내 카드가 열립니다 */
+    var gyochiRows = GYOCHI_ORDER.map(function (k) {
+      var g = GYOCHI[k];
+      return '<li class="secindex__soon"><strong><a href="#/category/' + k + '">' + g.label + '</a></strong>' +
+        '<span>' + g.paras[0] + '</span></li>';
+    }).join('');
+    var gyochi = '<section class="secindex__sec" id="secindex-gyochi" aria-labelledby="secindex-gyochi-t">' +
+      '<header class="secindex__head">' +
+        '<h2 class="secindex__name" id="secindex-gyochi-t">새로 여는 세 꼭지</h2>' +
+        '<p class="secindex__desc">부산·경남 · 외부 초대석 · 독자투고란 — 원고와 제보를 기다립니다</p>' +
+        '<span class="secindex__count">3개 꼭지</span>' +
+      '</header>' +
+      '<ol class="secindex__list">' + gyochiRows + '</ol></section>';
+
+    return '<div class="secindex">' + articles + gyochi + '</div>';
   }
 
   function showSectionsIndex() {
@@ -3878,10 +3993,19 @@
       });
     }
 
+    /* 새 꼭지(부산·경남 / 외부 초대석 / 독자투고란) — 기사 대신 안내 카드 한 장 */
+    var gyochi = !terms.length && GYOCHI[state.filter] ? state.filter : null;
+
     if (grid) {
-      grid.innerHTML = list.map(function (a) { return cardHTML(a, { terms: terms }); }).join('');
-      /* 인물 섹션 — 첫 인터뷰 전에는 빈 화면 대신 들어올 자리를 보여 줍니다 */
-      if (!list.length && !terms.length && state.filter === 'people') grid.innerHTML = soonHTML();
+      if (gyochi) {
+        grid.innerHTML = gyochiHTML(gyochi);
+        grid.classList.add('cardgrid--intro');
+      } else {
+        grid.innerHTML = list.map(function (a) { return cardHTML(a, { terms: terms }); }).join('');
+        grid.classList.remove('cardgrid--intro');
+        /* 인물 섹션 — 첫 인터뷰 전에는 빈 화면 대신 들어올 자리를 보여 줍니다 */
+        if (!list.length && !terms.length && state.filter === 'people') grid.innerHTML = soonHTML();
+      }
       grid.setAttribute('aria-labelledby', 'tab-' + (CAT_LABEL[state.filter] ? state.filter : 'all'));
     }
 
@@ -3895,6 +4019,8 @@
       if (terms.length) {
         statusEl.innerHTML = '‘' + escapeHTML(state.query.replace(/^\s+|\s+$/g, '')) +
           '’ 검색 결과 <strong>' + list.length + '</strong>편';
+      } else if (gyochi) {
+        statusEl.textContent = GYOCHI[gyochi].status;
       } else {
         statusEl.textContent = CAT_LABEL[state.filter] + ' ' + list.length + '편';
       }
@@ -3903,7 +4029,7 @@
       emptyEl.textContent = terms.length
         ? '‘' + state.query.replace(/^\s+|\s+$/g, '') + '’에 해당하는 기사를 찾지 못했습니다. 다른 낱말로 찾아보세요.'
         : '이 카테고리에 아직 발행된 기사가 없습니다.';
-      emptyEl.hidden = list.length !== 0 || (!terms.length && state.filter === 'people');
+      emptyEl.hidden = list.length !== 0 || (!terms.length && (state.filter === 'people' || !!gyochi));
     }
 
     /* 검색어가 있거나 카테고리를 고르면 히어로·섹션 대신 목록만 보여 줍니다. */
