@@ -1,19 +1,8 @@
 /* =========================================================
-   2027 신년특집 「서울 도심 가족 문화 나들이」 — 비공개 검토용 미리보기
-   styles.css(라이브 사본) 위에 미리보기 전용 스타일만 얹습니다.
+   2027년 1월 특집 「지하철 1~9호선 문화공간」 ① 1호선편
+   「지하철 1호선으로 만나는 서울 문화공간」 정식 기사 지면 스타일
+   — styles.css 위에 이 기사의 도표·1호선 표식·퍼가기 스타일을 얹습니다.
    ========================================================= */
-
-/* ---------- 비공개 검토용 띠 ---------- */
-.previewbar { background: #1f2430; color: #fff; font-family: var(--sans); }
-.previewbar__row { display: flex; align-items: center; gap: 10px 14px; flex-wrap: wrap; padding: 9px 0; }
-.previewbar__tag {
-  flex: 0 0 auto; padding: 3px 10px; border-radius: 999px; background: var(--accent);
-  font-size: .68rem; font-weight: 800; letter-spacing: .04em;
-}
-.previewbar__text { font-size: .77rem; line-height: 1.55; color: rgba(255, 255, 255, .88); word-break: keep-all; }
-.previewbar__text strong { color: #fff; font-weight: 700; }
-.previewbar__link { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
-@media (max-width: 640px) { .previewbar__row { padding: 8px 0; } }
 
 /* ---------- 머리글 ---------- */
 .pv-head { border-bottom: 1px solid var(--line); }
@@ -151,53 +140,6 @@
 .photoph__credit em { font-style: normal; color: var(--ink-2); font-weight: 600; }
 .photoph__cap { margin-top: 8px; padding-top: 7px; border-top: 1px solid var(--line-soft); font-size: .76rem; line-height: 1.7; color: var(--ink-3); text-align: left; }
 
-/* ---------- 검수 자료 부록 ---------- */
-.appendix {
-  margin: 0 clamp(12px, 2.4vw, 24px) clamp(18px, 3vw, 28px);
-  padding: clamp(18px, 3vw, 30px) clamp(16px, 3vw, 30px) clamp(20px, 3vw, 30px);
-  background: var(--paper-2); border: 1px solid var(--line); border-radius: 20px;
-}
-.appendix.article__body { margin-top: 0; }
-.appendix__head { margin-bottom: 8px; }
-.appendix__kicker { font-family: var(--sans); font-size: .69rem; font-weight: 800; letter-spacing: .14em; color: var(--accent-ink); margin-bottom: 8px; }
-.appendix__title { font-family: var(--display); font-weight: 800; font-size: 1.16rem; letter-spacing: -.03em; line-height: 1.5; color: var(--ink); word-break: keep-all; }
-.appendix__note { margin-top: 8px; font-family: var(--sans); font-size: .8rem; line-height: 1.7; color: var(--ink-3); word-break: keep-all; }
-.appendix h4 {
-  font-family: var(--display); font-size: 1.02rem; font-weight: 800; letter-spacing: -.02em;
-  color: var(--ink); margin: 2em 0 .7em; scroll-margin-top: 16px;
-}
-.appendix h4:first-of-type { margin-top: 1.4em; }
-.appendix .subhead { font-family: var(--sans); font-size: .82rem; font-weight: 800; color: var(--ink-2); margin: 1.3em 0 .5em; }
-.appendix ul { font-size: .88rem; line-height: 1.8; }
-.appendix li { margin-bottom: .45em; }
-.appendix .tablewrap { background: #fff; }
-.article__body table.overview--fact {
-  table-layout: fixed; width: 100%; min-width: 0; font-size: .8rem;
-}
-.article__body table.overview--fact td { line-height: 1.62; overflow-wrap: anywhere; }
-.article__body table.overview--fact > * > tr > :nth-child(1) { width: 30px; text-align: center; font-weight: 700; color: var(--ink-3); }
-.article__body table.overview--fact > * > tr > :nth-child(2) { width: 16%; font-weight: 700; color: var(--ink); }
-.article__body table.overview--fact > * > tr > :nth-child(3) { width: 44%; }
-.article__body table.overview--fact > * > tr > :nth-child(4) { width: 33%; }
-.article__body table.overview--fact thead th { white-space: normal; }
-.article__body table.overview--fact a { word-break: break-all; overflow-wrap: anywhere; }
-.article__body table.overview--fact code { word-break: break-all; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .92em; }
-.article__body table.overview--photos {
-  table-layout: fixed; width: 100%; min-width: 0; font-size: .8rem;
-}
-.article__body table.overview--photos td, .article__body table.overview--photos th { overflow-wrap: anywhere; }
-.article__body table.overview--photos > * > tr > :nth-child(1) { width: 14%; }
-.article__body table.overview--photos > * > tr > :nth-child(2) { width: 35%; }
-.article__body table.overview--photos > * > tr > :nth-child(3) { width: 25%; }
-.article__body table.overview--photos > * > tr > :nth-child(4) { width: 26%; }
-.article__body table.overview--photos thead th { white-space: normal; }
-.article__body table.overview--photos code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .92em; color: var(--ink-2); word-break: break-all; }
-@media (max-width: 720px) {
-  .article__body table.overview--fact, .article__body table.overview--photos { min-width: 680px; table-layout: auto; }
-}
-.appendix .sources { font-size: .78rem; }
-.appendix .sources li { margin-bottom: .35em; }
-
 /* ---------- 꼬리말 ---------- */
 .pv-foot {
   margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line);
@@ -296,7 +238,7 @@
 
 /* =========================================================
    2026-12-30 · 기사 하단 퍼가기(공유) — 라이브 styles.css의 .sharebar와 같은 모양
-   (미리보기 styles.css는 12-22 사본이라 preview.css에 따로 싣는다)
+   (기사 지면 styles.css 위에 이 기사 전용으로 싣는다)
    ========================================================= */
 .sharebar {
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
@@ -347,7 +289,7 @@
 }
 
 /* =========================================================
-   2026-12-30 · 리플리히청소년오케스트라 주재련 대표 인터뷰 미리보기
+   2026-12-30 · 리플리히청소년오케스트라 주재련 대표 인터뷰
    ========================================================= */
 /* 첫 문장 인용구 — 절 머리에 바로 붙인다 */
 .article__body .pullquote--lead { margin: .3em 0 1.7em; }
@@ -390,14 +332,6 @@
   .article__body .pullquote--lead { padding: 18px 18px 16px; font-size: 1.04rem; }
   .article__body .keyline { font-size: 1rem; }
 }
-/* 부록 제목 — 절 머리 검정 괘선 없이 */
-.article__body .appendix__title {
-  margin-top: 0;
-  padding-top: 0;
-  border-top: 0;
-  font-size: 1.16rem;
-}
-
 /* =========================================================
    2026-12-30 · 2027년 1월 서울 신년 공연·문화예술 일정 모음
    ========================================================= */
@@ -668,7 +602,7 @@
 }
 
 /* =========================================================
-   2026-12-31 · 지하철 1호선편 「지하철 1호선으로 만나는 서울 문화공간」 미리보기 전용
+   2026-12-31 · 지하철 1호선편 「지하철 1호선으로 만나는 서울 문화공간」 전용 스타일
    ========================================================= */
 :root { --l1: #0052A4; --l1-soft: #e8eff8; --l1-ink: #0b3f7d; }
 
@@ -780,23 +714,4 @@
   .article__body table.overview--l1 > * > tr > :nth-child(n),
   .article__body table.overview--l1-route > * > tr > :nth-child(n),
   .article__body table.overview--l1-jan > * > tr > :nth-child(n) { width: 100%; }
-}
-
-/* 부록 사실 검증표 — 좁은 화면에서도 카드로 쪼개지 않고 표 그대로 .tablewrap 안에서 가로로 넘겨 본다 */
-@media (max-width: 640px) {
-  .article__body table.overview--fact { display: table; min-width: 680px; table-layout: fixed; }
-  .article__body table.overview--fact thead { display: table-header-group; }
-  .article__body table.overview--fact tbody { display: table-row-group; }
-  .article__body table.overview--fact tr,
-  .article__body table.overview--fact tbody tr { display: table-row; padding: 0; border-top: 0; }
-  .article__body table.overview--fact th,
-  .article__body table.overview--fact td,
-  .article__body table.overview--fact tbody td:nth-child(n) { display: table-cell; width: auto; padding: 9px 8px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
-  .article__body table.overview--fact thead th { display: table-cell; }
-  .article__body table.overview--fact tbody td:first-child { padding-left: 8px; }
-  .article__body table.overview--fact tbody tr:last-child td { border-bottom: 0; }
-  .article__body table.overview--fact > * > tr > :nth-child(1) { width: 34px; text-align: center; }
-  .article__body table.overview--fact > * > tr > :nth-child(2) { width: 108px; }
-  .article__body table.overview--fact > * > tr > :nth-child(3) { width: auto; }
-  .article__body table.overview--fact > * > tr > :nth-child(4) { width: 186px; }
 }

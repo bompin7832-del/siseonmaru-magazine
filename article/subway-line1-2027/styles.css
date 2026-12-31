@@ -12,10 +12,10 @@
   --paper-2: #f7f8fa;   /* 섹션 띠·카드 바탕 */
   --paper-3: #eff1f5;   /* 살짝 더 진한 회색 */
   /* 먹색 — 2026. 12. 18. 가독성 개선: 연한 회색을 걷어내고 짙게 */
-  --ink: #0a0b0d;
-  --ink-2: #1e2228;
-  --ink-3: #3f454f;
-  --ink-4: #5f6672;
+  --ink: #12100e;
+  --ink-2: #1b1714;
+  --ink-3: #3e3630;
+  --ink-4: #4b413a;
   --line: #e6e9ee;
   --line-soft: #eff1f5;
 
@@ -136,7 +136,7 @@ ul, ol { padding: 0; list-style: none; }
   font-family: inherit; font-size: .95rem; letter-spacing: -.01em; color: var(--ink);
 }
 .search__input:focus { outline: none; }
-.search__input::placeholder { color: #6a7078; letter-spacing: -.01em; }
+.search__input::placeholder { color: #5a5550; letter-spacing: -.01em; }
 .search__input::-webkit-search-cancel-button,
 .search__input::-webkit-search-decoration { -webkit-appearance: none; appearance: none; }
 .search__clear {
@@ -534,6 +534,98 @@ ul, ol { padding: 0; list-style: none; }
   display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
 }
 .blocksrc { margin-top: clamp(14px, 1.8vw, 20px); font-size: .72rem; line-height: 1.7; color: var(--ink-4); }
+.blocksrc a { text-decoration: underline; text-underline-offset: 2px; }
+.blocksrc a:hover { color: var(--accent-ink); }
+
+/* 2027년 1월 문화달력 CTA — 12월 공연 캘린더 포스터 자리 (2026-12-31) */
+.posterhead__title a { transition: color .18s; }
+.posterhead__title a:hover { color: var(--accent-ink); }
+.calcta {
+  display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr);
+  gap: clamp(16px, 2.4vw, 28px); align-items: center;
+  padding: clamp(12px, 1.6vw, 18px);
+  border: 1px solid var(--line); border-radius: var(--r-xl);
+  background: linear-gradient(160deg, #fdf9f3 0%, #f6efe6 100%);
+}
+.calcta__fig { margin: 0; min-width: 0; }
+/* 2027.01 미니 달력 — 표지 카드(cover-2027-01.png) 중복 노출을 걷어내고 순수 HTML/CSS 달력 그래픽으로 (2026-12-31)
+   2027년 1월 1일은 금요일, 31일은 일요일 — 일요일 시작 7열, 1/1·1/8·1/23 버건디 점 포인트 */
+.minical {
+  --minical-burgundy: #9a2d24;
+  position: relative; display: flex; flex-direction: column; gap: 8px;
+  padding: clamp(14px, 1.9vw, 22px) clamp(14px, 2vw, 24px) clamp(12px, 1.5vw, 16px);
+  background:
+    radial-gradient(120% 90% at 100% 0%, rgba(224, 85, 63, .06) 0%, rgba(224, 85, 63, 0) 58%),
+    linear-gradient(160deg, #f7f2e9 0%, #ede6d8 100%);
+  border: 1px solid #e0d5c2; border-radius: var(--r-md);
+  box-shadow: 0 14px 30px -20px rgba(17, 19, 23, .45);
+  color: var(--ink-2); text-decoration: none;
+  transition: border-color .22s var(--ease), box-shadow .22s var(--ease), transform .22s var(--ease);
+}
+.minical::before {
+  content: ""; position: absolute; inset: 5px; pointer-events: none;
+  border: 1px solid rgba(120, 95, 70, .16); border-radius: calc(var(--r-md) - 5px);
+}
+.minical:hover {
+  border-color: #d4a999; transform: translateY(-1px);
+  box-shadow: 0 18px 34px -20px rgba(154, 45, 36, .38);
+}
+.minical__head {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 8px 10px; flex-wrap: wrap;
+  padding-bottom: 8px; border-bottom: 1px solid rgba(90, 70, 50, .2);
+}
+.minical__kicker { min-width: 0; font-size: .7rem; font-weight: 700; line-height: 1.45; letter-spacing: .01em; color: #4e4136; word-break: keep-all; }
+.minical__sep { color: var(--minical-burgundy); }
+.minical__month {
+  font-family: "Noto Serif KR", "Nanum Myeongjo", Georgia, serif;
+  font-size: clamp(1.25rem, 1rem + .8vw, 1.55rem); font-weight: 700; line-height: 1;
+  letter-spacing: .01em; color: var(--minical-burgundy); white-space: nowrap;
+}
+.minical__dow {
+  display: grid; grid-template-columns: repeat(7, minmax(0, 1fr));
+  text-align: center; font-size: .66rem; font-weight: 700; letter-spacing: .02em; color: var(--ink-4);
+}
+.minical__dow span { line-height: 1.4; }
+.minical__dow--sun { color: var(--minical-burgundy); }
+.minical__dow--sat { color: #3d5270; }
+.minical__grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); row-gap: 1px; }
+.minical__day {
+  position: relative; display: flex; align-items: center; justify-content: center;
+  height: clamp(29px, 2.7vw, 34px);
+  font-size: clamp(.82rem, .76rem + .22vw, .92rem); font-weight: 600;
+  font-variant-numeric: tabular-nums; letter-spacing: -.01em; color: var(--ink-2);
+}
+.minical__day--mark { padding-bottom: 5px; font-weight: 800; color: #5e2520; }
+.minical__day--mark::after {
+  content: ""; position: absolute; left: 50%; bottom: 2px; width: 5px; height: 5px; margin-left: -2.5px;
+  border-radius: 50%; background: var(--minical-burgundy);
+}
+.minical__foot {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 3px 10px;
+  padding-top: 8px; border-top: 1px solid rgba(90, 70, 50, .18);
+  font-size: .68rem; line-height: 1.5; color: #4e4136; letter-spacing: .005em;
+}
+.minical__legend { display: inline-flex; align-items: center; gap: 6px; }
+.minical__legend::before { content: ""; flex: 0 0 auto; width: 5px; height: 5px; border-radius: 50%; background: var(--minical-burgundy); }
+.minical__range { color: #5e5044; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.calcta__text { min-width: 0; }
+.calcta__lead { font-size: .95rem; font-weight: 700; line-height: 1.6; letter-spacing: -.03em; color: var(--ink); word-break: keep-all; }
+.calcta__lead strong { color: var(--accent-ink); font-weight: 800; }
+.calcta__desc { margin-top: 7px; font-size: .85rem; line-height: 1.78; color: var(--ink-2); word-break: keep-all; }
+.calcta__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: 14px; }
+.calcta__btn {
+  display: inline-flex; align-items: center; gap: 6px; min-height: 42px; padding: 0 18px;
+  border-radius: 999px; background: var(--accent); color: #fff;
+  font-size: .84rem; font-weight: 700; letter-spacing: -.01em;
+  transition: background .18s var(--ease), transform .18s var(--ease), box-shadow .18s var(--ease);
+}
+.calcta__btn:hover { background: var(--accent-ink); transform: translateY(-1px); box-shadow: 0 10px 20px -12px rgba(224, 85, 63, .75); }
+@media (max-width: 860px) {
+  .calcta { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .minical, .minical:hover { transform: none; transition: none; }
+}
 
 /* 여행 특집 — 와이드 카드 (3편이면 3단, 좁아지면 자동으로 줄어듦) */
 .block__body--travel { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: clamp(20px, 2.8vw, 34px); }
@@ -861,7 +953,7 @@ mark.hit { background: #ffe1b8; color: var(--ink); border-radius: 3px; padding: 
   aspect-ratio: auto; object-fit: contain;
   margin-inline: auto; padding: 8px; border: 1px solid var(--hair); background: var(--paper-2);
 }
-.article__cat { margin-bottom: 14px; font-size: .69rem; letter-spacing: .18em; color: var(--accent); }
+.article__cat { margin-bottom: 14px; font-size: .69rem; letter-spacing: .18em; color: var(--accent-ink); }
 .article__title {
   font-family: var(--display); font-weight: 800; letter-spacing: -.035em;
   font-size: calc(clamp(1.7rem, 1.2rem + 2.15vw, 2.55rem) * var(--reader-fs)); line-height: 1.38;
@@ -887,7 +979,7 @@ mark.hit { background: #ffe1b8; color: var(--ink); border-radius: 3px; padding: 
   font-family: var(--read); font-size: calc(.9rem * var(--reader-fs));
   line-height: 1.78; color: var(--ink-2); word-break: keep-all;
 }
-.summary__list li::before { content: "—"; position: absolute; left: 0; top: 0; color: var(--accent); }
+.summary__list li::before { content: "—"; position: absolute; left: 0; top: 0; color: var(--accent-ink); }
 
 .article__body {
   margin-top: 26px;
@@ -1154,7 +1246,7 @@ mark.hit { background: #ffe1b8; color: var(--ink); border-radius: 3px; padding: 
   background: var(--paper-2);
 }
 .feedback__kicker {
-  font-size: .66rem; font-weight: 700; letter-spacing: .2em; color: var(--accent);
+  font-size: .66rem; font-weight: 700; letter-spacing: .2em; color: var(--accent-ink);
 }
 .feedback__title {
   margin-top: 7px; font-family: var(--display); font-weight: 700;
@@ -1179,7 +1271,7 @@ mark.hit { background: #ffe1b8; color: var(--ink); border-radius: 3px; padding: 
   border: 1px solid var(--line); background: var(--paper-2);
 }
 .mapcta__text { min-width: 0; }
-.mapcta__kicker { font-size: .63rem; font-weight: 700; letter-spacing: .2em; color: var(--accent); }
+.mapcta__kicker { font-size: .63rem; font-weight: 700; letter-spacing: .2em; color: var(--accent-ink); }
 .mapcta__title {
   margin-top: 5px; font-family: var(--display); font-weight: 700;
   font-size: .99rem; line-height: 1.45; letter-spacing: -.01em;
@@ -1208,7 +1300,7 @@ mark.hit { background: #ffe1b8; color: var(--ink); border-radius: 3px; padding: 
 .sheet__body a:hover { border-bottom-color: var(--accent-ink); }
 .spec { display: grid; gap: 0; margin: 20px 0 0; }
 .spec > div { display: grid; grid-template-columns: 88px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid var(--hair); }
-.spec dt { font-size: .77rem; letter-spacing: .06em; color: var(--accent); font-weight: 600; padding-top: 2px; }
+.spec dt { font-size: .77rem; letter-spacing: .06em; color: var(--accent-ink); font-weight: 600; padding-top: 2px; }
 .spec dd { font-size: .87rem; line-height: 1.8; color: var(--ink-2); }
 .sheet__foot { margin-top: 22px; font-size: .75rem; color: var(--ink-3); letter-spacing: .04em; }
 
@@ -1459,7 +1551,7 @@ mark.hl {
 }
 .summary__kicker { color: var(--accent-ink); letter-spacing: .06em; }
 .summary__list { gap: 12px; }
-.summary__list li::before { color: var(--accent); content: "·"; font-weight: 700; left: 2px; }
+.summary__list li::before { color: var(--accent-ink); content: "·"; font-weight: 700; left: 2px; }
 .summary__list li { padding-left: 14px; line-height: 1.92; }
 
 .article__body { color: var(--ink-2); }
@@ -1934,7 +2026,7 @@ mark.hl {
 .toc__link { display: grid; grid-template-columns: 15px minmax(0, 1fr); gap: 3px; padding: 5px 0; font-size: .81rem; line-height: 1.5; color: var(--ink-2); word-break: keep-all; }
 .toc__link:hover { color: var(--accent-ink); }
 .toc__link:hover .toc__t { text-decoration: underline; text-underline-offset: 2px; }
-.toc__n { font-size: .68rem; font-weight: 800; color: var(--accent); line-height: 1.85; }
+.toc__n { font-size: .68rem; font-weight: 800; color: var(--accent-ink); line-height: 1.85; }
 .toc__sub { font-size: .68rem; font-weight: 600; color: var(--ink-4); white-space: nowrap; }
 .toc__t { min-width: 0; }
 .toc__soon { display: grid; grid-template-columns: 15px minmax(0, 1fr); gap: 3px; padding: 5px 0; font-size: .81rem; line-height: 1.5; color: var(--ink-3); word-break: keep-all; }
@@ -1969,7 +2061,7 @@ mark.hl {
 .secindex__item + .secindex__item { border-top: 1px solid var(--line-soft); }
 .secindex__link { display: grid; grid-template-columns: 22px minmax(0, 1fr) auto; gap: 10px 14px; align-items: start; padding: 13px 0; }
 .secindex__link:hover .secindex__title { color: var(--accent-ink); }
-.secindex__n { font-size: .74rem; font-weight: 800; color: var(--accent); line-height: 1.75; }
+.secindex__n { font-size: .74rem; font-weight: 800; color: var(--accent-ink); line-height: 1.75; }
 .secindex__body { display: grid; gap: 4px; }
 .secindex__title { font-size: .99rem; font-weight: 700; letter-spacing: -.02em; line-height: 1.5; word-break: keep-all; }
 .secindex__dek {
@@ -2005,7 +2097,7 @@ mark.hl {
 }
 .arttoc__list--two > .arttoc__item:nth-last-child(-n+2) { border-bottom: 0; }
 .arttoc__item:hover { color: var(--accent-ink); }
-.arttoc__num { font-size: .7rem; font-weight: 800; letter-spacing: 0; color: var(--accent); line-height: 1.85; }
+.arttoc__num { font-size: .7rem; font-weight: 800; letter-spacing: 0; color: var(--accent-ink); line-height: 1.85; }
 .arttoc__sub { font-size: .76em; font-weight: 600; color: var(--ink-4); }
 
 /* ---------- 좁은 화면 ---------- */
@@ -2027,20 +2119,22 @@ mark.hl {
   .arttoc__list--two > .arttoc__item:last-child { border-bottom: 0; }
 }
 
-/* ---------- 1면 하단 광고 자리 — 공간21 프로덕션 ---------- */
+/* ---------- 1면 하단 자사 소개 자리 — 공간21 프로덕션 ---------- */
 .block--ad { padding-top: 0; }
 .adslot {
   border: 1px solid #d9dfe7; border-radius: var(--r-lg);
   background: linear-gradient(180deg, #fcfdff 0%, #f2f5f9 100%);
   padding: clamp(15px, 2vw, 20px) clamp(16px, 2.4vw, 26px) clamp(13px, 1.8vw, 16px);
 }
-.adslot__label { display: flex; align-items: center; gap: 8px; padding-bottom: 10px; border-bottom: 1px dashed #cfd6e0; }
+.adslot__label { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 10px; padding-bottom: 11px; border-bottom: 1px dashed #cfd6e0; }
 .adslot__tag {
-  padding: 2px 7px 3px; border-radius: 4px; background: #e6ebf2; color: #4c5666;
-  font-size: .62rem; font-weight: 800; letter-spacing: .14em;
+  display: inline-flex; align-items: center; padding: 5px 13px 6px; border-radius: 999px;
+  background: #8E2430; color: #fff; border: 1px solid #8E2430;
+  font-size: .82rem; font-weight: 700; letter-spacing: .02em; line-height: 1.35;
+  white-space: nowrap; box-shadow: 0 4px 10px -6px rgba(142, 36, 48, .55);
 }
-.adslot__labeltext { font-size: .7rem; font-weight: 700; letter-spacing: .04em; color: #5d6775; }
-.adslot__labelnote { margin-left: auto; font-size: .68rem; color: #8a93a1; }
+.adslot__labeltext { font-size: .86rem; font-weight: 700; letter-spacing: .01em; color: #1e2228; }
+.adslot__labelnote { margin-left: auto; font-size: .68rem; color: #565e6b; }
 .adslot__body {
   display: grid; grid-template-columns: minmax(0, 1fr) 190px;
   gap: clamp(14px, 2vw, 28px); align-items: stretch; padding-top: 15px;
@@ -2072,7 +2166,7 @@ mark.hl {
 }
 .adslot__mark { font-size: 1.9rem; font-weight: 800; letter-spacing: .06em; line-height: 1; color: #fff; }
 .adslot__paneltext { font-size: .58rem; font-weight: 700; letter-spacing: .18em; color: rgba(255, 255, 255, .6); line-height: 1.6; }
-.adslot__note { margin-top: 12px; font-size: .69rem; line-height: 1.6; color: #7c8593; }
+.adslot__note { margin-top: 12px; font-size: .69rem; line-height: 1.6; color: #565e6b; }
 
 @media (max-width: 720px) {
   .adslot__body { grid-template-columns: 1fr; }
@@ -2285,6 +2379,46 @@ mark.hl {
   color: var(--ink-3);
 }
 
+/* ---------- 2026-12-31 소개 릴스 — 전통연희단 잔치마당 서광일 대표 인터뷰 (9:16 세로형 · 23초) ---------- */
+.article__body .figure--video {
+  clear: both;
+  margin: 1.9em auto 1.8em;
+  max-width: 380px;
+  width: 100%;
+}
+.article__body .figure--video video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 9 / 16;
+  border-radius: 14px;
+  background: #111;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, .12);
+  object-fit: cover;
+}
+.article__body .figure--video figcaption {
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid var(--line);
+  text-align: center;
+  font-family: var(--sans);
+  font-size: .78rem;
+  line-height: 1.65;
+  color: var(--ink-2);
+  letter-spacing: -.005em;
+  word-break: keep-all;
+}
+.article__body .figure--video figcaption .credit {
+  display: block;
+  margin-top: 2px;
+  font-size: .72rem;
+  letter-spacing: .02em;
+  color: var(--ink-3);
+}
+@media (max-width: 480px) {
+  .article__body .figure--video { max-width: min(360px, 100%); margin: 1.5em auto; }
+}
+
 /* ---------- 2026-12-24 창간 취지 — 1면 첫 자리 (창간사 · 창간 영상) ---------- */
 .launch { padding: clamp(18px, 2.4vw, 30px) 0 clamp(6px, 1vw, 12px); }
 .launch__card {
@@ -2361,6 +2495,124 @@ mark.hl {
   .launch__card { border-radius: var(--r-lg); }
   .launch__text p { line-height: 1.94; }
   .launch__title { letter-spacing: -.03em; }
+}
+/* 2027-01-01 창간사 별도 페이지 분리 — 1면에는 제목과 링크만 */
+.launch__strip {
+  position: relative; overflow: hidden;
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 14px 24px;
+  padding: clamp(18px, 2.2vw, 28px) clamp(18px, 2.6vw, 34px);
+  border-radius: var(--r-lg);
+  background: linear-gradient(180deg, #fdf8f0 0%, #fbf3e8 100%);
+  border: 1px solid #eadfce;
+  box-shadow: var(--shadow-sm);
+}
+.launch__strip::before {
+  content: ""; position: absolute; left: 0; right: 0; top: 0; height: 4px;
+  background: linear-gradient(90deg, var(--accent) 0 72px, var(--ink) 72px 100%);
+}
+.launch__striptext { min-width: 0; }
+.launch__striptitle {
+  margin: 8px 0 0;
+  font-family: "Noto Serif KR", "Noto Serif CJK KR", "Nanum Myeongjo", "AppleMyungjo", var(--sans);
+  font-weight: 700; letter-spacing: -.03em; line-height: 1.3;
+  font-size: clamp(1.18rem, .96rem + 1.1vw, 1.66rem);
+  color: var(--ink); word-break: keep-all;
+}
+.launch__stripdek {
+  margin: 8px 0 0;
+  font-family: "Noto Serif KR", "Noto Serif CJK KR", "Nanum Myeongjo", "AppleMyungjo", var(--sans);
+  font-size: clamp(.86rem, .82rem + .22vw, .96rem); line-height: 1.65; color: var(--ink-2);
+  letter-spacing: -.01em; word-break: keep-all;
+}
+.launch__stripbtn { flex: 0 0 auto; white-space: nowrap; }
+@media (max-width: 640px) {
+  .launch__stripbtn { width: 100%; }
+}
+
+/* ---------- 2027-01-01 새해 신년사 — 1면 (한지 · 먹 · 버건디) ---------- */
+.newyear { padding: clamp(18px, 2.4vw, 30px) 0 0; }
+.newyear__card {
+  position: relative; overflow: hidden;
+  padding: clamp(24px, 3.2vw, 46px) clamp(18px, 3.2vw, 46px) clamp(22px, 3vw, 40px);
+  border-radius: var(--r-xl);
+  background: linear-gradient(180deg, #faf7f2 0%, #f6f1e8 100%);
+  border: 1px solid #e6ddd0;
+  box-shadow: var(--shadow-sm);
+}
+.newyear__card::before {
+  content: ""; position: absolute; left: 0; right: 0; top: 0; height: 5px;
+  background: linear-gradient(90deg, #b33a2e 0 72px, #1e1c1a 72px 100%);
+}
+.newyear__head { text-align: center; padding-bottom: clamp(14px, 1.8vw, 20px); border-bottom: 1px solid #ddd2c1; }
+.newyear__kicker {
+  margin: 0; font-size: .78rem; font-weight: 800; letter-spacing: .16em; color: #b33a2e;
+}
+.newyear__kicker .sep { color: #a89983; margin: 0 .45em; font-weight: 600; }
+.newyear__title {
+  margin: clamp(8px, 1.2vw, 14px) 0 0;
+  font-family: "Noto Serif KR", "Noto Serif CJK KR", "Nanum Myeongjo", "AppleMyungjo", var(--sans);
+  font-weight: 700; letter-spacing: -.03em; line-height: 1.24;
+  font-size: clamp(1.9rem, 1.3rem + 2.3vw, 2.9rem);
+  color: #1e1c1a; word-break: keep-all;
+}
+.newyear__dek {
+  margin: clamp(8px, 1vw, 12px) 0 0;
+  font-family: "Noto Serif KR", "Noto Serif CJK KR", "Nanum Myeongjo", "AppleMyungjo", var(--sans);
+  font-size: clamp(.92rem, .84rem + .35vw, 1.04rem); line-height: 1.7; color: #3e342d;
+  letter-spacing: -.01em; word-break: keep-all;
+}
+.newyear__main {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(220px, 290px);
+  gap: clamp(22px, 3.4vw, 48px); align-items: start;
+  padding-top: clamp(18px, 2.4vw, 30px);
+}
+.newyear__body { min-width: 0; margin: 0; padding-top: 0; }
+.newyear__video { margin: 0; position: sticky; top: 16px; }
+.newyear__video video {
+  display: block; width: 100%; height: auto; aspect-ratio: 9 / 16;
+  border-radius: 18px; background: #17110c;
+  box-shadow: 0 26px 54px -28px rgba(61, 38, 15, .65);
+  object-fit: cover;
+}
+.newyear__video figcaption {
+  margin-top: 10px; font-size: .77rem; line-height: 1.65; color: var(--ink-3);
+  letter-spacing: -.005em; word-break: keep-all;
+}
+.newyear__video figcaption strong { color: var(--ink-2); font-weight: 700; }
+@media (max-width: 860px) {
+  .newyear__main { grid-template-columns: minmax(0, 1fr); }
+  .newyear__video { position: static; width: min(100%, 300px); margin: 0 auto; }
+}
+.newyear__body p {
+  margin: 0 0 1.05em;
+  font-family: "Noto Serif KR", "Noto Serif CJK KR", "Nanum Myeongjo", "AppleMyungjo", var(--sans);
+  font-size: clamp(.98rem, .93rem + .22vw, 1.08rem); line-height: 2.02;
+  color: #1d1815; letter-spacing: -.012em; word-break: keep-all;
+}
+/* 2027-01-01 피드백: 시 구절은 품격 있는 인용구 박스로 — 미색 바탕 · 왼쪽 버건디 선 · 둥근 따옴표 */
+.newyear__body .newyear__quote {
+  margin: 1.35em 0 1.4em;
+  padding: clamp(16px, 2vw, 24px) clamp(18px, 2.4vw, 30px) clamp(16px, 2vw, 24px) clamp(20px, 2.7vw, 32px);
+  border-left: 3px solid #9e2f26;
+  border-radius: 4px 14px 14px 4px;
+  background: #f4ece0;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .6);
+  font-family: "Noto Serif KR", "Noto Serif CJK KR", "Nanum Myeongjo", "AppleMyungjo", var(--sans);
+  font-size: clamp(1.02rem, .95rem + .3vw, 1.16rem);
+  font-weight: 600; line-height: 1.8; letter-spacing: -.008em;
+  color: #1d1815; text-align: left; word-break: keep-all;
+}
+.newyear__body .newyear__quote .q-line { display: block; }
+.newyear__body .sign {
+  margin: 1.4em 0 0; text-align: right; font-size: .95rem; line-height: 1.6;
+  color: #3e342d; letter-spacing: .01em;
+}
+.newyear__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin-top: clamp(16px, 2vw, 24px); }
+@media (max-width: 640px) {
+  .newyear__card { border-radius: var(--r-lg); }
+  .newyear__body p { line-height: 1.94; }
+  .newyear__title { letter-spacing: -.03em; }
 }
 
 /* ---------- 2026-12-24 국립발레단 〈호두까기인형〉 공식 포스터 (기사 안, 세로형) ---------- */
@@ -2667,4 +2919,1221 @@ mark.hl {
   .article__body .tablewrap--stack table.overview tbody td:last-child { white-space: normal; }
   .article__body .tablewrap--stack table.overview tbody tr:last-child { border-bottom: 1px solid var(--line); }
   .article__body .tablewrap--stack table.overview tbody tr:last-child td { border-bottom: 0; }
+}
+
+
+/* =========================================================
+   2026-12-31 · 12~36개월 아기 동반 서울 실내 문화공간 특집 「돌에서 세 돌까지」
+   — 미리보기(review-toddler-culture-202701) 전용 스타일 중 정식 지면에 쓰는 것을 옮김
+   ========================================================= */
+/* ---------- 기사 머리 정보 상자 ---------- */
+.article__body .spec--source { margin: 0 0 1.6em; }
+.article__body .spec--source .spec__row { grid-template-columns: 96px minmax(0, 1fr); }
+.article__body .spec--source .spec__key { white-space: nowrap; }
+
+/* ---------- 목차 ---------- */
+.pv-toc {
+  margin: 22px 0 0; padding: 14px 18px 15px;
+  border: 1px solid var(--line); border-radius: var(--r-md);
+  background: var(--paper-2);
+  font-family: var(--sans);
+}
+.pv-toc__title { font-size: .69rem; font-weight: 800; letter-spacing: .14em; color: var(--accent-ink); margin-bottom: 8px; }
+.pv-toc ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.pv-toc a {
+  display: inline-flex; align-items: baseline; gap: 8px;
+  font-size: .86rem; line-height: 1.6; color: var(--ink-2);
+}
+.pv-toc a:hover { color: var(--accent-ink); text-decoration: underline; text-underline-offset: 3px; }
+.pv-toc__no { flex: 0 0 auto; min-width: 1.35em; color: var(--ink-4); font-size: .76rem; font-weight: 700; }
+
+/* ---------- 본문 ---------- */
+.article__body .lede {
+  font-size: calc(1.06rem * var(--reader-fs));
+  line-height: 1.95; color: var(--ink); font-weight: 500;
+}
+.article__body h2 {
+  font-family: var(--display); font-weight: 800;
+  font-size: calc(1.3rem * var(--reader-fs)); line-height: 1.45;
+  letter-spacing: -.03em; color: var(--ink); word-break: keep-all;
+  margin: 2.6em 0 .9em; padding-top: 18px;
+  border-top: 2px solid var(--ink);
+  scroll-margin-top: 16px;
+}
+.article__body h2:first-child { margin-top: 0; }
+.article__body h3 { scroll-margin-top: 16px; }
+.article__body p strong { font-weight: 700; color: var(--ink); }
+.article__body a { color: var(--accent-ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; word-break: break-all; }
+
+/* 한눈에 보기 표 — 3열 */
+.article__body table.overview--newyear { min-width: 620px; }
+.article__body table.overview--newyear thead th { white-space: normal; }
+.article__body table.overview--newyear > * > tr > :nth-child(1) { width: 15%; }
+.article__body table.overview--newyear > * > tr > :nth-child(2),
+.article__body table.overview--newyear > * > tr > :nth-child(3) { width: 42.5%; }
+
+/* 한 줄 요약 상자 */
+.article__body .pv-summary {
+  margin: -.4em 0 1.8em; padding: 14px 17px 15px;
+  background: var(--accent-soft); border-left: 3px solid var(--accent);
+  border-radius: 0 var(--r-sm) var(--r-sm) 0;
+  font-family: var(--sans); font-size: .9rem; line-height: 1.8; color: var(--ink-2);
+}
+.article__body .pv-summary strong { color: var(--accent-ink); }
+
+/* 사진 — 원본 비율 그대로(자르지 않음) */
+.article__body .figure--inline { margin: 1.9em 0 1.7em; }
+.article__body .figure--inline img {
+  width: 100%; height: auto; aspect-ratio: auto; object-fit: contain;
+  border-radius: 14px; border: 1px solid var(--line-soft); background: var(--paper-2);
+}
+.article__body .figure--inline .figure__img--portrait { max-width: min(100%, 520px); margin-inline: auto; display: block; }
+.article__body .figure--pair .figure__pair img {
+  aspect-ratio: auto; height: auto; object-fit: contain;
+  border-radius: 12px; border: 1px solid var(--line-soft); background: var(--paper-2);
+}
+.article__body .figure .credit { color: var(--ink-4); }
+.article__body .figure .credit-note { display: block; margin-top: 2px; color: var(--ink-4); font-size: .71rem; }
+
+/* 표지 카드 (2026-12-31 추가) — 1200×630 순수 타이포 표지, 상단 대표 이미지 */
+.article__head .pv-cover { margin: 22px 0 0; }
+.article__head .pv-cover img {
+  display: block; width: 100%; height: auto; aspect-ratio: 1200 / 630;
+  border-radius: 14px; border: 1px solid var(--line); background: #F7F3EC;
+  box-shadow: var(--shadow-sm);
+}
+.article__head .pv-cover figcaption {
+  margin-top: 9px; font-family: var(--sans); font-size: .76rem; line-height: 1.6;
+  color: var(--ink-4); text-align: left; word-break: keep-all;
+}
+@media (max-width: 640px) {
+  .article__head .pv-cover { margin-top: 18px; }
+  .article__head .pv-cover img { border-radius: 12px; }
+  .article__head .pv-cover figcaption { margin-top: 7px; font-size: .72rem; }
+}
+
+
+/* =========================================================
+   2026-12-23 · 신년특집 표 3종
+   날짜별 개관·휴관 / 코스 1 시간·요금·예약 / 국립중앙박물관 공간별 이용
+   ========================================================= */
+.article__body table.overview--ny { table-layout: fixed; width: 100%; min-width: 0; font-size: .82rem; }
+.article__body table.overview--ny thead th { white-space: normal; }
+.article__body table.overview--ny td { line-height: 1.62; overflow-wrap: anywhere; }
+.article__body table.overview--ny tbody th { font-size: .83rem; line-height: 1.5; }
+
+/* 날짜별 개관·휴관 표 — 장소 / 1월 1일 / 월요일 / 비고·기준 */
+.article__body table.overview--ny-dates > * > tr > :nth-child(1) { width: 19%; }
+.article__body table.overview--ny-dates > * > tr > :nth-child(2) { width: 15%; }
+.article__body table.overview--ny-dates > * > tr > :nth-child(3) { width: 19%; }
+.article__body table.overview--ny-dates > * > tr > :nth-child(4) { width: 47%; }
+
+/* 코스 1 요약 표 — 장소 / 운영시간 / 요금·무료 대상 / 예약·놓치기 쉬운 점 */
+.article__body table.overview--ny-course1 > * > tr > :nth-child(1) { width: 16%; }
+.article__body table.overview--ny-course1 > * > tr > :nth-child(2) { width: 23%; }
+.article__body table.overview--ny-course1 > * > tr > :nth-child(3) { width: 25%; }
+.article__body table.overview--ny-course1 > * > tr > :nth-child(4) { width: 36%; }
+
+/* 국립중앙박물관 공간별 표 — 공간 / 운영시간·회차 / 요금 / 예약·휴실 주의 */
+.article__body table.overview--ny-nmk > * > tr > :nth-child(1) { width: 16%; }
+.article__body table.overview--ny-nmk > * > tr > :nth-child(2) { width: 30%; }
+.article__body table.overview--ny-nmk > * > tr > :nth-child(3) { width: 11%; }
+.article__body table.overview--ny-nmk > * > tr > :nth-child(4) { width: 43%; }
+
+/* 개관·휴관 상태 꼬리표 */
+.ny-state {
+  display: inline-block; padding: 1px 8px 2px; border-radius: 999px;
+  font-size: .72rem; font-weight: 800; letter-spacing: .01em; line-height: 1.55; white-space: nowrap;
+}
+.ny-state--open { background: #e6f3ec; color: #1c664a; }
+.ny-state--closed { background: var(--accent-soft); color: var(--accent-ink); }
+.ny-state--soon { background: #fbf1dc; color: #7c5310; }
+
+/* 표 아래 기준·확인 안내 */
+.article__body .ny-tblnote {
+  margin: -.9em 0 1.9em; font-family: var(--sans); font-size: .75rem; line-height: 1.65;
+  color: var(--ink-4); word-break: keep-all;
+}
+
+/* 좁은 화면 — 장소마다 카드 한 장으로 펼쳐 읽는다 */
+@media (max-width: 640px) {
+  .article__body .tablewrap--ny { overflow: visible; border: 0; border-radius: 0; margin-bottom: 1.2em; }
+  .article__body table.overview--ny { display: block; width: 100%; min-width: 0; table-layout: auto; }
+  .article__body table.overview--ny > * > tr > :nth-child(n) { width: 100%; }
+  .article__body table.overview--ny caption { display: block; width: 100%; max-width: 100%; padding: 0 2px 10px; white-space: normal; }
+  .article__body table.overview--ny tbody { display: block; width: 100%; }
+  .article__body table.overview--ny tbody tr {
+    display: block; margin: 0 0 10px; padding: 13px 14px 10px;
+    background: var(--paper-2); border: 1px solid var(--line); border-radius: 14px;
+  }
+  .article__body table.overview--ny tbody th {
+    display: block; width: 100%; margin: 0 0 2px; padding: 0 0 8px;
+    border-bottom: 1px solid var(--line); font-size: .95rem; line-height: 1.5;
+  }
+  .article__body table.overview--ny tbody td,
+  .article__body table.overview--ny tbody td:nth-child(n) {
+    display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 4px 10px;
+    width: 100%; padding: 7px 0 0; border: 0; text-align: left;
+    font-size: .86rem; line-height: 1.6;
+  }
+  .article__body table.overview--ny tbody td[data-label]:not(:first-child) { padding-left: 0; text-align: left; }
+  .article__body table.overview--ny td > .ny-state { justify-self: start; }
+  .article__body table.overview--ny tbody td[data-label]:not(:first-child)::before {
+    content: attr(data-label); float: none; width: auto; margin: 0; padding: 0;
+    display: block; text-align: left; line-height: 1.65; font-size: .73rem; font-weight: 700;
+    letter-spacing: .01em; color: var(--ink-3);
+  }
+  .article__body table.overview--ny tbody tr:last-child { border-bottom: 1px solid var(--line); }
+  .article__body .ny-tblnote { margin: -.3em 2px 1.9em; }
+}
+
+
+/* 좁은 화면 카드 안의 값은 한 덩어리로 둔다 */
+.article__body table.overview--ny td > .c2027-v { display: block; min-width: 0; }
+
+/* 본문 표 첫 칸(th)은 줄바꿈을 살리고 */
+.article__body table.overview--ny tbody th { font-size: .84rem; line-height: 1.5; word-break: keep-all; }
+.article__body table.overview--ny td { word-break: keep-all; }
+
+/* 공연별 해설 아래 공식 페이지 안내 줄 */
+.article__body .pv-src {
+  margin: -.75em 0 1.9em; padding: 0 0 0 10px;
+  border-left: 2px solid var(--line);
+  font-family: var(--sans); font-size: .78rem; line-height: 1.7; color: var(--ink-4);
+  word-break: keep-all;
+}
+.article__body .pv-src a { color: var(--accent-ink); text-decoration: none; word-break: break-all; }
+.article__body .pv-src a:hover { text-decoration: underline; }
+
+@media (max-width: 640px) {
+  .article__body .pv-src { margin-top: -.5em; }
+  .article__body table.overview--ny tbody td { word-break: normal; }
+}
+
+/* =========================================================
+   2026-12-31 · 12~36개월 아기 동반 서울 실내 문화공간 특집 미리보기 전용
+   표지 카드와 같은 한지·아이보리(#FAF7F2) + 먹색(#1E1C1A) + 버건디(#B33A2E)
+   ========================================================= */
+:root {
+  --tg-paper: #FAF7F2;
+  --tg-paper-2: #F2ECE1;
+  --tg-ink: #1E1C1A;
+  --tg-ink-2: #3E342D;
+  --tg-ink-3: #5A5046;
+  --tg-line: #DDD5C7;
+  --tg-red: #B33A2E;
+  --tg-red-soft: #F8E7E2;
+  --tg-green: #3A6B4F;
+  --tg-green-soft: #E6F0E9;
+  --tg-blue: #2F4F7F;
+  --tg-blue-soft: #E7ECF4;
+}
+
+/* 기사 머리 대표 표지 카드 (타이포 카드 1200×630) */
+.article__head .pv-cover { margin: 22px 0 0; }
+.article__head .pv-cover img {
+  display: block; width: 100%; height: auto; aspect-ratio: 1200 / 630;
+  border-radius: 14px; border: 1px solid var(--line); background: var(--tg-paper);
+  box-shadow: var(--shadow-sm);
+}
+.article__head .pv-cover figcaption {
+  margin-top: 9px; font-family: var(--sans); font-size: .76rem; line-height: 1.6;
+  color: var(--ink-4); text-align: left; word-break: keep-all;
+}
+@media (max-width: 640px) {
+  .article__head .pv-cover { margin-top: 18px; }
+  .article__head .pv-cover img { border-radius: 12px; }
+  .article__head .pv-cover figcaption { margin-top: 7px; font-size: .72rem; }
+}
+
+/* 곳별 위치·요금 꼬리표 */
+.tg-place {
+  display: inline-block; margin: 0 0 9px; padding: 3px 12px 4px; border-radius: 999px;
+  background: var(--tg-red-soft); color: var(--tg-red);
+  font-family: var(--sans); font-size: .74rem; font-weight: 700; letter-spacing: -.01em;
+  line-height: 1.6; word-break: keep-all;
+}
+.tg-place--free { background: var(--tg-green-soft); color: var(--tg-green); }
+
+/* 절 안 소제목 */
+.article__body .tg-sub {
+  margin: 1.8em 0 .55em; font-family: var(--sans); font-weight: 800; font-size: .97rem;
+  line-height: 1.5; color: var(--ink); letter-spacing: -.02em; word-break: keep-all;
+}
+
+/* 안내 상자 — 한지 바탕 · 버건디 왼줄 */
+.article__body .tg-box {
+  margin: 1.6em 0 1.9em; padding: 15px 18px 16px;
+  border: 1px solid var(--tg-line); border-left: 4px solid var(--tg-red); border-radius: 0 12px 12px 0;
+  background: var(--tg-paper); font-family: var(--sans); font-size: .87rem; line-height: 1.82;
+  color: var(--tg-ink-2); word-break: keep-all;
+}
+.article__body .tg-box__title {
+  margin: 0 0 6px; font-size: .78rem; font-weight: 800; letter-spacing: .03em; color: var(--tg-red);
+}
+.article__body .tg-box p { margin: 0; }
+.article__body .tg-box p + p { margin-top: 6px; }
+.article__body .tg-box ul { margin: 4px 0 0; padding-left: 1.05em; }
+.article__body .tg-box li { margin: 0 0 4px; }
+.article__body .tg-box strong { color: var(--tg-ink); }
+
+/* 한눈에 보기 표 — 다섯 열 (좁은 화면에서는 overview--ny 카드 규칙) */
+.article__body table.overview--tg-main { table-layout: fixed; width: 100%; min-width: 0; font-size: .8rem; }
+.article__body table.overview--tg-main thead th { white-space: normal; }
+.article__body table.overview--tg-main td { line-height: 1.6; overflow-wrap: anywhere; }
+.article__body table.overview--tg-main tbody th { font-size: .83rem; line-height: 1.5; word-break: keep-all; }
+.article__body table.overview--tg-main > * > tr > :nth-child(1) { width: 18%; }
+.article__body table.overview--tg-main > * > tr > :nth-child(2) { width: 26%; }
+.article__body table.overview--tg-main > * > tr > :nth-child(3) { width: 21%; }
+.article__body table.overview--tg-main > * > tr > :nth-child(4) { width: 20%; }
+.article__body table.overview--tg-main > * > tr > :nth-child(5) { width: 15%; }
+
+/* 아기 편의시설 표 — 장소 / 수유실·기저귀 / 유모차 / 이유식·식사 / 주차 */
+.article__body table.overview--tg-fac { table-layout: fixed; width: 100%; min-width: 0; font-size: .79rem; }
+.article__body table.overview--tg-fac thead th { white-space: normal; }
+.article__body table.overview--tg-fac td { line-height: 1.6; overflow-wrap: anywhere; }
+.article__body table.overview--tg-fac tbody th { font-size: .82rem; line-height: 1.5; word-break: keep-all; }
+.article__body table.overview--tg-fac > * > tr > :nth-child(1) { width: 16%; }
+.article__body table.overview--tg-fac > * > tr > :nth-child(2) { width: 23%; }
+.article__body table.overview--tg-fac > * > tr > :nth-child(3) { width: 18%; }
+.article__body table.overview--tg-fac > * > tr > :nth-child(4) { width: 17%; }
+.article__body table.overview--tg-fac > * > tr > :nth-child(5) { width: 26%; }
+
+/* 표 안의 작은 표기 — ※2차 */
+.article__body .tg-2nd { color: var(--ink-4); font-size: .9em; letter-spacing: -.01em; white-space: nowrap; }
+
+@media (max-width: 640px) {
+  .article__body table.overview--tg-main > * > tr > :nth-child(n),
+  .article__body table.overview--tg-fac > * > tr > :nth-child(n) { width: 100%; }
+}
+
+/* 1월 체크리스트 */
+.article__body ol.tg-check { list-style: none; margin: 1.4em 0 1.8em; padding: 0; counter-reset: tgchk; display: grid; gap: 9px; }
+.article__body ol.tg-check > li {
+  position: relative; margin: 0; padding: 13px 15px 13px 52px;
+  border: 1px solid var(--tg-line); border-radius: 12px; background: #fff;
+  font-family: var(--sans); font-size: .88rem; line-height: 1.7; color: var(--tg-ink-2);
+  word-break: keep-all; counter-increment: tgchk;
+}
+.article__body ol.tg-check > li::before {
+  content: counter(tgchk, decimal-leading-zero);
+  position: absolute; left: 14px; top: 13px; width: 26px; height: 26px; border-radius: 50%;
+  display: grid; place-items: center; background: var(--tg-red); color: #fff;
+  font-size: .68rem; font-weight: 800; letter-spacing: .02em; line-height: 1;
+}
+.article__body ol.tg-check > li strong { color: var(--tg-ink); font-weight: 800; }
+.article__body ol.tg-check > li .tg-check__k { display: block; margin-bottom: 2px; font-weight: 800; color: var(--tg-ink); }
+@media (max-width: 640px) {
+  .article__body ol.tg-check > li { padding: 12px 12px 12px 46px; font-size: .85rem; }
+  .article__body ol.tg-check > li::before { left: 11px; top: 12px; width: 23px; height: 23px; font-size: .64rem; }
+}
+
+/* 부록 표 — 5열 사실 검증표 (장소 칸 포함) */
+.article__body table.overview--tg-fact5 { table-layout: fixed; width: 100%; min-width: 0; font-size: .8rem; }
+.article__body table.overview--tg-fact5 td { line-height: 1.62; overflow-wrap: anywhere; }
+.article__body table.overview--tg-fact5 thead th { white-space: normal; }
+.article__body table.overview--tg-fact5 > * > tr > :nth-child(1) { width: 30px; text-align: center; font-weight: 700; color: var(--ink-3); }
+.article__body table.overview--tg-fact5 > * > tr > :nth-child(2) { width: 12%; font-weight: 700; color: var(--ink); }
+.article__body table.overview--tg-fact5 > * > tr > :nth-child(3) { width: 14%; font-weight: 700; color: var(--ink); }
+.article__body table.overview--tg-fact5 > * > tr > :nth-child(4) { width: 40%; }
+.article__body table.overview--tg-fact5 > * > tr > :nth-child(5) { width: 34%; }
+.article__body table.overview--tg-fact5 code { word-break: break-all; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .92em; }
+@media (max-width: 640px) {
+  .article__body table.overview--tg-fact5 { display: table; min-width: 720px; table-layout: fixed; }
+  .article__body table.overview--tg-fact5 thead { display: table-header-group; }
+  .article__body table.overview--tg-fact5 tbody { display: table-row-group; }
+  .article__body table.overview--tg-fact5 tr,
+  .article__body table.overview--tg-fact5 tbody tr { display: table-row; padding: 0; border-top: 0; }
+  .article__body table.overview--tg-fact5 th,
+  .article__body table.overview--tg-fact5 td,
+  .article__body table.overview--tg-fact5 tbody td:nth-child(n) { display: table-cell; width: auto; padding: 9px 7px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+  .article__body table.overview--tg-fact5 thead th { display: table-cell; }
+  .article__body table.overview--tg-fact5 > * > tr > :nth-child(1) { width: 30px; }
+  .article__body table.overview--tg-fact5 > * > tr > :nth-child(2) { width: 82px; }
+  .article__body table.overview--tg-fact5 > * > tr > :nth-child(3) { width: 86px; }
+  .article__body table.overview--tg-fact5 > * > tr > :nth-child(4) { width: 270px; }
+  .article__body table.overview--tg-fact5 > * > tr > :nth-child(5) { width: 250px; }
+}
+
+
+/* =========================================================
+   2026-12-31 보강 · 3색 형광펜 밑줄 + 도표 4종
+   (연령·요금·예약 매트릭스 / 1월 개방 달력 / 예약 타임라인 / 편의시설 체크표)
+   ========================================================= */
+
+/* 3색 형광펜 밑줄 — 초록(무료·전용) / 앰버(예약·필수) / 코랄(휴관·주의) */
+.hl {
+  padding: 0 2px; border-radius: 2px;
+  -webkit-box-decoration-break: clone; box-decoration-break: clone;
+  background-repeat: no-repeat; background-position: 0 92%;
+}
+.hl--green { background-image: linear-gradient(180deg, transparent 56%, #CFE5D5 56%, #CFE5D5 96%, transparent 96%); }
+.hl--amber { background-image: linear-gradient(180deg, transparent 56%, #F7E1A8 56%, #F7E1A8 96%, transparent 96%); }
+.hl--coral { background-image: linear-gradient(180deg, transparent 56%, #F6CEC3 56%, #F6CEC3 96%, transparent 96%); }
+.article__body .hl strong { color: inherit; }
+.tg-hlkey { display: flex; flex-wrap: wrap; gap: 5px 14px; margin: 1.2em 0 0; font-family: var(--sans); font-size: .73rem; color: var(--ink-3); }
+.tg-hlkey span { display: inline-flex; align-items: center; gap: 5px; }
+.tg-hlkey i { display: inline-block; width: 18px; height: 8px; border-radius: 2px; }
+.tg-hlkey .k-green { background: #CFE5D5; }
+.tg-hlkey .k-amber { background: #F7E1A8; }
+.tg-hlkey .k-coral { background: #F6CEC3; }
+
+/* 도표 머리말 */
+.article__body .tg-figcap {
+  margin: 0 0 .55em; font-family: var(--sans); font-size: .74rem; font-weight: 800;
+  letter-spacing: .02em; color: var(--tg-red);
+}
+
+/* ---------- 가로 매트릭스 — 연령·요금·예약 ---------- */
+.article__body table.tg-matrix {
+  table-layout: fixed; width: 100%; min-width: 0; border-collapse: collapse;
+  font-family: var(--sans); font-size: .8rem; line-height: 1.5;
+}
+.article__body table.tg-matrix th,
+.article__body table.tg-matrix td { padding: 9px 8px; border-bottom: 1px solid var(--line); vertical-align: middle; text-align: left; }
+.article__body table.tg-matrix thead th { background: var(--paper-2); color: var(--ink-3); font-size: .72rem; font-weight: 700; white-space: normal; line-height: 1.4; }
+.article__body table.tg-matrix thead th small { display: block; margin-top: 2px; font-size: .64rem; font-weight: 500; color: var(--ink-4); }
+.article__body table.tg-matrix tbody th { font-size: .82rem; font-weight: 700; color: var(--ink); word-break: keep-all; line-height: 1.4; }
+.article__body table.tg-matrix td { text-align: center; }
+.article__body table.tg-matrix thead th:nth-child(2), .article__body table.tg-matrix thead th:nth-child(3),
+.article__body table.tg-matrix thead th:nth-child(4), .article__body table.tg-matrix thead th:nth-child(5) { text-align: center; }
+.article__body table.tg-matrix > * > tr > :nth-child(1) { width: 30%; }
+.article__body table.tg-matrix > * > tr > :nth-child(2) { width: 13%; }
+.article__body table.tg-matrix > * > tr > :nth-child(3) { width: 13%; }
+.article__body table.tg-matrix > * > tr > :nth-child(4) { width: 21%; }
+.article__body table.tg-matrix > * > tr > :nth-child(5) { width: 23%; }
+.article__body table.tg-matrix tr:last-child th, .article__body table.tg-matrix tr:last-child td { border-bottom: 0; }
+
+.tg-dot { display: inline-block; font-size: 1.04rem; font-weight: 800; line-height: 1; }
+.tg-dot--yes { color: #2E7D55; }
+.tg-dot--cond { color: #B37A12; }
+.tg-dot--no { color: #C2543F; }
+
+.tg-chip {
+  display: inline-block; padding: 2px 7px 3px; border-radius: 999px;
+  font-size: .68rem; font-weight: 800; line-height: 1.45; letter-spacing: -.01em; white-space: nowrap;
+}
+.tg-chip--free { background: var(--tg-green-soft); color: #245B43; }
+.tg-chip--paid { background: var(--tg-red-soft); color: var(--tg-red); }
+.tg-chip--need { background: #FBF0D2; color: #7C5310; }
+.tg-chip--soft { background: #EFEAE0; color: var(--ink-3); }
+
+.article__body .tg-legend { margin: .75em 0 1.9em; font-family: var(--sans); font-size: .75rem; line-height: 1.72; color: var(--ink-3); word-break: keep-all; }
+.article__body .tg-legend p { margin: 0 0 4px; }
+.article__body .tg-legend strong { color: var(--ink-2); }
+.article__body .tg-legend .tg-dot { font-size: .9em; margin-right: 3px; }
+
+/* ---------- 1월 개방 달력 미니표 ---------- */
+.article__body table.tg-cal {
+  table-layout: fixed; width: 100%; min-width: 0; border-collapse: collapse;
+  font-family: var(--sans); font-size: .8rem; line-height: 1.4;
+}
+.article__body table.tg-cal th,
+.article__body table.tg-cal td { padding: 8px 6px; border-bottom: 1px solid var(--line); vertical-align: middle; text-align: center; }
+.article__body table.tg-cal thead th { background: var(--paper-2); color: var(--ink-3); font-size: .72rem; font-weight: 700; white-space: normal; line-height: 1.35; }
+.article__body table.tg-cal thead th small { display: block; font-size: .64rem; font-weight: 500; color: var(--ink-4); }
+.article__body table.tg-cal thead th:first-child { text-align: left; }
+.article__body table.tg-cal tbody th { text-align: left; font-size: .81rem; font-weight: 700; color: var(--ink); word-break: keep-all; line-height: 1.35; }
+.article__body table.tg-cal > * > tr > :nth-child(1) { width: 31%; }
+.article__body table.tg-cal > * > tr > :nth-child(n+2) { width: 13.8%; }
+.article__body table.tg-cal tr:last-child th, .article__body table.tg-cal tr:last-child td { border-bottom: 0; }
+.article__body table.tg-cal td.tg-cal__open { background: #EDF5EF; }
+.article__body table.tg-cal td.tg-cal__shut { background: #FBF2EF; }
+.article__body table.tg-cal td.tg-cal__soon { background: #FCF6E2; }
+.article__body table.tg-cal .tg-dot { font-size: 1rem; }
+.tg-cal .tg-cal__sym--open { color: #2E7D55; }
+.tg-cal .tg-cal__sym--shut { color: #C2543F; }
+.tg-cal .tg-cal__sym--soon { color: #B37A12; }
+
+/* ---------- 예약 오픈 타임라인 ---------- */
+.tg-tl { margin: 1.4em 0 1.8em; padding: 16px 18px 6px; border: 1px solid var(--tg-line); border-radius: 14px; background: #fff; }
+.tg-tl__list { list-style: none; margin: 0; padding: 0; }
+.tg-tl__list > li { position: relative; margin: 0 0 15px; padding: 0 0 0 30px; }
+.tg-tl__list > li::before {
+  content: ""; position: absolute; left: 0; top: 4px; width: 14px; height: 14px; border-radius: 50%;
+  background: #fff; border: 3px solid #C99325; box-sizing: border-box;
+}
+.tg-tl__list > li::after { content: ""; position: absolute; left: 6px; top: 22px; bottom: -15px; width: 2px; background: #EFDDB4; }
+.tg-tl__list > li:last-child::after { display: none; }
+.tg-tl__list > li.tg-tl--red::before { border-color: var(--tg-red); }
+.tg-tl__list > li.tg-tl--green::before { border-color: #3A8A60; }
+.tg-tl__when {
+  display: inline-block; margin: 0 0 3px; padding: 2px 10px 3px; border-radius: 999px;
+  background: #FBF0D2; color: #7C5310; font-family: var(--sans); font-size: .78rem; font-weight: 800; line-height: 1.55;
+}
+.tg-tl--red .tg-tl__when { background: var(--tg-red-soft); color: var(--tg-red); }
+.tg-tl--green .tg-tl__when { background: var(--tg-green-soft); color: #245B43; }
+.article__body .tg-tl__where { margin: 0; font-family: var(--sans); font-size: .88rem; font-weight: 800; line-height: 1.55; color: var(--ink); word-break: keep-all; }
+.article__body .tg-tl__how { margin: 1px 0 0; font-family: var(--sans); font-size: .8rem; line-height: 1.7; color: var(--ink-3); word-break: keep-all; }
+
+/* ---------- 편의시설 아이콘 체크표 ---------- */
+.tg-ic {
+  display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto;
+  width: 17px; height: 17px; margin-right: 4px; border-radius: 50%;
+  font-family: var(--sans); font-size: .68rem; font-weight: 800; line-height: 1; vertical-align: -1px;
+}
+.tg-ic--yes { background: #DDEEDF; color: #23694A; }
+.tg-ic--cond { background: #FBF0D2; color: #8A5E12; }
+.tg-ic--no { background: #F9DDD4; color: #B33A2E; }
+.tg-ic--unk { background: #E9E4DA; color: var(--ink-3); }
+.tg-iccell { display: inline; }
+.tg-iccell__t { color: var(--ink-2); }
+
+/* ---------- 부록 사진 창구 표 ---------- */
+.article__body table.overview--tg-photo { table-layout: fixed; width: 100%; min-width: 0; font-size: .8rem; }
+.article__body table.overview--tg-photo thead th { white-space: normal; }
+.article__body table.overview--tg-photo td { line-height: 1.62; overflow-wrap: anywhere; }
+.article__body table.overview--tg-photo tbody th { font-size: .82rem; line-height: 1.45; word-break: keep-all; }
+.article__body table.overview--tg-photo > * > tr > :nth-child(1) { width: 17%; }
+.article__body table.overview--tg-photo > * > tr > :nth-child(2) { width: 38%; }
+.article__body table.overview--tg-photo > * > tr > :nth-child(3) { width: 23%; }
+.article__body table.overview--tg-photo > * > tr > :nth-child(4) { width: 22%; }
+.article__body table.overview--tg-photo code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .92em; word-break: break-all; }
+
+@media (max-width: 640px) {
+  /* 매트릭스 — 좁은 화면에서도 표 그대로, 기호·칩 중심으로 */
+  .article__body table.tg-matrix { display: table; width: 100%; min-width: 0; table-layout: fixed; font-size: .7rem; }
+  .article__body table.tg-matrix thead { display: table-header-group; }
+  .article__body table.tg-matrix tbody { display: table-row-group; }
+  .article__body table.tg-matrix tr { display: table-row; padding: 0; border-top: 0; }
+  .article__body table.tg-matrix th, .article__body table.tg-matrix td,
+  .article__body table.tg-matrix tbody td:nth-child(n) { display: table-cell; width: auto; padding: 7px 2px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+  .article__body table.tg-matrix thead th { display: table-cell; padding: 7px 2px; font-size: .62rem; text-align: center; }
+  .article__body table.tg-matrix thead th:first-child { text-align: left; }
+  .article__body table.tg-matrix thead th small { font-size: .56rem; }
+  .article__body table.tg-matrix tbody th { font-size: .72rem; line-height: 1.35; }
+  .article__body table.tg-matrix > * > tr > :nth-child(1) { width: 35%; }
+  .article__body table.tg-matrix > * > tr > :nth-child(2) { width: 12%; }
+  .article__body table.tg-matrix > * > tr > :nth-child(3) { width: 12%; }
+  .article__body table.tg-matrix > * > tr > :nth-child(4) { width: 20%; }
+  .article__body table.tg-matrix > * > tr > :nth-child(5) { width: 21%; }
+  .article__body table.tg-matrix tr:last-child th, .article__body table.tg-matrix tr:last-child td { border-bottom: 0; }
+  .article__body table.tg-matrix .tg-chip { padding: 1px 5px 2px; font-size: .6rem; }
+  .article__body table.tg-matrix .tg-dot { font-size: .94rem; }
+
+  /* 1월 개방 달력 — 좁은 화면에서도 표 그대로 */
+  .article__body table.tg-cal { display: table; width: 100%; min-width: 0; table-layout: fixed; font-size: .68rem; }
+  .article__body table.tg-cal thead { display: table-header-group; }
+  .article__body table.tg-cal tbody { display: table-row-group; }
+  .article__body table.tg-cal tr { display: table-row; padding: 0; border-top: 0; }
+  .article__body table.tg-cal th, .article__body table.tg-cal td,
+  .article__body table.tg-cal tbody td:nth-child(n) { display: table-cell; width: auto; padding: 6px 2px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+  .article__body table.tg-cal thead th { display: table-cell; padding: 6px 2px; font-size: .62rem; }
+  .article__body table.tg-cal tbody th { font-size: .69rem; line-height: 1.3; }
+  .article__body table.tg-cal > * > tr > :nth-child(1) { width: 37%; }
+  .article__body table.tg-cal > * > tr > :nth-child(n+2) { width: 12.6%; }
+  .article__body table.tg-cal tr:last-child th, .article__body table.tg-cal tr:last-child td { border-bottom: 0; }
+  .article__body table.tg-cal .tg-dot { font-size: .9rem; }
+
+  .tg-tl { padding: 13px 12px 2px; }
+  .tg-tl__list > li { padding-left: 26px; margin-bottom: 13px; }
+  .tg-tl__list > li::after { left: 6px; top: 21px; bottom: -13px; }
+}
+
+/* 유모차 마루까치 대표 삽화 */
+.article__head .pv-leadphoto { margin: 22px 0 0; }
+.article__head .pv-leadphoto img {
+  display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover;
+  border-radius: 14px; border: 1px solid var(--line); background: var(--tg-paper);
+  box-shadow: var(--shadow-sm);
+}
+.article__head .pv-leadphoto figcaption {
+  margin-top: 9px; font-family: var(--sans); font-size: .76rem; line-height: 1.6;
+  color: var(--ink-4); text-align: left; word-break: keep-all;
+}
+.article__head .pv-leadphoto .credit { display: block; margin-top: 2px; font-size: .71rem; color: var(--ink-4); }
+@media (max-width: 640px) {
+  .article__head .pv-leadphoto { margin-top: 18px; }
+  .article__head .pv-leadphoto img { border-radius: 12px; }
+  .article__head .pv-leadphoto figcaption { margin-top: 7px; font-size: .72rem; }
+}
+
+/* 표지 카드 — 본문 안 인라인 */
+.article__body .figure--covercard img {
+  display: block; width: 100%; height: auto; aspect-ratio: 1200 / 630;
+  border-radius: 14px; border: 1px solid var(--line); background: var(--tg-paper);
+  box-shadow: var(--shadow-sm);
+}
+.article__body .figure--covercard figcaption { margin-top: 8px; font-family: var(--sans); font-size: .74rem; line-height: 1.6; color: var(--ink-4); word-break: keep-all; }
+@media (max-width: 640px) {
+  .article__body .figure--covercard img { border-radius: 12px; }
+}
+
+/* 제목 두 단 — 앞줄 크게, 뒤줄 작게 */
+.article__head .article__title .t-sub {
+  display: block; margin-top: 8px; font-size: .5em; font-weight: 700;
+  letter-spacing: -.025em; line-height: 1.45; color: var(--ink-2); word-break: keep-all;
+}
+@media (max-width: 640px) {
+  .article__head .article__title .t-sub { margin-top: 6px; font-size: .56em; }
+}
+
+/* 2026-12-31 첫 검증 보완 */
+/* 장소 칸 아래 위치 줄 */
+.tg-th-sub {
+  display: block; margin-top: 2px; font-family: var(--sans); font-size: .74em; font-weight: 500;
+  letter-spacing: 0; line-height: 1.45; color: var(--ink-4); word-break: keep-all;
+}
+.article__body table.overview--ny td > .c2027-v > .tg-th-sub { margin-top: 1px; font-size: .86em; }
+
+/* 예약 타임라인 — 브라우저 기본 번호 제거 */
+.article__body ol.tg-tl__list { list-style: none; margin: 0; padding-left: 0; }
+.article__body ol.tg-tl__list > li { list-style: none; }
+
+@media (max-width: 640px) {
+  /* 매트릭스 머리글 — 좁은 화면에서 줄이 나뉘도록 */
+  .article__body table.tg-matrix thead th { line-height: 1.3; }
+  .article__body table.tg-matrix thead th small { letter-spacing: -.03em; white-space: nowrap; }
+  /* 편의 체크표 카드 — 라벨 칸을 조금 줄여 아이콘과 설명이 한 줄에 서게 */
+  .article__body table.overview--ny.overview--tg-fac tbody td,
+  .article__body table.overview--ny.overview--tg-fac tbody td:nth-child(n) { grid-template-columns: 80px minmax(0, 1fr); gap: 4px 8px; }
+  .article__body .tg-ic { margin-right: 3px; }
+}
+
+/* 편의 체크표 — 아이콘과 설명을 한 줄에 나란히 (여러 줄이어도 아이콘은 왼쪽 위 고정) */
+.article__body table.overview--ny.overview--tg-fac td > .c2027-v { display: flex; align-items: flex-start; gap: 6px; }
+.article__body table.overview--ny.overview--tg-fac td > .c2027-v > .tg-ic { margin-right: 0; margin-top: 1px; }
+.article__body table.overview--ny.overview--tg-fac td > .c2027-v > .tg-iccell__t { flex: 1 1 auto; min-width: 0; }
+
+/* 부록 사진 표 카드 — 모바일에서 열 폭 되돌리기 (뒤에 정의된 데스크톱 열 폭보다 우선) */
+@media (max-width: 640px) {
+  .article__body table.overview--ny.overview--tg-photo > * > tr > :nth-child(n) { width: 100%; }
+  .article__body table.overview--ny.overview--tg-photo tbody th { word-break: break-word; }
+  .article__body table.overview--ny.overview--tg-photo tbody th code { font-size: .92em; word-break: break-all; }
+  .article__body table.overview--ny.overview--tg-photo td > .c2027-v { word-break: break-word; overflow-wrap: anywhere; }
+}
+
+/* =====================================================================
+   2026-12-31 · 전통연희단 잔치마당 서광일 대표 인터뷰 (interview-janchimadang-20261231)
+   미리보기 preview.css 에서 기사 본문에 쓰는 규칙만 옮겼습니다.
+   ===================================================================== */
+/* 원본 폭이 좁은 사진은 원본 크기 이상 늘리지 않는다 */
+.article__body .figure--inline.figure--photo.figure--narrow { max-width: 602px; margin-left: auto; margin-right: auto; }
+.article__body .figure--inline.figure--photo.figure--narrow img { width: 100%; height: auto; }
+/* 문답 뒤 인용구 — 절 끝 여백을 살짝 줄여 다음 절과 붙지 않게 */
+.article__body .qa + .pullquote { margin-top: 1.5em; }
+/* 대표님 감사 인사 */
+.article__body .thanks {
+  margin: 2.4em 0 0;
+  padding-top: 1.5em;
+  border-top: 1px solid var(--line);
+  color: var(--ink);
+}
+.article__body .thanks p { margin: 0 0 .4em; }
+.article__body .thanks-sign {
+  margin: 1.2em 0 0;
+  font-size: .95rem;
+  font-weight: 700;
+  color: var(--ink-2);
+  letter-spacing: -.01em;
+}
+/* 대표 사진 — 자르지 않고 원래 비율 그대로 */
+.article__figure--photo img { aspect-ratio: auto; object-fit: contain; }
+
+
+/* =========================================================
+   2026-12-31 · 정식 발행 — 2027년 1월 서울 신년 공연·문화예술 일정 모음
+   — 미리보기(review-newyear-concerts-2027) 전용 스타일 중 정식 지면에 쓰는 것을 옮김
+   (비교표 열 폭 · 인터랙티브 1월 문화달력 .nycal)
+   ========================================================= */
+/* =========================================================
+   2026-12-30 · 2027년 1월 서울 신년 공연·문화예술 일정 모음
+   ========================================================= */
+/* 비교표 — 열 폭을 정해 두어 긴 이름이 칸을 밀어내지 않게 (좁은 화면에서는 overview--ny의 카드 규칙이 우선) */
+@media (min-width: 641px) {
+  .article__body table.overview--ny-music > * > tr > :nth-child(1) { width: 13%; }
+  .article__body table.overview--ny-music > * > tr > :nth-child(2) { width: 31%; }
+  .article__body table.overview--ny-music > * > tr > :nth-child(3) { width: 15%; }
+  .article__body table.overview--ny-music > * > tr > :nth-child(4) { width: 18%; }
+  .article__body table.overview--ny-music > * > tr > :nth-child(5) { width: 23%; }
+  .article__body table.overview--ny-stage > * > tr > :nth-child(1) { width: 25%; }
+  .article__body table.overview--ny-stage > * > tr > :nth-child(2) { width: 22%; }
+  .article__body table.overview--ny-stage > * > tr > :nth-child(3) { width: 15%; }
+  .article__body table.overview--ny-stage > * > tr > :nth-child(4) { width: 17%; }
+  .article__body table.overview--ny-stage > * > tr > :nth-child(5) { width: 21%; }
+  .article__body table.overview--ny-exh > * > tr > :nth-child(1) { width: 22%; }
+  .article__body table.overview--ny-exh > * > tr > :nth-child(2) { width: 15%; }
+  .article__body table.overview--ny-exh > * > tr > :nth-child(3) { width: 20%; }
+  .article__body table.overview--ny-exh > * > tr > :nth-child(4) { width: 20%; }
+  .article__body table.overview--ny-exh > * > tr > :nth-child(5) { width: 23%; }
+  .article__body table.overview--ny-book > * > tr > :nth-child(1) { width: 16%; }
+  .article__body table.overview--ny-book > * > tr > :nth-child(2) { width: 31%; }
+  .article__body table.overview--ny-book > * > tr > :nth-child(3) { width: 53%; }
+}
+
+/* 좁은 화면 카드 안의 값은 한 덩어리로 둔다 */
+.article__body table.overview--ny td > .c2027-v { display: block; min-width: 0; }
+
+/* 본문 표 첫 칸(th)은 줄바꿈을 살리고 */
+.article__body table.overview--ny tbody th { font-size: .84rem; line-height: 1.5; word-break: keep-all; }
+.article__body table.overview--ny td { word-break: keep-all; }
+
+/* 공연별 해설 아래 공식 페이지 안내 줄 */
+.article__body .pv-src {
+  margin: -.75em 0 1.9em; padding: 0 0 0 10px;
+  border-left: 2px solid var(--line);
+  font-family: var(--sans); font-size: .78rem; line-height: 1.7; color: var(--ink-4);
+  word-break: keep-all;
+}
+.article__body .pv-src a { color: var(--accent-ink); text-decoration: none; word-break: break-all; }
+.article__body .pv-src a:hover { text-decoration: underline; }
+
+@media (max-width: 640px) {
+  .article__body .pv-src { margin-top: -.5em; }
+  .article__body table.overview--ny tbody td { word-break: normal; }
+}
+
+/* =========================================================
+   2026-12-31 · 「한눈에 보는 1월 문화달력」(인터랙티브)
+   표지 카드와 같은 한지·아이보리(#FAF7F2) + 먹색(#1E1C1A) + 버건디(#B33A2E)
+   · 신년음악회 ● #B33A2E · 공연·가족 ● #2F4F7F · 전시·오픈 ● #3A6B4F
+   ========================================================= */
+.nycal {
+  --ny-paper: #FAF7F2;
+  --ny-paper-2: #F2ECE1;
+  --ny-card: #FFFFFF;
+  --ny-ink: #1E1C1A;
+  --ny-ink-2: #3E342D;
+  --ny-ink-3: #5A5046;
+  --ny-line: #E2D9CA;
+  --ny-line-soft: #EDE6DA;
+  --ny-burgundy: #B33A2E;
+  --ny-burgundy-soft: #F7E7E4;
+  --ny-navy: #2F4F7F;
+  --ny-navy-soft: #E8EDF5;
+  --ny-green: #3A6B4F;
+  --ny-green-soft: #E6EFE8;
+  position: relative;
+  margin: 0 0 1.6em;
+  padding: clamp(14px, 2.2vw, 24px) clamp(12px, 2.2vw, 22px) clamp(14px, 2.2vw, 20px);
+  background: var(--ny-paper);
+  border: 1px solid var(--ny-line);
+  border-radius: 18px;
+  font-family: var(--sans);
+  font-size: .88rem;
+  line-height: 1.55;
+  letter-spacing: -.01em;
+  color: var(--ny-ink);
+  scroll-margin-top: 16px;
+}
+.nycal__rule { width: 28px; height: 3px; border-radius: 2px; background: var(--ny-burgundy); margin: 0 0 10px; }
+.nycal__kicker {
+  font-family: var(--sans); font-size: .68rem; font-weight: 800; letter-spacing: .14em;
+  color: var(--ny-burgundy); margin: 0 0 3px;
+}
+.article__body .nycal__title {
+  font-family: var(--display); font-weight: 800;
+  font-size: clamp(1.05rem, .98rem + .5vw, 1.3rem); line-height: 1.45; letter-spacing: -.03em;
+  color: var(--ny-ink); margin: 0 0 6px; padding: 0; border: 0; word-break: keep-all;
+}
+.nycal__lead { font-size: .82rem; line-height: 1.7; color: var(--ny-ink-2); margin: 0; word-break: keep-all; }
+
+/* 범례 겸 필터 칩 */
+.nycal__toolbar {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 6px 12px; margin: 12px 0 8px;
+}
+.nycal__chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.article__body .nycal__chip {
+  display: inline-flex; align-items: center; gap: 6px; min-height: 34px;
+  padding: 4px 12px 5px; border-radius: 999px; border: 1px solid var(--ny-line);
+  background: #fff; color: var(--ny-ink-2);
+  font-family: var(--sans); font-size: .78rem; font-weight: 700; line-height: 1.2;
+  white-space: nowrap; cursor: pointer; text-decoration: none;
+  transition: background .15s, border-color .15s, color .15s;
+  -webkit-tap-highlight-color: transparent;
+}
+.article__body .nycal__chip:hover { border-color: var(--ny-ink-3); }
+.article__body .nycal__chip:focus-visible { outline: 2px solid var(--ny-burgundy); outline-offset: 2px; }
+.article__body .nycal__chip[aria-pressed="true"] { background: var(--ny-ink); border-color: var(--ny-ink); color: #fff; }
+.nycal__chip[aria-pressed="true"] .nycal__dot { box-shadow: 0 0 0 1.5px rgba(255, 255, 255, .75); }
+.nycal__legendnote { font-size: .72rem; color: var(--ny-ink-3); margin: 0; }
+
+/* 점 */
+.nycal__dot { display: inline-block; width: 6px; height: 6px; border-radius: 50%; flex: 0 0 auto; }
+.nycal__dot--music { background: var(--ny-burgundy); }
+.nycal__dot--stage { background: var(--ny-navy); }
+.nycal__dot--exp { background: var(--ny-green); }
+.nycal__chip .nycal__dot { width: 8px; height: 8px; }
+.nycal__grouphead .nycal__dot { width: 7px; height: 7px; }
+
+/* 달력 격자 */
+.nycal__grid { display: grid; gap: 3px; font-family: var(--sans); font-size: .84rem; line-height: 1; }
+.nycal__rows { display: grid; gap: 3px; }
+.nycal__row { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 3px; }
+.nycal__wdh { padding: 2px 0 3px; text-align: center; font-size: .72rem; font-weight: 700; color: var(--ny-ink-3); line-height: 1.2; }
+.nycal__cell { min-width: 0; height: 46px; }
+.nycal__cell--blank { border-radius: 11px; background: rgba(30, 28, 26, .03); }
+.article__body .nycal__day {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px;
+  width: 100%; height: 46px; min-height: 46px; padding: 4px 0 3px;
+  border: 1px solid var(--ny-line-soft); border-radius: 11px; background: #fff;
+  color: var(--ny-ink); font-family: var(--sans); font-size: .84rem; font-weight: 700; line-height: 1;
+  cursor: pointer; transition: background .15s, border-color .15s, box-shadow .15s;
+  -webkit-tap-highlight-color: transparent;
+}
+.article__body .nycal__day:hover { border-color: var(--ny-line); background: #FDFBF7; }
+.article__body .nycal__day:focus-visible { outline: 2px solid var(--ny-burgundy); outline-offset: 1px; }
+.nycal__num { font-variant-numeric: tabular-nums; }
+.nycal__dots { display: flex; align-items: center; justify-content: center; gap: 3px; height: 6px; }
+.nycal__day .nycal__dot { transition: opacity .15s; }
+.article__body .nycal__day[aria-current="true"] {
+  background: var(--ny-burgundy-soft); border-color: var(--ny-burgundy);
+  box-shadow: inset 0 0 0 1px var(--ny-burgundy);
+}
+.nycal__day[aria-current="true"] .nycal__num { color: var(--ny-burgundy); }
+.nycal__day.is-muted { background: #FCFAF6; }
+.nycal__day.is-muted .nycal__num { color: #8f8678; }
+.nycal__day.is-muted .nycal__dot { opacity: .22; }
+.nycal[data-filter="music"] .nycal__day .nycal__dot:not(.nycal__dot--music),
+.nycal[data-filter="stage"] .nycal__day .nycal__dot:not(.nycal__dot--stage),
+.nycal[data-filter="exp"] .nycal__day .nycal__dot:not(.nycal__dot--exp) { opacity: .14; }
+.nycal[data-filter="music"] .nycal__day.is-muted .nycal__dot,
+.nycal[data-filter="stage"] .nycal__day.is-muted .nycal__dot,
+.nycal[data-filter="exp"] .nycal__day.is-muted .nycal__dot { opacity: .14; }
+
+/* 선택한 날 일정 패널 */
+.nycal__panel {
+  margin-top: 10px; padding: clamp(12px, 1.8vw, 18px) clamp(12px, 1.8vw, 18px) clamp(12px, 1.8vw, 16px);
+  background: var(--ny-card); border: 1px solid var(--ny-line); border-radius: 14px;
+}
+.nycal__panelhead {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 8px;
+  padding-bottom: 9px; margin-bottom: 10px; border-bottom: 1px solid var(--ny-line-soft);
+}
+.nycal__date { margin: 0; font-family: var(--display); font-weight: 800; font-size: 1.1rem; letter-spacing: -.02em; color: var(--ny-ink); line-height: 1.3; }
+.nycal__wd { font-weight: 700; font-size: .92rem; color: var(--ny-burgundy); margin-left: 2px; }
+.nycal__count { margin: 0; font-size: .74rem; font-weight: 700; color: var(--ny-ink-3); white-space: nowrap; }
+
+.nycal__group + .nycal__group { margin-top: 12px; }
+.nycal__grouphead {
+  display: flex; align-items: center; gap: 6px; margin: 0 0 6px;
+  font-size: .73rem; font-weight: 800; letter-spacing: .02em; color: var(--ny-ink-2);
+}
+.nycal__grouphead em { font-style: normal; font-weight: 700; color: var(--ny-ink-3); }
+.nycal__list { display: grid; gap: 7px; }
+
+.article__body .nycal a.nycal__ev {
+  display: block; padding: 9px 11px 10px 12px; border-radius: 11px;
+  background: var(--ny-paper); border: 1px solid var(--ny-line-soft); border-left: 3px solid var(--ny-ink-3);
+  color: var(--ny-ink); text-decoration: none; word-break: keep-all; overflow-wrap: anywhere;
+  transition: border-color .15s, background .15s;
+}
+.article__body .nycal a.nycal__ev:hover { background: #fff; border-color: var(--ny-line); }
+.article__body .nycal a.nycal__ev:focus-visible { outline: 2px solid var(--ny-burgundy); outline-offset: 2px; }
+.article__body .nycal a.nycal__ev--music { border-left-color: var(--ny-burgundy); }
+.article__body .nycal a.nycal__ev--stage { border-left-color: var(--ny-navy); }
+.article__body .nycal a.nycal__ev--exp { border-left-color: var(--ny-green); }
+.nycal__evtop { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; margin-bottom: 5px; }
+.nycal__time {
+  display: inline-block; padding: 2px 7px 3px; border-radius: 6px;
+  background: var(--ny-ink); color: #fff; font-size: .71rem; font-weight: 700;
+  font-variant-numeric: tabular-nums; letter-spacing: .01em; line-height: 1.25;
+}
+.nycal__tag {
+  display: inline-block; padding: 1px 7px 2px; border-radius: 999px;
+  font-size: .66rem; font-weight: 800; line-height: 1.4; border: 1px solid var(--ny-line);
+  background: var(--ny-paper-2); color: var(--ny-ink-2);
+}
+.nycal__tag--open { background: var(--ny-burgundy-soft); border-color: transparent; color: var(--ny-burgundy); }
+.nycal__tag--close { background: var(--ny-green-soft); border-color: transparent; color: var(--ny-green); }
+.nycal__tag--book { background: var(--ny-green-soft); border-color: transparent; color: var(--ny-green); }
+.nycal__tag--en { background: var(--ny-navy-soft); border-color: transparent; color: var(--ny-navy); }
+.nycal__evtitle { display: block; font-size: .88rem; font-weight: 800; line-height: 1.45; color: var(--ny-ink); letter-spacing: -.02em; }
+.nycal__evmeta { display: block; margin-top: 3px; font-size: .77rem; line-height: 1.5; color: var(--ny-ink-2); }
+.nycal__evnote { display: block; margin-top: 1px; font-size: .75rem; line-height: 1.5; color: var(--ny-ink-3); }
+.nycal__evsub { display: block; margin-top: 2px; font-size: .73rem; font-weight: 700; line-height: 1.5; color: var(--ny-navy); }
+.nycal__evgo { display: block; margin-top: 6px; font-size: .72rem; font-weight: 800; color: var(--ny-burgundy); letter-spacing: .01em; }
+
+.article__body .nycal a.nycal__notice {
+  display: block; margin: 0 0 10px; padding: 9px 11px 10px; border-radius: 11px;
+  background: var(--ny-paper-2); border: 1px dashed var(--ny-line);
+  color: var(--ny-ink); text-decoration: none; word-break: keep-all;
+}
+.nycal__noticetop { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.nycal__noticetag {
+  display: inline-block; padding: 1px 7px 2px; border-radius: 999px; background: var(--ny-ink);
+  color: #fff; font-size: .64rem; font-weight: 800; letter-spacing: .04em;
+}
+.nycal__noticetitle { font-size: .8rem; font-weight: 800; color: var(--ny-ink); }
+.nycal__noticetext { display: block; margin-top: 4px; font-size: .75rem; line-height: 1.6; color: var(--ny-ink-2); }
+
+.nycal__empty { padding: 10px 2px 6px; }
+.nycal__emptytitle { margin: 0 0 5px; font-size: .84rem; font-weight: 700; color: var(--ny-ink-2); line-height: 1.55; }
+.nycal__emptysub { margin: 0; font-size: .76rem; line-height: 1.65; color: var(--ny-ink-3); }
+.nycal__emptysub strong { color: var(--ny-ink-2); }
+
+/* 이달 내내 열리는 장기 전시 */
+.nycal__ongoing { margin-top: 10px; border: 1px solid var(--ny-line); border-radius: 12px; background: var(--ny-card); }
+.nycal__ongoing summary {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 2px 8px;
+  padding: 10px 12px; cursor: pointer; list-style: none;
+  font-family: var(--sans); font-size: .8rem; font-weight: 700; color: var(--ny-ink-2);
+  -webkit-tap-highlight-color: transparent;
+}
+.nycal__ongoing summary::-webkit-details-marker { display: none; }
+.nycal__ongoing summary::after { content: "+"; margin-left: auto; font-size: 1rem; font-weight: 700; color: var(--ny-ink-3); line-height: 1; }
+.nycal__ongoing[open] summary::after { content: "−"; }
+.nycal__ongoing summary:focus-visible { outline: 2px solid var(--ny-burgundy); outline-offset: 2px; border-radius: 12px; }
+.nycal__ongoingsub { font-size: .72rem; font-weight: 600; color: var(--ny-ink-3); }
+.article__body .nycal__onglist { margin: 0; padding: 0 12px 2px; border-top: 1px solid var(--ny-line-soft); list-style: none; }
+.nycal__ong { display: block; padding: 8px 0; border-bottom: 1px solid var(--ny-line-soft); font-family: var(--sans); }
+.nycal__ong:last-child { border-bottom: 0; }
+.article__body .nycal__ongtitle { display: block; font-size: .82rem; font-weight: 700; color: var(--ny-ink); text-decoration: none; }
+.article__body .nycal__ongtitle:hover { color: var(--ny-burgundy); text-decoration: underline; text-underline-offset: 3px; }
+.nycal__ongmeta { display: block; font-size: .74rem; line-height: 1.55; color: var(--ny-ink-2); }
+.nycal__ongclosed { display: block; font-size: .72rem; line-height: 1.55; color: var(--ny-ink-3); }
+.nycal__ongnote { margin: 0; padding: 8px 12px 10px; border-top: 1px solid var(--ny-line-soft); font-size: .72rem; line-height: 1.6; color: var(--ny-ink-3); word-break: keep-all; }
+
+.nycal__note { margin: 10px 2px 0; font-size: .72rem; line-height: 1.65; color: var(--ny-ink-3); word-break: keep-all; }
+.nycal__note + .nycal__note { margin-top: 4px; }
+
+/* 목차의 바로가기 */
+.pv-toc__sub { margin: 1px 0 2px 1.85em; }
+.pv-toc__sub a { font-size: .78rem; color: var(--accent-ink); font-weight: 600; }
+
+@media (min-width: 641px) {
+  .nycal__cell { height: 54px; }
+  .article__body .nycal__day { height: 54px; font-size: .9rem; gap: 6px; }
+}
+@media (max-width: 640px) {
+  .nycal { margin: 0 0 1.3em; padding: 13px 10px 12px; border-radius: 14px; }
+  .nycal__grid, .nycal__rows, .nycal__row { gap: 2px; }
+  .nycal__legendnote { font-size: .7rem; }
+  .nycal__panel { padding: 11px 10px 12px; border-radius: 12px; }
+  .nycal__date { font-size: 1.04rem; }
+  .nycal__evtitle { font-size: .86rem; }
+}
+
+/* ---------- 표지 카드(cover-*.png, 1200×630) — 잘림 없이 원래 비율 그대로 (2026-12-31) ---------- */
+:root { --cover-paper: #efeae1; } /* article/newyear-concerts-2027/cover-2027-01.png 가장자리 색 평균 */
+.card__media.card__media--cover,
+.feat__media.feat__media--cover,
+.wide__media.wide__media--cover,
+.spot__media.spot__media--cover { aspect-ratio: 1200 / 630; background: var(--cover-paper); }
+.card__media.card__media--cover img,
+.feat__media.feat__media--cover img,
+.wide__media.wide__media--cover img,
+.spot__media.spot__media--cover img { object-fit: contain; object-position: center; background: var(--cover-paper); }
+.hslide__fig.hslide__fig--cover img,
+.article__figure.article__figure--cover img { aspect-ratio: 1200 / 630; object-fit: contain; background: var(--cover-paper); }
+/* 표지에 이미 적힌 제목을 가리지 않도록 히어로 배지 띠는 감춥니다 */
+.hslide__fig--cover .hslide__badge { display: none; }
+/* 확대 효과로 가장자리가 잘리지 않도록 표지 카드는 호버 확대를 끕니다 */
+.card__link:hover .card__media--cover img,
+.feat__link:hover .feat__media--cover img,
+.wide__link:hover .wide__media--cover img,
+.spot:hover .spot__media--cover img { transform: none; }
+
+/* ═══════════════════════════════════════════════════════════
+   2026-12-31 · 영유아 특집 축약판 + 버건디 링크 버튼 (tc-*)
+   ═══════════════════════════════════════════════════════════ */
+.article__body .tc-lead { margin: 0 0 1.15em; font-size: 1.06rem; line-height: 1.8; font-weight: 500; color: var(--tg-ink, #1E1C1A); word-break: keep-all; }
+
+.article__body .tc-tablewrap { margin: 10px 0 14px; }
+.article__body table.tc-table { width: 100%; table-layout: fixed; border-collapse: separate; border-spacing: 0; border: 1px solid var(--tg-line, #DDD5C7); border-radius: 10px; overflow: hidden; font-family: var(--sans); font-size: 13.5px; line-height: 1.55; }
+.article__body table.tc-table th,
+.article__body table.tc-table td { padding: 9px 5px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--tg-line, #DDD5C7); word-break: keep-all; overflow-wrap: anywhere; }
+.article__body table.tc-table thead th { background: #8E2430; color: #fff; font-weight: 700; font-size: 12px; letter-spacing: -.01em; border-bottom: 0; }
+.article__body table.tc-table tbody th { background: #FAF7F2; color: var(--tg-ink, #1E1C1A); font-weight: 800; font-size: 12.5px; }
+.article__body table.tc-table tbody td { color: var(--tg-ink-2, #4B453E); }
+.article__body table.tc-table tbody tr:last-child th,
+.article__body table.tc-table tbody tr:last-child td { border-bottom: 0; }
+.article__body table.tc-table > * > tr > :nth-child(1) { width: 26%; }
+.article__body table.tc-table > * > tr > :nth-child(2) { width: 26%; }
+.article__body table.tc-table > * > tr > :nth-child(3) { width: 24%; }
+.article__body table.tc-table > * > tr > :nth-child(4) { width: 24%; }
+
+.article__body .tc-tipbox { margin: 14px 0 6px; padding: 13px 15px; border: 1px solid var(--tg-line, #DDD5C7); border-left: 4px solid #8E2430; border-radius: 0 12px 12px 0; background: var(--tg-paper, #FAF7F2); }
+.article__body .tc-tipbox__title { margin: 0 0 6px; font-family: var(--sans); font-size: .98rem; font-weight: 800; color: #8E2430; }
+.article__body .tc-tipbox ul { margin: 0; padding-left: 1.05em; display: grid; gap: 4px; }
+.article__body .tc-tipbox li { font-family: var(--sans); font-size: .97rem; line-height: 1.65; color: var(--tg-ink-2, #4B453E); word-break: keep-all; }
+.article__body .tc-tipbox li strong { color: var(--tg-ink, #1E1C1A); font-weight: 800; }
+
+.article__body .tc-card { margin: 0 0 20px; padding: 18px 16px 17px; border: 1px solid var(--tg-line, #DDD5C7); border-radius: 14px; background: #fff; box-shadow: 0 3px 10px -8px rgba(30, 28, 26, .28); }
+.article__body .tc-card h3 { margin: 0 0 8px; padding: 0; font-family: var(--sans); font-size: 1.16rem; line-height: 1.42; font-weight: 800; letter-spacing: -.02em; color: var(--tg-ink, #1E1C1A); word-break: keep-all; }
+.article__body .tc-card__lead { margin: 0 0 10px; font-size: 1.02rem; line-height: 1.68; color: var(--tg-ink, #1E1C1A); word-break: keep-all; }
+.article__body .tc-facts { margin: 0 0 10px; padding: 0; list-style: none; display: grid; gap: 4px; }
+.article__body .tc-facts li { font-size: .98rem; line-height: 1.6; color: var(--tg-ink-2, #4B453E); word-break: keep-all; }
+.article__body .tc-facts li b { display: inline-block; margin-right: 5px; color: #8E2430; font-weight: 800; font-size: .92em; }
+.article__body .tc-tip { margin: 10px 0 12px; padding: 11px 13px; border: 1px solid #EBD9B4; border-radius: 9px; background: #FBF4E4; font-size: .98rem; line-height: 1.65; color: var(--tg-ink, #1E1C1A); word-break: keep-all; }
+.article__body .tc-tip b { color: #8E2430; font-weight: 800; }
+
+.article__body .tc-links { display: flex; flex-wrap: wrap; gap: 9px; margin: 6px 0 0; }
+.article__body a.tc-link-btn { display: inline-flex; align-items: center; justify-content: center; gap: 4px; min-height: 40px; padding: 8px 14px; border-radius: 8px; background: #8E2430; border: 1.5px solid #8E2430; color: #FFFFFF; font-family: var(--sans); font-weight: 700; font-size: 14px; line-height: 1.2; letter-spacing: -.01em; text-decoration: none; word-break: keep-all; box-shadow: 0 2px 6px -3px rgba(142, 36, 48, .45); }
+.article__body a.tc-link-btn::after { content: "↗"; font-size: 13px; font-weight: 800; line-height: 1; }
+.article__body a.tc-link-btn:hover,
+.article__body a.tc-link-btn:focus-visible { background: #731C26; border-color: #731C26; color: #FFFFFF; text-decoration: none; }
+.article__body a.tc-link-btn--ghost { background: #FFFFFF; color: #8E2430; box-shadow: none; }
+.article__body a.tc-link-btn--ghost:hover,
+.article__body a.tc-link-btn--ghost:focus-visible { background: #FBF0F1; color: #731C26; border-color: #731C26; }
+
+.article__body .tc-callout { margin: 8px 0 4px; padding: 14px 16px; border-radius: 10px; background: var(--tg-red-soft, #F8E7E2); color: var(--tg-red, #B33A2E); font-size: 1rem; line-height: 1.6; font-weight: 700; word-break: keep-all; }
+.article__body .tc-callout strong { color: #8E2430; font-weight: 800; }
+
+
+/* 좁은 화면에서도 tc-table은 네 칸 비교표 그대로 보여 줍니다 */
+@media (max-width: 640px) {
+  .article__body table.tc-table { display: table; width: 100%; min-width: 0; table-layout: fixed; font-size: 13.5px; }
+  .article__body table.tc-table thead { display: table-header-group; }
+  .article__body table.tc-table tbody { display: table-row-group; }
+  .article__body table.tc-table tr { display: table-row; padding: 0; border: 0; }
+  .article__body table.tc-table th,
+  .article__body table.tc-table td { display: table-cell; width: auto; padding: 9px 5px; border-bottom: 1px solid var(--tg-line, #DDD5C7); }
+  .article__body table.tc-table thead th { font-size: 13px; }
+  .article__body table.tc-table tbody th { font-size: 13.5px; }
+  .article__body table.tc-table tbody tr:last-child th,
+  .article__body table.tc-table tbody tr:last-child td { border-bottom: 0; }
+}
+@media (max-width: 360px) {
+  .article__body table.tc-table { font-size: 12px; }
+  .article__body table.tc-table th,
+  .article__body table.tc-table td { padding: 7px 4px; }
+}
+
+
+/* =========================================================
+   2027-01-01 새 꼭지 3 — 부산·경남 · 외부 초대석 · 독자투고란
+   - 상단 탭의 세 꼭지는 기사 섹션과 구분되는 버건디 글씨(.tab--new)
+   - 누르면 빈 목록 대신 한지 바탕 안내 카드(.gyochi) 한 장
+   ========================================================= */
+.tab--new { color: #9e2f26; }
+.tab--new:hover { color: #7d231c; background: #fbf1ee; }
+.tab--new[aria-selected="true"] { color: #fff; background: var(--ink); }
+
+.cardgrid--intro { grid-template-columns: minmax(0, 1fr); }
+.gyochi {
+  position: relative; overflow: hidden; min-width: 0;
+  padding: clamp(26px, 3.2vw, 46px) clamp(20px, 3.2vw, 46px) clamp(20px, 2.6vw, 34px);
+  border-radius: var(--r-xl);
+  background: linear-gradient(180deg, #faf7f2 0%, #f6f1e8 100%);
+  border: 1px solid #e6ddd0;
+  box-shadow: var(--shadow-sm);
+}
+.gyochi::before {
+  content: ""; position: absolute; left: 0; right: 0; top: 0; height: 5px;
+  background: linear-gradient(90deg, #b33a2e 0 72px, #1e1c1a 72px 100%);
+}
+.gyochi__kicker { margin: 0; font-size: .78rem; font-weight: 800; letter-spacing: .16em; color: #b33a2e; }
+.gyochi__title {
+  margin: clamp(8px, 1.2vw, 14px) 0 0; max-width: 24em;
+  font-family: "Noto Serif KR", "Noto Serif CJK KR", "Nanum Myeongjo", "AppleMyungjo", var(--sans);
+  font-weight: 700; letter-spacing: -.03em; line-height: 1.36;
+  font-size: clamp(1.5rem, 1.05rem + 1.7vw, 2.2rem); color: #1e1c1a; word-break: keep-all;
+}
+.gyochi__grid {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(248px, 300px);
+  gap: clamp(18px, 3vw, 44px); align-items: start;
+  margin-top: clamp(16px, 2.2vw, 26px); padding-top: clamp(16px, 2.2vw, 24px);
+  border-top: 1px solid #ddd2c1;
+}
+.gyochi__text { min-width: 0; }
+.gyochi__text p {
+  margin: 0 0 .95em;
+  font-family: "Noto Serif KR", "Noto Serif CJK KR", "Nanum Myeongjo", "AppleMyungjo", var(--sans);
+  font-size: clamp(.96rem, .92rem + .22vw, 1.06rem); line-height: 1.95;
+  letter-spacing: -.01em; color: #1d1815; word-break: keep-all;
+}
+.gyochi__text p:last-child { margin-bottom: 0; }
+.gyochi__facts { display: grid; gap: 9px; margin: 16px 0 0; }
+.gyochi__fact { display: grid; grid-template-columns: 46px minmax(0, 1fr); gap: 10px; align-items: start; }
+.gyochi__fact dt { font-size: .8rem; font-weight: 800; color: #9e2f26; line-height: 1.75; }
+.gyochi__fact dd { margin: 0; font-size: .93rem; line-height: 1.75; color: #1d1815; word-break: keep-all; }
+.gyochi__fact dd strong { font-weight: 800; color: #1e1c1a; }
+.gyochi__contact {
+  display: grid; gap: 4px; padding: 18px 20px 20px;
+  border-radius: 4px 16px 16px 4px; border-left: 3px solid #9e2f26;
+  background: #f4ece0; box-shadow: inset 0 1px 0 rgba(255, 255, 255, .6);
+}
+.gyochi__contact-label { margin: 0; font-size: .72rem; font-weight: 800; letter-spacing: .14em; color: #9e2f26; }
+.gyochi__mail {
+  margin-top: 4px;
+  font-family: "Noto Serif KR", "Noto Serif CJK KR", "Nanum Myeongjo", "AppleMyungjo", var(--sans);
+  font-size: clamp(1rem, .95rem + .3vw, 1.12rem); font-weight: 700; color: #1e1c1a;
+  letter-spacing: -.01em; word-break: break-all;
+}
+.gyochi__mail:hover { color: #9e2f26; text-decoration: underline; text-underline-offset: 3px; }
+.gyochi__tel { margin: 0; font-size: .86rem; color: #3e342d; }
+.gyochi__tel a { font-weight: 800; color: #1e1c1a; font-variant-numeric: tabular-nums; }
+.gyochi__tel a:hover { color: #9e2f26; }
+.gyochi__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin-top: 12px; }
+.gyochi__cta {
+  display: inline-flex; align-items: center; gap: 4px; min-height: 42px; padding: 10px 18px;
+  border-radius: 999px; background: #1e1c1a; color: #fff; font-family: inherit;
+  font-size: .88rem; font-weight: 700; letter-spacing: -.01em; cursor: pointer;
+  transition: background .18s var(--ease), transform .18s var(--ease);
+}
+.gyochi__cta:hover { background: #b33a2e; transform: translateY(-1px); }
+.gyochi__ghost { font-size: .82rem; font-weight: 700; color: #9e2f26; text-decoration: underline; text-underline-offset: 3px; }
+.gyochi__ghost:hover { color: #7d231c; }
+.gyochi__note {
+  margin: clamp(16px, 2vw, 22px) 0 0; padding-top: 12px; border-top: 1px dashed #d8ccb9;
+  font-size: .8rem; line-height: 1.7; color: #3e342d; word-break: keep-all;
+}
+@media (max-width: 760px) {
+  .gyochi { border-radius: var(--r-lg); padding-left: 18px; padding-right: 18px; }
+  .gyochi__grid { grid-template-columns: minmax(0, 1fr); }
+  .gyochi__contact { border-radius: 4px 14px 14px 4px; }
+  .gyochi__cta { width: 100%; justify-content: center; }
+}
+/* 섹션 전체 목록 안의 새 꼭지 링크 · 지면 목차 아래 한 줄 */
+.secindex__soon strong a { color: #1e1c1a; text-decoration: underline; text-underline-offset: 3px; }
+.secindex__soon strong a:hover { color: var(--accent-ink); }
+.tocblock__foot--gyochi { margin-top: 6px; padding-top: 0; border-top: 0; }
+
+/* ---------- 2027-01-01 60대 추천도서 20선 — 시선마루TV 더빙 영상 (16:9 넓은 영상) ---------- */
+.article__body .figure--video-wide {
+  clear: both;
+  margin: 1.4em auto 1.9em;
+  max-width: 100%;
+  width: 100%;
+}
+.article__body .figure--video-wide video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 14px;
+  background: #111;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, .12);
+}
+.article__body .figure--video-wide figcaption {
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid var(--line);
+  text-align: center;
+  font-family: var(--sans);
+  font-size: .78rem;
+  line-height: 1.65;
+  color: var(--ink-2);
+  letter-spacing: -.005em;
+  word-break: keep-all;
+}
+.article__body .figure--video-wide figcaption .credit {
+  display: block;
+  margin-top: 2px;
+  font-size: .72rem;
+  letter-spacing: .02em;
+  color: var(--ink-3);
+}
+@media (max-width: 480px) {
+  .article__body .figure--video-wide { margin: 1.2em auto 1.6em; }
+}
+
+/* =========================================================
+   2027-01-01 · 지하철 1호선편 정식 발행 — SPA 기사 읽기 화면용 1호선 스타일
+   ========================================================= */
+/* =========================================================
+   2026-12-31 · 지하철 1호선편 「지하철 1호선으로 만나는 서울 문화공간」 미리보기 전용
+   ========================================================= */
+:root { --l1: #0052A4; --l1-soft: #e8eff8; --l1-ink: #0b3f7d; }
+
+/* 1호선 한 줄 띠 */
+.l1-line {
+  display: flex; align-items: flex-start; gap: 12px;
+  margin: 0 0 1.9em; padding: 13px 16px 14px;
+  border: 1px solid #c9d8ec; border-radius: var(--r-md); background: var(--l1-soft);
+  font-family: var(--sans);
+}
+.l1-line__no {
+  flex: 0 0 auto; width: 28px; height: 28px; border-radius: 50%;
+  display: grid; place-items: center; background: var(--l1); color: #fff;
+  font-size: .9rem; font-weight: 800; line-height: 1;
+}
+.l1-line__list { list-style: none; margin: 2px 0 0; padding: 0; display: grid; gap: 4px; min-width: 0; }
+.l1-line__list li { font-size: .84rem; line-height: 1.55; color: var(--ink-2); word-break: keep-all; }
+.l1-line__list li strong { color: var(--l1-ink); font-weight: 800; margin-right: 6px; }
+.l1-line__note { margin: 3px 0 0; font-size: .74rem; line-height: 1.6; color: var(--ink-3); word-break: keep-all; }
+
+/* 기사 머리 대표 사진 (실제 사진 · 원본 비율 유지) */
+.article__head .pv-leadphoto { margin: 22px 0 0; }
+.article__head .pv-leadphoto img {
+  display: block; width: 100%; height: auto;
+  border-radius: 14px; border: 1px solid var(--line); background: var(--paper-2);
+  box-shadow: var(--shadow-sm);
+}
+.article__head .pv-leadphoto figcaption {
+  margin-top: 9px; font-family: var(--sans); font-size: .76rem; line-height: 1.6;
+  color: var(--ink-4); text-align: left; word-break: keep-all;
+}
+.article__head .pv-leadphoto .credit { display: block; margin-top: 2px; font-size: .71rem; color: var(--ink-4); }
+@media (max-width: 640px) {
+  .article__head .pv-leadphoto { margin-top: 18px; }
+  .article__head .pv-leadphoto img { border-radius: 12px; }
+  .article__head .pv-leadphoto figcaption { margin-top: 7px; font-size: .72rem; }
+}
+
+/* 곳별 역 표시 */
+.l1-station {
+  display: inline-block; margin: 0 0 8px; padding: 2px 11px 3px; border-radius: 999px;
+  background: var(--l1-soft); color: var(--l1-ink);
+  font-family: var(--sans); font-size: .74rem; font-weight: 700; letter-spacing: -.01em;
+  line-height: 1.6; word-break: keep-all;
+}
+.article__body .l1-sub {
+  margin: 1.7em 0 .5em; font-family: var(--sans); font-weight: 800; font-size: .96rem;
+  line-height: 1.5; color: var(--ink); letter-spacing: -.02em; word-break: keep-all;
+}
+
+/* 안내 상자 */
+.article__body .l1-box {
+  margin: 1.5em 0 1.8em; padding: 14px 17px 15px;
+  border: 1px solid #c9d8ec; border-left: 4px solid var(--l1); border-radius: 0 12px 12px 0;
+  background: var(--l1-soft); font-family: var(--sans); font-size: .87rem; line-height: 1.8;
+  color: var(--ink-2); word-break: keep-all;
+}
+.article__body .l1-box .l1-box__title {
+  margin: 0 0 5px; font-size: .78rem; font-weight: 800; letter-spacing: .03em; color: var(--l1-ink);
+}
+.article__body .l1-box p { margin: 0; }
+.article__body .l1-box p + p { margin-top: 5px; }
+.article__body .l1-box ul { margin: 4px 0 0; padding-left: 1.05em; }
+.article__body .l1-box li { margin: 0 0 3px; }
+.article__body .l1-box strong { color: var(--l1-ink); }
+
+/* 한눈에 보기 표 — 장소 / 역·출구·도보 / 1월 1일 / 관람료 / 운영·휴관 (5열) */
+.article__body table.overview--l1 { table-layout: fixed; width: 100%; min-width: 0; font-size: .81rem; }
+.article__body table.overview--l1 thead th { white-space: normal; }
+.article__body table.overview--l1 td { line-height: 1.6; overflow-wrap: anywhere; }
+.article__body table.overview--l1 tbody th { font-size: .83rem; line-height: 1.5; word-break: keep-all; }
+.article__body table.overview--l1 > * > tr > :nth-child(1) { width: 19%; }
+.article__body table.overview--l1 > * > tr > :nth-child(2) { width: 20%; }
+.article__body table.overview--l1 > * > tr > :nth-child(3) { width: 11%; }
+.article__body table.overview--l1 > * > tr > :nth-child(4) { width: 12%; }
+.article__body table.overview--l1 > * > tr > :nth-child(5) { width: 38%; }
+
+/* 하루 동선 표 — 시간 / 장소 / 할 일·이동 (3열) */
+.article__body table.overview--l1-route > * > tr > :nth-child(1) { width: 13%; }
+.article__body table.overview--l1-route > * > tr > :nth-child(2) { width: 24%; }
+.article__body table.overview--l1-route > * > tr > :nth-child(3) { width: 63%; }
+
+/* 1월 변수 표 — 날짜 / 곳 / 무슨 일 / 대응 (4열) */
+.article__body table.overview--l1-jan > * > tr > :nth-child(1) { width: 15%; }
+.article__body table.overview--l1-jan > * > tr > :nth-child(2) { width: 15%; }
+.article__body table.overview--l1-jan > * > tr > :nth-child(3) { width: 36%; }
+.article__body table.overview--l1-jan > * > tr > :nth-child(4) { width: 34%; }
+
+/* 좁은 화면: overview--ny 카드 규칙을 그대로 쓰되, 열 폭만 되돌린다 */
+@media (max-width: 640px) {
+  .article__body table.overview--l1 > * > tr > :nth-child(n),
+  .article__body table.overview--l1-route > * > tr > :nth-child(n),
+  .article__body table.overview--l1-jan > * > tr > :nth-child(n),
+  .article__body table.overview--l1-photo > * > tr > :nth-child(n) { width: 100%; }
+  .l1-line { padding: 12px 13px 13px; }
+}
+
+/* 사진 출처 표 */
+.article__body table.overview--l1-photo > * > tr > :nth-child(1) { width: 15%; }
+.article__body table.overview--l1-photo > * > tr > :nth-child(2) { width: 18%; }
+.article__body table.overview--l1-photo > * > tr > :nth-child(3) { width: 24%; }
+.article__body table.overview--l1-photo > * > tr > :nth-child(4) { width: 43%; }
+
+/* 2026-12-31 보완: 모바일 카드 폭 되돌리기(뒤에 정의된 열 폭 규칙보다 우선) · 1호선 띠 목록 점 제거 */
+.article__body .l1-line__list { list-style: none; padding-left: 0; margin-left: 0; }
+.article__body .l1-line__list li { list-style: none; }
+@media (max-width: 640px) {
+  .article__body table.overview--l1-photo > * > tr > :nth-child(n) { width: 100%; }
+  .article__body table.overview--l1 > * > tr > :nth-child(n),
+  .article__body table.overview--l1-route > * > tr > :nth-child(n),
+  .article__body table.overview--l1-jan > * > tr > :nth-child(n) { width: 100%; }
 }

@@ -4019,3 +4019,121 @@ mark.hl {
 @media (max-width: 480px) {
   .article__body .figure--video-wide { margin: 1.2em auto 1.6em; }
 }
+
+/* =========================================================
+   2027-01-01 · 지하철 1호선편 정식 발행 — SPA 기사 읽기 화면용 1호선 스타일
+   ========================================================= */
+/* =========================================================
+   2026-12-31 · 지하철 1호선편 「지하철 1호선으로 만나는 서울 문화공간」 미리보기 전용
+   ========================================================= */
+:root { --l1: #0052A4; --l1-soft: #e8eff8; --l1-ink: #0b3f7d; }
+
+/* 1호선 한 줄 띠 */
+.l1-line {
+  display: flex; align-items: flex-start; gap: 12px;
+  margin: 0 0 1.9em; padding: 13px 16px 14px;
+  border: 1px solid #c9d8ec; border-radius: var(--r-md); background: var(--l1-soft);
+  font-family: var(--sans);
+}
+.l1-line__no {
+  flex: 0 0 auto; width: 28px; height: 28px; border-radius: 50%;
+  display: grid; place-items: center; background: var(--l1); color: #fff;
+  font-size: .9rem; font-weight: 800; line-height: 1;
+}
+.l1-line__list { list-style: none; margin: 2px 0 0; padding: 0; display: grid; gap: 4px; min-width: 0; }
+.l1-line__list li { font-size: .84rem; line-height: 1.55; color: var(--ink-2); word-break: keep-all; }
+.l1-line__list li strong { color: var(--l1-ink); font-weight: 800; margin-right: 6px; }
+.l1-line__note { margin: 3px 0 0; font-size: .74rem; line-height: 1.6; color: var(--ink-3); word-break: keep-all; }
+
+/* 기사 머리 대표 사진 (실제 사진 · 원본 비율 유지) */
+.article__head .pv-leadphoto { margin: 22px 0 0; }
+.article__head .pv-leadphoto img {
+  display: block; width: 100%; height: auto;
+  border-radius: 14px; border: 1px solid var(--line); background: var(--paper-2);
+  box-shadow: var(--shadow-sm);
+}
+.article__head .pv-leadphoto figcaption {
+  margin-top: 9px; font-family: var(--sans); font-size: .76rem; line-height: 1.6;
+  color: var(--ink-4); text-align: left; word-break: keep-all;
+}
+.article__head .pv-leadphoto .credit { display: block; margin-top: 2px; font-size: .71rem; color: var(--ink-4); }
+@media (max-width: 640px) {
+  .article__head .pv-leadphoto { margin-top: 18px; }
+  .article__head .pv-leadphoto img { border-radius: 12px; }
+  .article__head .pv-leadphoto figcaption { margin-top: 7px; font-size: .72rem; }
+}
+
+/* 곳별 역 표시 */
+.l1-station {
+  display: inline-block; margin: 0 0 8px; padding: 2px 11px 3px; border-radius: 999px;
+  background: var(--l1-soft); color: var(--l1-ink);
+  font-family: var(--sans); font-size: .74rem; font-weight: 700; letter-spacing: -.01em;
+  line-height: 1.6; word-break: keep-all;
+}
+.article__body .l1-sub {
+  margin: 1.7em 0 .5em; font-family: var(--sans); font-weight: 800; font-size: .96rem;
+  line-height: 1.5; color: var(--ink); letter-spacing: -.02em; word-break: keep-all;
+}
+
+/* 안내 상자 */
+.article__body .l1-box {
+  margin: 1.5em 0 1.8em; padding: 14px 17px 15px;
+  border: 1px solid #c9d8ec; border-left: 4px solid var(--l1); border-radius: 0 12px 12px 0;
+  background: var(--l1-soft); font-family: var(--sans); font-size: .87rem; line-height: 1.8;
+  color: var(--ink-2); word-break: keep-all;
+}
+.article__body .l1-box .l1-box__title {
+  margin: 0 0 5px; font-size: .78rem; font-weight: 800; letter-spacing: .03em; color: var(--l1-ink);
+}
+.article__body .l1-box p { margin: 0; }
+.article__body .l1-box p + p { margin-top: 5px; }
+.article__body .l1-box ul { margin: 4px 0 0; padding-left: 1.05em; }
+.article__body .l1-box li { margin: 0 0 3px; }
+.article__body .l1-box strong { color: var(--l1-ink); }
+
+/* 한눈에 보기 표 — 장소 / 역·출구·도보 / 1월 1일 / 관람료 / 운영·휴관 (5열) */
+.article__body table.overview--l1 { table-layout: fixed; width: 100%; min-width: 0; font-size: .81rem; }
+.article__body table.overview--l1 thead th { white-space: normal; }
+.article__body table.overview--l1 td { line-height: 1.6; overflow-wrap: anywhere; }
+.article__body table.overview--l1 tbody th { font-size: .83rem; line-height: 1.5; word-break: keep-all; }
+.article__body table.overview--l1 > * > tr > :nth-child(1) { width: 19%; }
+.article__body table.overview--l1 > * > tr > :nth-child(2) { width: 20%; }
+.article__body table.overview--l1 > * > tr > :nth-child(3) { width: 11%; }
+.article__body table.overview--l1 > * > tr > :nth-child(4) { width: 12%; }
+.article__body table.overview--l1 > * > tr > :nth-child(5) { width: 38%; }
+
+/* 하루 동선 표 — 시간 / 장소 / 할 일·이동 (3열) */
+.article__body table.overview--l1-route > * > tr > :nth-child(1) { width: 13%; }
+.article__body table.overview--l1-route > * > tr > :nth-child(2) { width: 24%; }
+.article__body table.overview--l1-route > * > tr > :nth-child(3) { width: 63%; }
+
+/* 1월 변수 표 — 날짜 / 곳 / 무슨 일 / 대응 (4열) */
+.article__body table.overview--l1-jan > * > tr > :nth-child(1) { width: 15%; }
+.article__body table.overview--l1-jan > * > tr > :nth-child(2) { width: 15%; }
+.article__body table.overview--l1-jan > * > tr > :nth-child(3) { width: 36%; }
+.article__body table.overview--l1-jan > * > tr > :nth-child(4) { width: 34%; }
+
+/* 좁은 화면: overview--ny 카드 규칙을 그대로 쓰되, 열 폭만 되돌린다 */
+@media (max-width: 640px) {
+  .article__body table.overview--l1 > * > tr > :nth-child(n),
+  .article__body table.overview--l1-route > * > tr > :nth-child(n),
+  .article__body table.overview--l1-jan > * > tr > :nth-child(n),
+  .article__body table.overview--l1-photo > * > tr > :nth-child(n) { width: 100%; }
+  .l1-line { padding: 12px 13px 13px; }
+}
+
+/* 사진 출처 표 */
+.article__body table.overview--l1-photo > * > tr > :nth-child(1) { width: 15%; }
+.article__body table.overview--l1-photo > * > tr > :nth-child(2) { width: 18%; }
+.article__body table.overview--l1-photo > * > tr > :nth-child(3) { width: 24%; }
+.article__body table.overview--l1-photo > * > tr > :nth-child(4) { width: 43%; }
+
+/* 2026-12-31 보완: 모바일 카드 폭 되돌리기(뒤에 정의된 열 폭 규칙보다 우선) · 1호선 띠 목록 점 제거 */
+.article__body .l1-line__list { list-style: none; padding-left: 0; margin-left: 0; }
+.article__body .l1-line__list li { list-style: none; }
+@media (max-width: 640px) {
+  .article__body table.overview--l1-photo > * > tr > :nth-child(n) { width: 100%; }
+  .article__body table.overview--l1 > * > tr > :nth-child(n),
+  .article__body table.overview--l1-route > * > tr > :nth-child(n),
+  .article__body table.overview--l1-jan > * > tr > :nth-child(n) { width: 100%; }
+}

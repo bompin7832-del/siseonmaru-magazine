@@ -138,6 +138,9 @@
   .maphead .lbname{font-family:'Hahmlet',serif;font-weight:600;font-size:14px;letter-spacing:-.01em}
   .maphead .lbroute{font-size:11.5px;color:var(--ink3);min-width:0}
   .maphead .lbnote{font-size:11.5px;color:var(--ink2);flex:1 1 220px;min-width:0}
+  .maphead .lbart{display:inline-block;margin-left:5px;font-size:11.5px;font-weight:600;color:var(--terra-deep);
+    text-decoration:none;border-bottom:1px solid var(--terra-soft);white-space:nowrap}
+  .maphead .lbart:hover{border-bottom-color:var(--terra-deep)}
 
   .stage{
     position:relative;width:100%;aspect-ratio:1000 / 840;
@@ -481,7 +484,8 @@
    ───────────────────────────────────────────── */
 const LINES = [
   { no:'1', color:'#0052A4', name:'1호선', route:'서울역 · 시청 · 종로3가',
-    intro:'서울역의 옛 역사에서 종로의 오래된 공원까지. 도심의 시간이 가장 촘촘하게 겹쳐 있는 구간입니다.' },
+    intro:'서울역의 옛 역사에서 종로의 오래된 공원까지. 도심의 시간이 가장 촘촘하게 겹쳐 있는 구간입니다.',
+    article:'https://siseonmaru.com/article/subway-line1-2027/', articleLabel:'1호선편 기사 읽기' },
   { no:'2', color:'#00A84D', name:'2호선', route:'뚝섬 · 동대문역사문화공원 · 홍대입구 · 을지로입구',
     intro:'서울을 한 바퀴 도는 순환선입니다. 숲과 디자인, 홍대 골목의 문화가 한 줄에 고르게 놓여 있습니다.' },
   { no:'3', color:'#EF7C1C', name:'3호선', route:'안국 · 경복궁 · 남부터미널 · 독립문',
@@ -1062,7 +1066,8 @@ chipsEl.addEventListener('click', e => {
     document.getElementById('lbdot').style.background = l.color;
     document.getElementById('lbname').textContent = l.name;
     document.getElementById('lbroute').textContent = l.route;
-    document.getElementById('lbnote').textContent = l.intro;
+    document.getElementById('lbnote').innerHTML = l.intro +
+      (l.article ? ' <a class="lbart" href="' + l.article + '" target="_top">' + l.articleLabel + ' →</a>' : '');
   }
   head.dataset.filter = filter;
   layout();
