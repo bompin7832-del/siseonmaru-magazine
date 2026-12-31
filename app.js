@@ -2004,7 +2004,7 @@
       alt: '2027년 1월 서울 신년 공연·문화예술 29선 — 시선마루 표지 카드. 신년음악회 11 · 전통·가족·뮤지컬·연극 9 · 겨울 전시 9',
       caption: '표지 카드 — 2027년 1월 서울 신년 공연·문화예술 29선',
       credit: '',
-      figureHTML: '<figure class="article__figure article__figure--wide"><img src="article/newyear-concerts-2027/cover-2027-01.png" alt="2027년 1월 서울 신년 공연·문화예술 29선 — 시선마루 표지 카드. 신년음악회 11 · 전통·가족·뮤지컬·연극 9 · 겨울 전시 9" width="1200" height="630"><figcaption><span class="cap">표지 카드 — 2027년 1월 서울 신년 공연·문화예술 29선</span></figcaption></figure>',
+      figureHTML: '<figure class="article__figure article__figure--wide article__figure--cover"><img src="article/newyear-concerts-2027/cover-2027-01.png" alt="2027년 1월 서울 신년 공연·문화예술 29선 — 시선마루 표지 카드. 신년음악회 11 · 전통·가족·뮤지컬·연극 9 · 겨울 전시 9" width="1200" height="630"><figcaption><span class="cap">표지 카드 — 2027년 1월 서울 신년 공연·문화예술 29선</span></figcaption></figure>',
       body: NEWYEAR_CONCERTS_2027_BODY
     },
 
@@ -3519,14 +3519,20 @@
   /* ---------------------------------------------------------
      카드 — 사진 + 배지 + 제목 + 두 줄 요약 + 날짜/작성자
      --------------------------------------------------------- */
+  /* 표지 카드(cover-*.png, 1200×630)는 원래 비율 그대로 잘림 없이 보여 줍니다.
+     일반 사진 카드(object-fit: cover)에는 영향을 주지 않도록 감지된 카드에만 --cover 클래스를 붙입니다. */
+  function isCoverArt(src) {
+    return /\/cover-[^\/]+\.png(?:\?.*)?$/.test(src || '');
+  }
   function cardHTML(a, opts) {
     opts = opts || {};
     var terms = opts.terms || [];
     var media = a.card || a.photo || '';
     var flat = /\.svg$/.test(media) ? ' card__media--flat' : '';
+    var cover = isCoverArt(media) ? ' card__media--cover' : '';
     return '<article class="card' + (opts.wide ? ' card--wide' : '') + ' reveal">' +
       '<a class="card__link" href="#/article/' + a.id + '">' +
-      '<figure class="card__media' + flat + '">' +
+      '<figure class="card__media' + flat + cover + '">' +
       '<img src="' + media + '" alt="' + a.alt + '" width="720" height="540" loading="lazy" decoding="async">' +
       '</figure>' +
       '<p class="card__cat card__cat--' + a.cat + '">' + badgeText(a) + '</p>' +
@@ -3539,10 +3545,11 @@
 
   /* 큰 대표 카드 — 사진 아래 굵은 제목과 요약, 한눈에 보기 두 줄 */
   function featHTML(a, terms) {
+    var featMedia = a.card || a.photo;
     return '<article class="feat reveal">' +
       '<a class="feat__link" href="#/article/' + a.id + '">' +
-      '<figure class="feat__media">' +
-      '<img src="' + (a.card || a.photo) + '" alt="' + a.alt + '" width="900" height="675">' +
+      '<figure class="feat__media' + (isCoverArt(featMedia) ? ' feat__media--cover' : '') + '">' +
+      '<img src="' + featMedia + '" alt="' + a.alt + '" width="' + (isCoverArt(featMedia) ? '1200" height="630' : '900" height="675') + '">' +
       (a.isCover ? '<span class="feat__badge">표지 기사</span>' : '') +
       '</figure>' +
       '<p class="feat__cat">' + badgeText(a) + '</p>' +
@@ -3596,8 +3603,9 @@
       if (!a) return '';
       var media = a.card || a.photo || '';
       var flat = /\.svg$/.test(media) ? ' spot__media--flat' : '';
+      var cover = isCoverArt(media) ? ' spot__media--cover' : '';
       return '<article class="spot reveal">' +
-        '<figure class="spot__media' + flat + '">' +
+        '<figure class="spot__media' + flat + cover + '">' +
         '<img src="' + media + '" alt="' + a.alt + '" width="720" height="540" loading="lazy" decoding="async">' +
         '<span class="spot__badge">' + s.badge + '</span></figure>' +
         '<p class="spot__kicker">' + badgeText(a) + '</p>' +
@@ -3625,10 +3633,11 @@
 
   /* 여행 특집 — 큰 사진과 긴 요약의 와이드 카드 */
   function wideHTML(a) {
+    var wideMedia = a.card || a.photo;
     return '<article class="wide reveal">' +
       '<a class="wide__link" href="#/article/' + a.id + '">' +
-      '<figure class="wide__media"><img src="' + (a.card || a.photo) + '" alt="' + a.alt +
-      '" width="720" height="540" loading="lazy" decoding="async"></figure>' +
+      '<figure class="wide__media' + (isCoverArt(wideMedia) ? ' wide__media--cover' : '') + '"><img src="' + wideMedia + '" alt="' + a.alt +
+      '" width="' + (isCoverArt(wideMedia) ? '1200" height="630' : '720" height="540') + '" loading="lazy" decoding="async"></figure>' +
       '<p class="card__cat card__cat--' + a.cat + '">' + badgeText(a) + '</p>' +
       '<h3 class="wide__title">' + a.title + '</h3>' +
       '<p class="wide__dek">' + a.dek + '</p>' +
@@ -3938,7 +3947,7 @@
         '<a class="btn btn--primary" href="' + (h.map ? mapHref(h.href) : h.href) + '">' + h.cta + '</a>' +
         (i === 0 ? '<button class="btn btn--soft" type="button" data-open="apply">누구나 투고 안내</button>' : '') +
         '</div></div>' +
-        '<figure class="hslide__fig">' +
+        '<figure class="hslide__fig' + (isCoverArt(h.img) ? ' hslide__fig--cover' : '') + '">' +
         '<div class="hslide__shot">' +
         '<img src="' + h.img + '" alt="' + h.alt + '" width="1600" height="1000"' +
         (i === 0 ? ' fetchpriority="high"' : ' loading="lazy"') + ' decoding="async">' +

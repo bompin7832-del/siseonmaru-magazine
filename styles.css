@@ -3631,3 +3631,23 @@ mark.hl {
   .nycal__date { font-size: 1.04rem; }
   .nycal__evtitle { font-size: .86rem; }
 }
+
+/* ---------- 표지 카드(cover-*.png, 1200×630) — 잘림 없이 원래 비율 그대로 (2026-12-31) ---------- */
+:root { --cover-paper: #efeae1; } /* article/newyear-concerts-2027/cover-2027-01.png 가장자리 색 평균 */
+.card__media.card__media--cover,
+.feat__media.feat__media--cover,
+.wide__media.wide__media--cover,
+.spot__media.spot__media--cover { aspect-ratio: 1200 / 630; background: var(--cover-paper); }
+.card__media.card__media--cover img,
+.feat__media.feat__media--cover img,
+.wide__media.wide__media--cover img,
+.spot__media.spot__media--cover img { object-fit: contain; object-position: center; background: var(--cover-paper); }
+.hslide__fig.hslide__fig--cover img,
+.article__figure.article__figure--cover img { aspect-ratio: 1200 / 630; object-fit: contain; background: var(--cover-paper); }
+/* 표지에 이미 적힌 제목을 가리지 않도록 히어로 배지 띠는 감춥니다 */
+.hslide__fig--cover .hslide__badge { display: none; }
+/* 확대 효과로 가장자리가 잘리지 않도록 표지 카드는 호버 확대를 끕니다 */
+.card__link:hover .card__media--cover img,
+.feat__link:hover .feat__media--cover img,
+.wide__link:hover .wide__media--cover img,
+.spot:hover .spot__media--cover img { transform: none; }
