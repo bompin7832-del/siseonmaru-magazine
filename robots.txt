@@ -13,3 +13,5 @@ Disallow: /_open-ready-20261224/
 Disallow: /_live-backup-20261218/
 
 Sitemap: https://siseonmaru.com/sitemap.xml
+
+# RSS 2.0 피드(네이버 서치어드바이저·구글 제출용): https://siseonmaru.com/rss.xml
