@@ -36,6 +36,17 @@
   };
 
   /* ---------------------------------------------------------
+     정식 주소 (2027-01-01 clean URLs)
+     - 기사:  /article/<id>/   (기사마다 따로 있는 정적 HTML 지면)
+     - 섹션:  /?section=<cat>  (1면에서 그 섹션만 모아 보기)
+     - 섹션 전체 목록: /?sections=1
+     옛 해시 주소(#/article/<id>·#/category/<cat>·#/sections)는 아래 route()가 그대로 받아 줍니다.
+     --------------------------------------------------------- */
+  function articleHref(id) { return '/article/' + id + '/'; }
+  function sectionHref(cat) { return (!cat || cat === 'all') ? '/' : '/?section=' + cat; }
+  var SECTIONS_HREF = '/?sections=1';
+
+  /* ---------------------------------------------------------
      2026년 12월 남은 공연예술 행사 (12.13 ~ 12.31)
      ※ 2026-12-12 각 기관 공식 공연 안내 페이지·공식 예매처에서
        일정·회차·장소·관람 연령·요금·러닝타임을 직접 확인한 자료입니다.
@@ -506,7 +517,7 @@
 
     parts.push('<p>무료 공연은 표가 빨리 닫힙니다. 예약이 끝났다면 당일 현장석을 문의해 보세요. 강서구는 공연장 밖에서도 값을 받지 않습니다. 12월 24일까지 매주 목요일과 12월 23일(수), 강서통합청사 1층 로비에서 12시 30분부터 30분간 점심시간 작은 음악회를 엽니다. 예약이 필요 없습니다.</p>');
 
-    parts.push('<p>지난 지면에 실은 구립 무대 두 편도 같은 흐름입니다. 송파구립민속예술단 〈항해: 빛으로의 여행〉(12.19 15:30, 송파문화예술회관, 전석 무료·사전 예약)과 세종문화회관·서울시극단 〈제18기 시민연극교실 — 레미제라블〉(12.19~20 15:00, 세종S씨어터, 전석 15,000원)입니다. 일정과 예매처는 <a href="#/article/stage-december-2026">「12월 남은 공연예술 행사」</a>에 정리해 두었습니다.</p>');
+    parts.push('<p>지난 지면에 실은 구립 무대 두 편도 같은 흐름입니다. 송파구립민속예술단 〈항해: 빛으로의 여행〉(12.19 15:30, 송파문화예술회관, 전석 무료·사전 예약)과 세종문화회관·서울시극단 〈제18기 시민연극교실 — 레미제라블〉(12.19~20 15:00, 세종S씨어터, 전석 15,000원)입니다. 일정과 예매처는 <a href="/article/stage-december-2026/">「12월 남은 공연예술 행사」</a>에 정리해 두었습니다.</p>');
 
 
     parts.push('<h3>이 밖에 — 값 없이 열린 겨울밤</h3>');
@@ -1885,7 +1896,7 @@
      미리보기 review-kids-books-20261226 의 검증된 본문·열 권 한눈에 보기 표·
      2026-12-26 오후: 책별 서지 상자 옆에 출판사 공식 표지 10점(assets/book-covers/kids-books-*.jpg)을 넣었습니다.
      --------------------------------------------------------- */
-  var KIDS_BOOKS_BODY = "\n      <p>학교에 가기 전날, 아이가 묻는다. “학교는 어떤 곳이에요?” 어른은 대개 “재미있는 곳”이라고 답한다. 하지만 아이가 정말 알고 싶은 것은 재미가 아니다. 낯선 곳에서 처음으로 혼자 서야 한다는 것, 그 사실이 무섭지는 않은지에 대한 답이다.</p>\n\n      <p>그림책은 그 물음에 곧장 답하지 않는다. 대신 다른 아이의 이야기를 빌려온다. 기차에 태워 달라고 사정하는 동물들, 매일 학교에 지각하는 존, 똥에서 피어난 민들레 한 송이. 아이는 그 이야기를 들으며 자기 마음을 스스로 꺼내 보게 된다. 물어보지 않아도 되고, 대답을 재촉하지 않아도 된다.</p>\n\n      <p>이번 겨울 시선마루가 고른 열 권은 편집인 최하진 님이 직접 지정한 세 권에 최근 추천 그림책 일곱 권을 더한 목록이다. 지면에는 목록 순서 그대로 실었다. 기차 한 대로 시작해, 알 속에서 나오는 아이의 이야기로 끝난다.</p>\n\n      <p>몇 가지는 먼저 밝혀 둔다. ①《야, 우리 기차에서 내려!》와 ②《지각대장 존》은 모두 존 버닝햄의 책이다. 《비룡소의 그림동화》 5번과 6번으로 나란히 서 있다. ③《강아지똥》은 1996년 초판 그대로이고, ④번부터 ⑩번까지 일곱 권은 2020년에서 2025년 사이에 나온 책이다. 권장 연령은 출판사가 밝힌 표기를 그대로 적었고, ⑧《학교 가기 전날》처럼 출판사가 연령을 따로 적지 않은 책은 도서관의 분류를 함께 밝혔다.</p>\n\n      <p>정가는 14,000원에서 17,000원 사이이다. 열 권의 책 표지는 각 출판사가 공개한 공식 표지를 책 소개 머리에 그대로 실었고, 글에 맞춰 새로 그린 수채 일러스트 두 점도 함께 넣었다.</p>\n\n      <div class=\"tablewrap\">\n        <table class=\"overview overview--books\">\n          <caption>한눈에 보기 · 학교 가기 전 추천도서 10선 (목록 순서)</caption>\n          <thead>\n            <tr>\n              <th scope=\"col\">#</th>\n              <th scope=\"col\">제목</th>\n              <th scope=\"col\">글·그림 (옮김)</th>\n              <th scope=\"col\">출판사 · 출간</th>\n              <th scope=\"col\">권장 연령</th>\n              <th scope=\"col\">한 줄</th>\n            </tr>\n          </thead>\n          <tbody>\n            <tr>\n              <td>1</td>\n              <th scope=\"row\">야, 우리 기차에서 내려!<span class=\"sub\">상상 · 환경</span></th>\n              <td>존 버닝햄 글·그림<br />박상희 옮김</td>\n              <td>비룡소<span class=\"sub\">1995</span></td>\n              <td class=\"ymin\">3~7세</td>\n              <td>기차에 타겠다는 동물들</td>\n            </tr>\n            <tr>\n              <td>2</td>\n              <th scope=\"row\">지각대장 존<span class=\"sub\">학교 · 믿음</span></th>\n              <td>존 버닝햄 글·그림<br />박상희 옮김</td>\n              <td>비룡소<span class=\"sub\">1996</span></td>\n              <td class=\"ymin\">6~10세</td>\n              <td>믿어 주지 않는 선생님</td>\n            </tr>\n            <tr>\n              <td>3</td>\n              <th scope=\"row\">강아지똥<span class=\"sub\">쓸모 · 존재</span></th>\n              <td>권정생 글<br />정승각 그림</td>\n              <td>길벗어린이<span class=\"sub\">1996</span></td>\n              <td class=\"ymin\">초등 1~2학년</td>\n              <td>거름이 되어 핀 꽃</td>\n            </tr>\n            <tr>\n              <td>4</td>\n              <th scope=\"row\">이파라파냐무냐무<span class=\"sub\">친구 · 환대</span></th>\n              <td>이지은 글·그림</td>\n              <td>사계절<span class=\"sub\">2020</span></td>\n              <td class=\"ymin\">모든 연령</td>\n              <td>큰 검은 털북숭이의 사정</td>\n            </tr>\n            <tr>\n              <td>5</td>\n              <th scope=\"row\">내 마음 ㅅㅅㅎ<span class=\"sub\">감정 표현</span></th>\n              <td>김지영 글·그림</td>\n              <td>사계절<span class=\"sub\">2021</span></td>\n              <td class=\"ymin\">6세·7세</td>\n              <td>마음에 이름 붙이기</td>\n            </tr>\n            <tr>\n              <td>6</td>\n              <th scope=\"row\">잠깐만 기다려<span class=\"sub\">기다림 · 상상</span></th>\n              <td>차은실 글·그림</td>\n              <td>향출판사<span class=\"sub\">2022</span></td>\n              <td class=\"ymin\">유아</td>\n              <td>빨간 점을 세는 시간</td>\n            </tr>\n            <tr>\n              <td>7</td>\n              <th scope=\"row\">나에게 주는 상<span class=\"sub\">자존감</span></th>\n              <td>이숙현 글<br />안소민 그림</td>\n              <td>호랑이꿈<span class=\"sub\">2024</span></td>\n              <td class=\"ymin\">모든 연령</td>\n              <td>내가 나에게 주는 상</td>\n            </tr>\n            <tr>\n              <td>8</td>\n              <th scope=\"row\">학교 가기 전날<span class=\"sub\">입학 · 설렘</span></th>\n              <td>김여진 글<br />김정진 그림</td>\n              <td>상상아이<span class=\"sub\">2025</span></td>\n              <td class=\"ymin\">표기 없음</td>\n              <td>“학교는 어떤 곳이에요?”</td>\n            </tr>\n            <tr>\n              <td>9</td>\n              <th scope=\"row\">꼬꼬붱<span class=\"sub\">가족 · 다름</span></th>\n              <td>홍홍 글·그림</td>\n              <td>길벗어린이<span class=\"sub\">2025</span></td>\n              <td class=\"ymin\">모든 연령</td>\n              <td>나는 누구일까</td>\n            </tr>\n            <tr>\n              <td>10</td>\n              <th scope=\"row\">싫어요! 나가고 싶지 않아요<span class=\"sub\">용기 · 새 환경</span></th>\n              <td>프란체스카 마스케로니 글<br />엘리사 카발리에레 그림<br />이현경 옮김</td>\n              <td>북멘토<span class=\"sub\">2025</span></td>\n              <td class=\"ymin\">유아</td>\n              <td>알에 낸 작은 구멍</td>\n            </tr>\n          </tbody>\n        </table>\n      </div>\n\n      <h3 id=\"book-1\"><span class=\"num\">1</span>야, 우리 기차에서 내려! — 기차에 타 달라는 동물들</h3>\n      <div class=\"book\">\n        <figure class=\"book-cover\">\n          <img src=\"assets/book-covers/kids-books-01-train.jpg\" alt=\"《야, 우리 기차에서 내려!》 공식 표지 — 안개 낀 다리 위로 검은 증기기관차가 달리고, 기관차 앞에 하얀 강아지가 서 있다\" width=\"1000\" height=\"812\" loading=\"lazy\" decoding=\"async\">\n          <figcaption>표지 제공 · 비룡소</figcaption>\n        </figure>\n        <div class=\"spec\">\n          <div class=\"spec__row\"><div class=\"spec__key\">원제</div><div>OI! GET OFF OUR TRAIN <span class=\"sub\">원서 1989년 초판</span></div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">글·그림 / 옮김</div><div>존 버닝햄 / 박상희</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">출판사</div><div>비룡소 <span class=\"sub\">비룡소의 그림동화 5</span></div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">출간</div><div>1995년 11월</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">ISBN · 분량</div><div>978-89-491-1008-0 · 48쪽 · 295×235mm</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">정가</div><div>14,000원</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">권장 연령</div><div>3~7세</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">수상·추천</div><div>동원 책꾸러기 추천 도서 외 2건</div></div>\n        </div>\n      </div>\n\n      <p>잠옷을 입은 남자아이가 기차놀이를 하다 그대로 잠이 든다. 꿈속에서 그는 잠옷 주머니였던 강아지 인형과 함께 기차를 몰고 달린다. 안개가 자욱한 곳에서 유령 놀이를 하다 돌아보면, 코끼리가 기차에 올라타 있다. 아이는 소리친다. “야, 우리 기차에서 내려!”</p>\n\n      <p>코끼리는 내리지 않는다. 사람들이 자기 상아를 잘라 가려 해서, 이대로면 코끼리는 살아남지 못할 거라고 사정한다. 그다음에는 물개가 오르고, 두루미가 오르고, 호랑이와 북극곰도 오른다. 바다에 물고기가 사라져서, 늪이 말라서, 숲의 나무가 베여서, 누군가 자기 털로 옷을 만들려 해서. 동물들은 저마다 다른 사정을 들고 온다. 아이는 매번 내리라고 말하면서, 결국 모두 기차에 태운다.</p>\n\n      <p>그 뒤로 이 책은 신이 난다. 물놀이를 하고, 연을 날리고, 우산을 받고, 눈싸움을 하다 눈에 갇히면 다 같이 내려 눈을 치운다. 존 버닝햄의 그림은 그 놀이를 맑고 정다운 빛으로 보여 준다. 마지막 아침, 엄마가 아이를 깨우며 집 안에 동물들이 있다고 말하는 대목에서 아이는 웃는다. 꿈이었는지 아닌지 알 수 없는 것이 이 책의 좋은 끝이다.</p>\n\n      <p>이 책은 1989년에 나왔고, 아마존의 열대림을 지키려 애쓴 브라질의 환경 운동가 치코 멘데스에게 바친 책이다. 세 살 아이에게는 동물들과 노는 장면을, 학교에 들어갈 일곱 살에게는 “네가 기차를 모는 기사라면, 이 동물을 태워 줄래?”를 물어보면 좋다. 지구가 누구의 것인지 묻는 이 오래된 질문은 입학을 앞둔 아이에게도 낡지 않는다.</p>\n\n      <h3 id=\"book-2\"><span class=\"num\">2</span>지각대장 존 — “이 동네에서 그런 일이 일어날 수 없다”</h3>\n      <div class=\"book\">\n        <figure class=\"book-cover\">\n          <img src=\"assets/book-covers/kids-books-02-john.jpg\" alt=\"《지각대장 존》 공식 표지 — 검은 옷을 입은 선생님이 책상 너머로 몸을 굽혀 작은 존을 내려다본다\" width=\"1000\" height=\"1044\" loading=\"lazy\" decoding=\"async\">\n          <figcaption>표지 제공 · 비룡소</figcaption>\n        </figure>\n        <div class=\"spec\">\n          <div class=\"spec__row\"><div class=\"spec__key\">원제</div><div>John Patrick Norman McHennessy <span class=\"sub\">The Boy Who Was Always Late</span></div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">글·그림 / 옮김</div><div>존 버닝햄 / 박상희</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">출판사</div><div>비룡소 <span class=\"sub\">비룡소의 그림동화 6</span></div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">출간</div><div>1996년 11월 10일 <span class=\"sub\">현행 판매본은 2021년 인쇄본</span></div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">ISBN · 분량</div><div>978-89-491-1007-3 · 32쪽 · 250×255mm</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">정가</div><div>14,000원</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">권장 연령</div><div>6~10세</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">수상·추천</div><div>문화일보 추천 도서 외 4건</div></div>\n        </div>\n      </div>\n\n      <p>존은 매일 학교에 간다. 그리고 매일 지각한다. 가는 길에 무슨 일이 생기기 때문이다. 길을 막은 사자, 강 위 다리를 휩쓴 파도 같은 일이 아침마다 존을 붙잡는다. 간신히 학교에 닿아 사정을 말하면 선생님은 고개를 젓는다. “이 동네에서 그런 일이 일어날 수 없다.” 그리고 점점 더 무거운 벌을 내린다.</p>\n\n      <p>그림 속에서 존은 벌을 받을 때마다 조금씩 작아진다. 선생님은 검은 옷을 입고 막대를 들고 점점 커진다. 이야기는 그렇게 흘러가다가 끝에서 뒤집힌다. 선생님에게 정말 위험이 닥쳤을 때, 존은 그 말을 그대로 돌려준다. “이 동네에서 그런 일이 일어날 수 없다고요.” 그리고 다음 날, 존은 다시 공부하러 학교에 간다.</p>\n\n      <p>이 책은 아이에게 주는 책이면서, 동시에 어른에게 주는 책이다. 아이가 “선생님이 내 말을 안 믿어”라고 했을 때 어른이 무엇을 해야 하는지, 그림책은 조용히 묻는다. 학교에 들어가는 아이와 그 아이의 말을 받아 줄 어른이 먼저 함께 읽으면 좋겠다. 읽고 나서는 “존의 말을 믿어 주었다면 어땠을까?” 하고 한 번 물어보자.</p>\n\n      <h3 id=\"book-3\"><span class=\"num\">3</span>강아지똥 — 쓸모없는 것은 없다고 말하기 전에</h3>\n      <div class=\"book\">\n        <figure class=\"book-cover\">\n          <img src=\"assets/book-covers/kids-books-03-doggy-poop.jpg\" alt=\"《강아지똥》 공식 표지 — 돌담 밑 흙바닥에 작은 강아지똥 하나가 놓여 있다\" width=\"1000\" height=\"1059\" loading=\"lazy\" decoding=\"async\">\n          <figcaption>표지 제공 · 길벗어린이</figcaption>\n        </figure>\n        <div class=\"spec\">\n          <div class=\"spec__row\"><div class=\"spec__key\">글 / 그림</div><div>권정생 / 정승각</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">출판사</div><div>길벗어린이 <span class=\"sub\">민들레 그림책 1</span></div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">출간</div><div>1996년 4월</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">ISBN · 분량</div><div>978-89-8662-113-6 · 30~32쪽 · 232×238mm</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">정가</div><div>14,000원</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">권장 연령</div><div>초등 1~2학년(7~8세)</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">작품 이력</div><div>1969년 월간 『기독교교육』 제1회 기독교아동문학상 당선작 · 권정생 등단작 · 초등 3-1 국어 교과서 수록</div></div>\n        </div>\n      </div>\n\n      <p>시골 담 밑에 강아지똥 하나가 떨어져 있다. 지나가는 참새가 한 번 쳐다보고 가고, 흙도 그 곁을 비껴 흐른다. 아무도 그를 부르지 않는다. 그런 강아지똥 곁에 봄이 되어 민들레가 핀다. 부러운 마음으로 어떻게 그렇게 예쁜 꽃을 피웠느냐고 묻는 강아지똥에게, 민들레는 말한다. 꽃을 피우려면 거름이 있어야 하는데, 그 거름이 바로 너였다고.</p>\n\n      <p>봄비가 오는 날, 강아지똥은 빗물을 받아 몸을 부수고 흙으로 돌아간다. 그 자리에 노란 민들레꽃이 핀다. 아이는 이 마지막 장면을 여러 번 들여다본다. 아무도 필요로 하지 않던 것이 누군가에게 필요한 자리가 되는 순간을, 아이는 자기 이야기처럼 읽는다.</p>\n\n      <p>시선마루 창간호에 이 책을 두고 쓴 칼럼이 있다. 〈아이는 쓸모를 배우고, 어른은 부활을 본다〉다. 유치부 아이는 강아지똥의 쓸모에서 자기 자리를 배우고, 어른은 꽃으로 피어난 부활을 본다는 이야기다. 학교 가기 전 아이에게 “너는 쓸모가 있다”고 말해 주고 싶다면, 먼저 이 책을 펼쳐 주시길. 칼럼은 <a href=\"#/article/column-doggy-poop\">시선마루 칼럼 〈아이는 쓸모를 배우고, 어른은 부활을 본다〉</a>에서 이어 읽을 수 있다.</p>\n\n      <h3 id=\"book-4\"><span class=\"num\">4</span>이파라파냐무냐무 — 처음 만난 큰 검은 털북숭이</h3>\n      <div class=\"book\">\n        <figure class=\"book-cover\">\n          <img src=\"assets/book-covers/kids-books-04-iparapa.jpg\" alt=\"《이파라파냐무냐무》 공식 표지 — 노란 제목 아래 커다란 검은 털북숭이가 하얀 양동이를 들고 있다\" width=\"1000\" height=\"731\" loading=\"lazy\" decoding=\"async\">\n          <figcaption>표지 제공 · 사계절</figcaption>\n        </figure>\n        <div class=\"spec\">\n          <div class=\"spec__row\"><div class=\"spec__key\">글·그림</div><div>이지은</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">출판사</div><div>사계절 <span class=\"sub\">사계절 그림책</span></div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">출간</div><div>2020년 6월 10일</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">ISBN · 분량</div><div>979-11-6094-667-3 · 64쪽 · 293×212mm</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">정가</div><div>16,500원</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">권장 연령</div><div>모든 연령</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">수상</div><div>2021 볼로냐 라가치상 코믹스-유아 그림책 부문 대상</div></div>\n        </div>\n      </div>\n\n      <p>마시멜로들이 평화롭게 사는 마을 ‘마시멜롱’에 어느 날 천둥 같은 소리가 울린다. “이파라파냐무냐무.” 마을 밖에 산만 한 덩치의 검은 털북숭이가 나타난다. 마시멜로들은 저것이 우리를 잡아먹으려는 게 아닐까, 벌벌 떨며 문을 걸어 잠근다.</p>\n\n      <p>그러나 알고 보면 그 큰 검은 털북숭이의 사정은 마시멜로들이 생각한 것과 전혀 다르다. 선입견과 오해가 환대로 바뀌는 반전이 유쾌하다. 두려움의 대상이라고 단정했던 것이 사실은 오해였다는 것을, 이 책은 웃으며 알려 준다.</p>\n\n      <p>2021년 볼로냐 라가치상에서 코믹스-유아 그림책 부문 대상을 받았다. 교실은 낯선 아이들이 처음으로 마주 서는 곳이다. 먼저 “같이 놀자”라고 손을 내미는 용기를, 이 책은 큰 소리로 대신 말해 준다. 읽고 나서는 “처음 보면 무서웠는데 알고 보니 괜찮았던 경험 있니?”를 물어보면 좋다.</p>\n\n      <h3 id=\"book-5\"><span class=\"num\">5</span>내 마음 ㅅㅅㅎ — 마음에도 이름이 있어야 꺼낼 수 있다</h3>\n      <div class=\"book\">\n        <figure class=\"book-cover\">\n          <img src=\"assets/book-covers/kids-books-05-maeum.jpg\" alt=\"《내 마음 ㅅㅅㅎ》 공식 표지 — 분홍 바탕에 파란 머리칼을 기른 하얀 얼굴이 ‘ㅅㅅㅎ’ 글자를 눈과 입처럼 달고 있다\" width=\"1000\" height=\"1043\" loading=\"lazy\" decoding=\"async\">\n          <figcaption>표지 제공 · 사계절</figcaption>\n        </figure>\n        <div class=\"spec\">\n          <div class=\"spec__row\"><div class=\"spec__key\">글·그림</div><div>김지영</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">출판사</div><div>사계절 <span class=\"sub\">사계절 그림책</span></div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">출간</div><div>2021년 5월 7일</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">ISBN · 분량</div><div>979-11-6094-725-0 · 44쪽 · 225×235mm</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">정가</div><div>15,000원</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">권장 연령</div><div>6세·7세</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">수상·추천</div><div>제1회 사계절그림책상 대상 · 2021 문학나눔 선정도서 · 2021년 7월 책나눔위원회 추천도서 · 2022 창원의 책(그림책 부문) · 2024년 개정 초등 2학년 1학기 국어활동 교과 수록</div></div>\n        </div>\n      </div>\n\n      <p>아이스크림도 장난감도 어느 날 갑자기 ‘시시해’진다. ‘속상하’고, ‘심심하’다가, 친구들과 뛰어놀면 ‘생생하’다. ‘ㅅㅅㅎ’으로 시작하는 마음의 낱말들을 초성 퀴즈처럼 보여 주는 그림책이다. 제목부터가 아이들의 놀이이고, 책장을 넘길 때마다 글자가 그림이 된다.</p>\n\n      <p>말로 꺼내기 서툰 아이에게 이 책은 마음의 이름을 준다. 이름이 붙으면 감정은 조금 다루기 쉬워진다. “지금 기분은 어떤 글자로 시작하니?” 하고 물으면, 아이는 책을 따라 ‘ㅅㅅㅎ’을 하나씩 찾으며 자기 마음을 들여다보게 된다.</p>\n\n      <p>제1회 사계절그림책상 대상을 받았고, 2024년 개정 초등 2학년 1학기 국어활동 교과서에도 실렸다. 입학 전에 한 번, 학교에 들어가 친구를 사귀다 서운한 날 한 번. 다시 펼칠 때마다 다른 ‘ㅅㅅㅎ’을 찾게 되는 책이다.</p>\n\n      <h3 id=\"book-6\"><span class=\"num\">6</span>잠깐만 기다려 — 지루한 시간이 상상이 될 때</h3>\n      <div class=\"book\">\n        <figure class=\"book-cover\">\n          <img src=\"assets/book-covers/kids-books-06-jamkkanman.jpg\" alt=\"《잠깐만 기다려》 공식 표지 — 청록색 바탕에 주황색 도형 스무 개가 줄지어 있고, 아래에 제목이 놓여 있다\" width=\"1000\" height=\"719\" loading=\"lazy\" decoding=\"async\">\n          <figcaption>표지 제공 · 향출판사</figcaption>\n        </figure>\n        <div class=\"spec\">\n          <div class=\"spec__row\"><div class=\"spec__key\">글·그림</div><div>차은실 <span class=\"sub\">엮은이 김향수</span></div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">출판사</div><div>향출판사 <span class=\"sub\">그림책향 25</span></div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">출간</div><div>2022년 4월 11일</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">ISBN · 분량</div><div>979-11-91886-09-2 · 60쪽 · 290×202mm</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">정가</div><div>17,000원</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">권장 연령</div><div>유아</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">수상·추천</div><div>2023 볼로냐 라가치상 어메이징 북쉘프 선정 · 국립어린이청소년도서관 2022년 10월 사서추천도서 · 문화체육관광부 추천도서</div></div>\n        </div>\n      </div>\n\n      <p>엄마가 말한다. “열까지만 세며 잠깐만 기다려.” 아이는 방바닥의 빨간 점을 내려다보며 하나, 둘, 셈을 시작한다. 그런데 세는 사이에 상상의 문이 열린다. 비를 기다리는 이, 누군가를 기다리는 이, 길을 나서는 이가 차례로 나타난다.</p>\n\n      <p>기다림은 아이에게 가장 어려운 공부 가운데 하나다. 이 책은 그 지루한 시간이 상상 놀이로 바뀌는 순간을 배경색이 바뀌는 화면으로 보여 준다. 세는 동안 아이의 시선은 방바닥에서 세계로 넓어진다.</p>\n\n      <p>2023년 볼로냐 라가치상 어메이징 북쉘프에 선정됐고, 국립어린이청소년도서관의 2022년 10월 사서추천도서이자 문화체육관광부 추천도서다. “기다려”라는 말을 하루에도 몇 번씩 해야 하는 부모라면, 이 책의 빨간 점을 아이와 함께 내려다보면 좋겠다.</p>\n\n      <h3 id=\"book-7\"><span class=\"num\">7</span>나에게 주는 상 — 남이 주는 상이 아니라</h3>\n      <div class=\"book\">\n        <figure class=\"book-cover\">\n          <img src=\"assets/book-covers/kids-books-07-sang.jpg\" alt=\"《나에게 주는 상》 공식 표지 — 왕관이 그려진 상장 모양 원 안에 제목이 있고, 둘레를 여러 애벌레가 감싸고 있다\" width=\"1000\" height=\"1137\" loading=\"lazy\" decoding=\"async\">\n          <figcaption>표지 제공 · 호랑이꿈</figcaption>\n        </figure>\n        <div class=\"spec\">\n          <div class=\"spec__row\"><div class=\"spec__key\">글 / 그림</div><div>이숙현 / 안소민</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">출판사</div><div>호랑이꿈 <span class=\"sub\">호랑이꿈 그림책 6</span></div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">출간</div><div>2024년 11월 25일</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">ISBN · 분량</div><div>979-11-984247-4-7 · 52쪽 · 220×250mm</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">정가</div><div>16,800원</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">권장 연령</div><div>모든 연령 · 유아/어린이 </div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">수상·추천</div><div>2025 화이트 레이븐스 선정작 · 국립어린이청소년도서관 2025년 4월 사서추천도서 · 광진구립도서관 사서추천도서</div></div>\n        </div>\n      </div>\n\n      <p>작고 여린 애벌레들이 저마다 잘하는 일로 자기에게 상을 준다. “내 마음대로 그려 상”, “오므렸다 폈다 상”, “흔들흔들 줄타기 상”. 남이 주는 상이 아니라 내가 나에게 주는 상이다.</p>\n\n      <p>글을 쓴 이숙현 님은 20년 동안 유치원에서 아이들을 만나며 ‘나에게 주는 상’ 시상식을 해 왔다고 한다. 잘했기 때문에 상을 받는 것이 아니라, 잘하고 있는 것을 스스로 알아보는 시간. 상장을 받으려 애쓰기 전에 자기 안에 있는 것을 먼저 보는 연습이다.</p>\n\n      <p>2025 화이트 레이븐스 선정작이고, 국립어린이청소년도서관의 2025년 4월 사서추천도서다. 입학을 앞둔 아이에게 잘하는 것만이 자랑거리는 아니라고 말해 주고 싶다면 이 책을 권한다. “요즘 너는 너에게 어떤 상을 주고 싶니?” 하고 물어보면 좋겠다.</p>\n\n      <figure class=\"figure figure--inline figure--illus\">\n        <img src=\"assets/kids-books-20261226-school.jpg\" alt=\"겨울 아침 초등학교 교문 앞, 노란 가방을 멘 아이가 돌아보며 손을 흔들고 엄마가 뒤에서 배웅하는 수채 일러스트\" width=\"1344\" height=\"756\" loading=\"lazy\" />\n        <figcaption><span class=\"cap\">첫 등교일 아침, 교문 앞에서 아이가 한 번 돌아보고 손을 흔든다. 《학교 가기 전날》은 그 전날 밤의 질문에서 시작한다.</span> <span class=\"credit\">일러스트 · 시선마루 (AI 생성 이미지)</span></figcaption>\n      </figure>\n\n      <h3 id=\"book-8\"><span class=\"num\">8</span>학교 가기 전날 — “학교는 어떤 곳이에요?”</h3>\n      <div class=\"book\">\n        <figure class=\"book-cover\">\n          <img src=\"assets/book-covers/kids-books-08-school-eve.jpg\" alt=\"《학교 가기 전날》 공식 표지 — 분홍 책가방을 멘 여자아이가 두 팔을 벌리고, 뒤로 학교 건물이 보인다\" width=\"1000\" height=\"1227\" loading=\"lazy\" decoding=\"async\">\n          <figcaption>표지 제공 · 상상아이</figcaption>\n        </figure>\n        <div class=\"spec\">\n          <div class=\"spec__row\"><div class=\"spec__key\">글 / 그림</div><div>김여진 / 김정진 <span class=\"sub\">김여진 · 현직 초등학교 교사</span></div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">출판사</div><div>상상아이 <span class=\"sub\">전날 시리즈 2</span></div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">출간</div><div>2025년 2월 5일</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">ISBN · 분량</div><div>979-11-93379-48-6 · 40쪽 · 190×235mm</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">정가</div><div>16,000원</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">권장 연령</div><div>출판사 표기 없음</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">추천</div><div>청주시 시립도서관 사서추천도서 · 현직 초등 교사의 첫 그림책</div></div>\n        </div>\n      </div>\n\n      <p>입학 전날, 도도는 아빠와 학용품을 사러 나간다. 그리고 시장에서 만난 어른들에게 묻는다. “학교는 어떤 곳이에요?” 어른들의 대답은 저마다 다르다. “자기 생각을 마음껏 나누는 곳”도 있고, “물건에 발이 달린 곳” 같은 대답도 있다.</p>\n\n      <p>도도는 그 말을 들으며 두려움을 설렘으로 바꾼다. 그러나 마지막 걱정이 하나 남는다. 교실에서 오줌이 마려우면 어떡하지. 이 걱정도 낯선 할아버지의 한마디에 눈 녹듯 풀린다.</p>\n\n      <p>글을 쓴 김여진 님은 현직 초등학교 교사다. 아이들의 걱정을 직접 듣고 쓴 첫 그림책이라고 한다. 청주시 시립도서관의 사서추천도서이고, 알라딘 평점은 10.0이다. 학용품을 사러 가는 날, 이 책을 먼저 읽고 아이에게 같은 질문을 해 보면 좋겠다. “우리 ○○이에게 학교는 어떤 곳이에요?”</p>\n\n      <h3 id=\"book-9\"><span class=\"num\">9</span>꼬꼬붱 — 나는 누구일까</h3>\n      <div class=\"book\">\n        <figure class=\"book-cover\">\n          <img src=\"assets/book-covers/kids-books-09-kkokkobj.jpg\" alt=\"《꼬꼬붱》 공식 표지 — 둥근 상자 안의 커다란 부엉이 얼굴 아래로 노란 병아리 네 마리가 서 있다\" width=\"1000\" height=\"1223\" loading=\"lazy\" decoding=\"async\">\n          <figcaption>표지 제공 · 길벗어린이</figcaption>\n        </figure>\n        <div class=\"spec\">\n          <div class=\"spec__row\"><div class=\"spec__key\">글·그림</div><div>홍홍</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">출판사</div><div>길벗어린이 <span class=\"sub\">두고두고 보고 싶은 그림책 156</span></div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">출간</div><div>2025년 3월 20일</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">ISBN · 분량</div><div>978-89-5582-792-7 · 52쪽 · 205×252mm</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">정가</div><div>15,000원</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">권장 연령</div><div>모든 연령</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">수상·추천</div><div>국립어린이청소년도서관 2025년 10월 사서추천도서</div></div>\n        </div>\n      </div>\n\n      <p>닭장 막내로 태어난 꼬꼬붱은 생김새도 울음소리도 남다르다. 낮에는 졸고 밤에는 쌩쌩하다. 어느 날 우연히 만난 부엉이 아저씨를 통해, 자신이 병아리가 아니라 부엉이라는 것을 알게 된다.</p>\n\n      <p>그러나 이 이야기의 진짜 질문은 “나는 무엇인가” 다음에 온다. “그래도 나는 우리 가족인가.” 가족의 사랑은 변하지 않는다는 것을 책은 담백하게 보여 준다. 다름은 고칠 것이 아니라 알아봐 줄 것이라는 이야기다.</p>\n\n      <p>국립어린이청소년도서관의 2025년 10월 사서추천도서다. 교실에 들어가면 자기와 다른 친구를 먼저 만나게 된다. “너랑 나랑 다른 점이 뭐가 있을까?” 하고 물어보며 함께 읽으면 좋겠다.</p>\n\n      <h3 id=\"book-10\"><span class=\"num\">10</span>싫어요! 나가고 싶지 않아요 — 알에 낸 작은 구멍</h3>\n      <div class=\"book\">\n        <figure class=\"book-cover\">\n          <img src=\"assets/book-covers/kids-books-10-egg.jpg\" alt=\"《싫어요! 나가고 싶지 않아요》 공식 표지 — 분홍 바탕 한가운데 알 속에서 노란 병아리가 구멍을 내고 밖을 내다본다\" width=\"1000\" height=\"1194\" loading=\"lazy\" decoding=\"async\">\n          <figcaption>표지 제공 · 북멘토</figcaption>\n        </figure>\n        <div class=\"spec\">\n          <div class=\"spec__row\"><div class=\"spec__key\">원제</div><div>Il pulcino e l&#39;uovo</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">글 / 그림 / 옮김</div><div>프란체스카 마스케로니 / 엘리사 카발리에레 / 이현경</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">출판사</div><div>북멘토 <span class=\"sub\">북멘토 그림책 28</span></div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">출간</div><div>2025년 4월 10일</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">ISBN · 분량</div><div>978-89-6319-635-0 · 36쪽 · 230×270mm</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">정가</div><div>16,800원</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">권장 연령</div><div>유아</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">수상·추천</div><div>국립어린이청소년도서관 2025년 10월 사서추천도서 <span class=\"sub\">“용기가 필요한 어린이 / 내성적이고 소극적인 어린이에게”</span></div></div>\n        </div>\n      </div>\n\n      <p>알 속이 아늑해서 알 밖으로 나오기 싫은 병아리가 있다. 엄마가 응원해도, 아빠가 으름장을 놓아도 소용없다. 병아리는 “싫어요! 나가고 싶지 않아요” 하고 말한다.</p>\n\n      <p>그런데 병아리는 알에 작은 구멍을 내 세상을 엿본다. 먼저 나온 형제자매들이 노는 모습이 보이고, 귀여운 친구도 보인다. 그리고 스스로 알을 깨고 나온다. 누가 밀어낸 것이 아니라, 자기 힘으로 작은 구멍을 낸 것이다.</p>\n\n      <p>국립어린이청소년도서관의 2025년 10월 사서추천도서다. 추천을 쓴 사서는 “용기가 필요한 어린이, 내성적이고 소극적인 어린이에게”라는 말을 붙였다. 누리과정의 사회관계 영역과 초등 1~2학년 국어·통합교과와도 이어진다. 새로운 환경이 두려운 것은 자연스러운 일이고, 작은 용기 하나면 더 넓은 세상이 기다린다는 이야기. 열 권의 마지막 책으로 알맞다.</p>\n\n      <h3 id=\"howto\">아이와 함께 읽을 때</h3>\n\n      <p>열 권을 꼭 순서대로 읽을 필요는 없다. 아이가 손을 뻗는 책부터 펼치면 된다. 다만 한 권을 읽고 나서 바로 덮지 말고, 한 가지만 물어보시길 권한다. “네가 기차를 모는 기사라면 태워 줄래?”, “존의 말을 믿어 주었으면 어땠을까?”, “오늘 마음은 어떤 글자로 시작하니?” 정답을 원하지 않아도 좋다.</p>\n\n      <p>아이가 대답을 못 해도 괜찮다. 그때는 어른이 먼저 답하지 않는 편이 좋다. 잠깐 기다려 주면, 아이는 대개 책에서 본 장면 하나를 붙잡고 자기 이야기를 꺼낸다. 그 한 마디가 그림책을 두 번 읽게 만든다.</p>\n\n      <p>입학 전날 밤에는 《학교 가기 전날》을, 첫 등교를 마친 날에는 《지각대장 존》을 펼치면 좋겠다. 학교에서 무슨 일이 있었냐고 묻는 대신, 오늘 존은 어떻게 학교에 갔는지 이야기해 보자고 말이다. 열 권의 책은 모두 아이가 자기 마음을 말로 꺼내는 데까지 닿아 있다.</p>\n\n      <p class=\"sign\">— 글 · 시선마루 편집부 · 2026. 12. 26.</p>";
+  var KIDS_BOOKS_BODY = "\n      <p>학교에 가기 전날, 아이가 묻는다. “학교는 어떤 곳이에요?” 어른은 대개 “재미있는 곳”이라고 답한다. 하지만 아이가 정말 알고 싶은 것은 재미가 아니다. 낯선 곳에서 처음으로 혼자 서야 한다는 것, 그 사실이 무섭지는 않은지에 대한 답이다.</p>\n\n      <p>그림책은 그 물음에 곧장 답하지 않는다. 대신 다른 아이의 이야기를 빌려온다. 기차에 태워 달라고 사정하는 동물들, 매일 학교에 지각하는 존, 똥에서 피어난 민들레 한 송이. 아이는 그 이야기를 들으며 자기 마음을 스스로 꺼내 보게 된다. 물어보지 않아도 되고, 대답을 재촉하지 않아도 된다.</p>\n\n      <p>이번 겨울 시선마루가 고른 열 권은 편집인 최하진 님이 직접 지정한 세 권에 최근 추천 그림책 일곱 권을 더한 목록이다. 지면에는 목록 순서 그대로 실었다. 기차 한 대로 시작해, 알 속에서 나오는 아이의 이야기로 끝난다.</p>\n\n      <p>몇 가지는 먼저 밝혀 둔다. ①《야, 우리 기차에서 내려!》와 ②《지각대장 존》은 모두 존 버닝햄의 책이다. 《비룡소의 그림동화》 5번과 6번으로 나란히 서 있다. ③《강아지똥》은 1996년 초판 그대로이고, ④번부터 ⑩번까지 일곱 권은 2020년에서 2025년 사이에 나온 책이다. 권장 연령은 출판사가 밝힌 표기를 그대로 적었고, ⑧《학교 가기 전날》처럼 출판사가 연령을 따로 적지 않은 책은 도서관의 분류를 함께 밝혔다.</p>\n\n      <p>정가는 14,000원에서 17,000원 사이이다. 열 권의 책 표지는 각 출판사가 공개한 공식 표지를 책 소개 머리에 그대로 실었고, 글에 맞춰 새로 그린 수채 일러스트 두 점도 함께 넣었다.</p>\n\n      <div class=\"tablewrap\">\n        <table class=\"overview overview--books\">\n          <caption>한눈에 보기 · 학교 가기 전 추천도서 10선 (목록 순서)</caption>\n          <thead>\n            <tr>\n              <th scope=\"col\">#</th>\n              <th scope=\"col\">제목</th>\n              <th scope=\"col\">글·그림 (옮김)</th>\n              <th scope=\"col\">출판사 · 출간</th>\n              <th scope=\"col\">권장 연령</th>\n              <th scope=\"col\">한 줄</th>\n            </tr>\n          </thead>\n          <tbody>\n            <tr>\n              <td>1</td>\n              <th scope=\"row\">야, 우리 기차에서 내려!<span class=\"sub\">상상 · 환경</span></th>\n              <td>존 버닝햄 글·그림<br />박상희 옮김</td>\n              <td>비룡소<span class=\"sub\">1995</span></td>\n              <td class=\"ymin\">3~7세</td>\n              <td>기차에 타겠다는 동물들</td>\n            </tr>\n            <tr>\n              <td>2</td>\n              <th scope=\"row\">지각대장 존<span class=\"sub\">학교 · 믿음</span></th>\n              <td>존 버닝햄 글·그림<br />박상희 옮김</td>\n              <td>비룡소<span class=\"sub\">1996</span></td>\n              <td class=\"ymin\">6~10세</td>\n              <td>믿어 주지 않는 선생님</td>\n            </tr>\n            <tr>\n              <td>3</td>\n              <th scope=\"row\">강아지똥<span class=\"sub\">쓸모 · 존재</span></th>\n              <td>권정생 글<br />정승각 그림</td>\n              <td>길벗어린이<span class=\"sub\">1996</span></td>\n              <td class=\"ymin\">초등 1~2학년</td>\n              <td>거름이 되어 핀 꽃</td>\n            </tr>\n            <tr>\n              <td>4</td>\n              <th scope=\"row\">이파라파냐무냐무<span class=\"sub\">친구 · 환대</span></th>\n              <td>이지은 글·그림</td>\n              <td>사계절<span class=\"sub\">2020</span></td>\n              <td class=\"ymin\">모든 연령</td>\n              <td>큰 검은 털북숭이의 사정</td>\n            </tr>\n            <tr>\n              <td>5</td>\n              <th scope=\"row\">내 마음 ㅅㅅㅎ<span class=\"sub\">감정 표현</span></th>\n              <td>김지영 글·그림</td>\n              <td>사계절<span class=\"sub\">2021</span></td>\n              <td class=\"ymin\">6세·7세</td>\n              <td>마음에 이름 붙이기</td>\n            </tr>\n            <tr>\n              <td>6</td>\n              <th scope=\"row\">잠깐만 기다려<span class=\"sub\">기다림 · 상상</span></th>\n              <td>차은실 글·그림</td>\n              <td>향출판사<span class=\"sub\">2022</span></td>\n              <td class=\"ymin\">유아</td>\n              <td>빨간 점을 세는 시간</td>\n            </tr>\n            <tr>\n              <td>7</td>\n              <th scope=\"row\">나에게 주는 상<span class=\"sub\">자존감</span></th>\n              <td>이숙현 글<br />안소민 그림</td>\n              <td>호랑이꿈<span class=\"sub\">2024</span></td>\n              <td class=\"ymin\">모든 연령</td>\n              <td>내가 나에게 주는 상</td>\n            </tr>\n            <tr>\n              <td>8</td>\n              <th scope=\"row\">학교 가기 전날<span class=\"sub\">입학 · 설렘</span></th>\n              <td>김여진 글<br />김정진 그림</td>\n              <td>상상아이<span class=\"sub\">2025</span></td>\n              <td class=\"ymin\">표기 없음</td>\n              <td>“학교는 어떤 곳이에요?”</td>\n            </tr>\n            <tr>\n              <td>9</td>\n              <th scope=\"row\">꼬꼬붱<span class=\"sub\">가족 · 다름</span></th>\n              <td>홍홍 글·그림</td>\n              <td>길벗어린이<span class=\"sub\">2025</span></td>\n              <td class=\"ymin\">모든 연령</td>\n              <td>나는 누구일까</td>\n            </tr>\n            <tr>\n              <td>10</td>\n              <th scope=\"row\">싫어요! 나가고 싶지 않아요<span class=\"sub\">용기 · 새 환경</span></th>\n              <td>프란체스카 마스케로니 글<br />엘리사 카발리에레 그림<br />이현경 옮김</td>\n              <td>북멘토<span class=\"sub\">2025</span></td>\n              <td class=\"ymin\">유아</td>\n              <td>알에 낸 작은 구멍</td>\n            </tr>\n          </tbody>\n        </table>\n      </div>\n\n      <h3 id=\"book-1\"><span class=\"num\">1</span>야, 우리 기차에서 내려! — 기차에 타 달라는 동물들</h3>\n      <div class=\"book\">\n        <figure class=\"book-cover\">\n          <img src=\"assets/book-covers/kids-books-01-train.jpg\" alt=\"《야, 우리 기차에서 내려!》 공식 표지 — 안개 낀 다리 위로 검은 증기기관차가 달리고, 기관차 앞에 하얀 강아지가 서 있다\" width=\"1000\" height=\"812\" loading=\"lazy\" decoding=\"async\">\n          <figcaption>표지 제공 · 비룡소</figcaption>\n        </figure>\n        <div class=\"spec\">\n          <div class=\"spec__row\"><div class=\"spec__key\">원제</div><div>OI! GET OFF OUR TRAIN <span class=\"sub\">원서 1989년 초판</span></div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">글·그림 / 옮김</div><div>존 버닝햄 / 박상희</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">출판사</div><div>비룡소 <span class=\"sub\">비룡소의 그림동화 5</span></div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">출간</div><div>1995년 11월</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">ISBN · 분량</div><div>978-89-491-1008-0 · 48쪽 · 295×235mm</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">정가</div><div>14,000원</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">권장 연령</div><div>3~7세</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">수상·추천</div><div>동원 책꾸러기 추천 도서 외 2건</div></div>\n        </div>\n      </div>\n\n      <p>잠옷을 입은 남자아이가 기차놀이를 하다 그대로 잠이 든다. 꿈속에서 그는 잠옷 주머니였던 강아지 인형과 함께 기차를 몰고 달린다. 안개가 자욱한 곳에서 유령 놀이를 하다 돌아보면, 코끼리가 기차에 올라타 있다. 아이는 소리친다. “야, 우리 기차에서 내려!”</p>\n\n      <p>코끼리는 내리지 않는다. 사람들이 자기 상아를 잘라 가려 해서, 이대로면 코끼리는 살아남지 못할 거라고 사정한다. 그다음에는 물개가 오르고, 두루미가 오르고, 호랑이와 북극곰도 오른다. 바다에 물고기가 사라져서, 늪이 말라서, 숲의 나무가 베여서, 누군가 자기 털로 옷을 만들려 해서. 동물들은 저마다 다른 사정을 들고 온다. 아이는 매번 내리라고 말하면서, 결국 모두 기차에 태운다.</p>\n\n      <p>그 뒤로 이 책은 신이 난다. 물놀이를 하고, 연을 날리고, 우산을 받고, 눈싸움을 하다 눈에 갇히면 다 같이 내려 눈을 치운다. 존 버닝햄의 그림은 그 놀이를 맑고 정다운 빛으로 보여 준다. 마지막 아침, 엄마가 아이를 깨우며 집 안에 동물들이 있다고 말하는 대목에서 아이는 웃는다. 꿈이었는지 아닌지 알 수 없는 것이 이 책의 좋은 끝이다.</p>\n\n      <p>이 책은 1989년에 나왔고, 아마존의 열대림을 지키려 애쓴 브라질의 환경 운동가 치코 멘데스에게 바친 책이다. 세 살 아이에게는 동물들과 노는 장면을, 학교에 들어갈 일곱 살에게는 “네가 기차를 모는 기사라면, 이 동물을 태워 줄래?”를 물어보면 좋다. 지구가 누구의 것인지 묻는 이 오래된 질문은 입학을 앞둔 아이에게도 낡지 않는다.</p>\n\n      <h3 id=\"book-2\"><span class=\"num\">2</span>지각대장 존 — “이 동네에서 그런 일이 일어날 수 없다”</h3>\n      <div class=\"book\">\n        <figure class=\"book-cover\">\n          <img src=\"assets/book-covers/kids-books-02-john.jpg\" alt=\"《지각대장 존》 공식 표지 — 검은 옷을 입은 선생님이 책상 너머로 몸을 굽혀 작은 존을 내려다본다\" width=\"1000\" height=\"1044\" loading=\"lazy\" decoding=\"async\">\n          <figcaption>표지 제공 · 비룡소</figcaption>\n        </figure>\n        <div class=\"spec\">\n          <div class=\"spec__row\"><div class=\"spec__key\">원제</div><div>John Patrick Norman McHennessy <span class=\"sub\">The Boy Who Was Always Late</span></div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">글·그림 / 옮김</div><div>존 버닝햄 / 박상희</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">출판사</div><div>비룡소 <span class=\"sub\">비룡소의 그림동화 6</span></div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">출간</div><div>1996년 11월 10일 <span class=\"sub\">현행 판매본은 2021년 인쇄본</span></div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">ISBN · 분량</div><div>978-89-491-1007-3 · 32쪽 · 250×255mm</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">정가</div><div>14,000원</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">권장 연령</div><div>6~10세</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">수상·추천</div><div>문화일보 추천 도서 외 4건</div></div>\n        </div>\n      </div>\n\n      <p>존은 매일 학교에 간다. 그리고 매일 지각한다. 가는 길에 무슨 일이 생기기 때문이다. 길을 막은 사자, 강 위 다리를 휩쓴 파도 같은 일이 아침마다 존을 붙잡는다. 간신히 학교에 닿아 사정을 말하면 선생님은 고개를 젓는다. “이 동네에서 그런 일이 일어날 수 없다.” 그리고 점점 더 무거운 벌을 내린다.</p>\n\n      <p>그림 속에서 존은 벌을 받을 때마다 조금씩 작아진다. 선생님은 검은 옷을 입고 막대를 들고 점점 커진다. 이야기는 그렇게 흘러가다가 끝에서 뒤집힌다. 선생님에게 정말 위험이 닥쳤을 때, 존은 그 말을 그대로 돌려준다. “이 동네에서 그런 일이 일어날 수 없다고요.” 그리고 다음 날, 존은 다시 공부하러 학교에 간다.</p>\n\n      <p>이 책은 아이에게 주는 책이면서, 동시에 어른에게 주는 책이다. 아이가 “선생님이 내 말을 안 믿어”라고 했을 때 어른이 무엇을 해야 하는지, 그림책은 조용히 묻는다. 학교에 들어가는 아이와 그 아이의 말을 받아 줄 어른이 먼저 함께 읽으면 좋겠다. 읽고 나서는 “존의 말을 믿어 주었다면 어땠을까?” 하고 한 번 물어보자.</p>\n\n      <h3 id=\"book-3\"><span class=\"num\">3</span>강아지똥 — 쓸모없는 것은 없다고 말하기 전에</h3>\n      <div class=\"book\">\n        <figure class=\"book-cover\">\n          <img src=\"assets/book-covers/kids-books-03-doggy-poop.jpg\" alt=\"《강아지똥》 공식 표지 — 돌담 밑 흙바닥에 작은 강아지똥 하나가 놓여 있다\" width=\"1000\" height=\"1059\" loading=\"lazy\" decoding=\"async\">\n          <figcaption>표지 제공 · 길벗어린이</figcaption>\n        </figure>\n        <div class=\"spec\">\n          <div class=\"spec__row\"><div class=\"spec__key\">글 / 그림</div><div>권정생 / 정승각</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">출판사</div><div>길벗어린이 <span class=\"sub\">민들레 그림책 1</span></div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">출간</div><div>1996년 4월</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">ISBN · 분량</div><div>978-89-8662-113-6 · 30~32쪽 · 232×238mm</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">정가</div><div>14,000원</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">권장 연령</div><div>초등 1~2학년(7~8세)</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">작품 이력</div><div>1969년 월간 『기독교교육』 제1회 기독교아동문학상 당선작 · 권정생 등단작 · 초등 3-1 국어 교과서 수록</div></div>\n        </div>\n      </div>\n\n      <p>시골 담 밑에 강아지똥 하나가 떨어져 있다. 지나가는 참새가 한 번 쳐다보고 가고, 흙도 그 곁을 비껴 흐른다. 아무도 그를 부르지 않는다. 그런 강아지똥 곁에 봄이 되어 민들레가 핀다. 부러운 마음으로 어떻게 그렇게 예쁜 꽃을 피웠느냐고 묻는 강아지똥에게, 민들레는 말한다. 꽃을 피우려면 거름이 있어야 하는데, 그 거름이 바로 너였다고.</p>\n\n      <p>봄비가 오는 날, 강아지똥은 빗물을 받아 몸을 부수고 흙으로 돌아간다. 그 자리에 노란 민들레꽃이 핀다. 아이는 이 마지막 장면을 여러 번 들여다본다. 아무도 필요로 하지 않던 것이 누군가에게 필요한 자리가 되는 순간을, 아이는 자기 이야기처럼 읽는다.</p>\n\n      <p>시선마루 창간호에 이 책을 두고 쓴 칼럼이 있다. 〈아이는 쓸모를 배우고, 어른은 부활을 본다〉다. 유치부 아이는 강아지똥의 쓸모에서 자기 자리를 배우고, 어른은 꽃으로 피어난 부활을 본다는 이야기다. 학교 가기 전 아이에게 “너는 쓸모가 있다”고 말해 주고 싶다면, 먼저 이 책을 펼쳐 주시길. 칼럼은 <a href=\"/article/column-doggy-poop/\">시선마루 칼럼 〈아이는 쓸모를 배우고, 어른은 부활을 본다〉</a>에서 이어 읽을 수 있다.</p>\n\n      <h3 id=\"book-4\"><span class=\"num\">4</span>이파라파냐무냐무 — 처음 만난 큰 검은 털북숭이</h3>\n      <div class=\"book\">\n        <figure class=\"book-cover\">\n          <img src=\"assets/book-covers/kids-books-04-iparapa.jpg\" alt=\"《이파라파냐무냐무》 공식 표지 — 노란 제목 아래 커다란 검은 털북숭이가 하얀 양동이를 들고 있다\" width=\"1000\" height=\"731\" loading=\"lazy\" decoding=\"async\">\n          <figcaption>표지 제공 · 사계절</figcaption>\n        </figure>\n        <div class=\"spec\">\n          <div class=\"spec__row\"><div class=\"spec__key\">글·그림</div><div>이지은</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">출판사</div><div>사계절 <span class=\"sub\">사계절 그림책</span></div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">출간</div><div>2020년 6월 10일</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">ISBN · 분량</div><div>979-11-6094-667-3 · 64쪽 · 293×212mm</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">정가</div><div>16,500원</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">권장 연령</div><div>모든 연령</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">수상</div><div>2021 볼로냐 라가치상 코믹스-유아 그림책 부문 대상</div></div>\n        </div>\n      </div>\n\n      <p>마시멜로들이 평화롭게 사는 마을 ‘마시멜롱’에 어느 날 천둥 같은 소리가 울린다. “이파라파냐무냐무.” 마을 밖에 산만 한 덩치의 검은 털북숭이가 나타난다. 마시멜로들은 저것이 우리를 잡아먹으려는 게 아닐까, 벌벌 떨며 문을 걸어 잠근다.</p>\n\n      <p>그러나 알고 보면 그 큰 검은 털북숭이의 사정은 마시멜로들이 생각한 것과 전혀 다르다. 선입견과 오해가 환대로 바뀌는 반전이 유쾌하다. 두려움의 대상이라고 단정했던 것이 사실은 오해였다는 것을, 이 책은 웃으며 알려 준다.</p>\n\n      <p>2021년 볼로냐 라가치상에서 코믹스-유아 그림책 부문 대상을 받았다. 교실은 낯선 아이들이 처음으로 마주 서는 곳이다. 먼저 “같이 놀자”라고 손을 내미는 용기를, 이 책은 큰 소리로 대신 말해 준다. 읽고 나서는 “처음 보면 무서웠는데 알고 보니 괜찮았던 경험 있니?”를 물어보면 좋다.</p>\n\n      <h3 id=\"book-5\"><span class=\"num\">5</span>내 마음 ㅅㅅㅎ — 마음에도 이름이 있어야 꺼낼 수 있다</h3>\n      <div class=\"book\">\n        <figure class=\"book-cover\">\n          <img src=\"assets/book-covers/kids-books-05-maeum.jpg\" alt=\"《내 마음 ㅅㅅㅎ》 공식 표지 — 분홍 바탕에 파란 머리칼을 기른 하얀 얼굴이 ‘ㅅㅅㅎ’ 글자를 눈과 입처럼 달고 있다\" width=\"1000\" height=\"1043\" loading=\"lazy\" decoding=\"async\">\n          <figcaption>표지 제공 · 사계절</figcaption>\n        </figure>\n        <div class=\"spec\">\n          <div class=\"spec__row\"><div class=\"spec__key\">글·그림</div><div>김지영</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">출판사</div><div>사계절 <span class=\"sub\">사계절 그림책</span></div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">출간</div><div>2021년 5월 7일</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">ISBN · 분량</div><div>979-11-6094-725-0 · 44쪽 · 225×235mm</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">정가</div><div>15,000원</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">권장 연령</div><div>6세·7세</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">수상·추천</div><div>제1회 사계절그림책상 대상 · 2021 문학나눔 선정도서 · 2021년 7월 책나눔위원회 추천도서 · 2022 창원의 책(그림책 부문) · 2024년 개정 초등 2학년 1학기 국어활동 교과 수록</div></div>\n        </div>\n      </div>\n\n      <p>아이스크림도 장난감도 어느 날 갑자기 ‘시시해’진다. ‘속상하’고, ‘심심하’다가, 친구들과 뛰어놀면 ‘생생하’다. ‘ㅅㅅㅎ’으로 시작하는 마음의 낱말들을 초성 퀴즈처럼 보여 주는 그림책이다. 제목부터가 아이들의 놀이이고, 책장을 넘길 때마다 글자가 그림이 된다.</p>\n\n      <p>말로 꺼내기 서툰 아이에게 이 책은 마음의 이름을 준다. 이름이 붙으면 감정은 조금 다루기 쉬워진다. “지금 기분은 어떤 글자로 시작하니?” 하고 물으면, 아이는 책을 따라 ‘ㅅㅅㅎ’을 하나씩 찾으며 자기 마음을 들여다보게 된다.</p>\n\n      <p>제1회 사계절그림책상 대상을 받았고, 2024년 개정 초등 2학년 1학기 국어활동 교과서에도 실렸다. 입학 전에 한 번, 학교에 들어가 친구를 사귀다 서운한 날 한 번. 다시 펼칠 때마다 다른 ‘ㅅㅅㅎ’을 찾게 되는 책이다.</p>\n\n      <h3 id=\"book-6\"><span class=\"num\">6</span>잠깐만 기다려 — 지루한 시간이 상상이 될 때</h3>\n      <div class=\"book\">\n        <figure class=\"book-cover\">\n          <img src=\"assets/book-covers/kids-books-06-jamkkanman.jpg\" alt=\"《잠깐만 기다려》 공식 표지 — 청록색 바탕에 주황색 도형 스무 개가 줄지어 있고, 아래에 제목이 놓여 있다\" width=\"1000\" height=\"719\" loading=\"lazy\" decoding=\"async\">\n          <figcaption>표지 제공 · 향출판사</figcaption>\n        </figure>\n        <div class=\"spec\">\n          <div class=\"spec__row\"><div class=\"spec__key\">글·그림</div><div>차은실 <span class=\"sub\">엮은이 김향수</span></div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">출판사</div><div>향출판사 <span class=\"sub\">그림책향 25</span></div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">출간</div><div>2022년 4월 11일</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">ISBN · 분량</div><div>979-11-91886-09-2 · 60쪽 · 290×202mm</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">정가</div><div>17,000원</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">권장 연령</div><div>유아</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">수상·추천</div><div>2023 볼로냐 라가치상 어메이징 북쉘프 선정 · 국립어린이청소년도서관 2022년 10월 사서추천도서 · 문화체육관광부 추천도서</div></div>\n        </div>\n      </div>\n\n      <p>엄마가 말한다. “열까지만 세며 잠깐만 기다려.” 아이는 방바닥의 빨간 점을 내려다보며 하나, 둘, 셈을 시작한다. 그런데 세는 사이에 상상의 문이 열린다. 비를 기다리는 이, 누군가를 기다리는 이, 길을 나서는 이가 차례로 나타난다.</p>\n\n      <p>기다림은 아이에게 가장 어려운 공부 가운데 하나다. 이 책은 그 지루한 시간이 상상 놀이로 바뀌는 순간을 배경색이 바뀌는 화면으로 보여 준다. 세는 동안 아이의 시선은 방바닥에서 세계로 넓어진다.</p>\n\n      <p>2023년 볼로냐 라가치상 어메이징 북쉘프에 선정됐고, 국립어린이청소년도서관의 2022년 10월 사서추천도서이자 문화체육관광부 추천도서다. “기다려”라는 말을 하루에도 몇 번씩 해야 하는 부모라면, 이 책의 빨간 점을 아이와 함께 내려다보면 좋겠다.</p>\n\n      <h3 id=\"book-7\"><span class=\"num\">7</span>나에게 주는 상 — 남이 주는 상이 아니라</h3>\n      <div class=\"book\">\n        <figure class=\"book-cover\">\n          <img src=\"assets/book-covers/kids-books-07-sang.jpg\" alt=\"《나에게 주는 상》 공식 표지 — 왕관이 그려진 상장 모양 원 안에 제목이 있고, 둘레를 여러 애벌레가 감싸고 있다\" width=\"1000\" height=\"1137\" loading=\"lazy\" decoding=\"async\">\n          <figcaption>표지 제공 · 호랑이꿈</figcaption>\n        </figure>\n        <div class=\"spec\">\n          <div class=\"spec__row\"><div class=\"spec__key\">글 / 그림</div><div>이숙현 / 안소민</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">출판사</div><div>호랑이꿈 <span class=\"sub\">호랑이꿈 그림책 6</span></div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">출간</div><div>2024년 11월 25일</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">ISBN · 분량</div><div>979-11-984247-4-7 · 52쪽 · 220×250mm</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">정가</div><div>16,800원</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">권장 연령</div><div>모든 연령 · 유아/어린이 </div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">수상·추천</div><div>2025 화이트 레이븐스 선정작 · 국립어린이청소년도서관 2025년 4월 사서추천도서 · 광진구립도서관 사서추천도서</div></div>\n        </div>\n      </div>\n\n      <p>작고 여린 애벌레들이 저마다 잘하는 일로 자기에게 상을 준다. “내 마음대로 그려 상”, “오므렸다 폈다 상”, “흔들흔들 줄타기 상”. 남이 주는 상이 아니라 내가 나에게 주는 상이다.</p>\n\n      <p>글을 쓴 이숙현 님은 20년 동안 유치원에서 아이들을 만나며 ‘나에게 주는 상’ 시상식을 해 왔다고 한다. 잘했기 때문에 상을 받는 것이 아니라, 잘하고 있는 것을 스스로 알아보는 시간. 상장을 받으려 애쓰기 전에 자기 안에 있는 것을 먼저 보는 연습이다.</p>\n\n      <p>2025 화이트 레이븐스 선정작이고, 국립어린이청소년도서관의 2025년 4월 사서추천도서다. 입학을 앞둔 아이에게 잘하는 것만이 자랑거리는 아니라고 말해 주고 싶다면 이 책을 권한다. “요즘 너는 너에게 어떤 상을 주고 싶니?” 하고 물어보면 좋겠다.</p>\n\n      <figure class=\"figure figure--inline figure--illus\">\n        <img src=\"assets/kids-books-20261226-school.jpg\" alt=\"겨울 아침 초등학교 교문 앞, 노란 가방을 멘 아이가 돌아보며 손을 흔들고 엄마가 뒤에서 배웅하는 수채 일러스트\" width=\"1344\" height=\"756\" loading=\"lazy\" />\n        <figcaption><span class=\"cap\">첫 등교일 아침, 교문 앞에서 아이가 한 번 돌아보고 손을 흔든다. 《학교 가기 전날》은 그 전날 밤의 질문에서 시작한다.</span> <span class=\"credit\">일러스트 · 시선마루 (AI 생성 이미지)</span></figcaption>\n      </figure>\n\n      <h3 id=\"book-8\"><span class=\"num\">8</span>학교 가기 전날 — “학교는 어떤 곳이에요?”</h3>\n      <div class=\"book\">\n        <figure class=\"book-cover\">\n          <img src=\"assets/book-covers/kids-books-08-school-eve.jpg\" alt=\"《학교 가기 전날》 공식 표지 — 분홍 책가방을 멘 여자아이가 두 팔을 벌리고, 뒤로 학교 건물이 보인다\" width=\"1000\" height=\"1227\" loading=\"lazy\" decoding=\"async\">\n          <figcaption>표지 제공 · 상상아이</figcaption>\n        </figure>\n        <div class=\"spec\">\n          <div class=\"spec__row\"><div class=\"spec__key\">글 / 그림</div><div>김여진 / 김정진 <span class=\"sub\">김여진 · 현직 초등학교 교사</span></div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">출판사</div><div>상상아이 <span class=\"sub\">전날 시리즈 2</span></div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">출간</div><div>2025년 2월 5일</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">ISBN · 분량</div><div>979-11-93379-48-6 · 40쪽 · 190×235mm</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">정가</div><div>16,000원</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">권장 연령</div><div>출판사 표기 없음</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">추천</div><div>청주시 시립도서관 사서추천도서 · 현직 초등 교사의 첫 그림책</div></div>\n        </div>\n      </div>\n\n      <p>입학 전날, 도도는 아빠와 학용품을 사러 나간다. 그리고 시장에서 만난 어른들에게 묻는다. “학교는 어떤 곳이에요?” 어른들의 대답은 저마다 다르다. “자기 생각을 마음껏 나누는 곳”도 있고, “물건에 발이 달린 곳” 같은 대답도 있다.</p>\n\n      <p>도도는 그 말을 들으며 두려움을 설렘으로 바꾼다. 그러나 마지막 걱정이 하나 남는다. 교실에서 오줌이 마려우면 어떡하지. 이 걱정도 낯선 할아버지의 한마디에 눈 녹듯 풀린다.</p>\n\n      <p>글을 쓴 김여진 님은 현직 초등학교 교사다. 아이들의 걱정을 직접 듣고 쓴 첫 그림책이라고 한다. 청주시 시립도서관의 사서추천도서이고, 알라딘 평점은 10.0이다. 학용품을 사러 가는 날, 이 책을 먼저 읽고 아이에게 같은 질문을 해 보면 좋겠다. “우리 ○○이에게 학교는 어떤 곳이에요?”</p>\n\n      <h3 id=\"book-9\"><span class=\"num\">9</span>꼬꼬붱 — 나는 누구일까</h3>\n      <div class=\"book\">\n        <figure class=\"book-cover\">\n          <img src=\"assets/book-covers/kids-books-09-kkokkobj.jpg\" alt=\"《꼬꼬붱》 공식 표지 — 둥근 상자 안의 커다란 부엉이 얼굴 아래로 노란 병아리 네 마리가 서 있다\" width=\"1000\" height=\"1223\" loading=\"lazy\" decoding=\"async\">\n          <figcaption>표지 제공 · 길벗어린이</figcaption>\n        </figure>\n        <div class=\"spec\">\n          <div class=\"spec__row\"><div class=\"spec__key\">글·그림</div><div>홍홍</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">출판사</div><div>길벗어린이 <span class=\"sub\">두고두고 보고 싶은 그림책 156</span></div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">출간</div><div>2025년 3월 20일</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">ISBN · 분량</div><div>978-89-5582-792-7 · 52쪽 · 205×252mm</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">정가</div><div>15,000원</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">권장 연령</div><div>모든 연령</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">수상·추천</div><div>국립어린이청소년도서관 2025년 10월 사서추천도서</div></div>\n        </div>\n      </div>\n\n      <p>닭장 막내로 태어난 꼬꼬붱은 생김새도 울음소리도 남다르다. 낮에는 졸고 밤에는 쌩쌩하다. 어느 날 우연히 만난 부엉이 아저씨를 통해, 자신이 병아리가 아니라 부엉이라는 것을 알게 된다.</p>\n\n      <p>그러나 이 이야기의 진짜 질문은 “나는 무엇인가” 다음에 온다. “그래도 나는 우리 가족인가.” 가족의 사랑은 변하지 않는다는 것을 책은 담백하게 보여 준다. 다름은 고칠 것이 아니라 알아봐 줄 것이라는 이야기다.</p>\n\n      <p>국립어린이청소년도서관의 2025년 10월 사서추천도서다. 교실에 들어가면 자기와 다른 친구를 먼저 만나게 된다. “너랑 나랑 다른 점이 뭐가 있을까?” 하고 물어보며 함께 읽으면 좋겠다.</p>\n\n      <h3 id=\"book-10\"><span class=\"num\">10</span>싫어요! 나가고 싶지 않아요 — 알에 낸 작은 구멍</h3>\n      <div class=\"book\">\n        <figure class=\"book-cover\">\n          <img src=\"assets/book-covers/kids-books-10-egg.jpg\" alt=\"《싫어요! 나가고 싶지 않아요》 공식 표지 — 분홍 바탕 한가운데 알 속에서 노란 병아리가 구멍을 내고 밖을 내다본다\" width=\"1000\" height=\"1194\" loading=\"lazy\" decoding=\"async\">\n          <figcaption>표지 제공 · 북멘토</figcaption>\n        </figure>\n        <div class=\"spec\">\n          <div class=\"spec__row\"><div class=\"spec__key\">원제</div><div>Il pulcino e l&#39;uovo</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">글 / 그림 / 옮김</div><div>프란체스카 마스케로니 / 엘리사 카발리에레 / 이현경</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">출판사</div><div>북멘토 <span class=\"sub\">북멘토 그림책 28</span></div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">출간</div><div>2025년 4월 10일</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">ISBN · 분량</div><div>978-89-6319-635-0 · 36쪽 · 230×270mm</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">정가</div><div>16,800원</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">권장 연령</div><div>유아</div></div>\n          <div class=\"spec__row\"><div class=\"spec__key\">수상·추천</div><div>국립어린이청소년도서관 2025년 10월 사서추천도서 <span class=\"sub\">“용기가 필요한 어린이 / 내성적이고 소극적인 어린이에게”</span></div></div>\n        </div>\n      </div>\n\n      <p>알 속이 아늑해서 알 밖으로 나오기 싫은 병아리가 있다. 엄마가 응원해도, 아빠가 으름장을 놓아도 소용없다. 병아리는 “싫어요! 나가고 싶지 않아요” 하고 말한다.</p>\n\n      <p>그런데 병아리는 알에 작은 구멍을 내 세상을 엿본다. 먼저 나온 형제자매들이 노는 모습이 보이고, 귀여운 친구도 보인다. 그리고 스스로 알을 깨고 나온다. 누가 밀어낸 것이 아니라, 자기 힘으로 작은 구멍을 낸 것이다.</p>\n\n      <p>국립어린이청소년도서관의 2025년 10월 사서추천도서다. 추천을 쓴 사서는 “용기가 필요한 어린이, 내성적이고 소극적인 어린이에게”라는 말을 붙였다. 누리과정의 사회관계 영역과 초등 1~2학년 국어·통합교과와도 이어진다. 새로운 환경이 두려운 것은 자연스러운 일이고, 작은 용기 하나면 더 넓은 세상이 기다린다는 이야기. 열 권의 마지막 책으로 알맞다.</p>\n\n      <h3 id=\"howto\">아이와 함께 읽을 때</h3>\n\n      <p>열 권을 꼭 순서대로 읽을 필요는 없다. 아이가 손을 뻗는 책부터 펼치면 된다. 다만 한 권을 읽고 나서 바로 덮지 말고, 한 가지만 물어보시길 권한다. “네가 기차를 모는 기사라면 태워 줄래?”, “존의 말을 믿어 주었으면 어땠을까?”, “오늘 마음은 어떤 글자로 시작하니?” 정답을 원하지 않아도 좋다.</p>\n\n      <p>아이가 대답을 못 해도 괜찮다. 그때는 어른이 먼저 답하지 않는 편이 좋다. 잠깐 기다려 주면, 아이는 대개 책에서 본 장면 하나를 붙잡고 자기 이야기를 꺼낸다. 그 한 마디가 그림책을 두 번 읽게 만든다.</p>\n\n      <p>입학 전날 밤에는 《학교 가기 전날》을, 첫 등교를 마친 날에는 《지각대장 존》을 펼치면 좋겠다. 학교에서 무슨 일이 있었냐고 묻는 대신, 오늘 존은 어떻게 학교에 갔는지 이야기해 보자고 말이다. 열 권의 책은 모두 아이가 자기 마음을 말로 꺼내는 데까지 닿아 있다.</p>\n\n      <p class=\"sign\">— 글 · 시선마루 편집부 · 2026. 12. 26.</p>";
 
   /* ---------------------------------------------------------
      2026-12-28 정식 발행 — 2026 제야의 종·카운트다운 전국 안내 「한 해의 마지막 밤, 종소리가 모이는 자리」
@@ -3064,7 +3075,7 @@
     {
       id: 'weekend-20270102',
       art: true,
-      href: '#/article/weekend-20270102',
+      href: '/article/weekend-20270102/',
       label: '영하 십이 도, 문은 열려 있다 — 한파의 주말 서울 실내 여섯 곳, 새해 첫 주의 공연과 전시 여섯',
       kicker: '주말에 뭐하지? · 1.2~1.10',
       titleHTML: '영하 십이 도,<br>문은 열려 있다',
@@ -3079,7 +3090,7 @@
 
     {
       id: 'newyear-concerts-2027',
-      href: '#/article/newyear-concerts-2027',
+      href: '/article/newyear-concerts-2027/',
       label: '2027년 1월 서울 신년 공연·문화예술 일정 모음 — 신년음악회 11편, 전통·가족·뮤지컬·연극 9편, 겨울 전시 9편',
       kicker: '2027년 1월 일정 모음',
       titleHTML: '2027년 1월<br>서울 신년 공연·문화예술 일정',
@@ -3095,7 +3106,7 @@
     {
       id: 'classic-60s-20270101',
       art: true,
-      href: '#/article/classic-60s-20270101',
+      href: '/article/classic-60s-20270101/',
       label: '최하진의 60대를 위한 추천도서 20선 — 2027년, 인생과 사랑을 다시 읽는 고전문학',
       kicker: '교육 · 2027 신년 추천도서 20선',
       titleHTML: '최하진의 60대를 위한<br>추천도서 20선',
@@ -3110,7 +3121,7 @@
 
     {
       id: 'subway-line1-2027',
-      href: '#/article/subway-line1-2027',
+      href: '/article/subway-line1-2027/',
       label: '지하철 1호선으로 만나는 서울 문화공간 — 서울역에서 종로3가까지, 1호선 한 줄에 놓인 네 곳',
       kicker: '2027년 1월 특집 · 지하철 1~9호선 ① 1호선편',
       titleHTML: '지하철 1호선으로<br>만나는 서울 문화공간',
@@ -3125,7 +3136,7 @@
 
     {
       id: 'toddler-culture-202701',
-      href: '#/article/toddler-culture-202701',
+      href: '/article/toddler-culture-202701/',
       label: '돌에서 세 돌까지 — 12~36개월 아기와 함께 가는 서울 실내 문화공간 10',
       kicker: '공간·체험 · 영유아 특집 12~36개월',
       titleHTML: '돌에서 세 돌까지,<br>아기와 가는<br>서울 실내 문화공간 10',
@@ -3140,7 +3151,7 @@
 
     {
       id: 'interview-janchimadang-20261231',
-      href: '#/article/interview-janchimadang-20261231',
+      href: '/article/interview-janchimadang-20261231/',
       label: '국악으로 아이들의 꿈을 키우고, 세대를 잇고, 세계와 소통하다 — 전통연희단 잔치마당 서광일 대표',
       kicker: '인물 · 문화예술 현장을 지키는 사람들',
       titleHTML: '국악으로 아이들의 꿈을 키우고,<br>세대를 잇고, 세계와 소통하다',
@@ -3690,7 +3701,7 @@
     var flat = /\.svg$/.test(media) ? ' card__media--flat' : '';
     var cover = isCoverArt(media) ? ' card__media--cover' : '';
     return '<article class="card' + (opts.wide ? ' card--wide' : '') + ' reveal">' +
-      '<a class="card__link" href="#/article/' + a.id + '">' +
+      '<a class="card__link" href="' + articleHref(a.id) + '">' +
       '<figure class="card__media' + flat + cover + '">' +
       '<img src="' + media + '" alt="' + a.alt + '" width="720" height="540" loading="lazy" decoding="async">' +
       '</figure>' +
@@ -3706,7 +3717,7 @@
   function featHTML(a, terms) {
     var featMedia = a.card || a.photo;
     return '<article class="feat reveal">' +
-      '<a class="feat__link" href="#/article/' + a.id + '">' +
+      '<a class="feat__link" href="' + articleHref(a.id) + '">' +
       '<figure class="feat__media' + (isCoverArt(featMedia) ? ' feat__media--cover' : '') + '">' +
       '<img src="' + featMedia + '" alt="' + a.alt + '" width="' + (isCoverArt(featMedia) ? '1200" height="630' : '900" height="675') + '">' +
       (a.isCover ? '<span class="feat__badge">표지 기사</span>' : '') +
@@ -3768,10 +3779,10 @@
         '<img src="' + media + '" alt="' + a.alt + '" width="720" height="540" loading="lazy" decoding="async">' +
         '<span class="spot__badge">' + s.badge + '</span></figure>' +
         '<p class="spot__kicker">' + badgeText(a) + '</p>' +
-        '<h3 class="spot__title"><a href="#/article/' + a.id + '">' + a.title + '</a></h3>' +
+        '<h3 class="spot__title"><a href="' + articleHref(a.id) + '">' + a.title + '</a></h3>' +
         '<p class="spot__desc">' + a.dek + '</p>' +
         '<p class="spot__meta">' + a.dateLabel + ' · ' + shortBy(a) + ' · ' + a.readMin + '분</p>' +
-        '<div class="spot__ctas"><a class="spot__cta" href="#/article/' + a.id + '">기사 읽기 <span aria-hidden="true">→</span></a></div>' +
+        '<div class="spot__ctas"><a class="spot__cta" href="' + articleHref(a.id) + '">기사 읽기 <span aria-hidden="true">→</span></a></div>' +
         '</article>';
     }
     var href = s.map === false ? s.href : mapHref(s.href);
@@ -3786,7 +3797,7 @@
       (s.meta ? '<p class="spot__meta">' + s.meta + '</p>' : '') +
       '<div class="spot__ctas">' +
       '<a class="spot__cta" href="' + href + '">' + s.cta + ' <span aria-hidden="true">↗</span></a>' +
-      (s.article ? '<a class="spot__cta spot__cta--ghost" href="#/article/' + s.article + '">기사로 보기</a>' : '') +
+      (s.article ? '<a class="spot__cta spot__cta--ghost" href="' + articleHref(s.article) + '">기사로 보기</a>' : '') +
       '</div></article>';
   }
 
@@ -3794,7 +3805,7 @@
   function wideHTML(a) {
     var wideMedia = a.card || a.photo;
     return '<article class="wide reveal">' +
-      '<a class="wide__link" href="#/article/' + a.id + '">' +
+      '<a class="wide__link" href="' + articleHref(a.id) + '">' +
       '<figure class="wide__media' + (isCoverArt(wideMedia) ? ' wide__media--cover' : '') + '"><img src="' + wideMedia + '" alt="' + a.alt +
       '" width="' + (isCoverArt(wideMedia) ? '1200" height="630' : '720" height="540') + '" loading="lazy" decoding="async"></figure>' +
       '<p class="card__cat card__cat--' + a.cat + '">' + badgeText(a) + '</p>' +
@@ -3808,7 +3819,7 @@
   /* 지면을 다 본 자리의 안내 타일 */
   function moreTile(items) {
     return '<div class="moretile">' + items.map(function (it) {
-      return '<a class="moretile__link" href="#/category/' + it.cat + '">' +
+      return '<a class="moretile__link" href="' + sectionHref(it.cat) + '">' +
         '<span class="moretile__label">' + CAT_LABEL[it.cat] + ' 전체</span>' +
         '<span class="moretile__title">' + it.n + '편 모두 보기 <span class="moretile__arrow" aria-hidden="true">→</span></span>' +
         '</a>';
@@ -3830,9 +3841,9 @@
     if (!el) return;
     var a = byId('newyear-family-2027');
     if (!a) return;
-    var href = '#/article/' + a.id;
+    var href = articleHref(a.id);
     var concerts = byId('newyear-concerts-2027');
-    var chref = concerts ? '#/article/' + concerts.id : '';
+    var chref = concerts ? articleHref(concerts.id) : '';
     el.innerHTML =
       '<article class="special reveal">' +
         '<div class="special__text">' +
@@ -3863,7 +3874,7 @@
       var items;
       if (list.length) {
         items = list.map(function (a, i) {
-          return '<li><a class="toc__link" href="#/article/' + a.id + '">' +
+          return '<li><a class="toc__link" href="' + articleHref(a.id) + '">' +
             '<span class="toc__n">' + (i + 1) + '</span>' +
             '<span class="toc__t">' + listTitle(a) +
             (a.subtag ? ' <span class="toc__sub">' + a.subtag + '</span>' : '') +
@@ -3874,7 +3885,7 @@
           '<span class="toc__t">레드클래식 안희정 대표 인터뷰 <span class="toc__badge">준비 중</span></span></li>';
       }
       return '<div class="toc__col toc__col--' + s.key + '">' +
-        '<p class="toc__head"><a href="#/category/' + s.key + '">' + s.label +
+        '<p class="toc__head"><a href="' + sectionHref(s.key) + '">' + s.label +
         '<span class="toc__count">' + (list.length ? list.length + '편' : '준비 중') + '</span></a></p>' +
         '<ul class="toc__list">' + items + '</ul></div>';
     }).join('');
@@ -3884,14 +3895,14 @@
         '<p class="tocblock__kicker">이번 호 한눈에</p>' +
         '<h2 class="tocblock__title" id="tocTitle">지면 목차</h2>' +
         '<p class="tocblock__sub">' + SECTION_INFO.length + '개 섹션 ' + total + '편 — 제목을 누르면 그 기사로 바로 갑니다.</p>' +
-        '<a class="tocblock__all" href="#/sections">섹션별 전체 목록 <span aria-hidden="true">→</span></a>' +
+        '<a class="tocblock__all" href="' + SECTIONS_HREF + '">섹션별 전체 목록 <span aria-hidden="true">→</span></a>' +
       '</div>' +
       '<div class="toc">' + cols + '</div>' +
       '<p class="tocblock__foot">특집은 1면 위 특집 배너에 따로 모았습니다. ' +
-        '<a href="#/article/newyear-family-2027">이번 호 특집 — 2027 신년특집, 한겨울 세대가 함께 걷는 서울</a></p>' +
+        '<a href="/article/newyear-family-2027/">이번 호 특집 — 2027 신년특집, 한겨울 세대가 함께 걷는 서울</a></p>' +
       '<p class="tocblock__foot tocblock__foot--gyochi">새로 여는 세 꼭지 — ' +
         GYOCHI_ORDER.map(function (k) {
-          return '<a href="#/category/' + k + '">' + GYOCHI[k].label + '</a>';
+          return '<a href="' + sectionHref(k) + '">' + GYOCHI[k].label + '</a>';
         }).join(' · ') +
         ' — 지역의 소식과 바깥의 목소리, 독자의 글을 기다립니다.</p>' +
       '</div>';
@@ -3929,7 +3940,7 @@
       var list = sectionCards(s.key);
       var rows = list.length
         ? list.map(function (a, i) {
-            return '<li class="secindex__item"><a class="secindex__link" href="#/article/' + a.id + '">' +
+            return '<li class="secindex__item"><a class="secindex__link" href="' + articleHref(a.id) + '">' +
               '<span class="secindex__n">' + (i + 1) + '</span>' +
               '<span class="secindex__body">' +
                 '<span class="secindex__title">' + listTitle(a) + '</span>' +
@@ -3954,7 +3965,7 @@
     /* 2027-01-01 새로 여는 세 꼭지 — 기사는 아직 없고, 누르면 안내 카드가 열립니다 */
     var gyochiRows = GYOCHI_ORDER.map(function (k) {
       var g = GYOCHI[k];
-      return '<li class="secindex__soon"><strong><a href="#/category/' + k + '">' + g.label + '</a></strong>' +
+      return '<li class="secindex__soon"><strong><a href="' + sectionHref(k) + '">' + g.label + '</a></strong>' +
         '<span>' + g.paras[0] + '</span></li>';
     }).join('');
     var gyochi = '<section class="secindex__sec" id="secindex-gyochi" aria-labelledby="secindex-gyochi-t">' +
@@ -4100,7 +4111,7 @@
         : '<span class="poster__media poster__media--none">' +
           '<span>' + e.dateShort + '<br>' + e.title + '</span></span>';
       return '<li class="poster">' +
-        '<a class="poster__link" href="#/article/stage-december-2026">' +
+        '<a class="poster__link" href="/article/stage-december-2026/">' +
         shot +
         '<span class="poster__body">' +
         '<span class="poster__date">' + e.dateShort + (e.pick ? ' · 추천' : '') + '</span>' +
@@ -4207,7 +4218,7 @@
     if (activeTab) ensureTabVisible(activeTab);
     if (updateHash) {
       try {
-        history.replaceState(null, '', cat === 'all' ? '#/' : '#/category/' + cat);
+        history.replaceState(null, '', sectionHref(cat));
       } catch (err) { /* file:// 등에서 실패해도 무시 */ }
     }
   }
@@ -4455,6 +4466,22 @@
     return { seg: parts[0] || '', val: parts[1] || '' };
   }
 
+  /* 정식 주소의 물음표 인자 — /?section=<cat>, /?sections=1 */
+  function parseQuery() {
+    var out = {};
+    var raw = location.search.replace(/^\?/, '');
+    if (!raw) return out;
+    raw.split('&').forEach(function (pair) {
+      if (!pair) return;
+      var i = pair.indexOf('=');
+      var k = i < 0 ? pair : pair.slice(0, i);
+      var v = i < 0 ? '' : pair.slice(i + 1);
+      try { out[decodeURIComponent(k)] = decodeURIComponent(v.replace(/\+/g, ' ')); }
+      catch (err) { out[k] = v; }
+    });
+    return out;
+  }
+
   function route(isInitial) {
     var r = parseHash();
 
@@ -4470,6 +4497,19 @@
 
     if (reader.open) closeArticle();
 
+    /* 정식 주소 — /?sections=1 (섹션 전체 목록), /?section=<cat> (섹션 지면) */
+    if (!r.seg) {
+      var q = parseQuery();
+      if (q.sections === '1' || q.view === 'sections') { showSectionsIndex(); return; }
+      var qv = q.section ? (LEGACY_CAT[q.section] || q.section) : '';
+      if (qv && qv !== 'all' && CAT_LABEL[qv]) {
+        if (qv !== state.filter) setFilter(qv, false, isInitial);
+        if (state.query) { resetSearchInput(); renderList(); }
+        if (!isInitial) scrollToList();
+        return;
+      }
+    }
+
     /* 섹션별 전체 목록 */
     if (r.seg === 'sections') { showSectionsIndex(); return; }
 
@@ -4484,7 +4524,10 @@
      이벤트
      --------------------------------------------------------- */
   tabs.forEach(function (tab, idx) {
-    tab.addEventListener('click', function () {
+    tab.addEventListener('click', function (e) {
+      /* 탭은 정식 주소(/·/?section=…)를 단 <a>지만, 누르면 해시 라우팅과 똑같이
+         새로고침 없이 그 자리에서 지면을 바꿉니다. */
+      e.preventDefault();
       setFilter(tab.getAttribute('data-cat'), true);
     });
     tab.addEventListener('keydown', function (e) {
@@ -4497,6 +4540,9 @@
         e.preventDefault();
         next.focus();
         setFilter(next.getAttribute('data-cat'), true);
+      } else if (e.key === ' ' || e.key === 'Spacebar') {
+        e.preventDefault();
+        setFilter(tab.getAttribute('data-cat'), true);
       }
     });
   });
@@ -4683,6 +4729,38 @@
   });
 
   window.addEventListener('hashchange', function () { route(false); });
+
+  /* 정식 주소 링크(/?section=<cat>·/?sections=1·/) — 눌러도 새로고침 없이
+     그 자리에서 화면을 바꿉니다. 새 창/새 탭으로 열기(Ctrl·Cmd·Shift·휠클릭)는 브라우저에 맡깁니다. */
+  document.addEventListener('click', function (e) {
+    if (e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    var anchor = e.target.closest ? e.target.closest('a[href]') : null;
+    if (!anchor || anchor.classList.contains('tab')) return;
+    var href = anchor.getAttribute('href') || '';
+    var m = /^(?:\/|\.\/)?\?section=([a-z]+)/.exec(href);
+    if (m) {
+      if (!CAT_LABEL[m[1]]) return;
+      e.preventDefault();
+      state.sections = false;
+      if (state.filter !== m[1]) setFilter(m[1], true);
+      else { try { history.replaceState(null, '', sectionHref(m[1])); } catch (err) {} }
+      return;
+    }
+    if (href === SECTIONS_HREF || href === '?sections=1') {
+      e.preventDefault();
+      showSectionsIndex();
+      try { history.replaceState(null, '', SECTIONS_HREF); } catch (err) {}
+      return;
+    }
+    if (href === '/' || href === './' || href === '/index.html' || href === 'index.html') {
+      e.preventDefault();
+      if (reader.open) closeArticle();
+      if (state.query) resetSearchInput();
+      state.sections = false;
+      setFilter('all', true, state.filter === 'all');
+      if (state.filter === 'all') window.scrollTo({ top: 0, left: 0, behavior: 'auto' });
+    }
+  });
 
   document.addEventListener('click', function (e) {
     var openApply = e.target.closest ? e.target.closest('[data-open="apply"]') : null;
