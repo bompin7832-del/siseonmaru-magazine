@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="한지 바탕에 ‘영하 십이 도, 문은 열려 있다’라고 적힌 「주말에 뭐하지?」 1월 첫 주 기사 제목 그림">
+  <defs>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.05"/></feComponentTransfer>
+    </filter>
+    <linearGradient id="cold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dfe9ef" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#f7f4ef" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="900" fill="#f7f4ef"/>
+  <rect width="1200" height="900" fill="url(#cold)"/>
+
+  <!-- 눈송이 -->
+  <g stroke="#8fa8b8" stroke-width="3" stroke-linecap="round" opacity="0.55">
+    <g transform="translate(1010 160)">
+      <path d="M0 -26V26M-23 -13L23 13M-23 13L23 -13"/>
+      <path d="M0 -34l-7 7M0 -34l7 7M0 34l-7 -7M0 34l7 -7"/>
+    </g>
+    <g transform="translate(1100 330) scale(0.62)">
+      <path d="M0 -26V26M-23 -13L23 13M-23 13L23 -13"/>
+      <path d="M0 -34l-7 7M0 -34l7 7M0 34l-7 -7M0 34l7 -7"/>
+    </g>
+    <g transform="translate(910 420) scale(0.44)">
+      <path d="M0 -26V26M-23 -13L23 13M-23 13L23 -13"/>
+      <path d="M0 -34l-7 7M0 -34l7 7M0 34l-7 -7M0 34l7 -7"/>
+    </g>
+  </g>
+  <g fill="#8fa8b8" opacity="0.5">
+    <circle cx="950" cy="90" r="4"/><circle cx="1120" cy="140" r="5"/>
+    <circle cx="1060" cy="480" r="3.5"/><circle cx="1160" cy="560" r="4.5"/>
+    <circle cx="880" cy="280" r="3"/><circle cx="990" cy="590" r="3"/>
+  </g>
+
+  <!-- 온도계 -->
+  <g transform="translate(1068 700)" stroke="#1b1714" stroke-width="6" fill="none">
+    <rect x="-14" y="-96" width="28" height="150" rx="14"/>
+    <circle cx="0" cy="68" r="28"/>
+    <line x1="0" y1="-56" x2="0" y2="46" stroke="#e0553f" stroke-width="12" stroke-linecap="round"/>
+    <circle cx="0" cy="68" r="16" fill="#e0553f" stroke="none"/>
+    <line x1="22" y1="-62" x2="40" y2="-62" stroke-width="4"/>
+    <line x1="22" y1="-28" x2="34" y2="-28" stroke-width="4"/>
+    <line x1="22" y1="6" x2="40" y2="6" stroke-width="4"/>
+  </g>
+
+  <!-- 제목 -->
+  <g font-family="Pretendard, 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+    <text x="92" y="138" font-size="30" font-weight="700" letter-spacing="2" fill="#c2412c">공연·전시 · 주말에 뭐하지?</text>
+    <text x="92" y="178" font-size="26" font-weight="600" letter-spacing="1" fill="#4b413a">1월 2일(토)~10일(일) · 서울</text>
+
+    <line x1="92" y1="226" x2="1108" y2="226" stroke="#12100e" stroke-width="5"/>
+
+    <text x="88" y="420" font-size="128" font-weight="800" letter-spacing="-5" fill="#12100e">영하 십이 도,</text>
+    <text x="88" y="572" font-size="128" font-weight="800" letter-spacing="-5" fill="#12100e">문은 열려 있다</text>
+
+    <line x1="92" y1="646" x2="1108" y2="646" stroke="#d9cfc1" stroke-width="2"/>
+
+    <text x="92" y="716" font-size="34" font-weight="700" fill="#1b1714">한파의 주말, 실내 여섯 곳</text>
+    <text x="92" y="770" font-size="29" font-weight="500" fill="#3e3630">그리고 새해 첫 주, 무대와 전시 여섯</text>
+    <text x="92" y="838" font-size="24" font-weight="700" letter-spacing="4" fill="#8a4a35">시선마루 · 문화예술정보지</text>
+  </g>
+
+  <rect width="1200" height="900" filter="url(#grain)" opacity="0.6"/>
+</svg>
