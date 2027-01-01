@@ -38,7 +38,7 @@
   "name": "서울 지하철 1~9호선 문화공간 지도",
   "url": "https://siseonmaru.com/subway-map/",
   "inLanguage": "ko-KR",
-  "dateModified": "2026-12-15",
+  "dateModified": "2027-01-02",
   "isPartOf": { "@type": "WebSite", "@id": "https://siseonmaru.com/#website", "url": "https://siseonmaru.com/", "name": "시선마루 · 문화예술정보지" },
   "publisher": {
     "@type": "NewsMediaOrganization",
@@ -314,6 +314,51 @@
     :root{--pd:20px}
     .pin .nm{font-size:9.5px}
   }
+  /* ── 지도 활용법 · 도장깨기 안내 ───────────── */
+  .guidewrap{max-width:1320px;margin:0 auto;padding:10px var(--pad) 0}
+  .guide{border:1px solid var(--line);border-left:3px solid var(--terra);background:linear-gradient(#fbf7ef,#fff);border-radius:2px;scroll-margin-top:60px}
+  .guide__sum{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:12px;padding:8px 12px 8px 9px;cursor:pointer;list-style:none;user-select:none;-webkit-tap-highlight-color:transparent}
+  .guide__sum::-webkit-details-marker{display:none}
+  .guide__sum:focus-visible{outline:2px solid var(--terra);outline-offset:-2px}
+  .guide__thumb{position:relative;display:block;width:120px;aspect-ratio:16/9;overflow:hidden;border-radius:2px;background:#1d1b18;box-shadow:0 4px 10px -6px rgba(29,27,24,.7)}
+  .guide__thumb img{display:block;width:100%;height:100%;object-fit:cover}
+  .guide__play{position:absolute;left:50%;top:50%;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;background:rgba(184,74,47,.94);box-shadow:0 0 0 2px rgba(255,255,255,.9);display:grid;place-items:center;transition:background .15s}
+  .guide__play::before{content:'';display:block;width:0;height:0;margin-left:3px;border-left:9px solid #fff;border-top:5.5px solid transparent;border-bottom:5.5px solid transparent}
+  .guide__sum:hover .guide__play{background:var(--terra-deep)}
+  .guide__txt{display:block;min-width:0}
+  .guide__kicker{display:block;margin:0 0 2px;font-size:10.5px;font-weight:600;letter-spacing:.15em;color:var(--terra);line-height:1.3}
+  .guide__title{display:block;font-family:'Noto Serif KR','Hahmlet','Nanum Myeongjo',serif;font-weight:600;font-size:clamp(15px,2.2vw,18px);line-height:1.3;letter-spacing:-.01em;color:var(--ink);word-break:keep-all}
+  .guide__sub{display:block;margin:3px 0 0;font-size:12px;color:var(--ink2);line-height:1.45;word-break:keep-all}
+  .guide__sub b{color:var(--ink);font-weight:600}
+  .guide__sub i{font-style:normal;color:var(--terra)}
+  .guide__cta{flex:0 0 auto;font-size:12px;font-weight:600;color:#fff;background:var(--terra);border-radius:999px;padding:6px 12px;white-space:nowrap;line-height:1.3}
+  .g-when-open{display:none}
+  .guide[open] .g-when-shut{display:none}
+  .guide[open] .g-when-open{display:inline}
+  .guide[open] .guide__cta{background:var(--ink)}
+  .guide__body{padding:0 12px 14px;border-top:1px solid var(--line2)}
+  .guide__video{max-width:760px;margin:14px auto 0;border:1px solid var(--line);background:#000}
+  .guide__video video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000}
+  .guide__cap{max-width:760px;margin:7px auto 0;font-size:11.5px;color:var(--ink3);line-height:1.55;word-break:keep-all}
+  .guide__cap b{color:var(--ink2);font-weight:600}
+  .gsteps{max-width:760px;margin:13px auto 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+  .gstep{border:1px solid var(--line2);background:#fff;padding:11px 13px 12px;min-width:0}
+  .gstep__t{margin:0 0 5px;font-size:16px;line-height:1.3;letter-spacing:-.01em}
+  .gstep__lb{display:block;margin:0 0 3px;font-family:'Pretendard',sans-serif;font-size:10.5px;font-weight:700;letter-spacing:.14em;color:var(--terra);line-height:1.3}
+  .gstep p{margin:0;font-size:12.5px;line-height:1.6;color:var(--ink2);word-break:keep-all}
+  .gstep--bonus{grid-column:1 / -1;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;align-items:center;background:linear-gradient(#fbf7ef,#fff)}
+  .gstep--bonus .gstep__t{margin:0}
+  .gstep--bonus p{margin:0}
+  .gcode{display:inline-block;font-size:11.5px;font-weight:700;color:var(--terra-deep);background:#fbeae3;border:1px solid var(--terra-soft);border-radius:2px;padding:0 5px;line-height:1.55;white-space:nowrap}
+  @media(max-width:640px){
+    .guide__sum{gap:10px;padding:7px 10px 7px 8px}
+    .guide__thumb{width:92px}
+    .guide__play{width:26px;height:26px;margin:-13px 0 0 -13px}
+    .guide__cta{font-size:11px;padding:5px 9px}
+    .gsteps{grid-template-columns:1fr;gap:8px}
+    .gstep--bonus{grid-template-columns:1fr;gap:0}
+    .gstep--bonus .gstep__t{margin-bottom:5px}
+  }
   @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -332,6 +377,50 @@
 <nav class="chips" id="chips" aria-label="노선 필터">
   <button class="chip" data-filter="all" aria-pressed="true"><span class="dot">◎</span>전체 <small>32</small></button>
 </nav>
+
+<div class="guidewrap">
+  <details class="guide" id="guide">
+    <summary class="guide__sum">
+      <span class="guide__thumb" aria-hidden="true">
+        <img src="/assets/videos/subway-map-guide-20270101-poster.jpg" alt="" width="1280" height="720" decoding="async">
+        <span class="guide__play"></span>
+      </span>
+      <span class="guide__txt">
+        <span class="guide__kicker">시선마루TV · 영상 가이드</span>
+        <span class="guide__title">지도 200% 활용법 · 3단계 도장깨기</span>
+        <span class="guide__sub"><b>MISSION 1</b> 노선 고르기 <i>→</i> <b>2</b> 문 열기 <i>→</i> <b>3</b> 도장 쾅! · <b>BONUS</b> 노선별 기사 읽기</span>
+      </span>
+      <span class="guide__cta"><span class="g-when-shut">영상 보기 ▾</span><span class="g-when-open">접기 ▴</span></span>
+    </summary>
+    <div class="guide__body">
+      <div class="guide__video">
+        <video controls playsinline preload="metadata" poster="/assets/videos/subway-map-guide-20270101-poster.jpg" width="1280" height="720" aria-label="시선마루TV — 서울 지하철 문화지도 활용 꿀팁 영상 (1분 33초)">
+          <source src="/assets/videos/subway-map-guide-20270101.mp4" type="video/mp4">
+          이 브라우저에서는 영상을 재생할 수 없습니다. <a href="/assets/videos/subway-map-guide-20270101.mp4">영상 파일 보기</a>
+        </video>
+      </div>
+      <p class="guide__cap"><b>시선마루TV · 1분 33초</b> — 노선 고르기부터 도장 쾅까지, 지도에 숨은 기능을 세 단계로 알려 드립니다. 소리를 켜고 보세요.</p>
+      <div class="gsteps">
+        <div class="gstep">
+          <h3 class="gstep__t"><span class="gstep__lb">MISSION 1</span>노선 고르기</h3>
+          <p>호선 버튼을 누르면 그 선의 문화공간만 또렷하게 남습니다. 도심은 ‘도심 확대’로 크게 보세요.</p>
+        </div>
+        <div class="gstep">
+          <h3 class="gstep__t"><span class="gstep__lb">MISSION 2</span>문 열기</h3>
+          <p>점을 누르면 관람료·휴관일·길·공식 누리집↗·카카오맵 길찾기가 한 번에 열립니다.</p>
+        </div>
+        <div class="gstep">
+          <h3 class="gstep__t"><span class="gstep__lb">MISSION 3</span>도장 쾅!</h3>
+          <p>다녀온 곳에서 ‘가봤어요’를 눌러 <span class="gcode">0 / 32</span>에서 하나씩 채워 보세요(이 브라우저에 저장).</p>
+        </div>
+        <div class="gstep gstep--bonus">
+          <h3 class="gstep__t"><span class="gstep__lb">BONUS</span>노선별 기사 읽기</h3>
+          <p>호선을 고르면 머리말에 해당 노선 연재 기사 링크가 열립니다.</p>
+        </div>
+      </div>
+    </div>
+  </details>
+</div>
 
 <main>
   <section class="mapcard" aria-label="서울 지하철 1~9호선 문화공간 지도">
@@ -1151,6 +1240,17 @@ function syncVisited(){
     p.el.dataset.visited = v ? '1' : '0';
   });
   visitedEl.textContent = `가봤어요 ${n} / ${PLACES.length}`;
+}
+
+/* ── 활용법 안내 펼침 ─────────────────── */
+const guideEl = document.getElementById('guide');
+if (guideEl){
+  guideEl.addEventListener('toggle', () => {
+    if (guideEl.open){
+      const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      guideEl.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+    }
+  });
 }
 
 /* ── 시작 ─────────────────────────────── */
