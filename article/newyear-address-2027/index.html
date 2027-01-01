@@ -123,6 +123,11 @@
   .toast.is-on { opacity: 1; visibility: visible; transform: translate(-50%, 0); }
   .back { margin: 34px 0 0; padding-top: 18px; border-top: 1px solid #e6ddd0; font-size: 14px; }
   .back a { color: #B33A2E; font-weight: 700; text-decoration: none; }
+  figure.greetvideo { margin: 0 auto 24px; max-width: 300px; }
+  figure.greetvideo video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; object-fit: cover;
+                            border-radius: 16px; background: #17110c; box-shadow: 0 20px 40px -24px rgba(61, 38, 15, .6); }
+  figure.greetvideo figcaption { margin-top: 10px; font-size: 12.5px; line-height: 1.65; color: #5a4c40; text-align: center; }
+  figure.greetvideo figcaption strong { color: #3e342d; font-weight: 700; }
   @media (max-width: 560px) {
     .sharebar { padding: 16px; gap: 12px; }
     .sharebar__actions { flex: 1 1 100%; }
@@ -143,6 +148,13 @@
       <time datetime="2027-01-01">2027. 1. 1.</time>
       <span>읽는 시간 1분</span>
     </p>
+    <figure class="greetvideo">
+      <video controls playsinline preload="metadata" poster="../../assets/siseonmaru-maru-kkachi-sunrise-20270101-poster.jpg" width="720" height="1280" aria-label="2027 신년 해돋이 인사 영상 — 흰 배 선비 마루까치가 겨울 동해 바닷가에서 해돋이를 바라봅니다">
+        <source src="../../assets/siseonmaru-maru-kkachi-sunrise-20270101.mp4" type="video/mp4">
+        이 브라우저에서는 영상을 재생할 수 없습니다. <a href="../../assets/siseonmaru-maru-kkachi-sunrise-20270101.mp4">영상 파일 보기</a>
+      </video>
+      <figcaption><strong>2027 신년 해돋이 인사 영상</strong> · 흰 배 선비 마루까치가 겨울 동해 바닷가에서 새해 첫 해돋이를 바라보며 인사를 전하는 12초 세로 영상입니다. 소리를 들으려면 영상 오른쪽 아래 음소거 버튼을 누르세요.</figcaption>
+    </figure>
     <p>독자 여러분, 새해 복 많이 받으세요.</p>
     <p>2027년은 정미년(丁未年), '붉은 양의 해'입니다. 따뜻한 불과 땅의 기운이 만나 내면의 온기를 지키고, 온화하지만 끈기 있게 제 길을 여는 해라고 합니다.</p>
     <p class="quote"><span class="q-line">“달팽이는 기어서 /</span><span class="q-line">굼벵이는 굴렀는데 /</span><span class="q-line">한날한시 새해 첫날에 도착했다.”</span></p>
