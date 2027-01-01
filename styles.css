@@ -4315,3 +4315,39 @@ mark.hl {
   font-family: var(--sans); font-size: .9rem; line-height: 1.72; color: var(--ink-2);
 }
 .article__body .tip strong { color: var(--accent-ink); }
+
+/* ---------- 2027-01-02 《오베라는 남자》 — 함께 볼 영화 (본문 안 작은 포스터 상자) ---------- */
+.article__body .also {
+  display: grid; grid-template-columns: minmax(0, 132px) minmax(0, 1fr); gap: 6px 18px; align-items: start;
+  margin: 2.2em 0 .4em; padding: 16px 18px 18px;
+  border: 1px solid var(--line); border-radius: 16px; background: #fff;
+}
+.article__body .also__figure { margin: 0; }
+.article__body .also__figure img {
+  display: block; width: 100%; height: auto; aspect-ratio: auto; object-fit: contain;
+  border: 1px solid var(--line); border-radius: 8px; background: var(--paper-2);
+}
+.article__body .also__figure figcaption {
+  margin: 6px 0 0; padding: 0; border: 0; text-align: left;
+  font-family: var(--sans); font-size: .68rem; line-height: 1.5; color: var(--ink-3);
+}
+.article__body .also__body { min-width: 0; }
+.article__body .also__kicker {
+  margin: 0 0 6px; font-family: var(--sans); font-size: .72rem; font-weight: 800;
+  letter-spacing: .04em; color: var(--accent-ink);
+}
+.article__body .also__title {
+  margin: 0 0 8px; font-family: var(--display); font-size: 1.14rem; font-weight: 800;
+  line-height: 1.4; letter-spacing: -.02em; color: var(--ink);
+}
+.article__body .also__text { margin: 0 0 10px; font-size: .95rem; line-height: 1.75; color: var(--ink-2); }
+.article__body .also__meta {
+  margin: 0; padding-top: 8px; border-top: 1px solid var(--line-soft);
+  font-family: var(--sans); font-size: .78rem; line-height: 1.6; color: var(--ink-3);
+}
+@media (max-width: 560px) {
+  .article__body .also { grid-template-columns: minmax(0, 96px) minmax(0, 1fr); gap: 4px 13px; padding: 13px 13px 14px; }
+  .article__body .also__title { font-size: 1rem; }
+  .article__body .also__text { font-size: .9rem; }
+  .article__body .also__meta { font-size: .74rem; }
+}
