@@ -1,0 +1,109 @@
+/* 시선마루 기사 공감 버튼 — 기사 본문 끝, 퍼가기 바 바로 위 (2027-01-01)
+   정적 기사 페이지(article/*/)와 앱(index.html SPA 읽기 창)이 함께 씁니다. */
+.article-like {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin: clamp(22px, 3vw, 32px) 0 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.article-like * { box-sizing: border-box; }
+.article-like + .sharebar { margin-top: 12px; }
+
+.likebtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 40px;
+  margin: 0;
+  padding: 0 16px;
+  border: 1px solid #e6ddd1;
+  border-radius: 999px;
+  background: #fffefc;
+  color: #3a332d;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -.01em;
+  white-space: nowrap;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: border-color .18s ease, background .18s ease, color .18s ease, box-shadow .18s ease, transform .18s ease;
+}
+.likebtn:hover { border-color: #d8c7b4; background: #fbf7f1; color: #1e1a17; }
+.likebtn:active { transform: translateY(1px); }
+.likebtn:focus-visible { outline: 2px solid #9e2f26; outline-offset: 2px; }
+.likebtn[disabled], .likebtn.is-busy { cursor: default; opacity: .72; }
+
+.likebtn__heart {
+  display: inline-flex;
+  flex: 0 0 auto;
+  width: 16px;
+  height: 16px;
+  color: #9e2f26;
+}
+.likebtn__heart svg { display: block; width: 100%; height: 100%; }
+.likebtn__heart path {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: fill .18s ease, stroke .18s ease;
+}
+.likebtn__label { line-height: 1; }
+.likebtn__count {
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  line-height: 1;
+}
+.likebtn__count[hidden] { display: none; }
+
+/* 누른 기사: 버건디로 채운 하트 */
+.likebtn.is-liked {
+  border-color: #e9cbc4;
+  background: #fdf1ee;
+  color: #9e2f26;
+}
+.likebtn.is-liked:hover { border-color: #dcb2a8; background: #fcebe7; color: #9e2f26; }
+.likebtn.is-liked .likebtn__heart path { fill: #9e2f26; stroke: #9e2f26; }
+
+/* 눌렀을 때의 미세한 바운스 */
+.likebtn__heart.is-pop { animation: like-bounce .44s cubic-bezier(.3, 1.4, .5, 1) 1; }
+@keyframes like-bounce {
+  0% { transform: scale(1); }
+  35% { transform: scale(1.34); }
+  65% { transform: scale(.92); }
+  82% { transform: scale(1.08); }
+  100% { transform: scale(1); }
+}
+
+.likebtn__note {
+  min-width: 0;
+  font-family: inherit;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: #7a6f66;
+  letter-spacing: -.01em;
+}
+.likebtn__note:empty { display: none; }
+.likebtn__note.is-pulse { animation: like-note-pulse .32s ease 1; }
+@keyframes like-note-pulse {
+  0% { opacity: .35; }
+  100% { opacity: 1; }
+}
+
+@media (max-width: 640px) {
+  .article-like { gap: 6px 10px; margin-top: 20px; }
+  .likebtn { min-height: 40px; padding: 0 14px; font-size: 13.5px; }
+  .likebtn__note { font-size: 12px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .likebtn, .likebtn__heart path { transition: none; }
+  .likebtn__heart.is-pop, .likebtn__note.is-pulse { animation: none; }
+}

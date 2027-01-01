@@ -1843,7 +1843,7 @@ mark.hl {
 /* 프린트 */
 @media print {
   .sitehead__util, .sitenav, .mapnav, .hero__ctrls, #maps, .site-footer,
-  .reader__bar, .reader__tools, .reader__foot, .toast, .sharebar { display: none; }
+  .reader__bar, .reader__tools, .reader__foot, .toast, .sharebar, .article-like { display: none; }
   body { background: #fff; }
   .reveal { opacity: 1 !important; transform: none !important; }
   .reader { position: static; max-height: none; box-shadow: none; width: 100%; border-radius: 0; }

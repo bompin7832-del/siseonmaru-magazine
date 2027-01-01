@@ -4393,6 +4393,13 @@
     initArticleExtras(a);
     readerBody.insertAdjacentHTML('beforeend', shareHTML(a));
     readerBody.insertAdjacentHTML('beforeend', feedbackHTML(a));
+    /* 전 독자 합산 공감 버튼 — 퍼가기 바 바로 위에 붙입니다 (likes.js) */
+    if (window.SiseonmaruLike && typeof window.SiseonmaruLike.mount === 'function') {
+      window.SiseonmaruLike.mount(readerBody.querySelector('.sharebar'), {
+        id: a.id,
+        title: stripTags(a.title || '').replace(/\s+/g, ' ').trim()
+      });
+    }
     readerFoot.innerHTML = navHTML(a);
     readerScroll.scrollTop = 0;
     updateProgress();
