@@ -4351,3 +4351,91 @@ mark.hl {
   .article__body .also__text { font-size: .9rem; }
   .article__body .also__meta { font-size: .74rem; }
 }
+
+
+/* =========================================================
+   2027-01-02 · 지하철 2호선편 정식 발행 — 2호선 스타일 (초록 · #00A84D)
+   ========================================================= */
+:root { --l2: #00A84D; --l2-soft: #e7f5ec; --l2-ink: #0a5a2c; }
+
+/* 2호선 한 줄 띠 */
+.l2-line {
+  display: flex; align-items: flex-start; gap: 12px;
+  margin: 0 0 1.9em; padding: 13px 16px 14px;
+  border: 1px solid #bfe0cb; border-radius: var(--r-md); background: var(--l2-soft);
+  font-family: var(--sans);
+}
+.l2-line__no {
+  flex: 0 0 auto; width: 28px; height: 28px; border-radius: 50%;
+  display: grid; place-items: center; background: var(--l2); color: #fff;
+  font-size: .9rem; font-weight: 800; line-height: 1;
+}
+.l2-line__list { list-style: none; margin: 2px 0 0; padding: 0; display: grid; gap: 4px; min-width: 0; }
+.l2-line__list li { font-size: .84rem; line-height: 1.55; color: var(--ink-2); word-break: keep-all; }
+.l2-line__list li strong { color: var(--l2-ink); font-weight: 800; margin-right: 6px; }
+.l2-line__note { margin: 3px 0 0; font-size: .74rem; line-height: 1.6; color: var(--ink-3); word-break: keep-all; }
+
+/* 곳별 역 표시 */
+.l2-station {
+  display: inline-block; margin: 0 0 8px; padding: 2px 11px 3px; border-radius: 999px;
+  background: var(--l2-soft); color: var(--l2-ink);
+  font-family: var(--sans); font-size: .74rem; font-weight: 700; letter-spacing: -.01em;
+  line-height: 1.6; word-break: keep-all;
+}
+.article__body .l2-sub {
+  margin: 1.7em 0 .5em; font-family: var(--sans); font-weight: 800; font-size: .96rem;
+  line-height: 1.5; color: var(--ink); letter-spacing: -.02em; word-break: keep-all;
+}
+
+/* 안내 상자 */
+.article__body .l2-box {
+  margin: 1.5em 0 1.8em; padding: 14px 17px 15px;
+  border: 1px solid #bfe0cb; border-left: 4px solid var(--l2); border-radius: 0 12px 12px 0;
+  background: var(--l2-soft); font-family: var(--sans); font-size: .87rem; line-height: 1.8;
+  color: var(--ink-2); word-break: keep-all;
+}
+.article__body .l2-box .l2-box__title {
+  margin: 0 0 5px; font-size: .78rem; font-weight: 800; letter-spacing: .03em; color: var(--l2-ink);
+}
+.article__body .l2-box p { margin: 0; }
+.article__body .l2-box p + p { margin-top: 5px; }
+.article__body .l2-box ul { margin: 4px 0 0; padding-left: 1.05em; }
+.article__body .l2-box li { margin: 0 0 3px; }
+.article__body .l2-box strong { color: var(--l2-ink); }
+
+/* 한눈에 보기 표 — 장소 / 역·출구·도보 / 1월 2일 / 관람료 / 운영·휴관 (5열) */
+.article__body table.overview--l2 { table-layout: fixed; width: 100%; min-width: 0; font-size: .81rem; }
+.article__body table.overview--l2 thead th { white-space: normal; }
+.article__body table.overview--l2 td { line-height: 1.6; overflow-wrap: anywhere; }
+.article__body table.overview--l2 tbody th { font-size: .83rem; line-height: 1.5; word-break: keep-all; }
+.article__body table.overview--l2 > * > tr > :nth-child(1) { width: 19%; }
+.article__body table.overview--l2 > * > tr > :nth-child(2) { width: 20%; }
+.article__body table.overview--l2 > * > tr > :nth-child(3) { width: 11%; }
+.article__body table.overview--l2 > * > tr > :nth-child(4) { width: 12%; }
+.article__body table.overview--l2 > * > tr > :nth-child(5) { width: 38%; }
+
+/* 하루 동선 표 — 시간 / 장소 / 할 일·이동 (3열) */
+.article__body table.overview--l2-route > * > tr > :nth-child(1) { width: 13%; }
+.article__body table.overview--l2-route > * > tr > :nth-child(2) { width: 24%; }
+.article__body table.overview--l2-route > * > tr > :nth-child(3) { width: 63%; }
+
+/* 1월 변수 표 — 날짜 / 곳 / 무슨 일 / 대응 (4열) */
+.article__body table.overview--l2-jan > * > tr > :nth-child(1) { width: 15%; }
+.article__body table.overview--l2-jan > * > tr > :nth-child(2) { width: 15%; }
+.article__body table.overview--l2-jan > * > tr > :nth-child(3) { width: 36%; }
+.article__body table.overview--l2-jan > * > tr > :nth-child(4) { width: 34%; }
+
+/* 좁은 화면: overview--ny 카드 규칙을 그대로 쓰되, 열 폭만 되돌린다 */
+@media (max-width: 640px) {
+  .article__body table.overview--l2 > * > tr > :nth-child(n),
+  .article__body table.overview--l2-route > * > tr > :nth-child(n),
+  .article__body table.overview--l2-jan > * > tr > :nth-child(n) { width: 100%; }
+  .l2-line { padding: 12px 13px 13px; }
+}
+.article__body .l2-line__list { list-style: none; padding-left: 0; margin-left: 0; }
+.article__body .l2-line__list li { list-style: none; }
+@media (max-width: 640px) {
+  .article__body table.overview--l2 > * > tr > :nth-child(n),
+  .article__body table.overview--l2-route > * > tr > :nth-child(n),
+  .article__body table.overview--l2-jan > * > tr > :nth-child(n) { width: 100%; }
+}
