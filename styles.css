@@ -1012,6 +1012,10 @@ mark.hit { background: #ffe1b8; color: var(--ink); border-radius: 3px; padding: 
 .qa .a { color: var(--ink-2); }
 .article__body .sign { text-align: right; font-size: .9rem; color: var(--ink-3); margin-top: 2em; }
 
+/* 기사 끝 함께 읽기 한 줄 */
+.article__body .related { margin: 2.2em 0 0; padding-top: 1em; border-top: 1px solid var(--line); font-size: .9rem; color: var(--ink-3); }
+.article__body .related a { color: var(--accent-ink); font-weight: 700; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+
 /* 공연 정보 상자 — 일시·장소·값·예매 */
 .article__body .spec {
   margin: 0 0 1.5em; padding: 4px 18px;

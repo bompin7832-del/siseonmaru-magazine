@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="한지 바탕에 ‘2천 년 전 서울을 만나다… 다시 깨어나는 백제의 시간’이라고 적힌 한성백제박물관 《다시, 한성》 기사 제목 그림">
+  <defs>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.05"/></feComponentTransfer>
+    </filter>
+    <linearGradient id="ochre" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#efe0bd" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#f7f4ef" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="900" fill="#f7f4ef"/>
+  <rect width="1200" height="900" fill="url(#ochre)"/>
+
+  <!-- 금동관모 · 금빛 장식 결 -->
+  <g transform="translate(1048 250)" fill="none" stroke="#a9741a" stroke-width="4" opacity="0.5" stroke-linecap="round">
+    <path d="M-72 62 Q0 10 72 62"/>
+    <path d="M-54 34 Q0 -6 54 34"/>
+    <path d="M-34 8 Q0 -22 34 8"/>
+    <circle cx="0" cy="-30" r="10"/>
+    <path d="M0 -44 V-62"/>
+    <path d="M-72 62 H72"/>
+  </g>
+  <g fill="#a9741a" opacity="0.36">
+    <circle cx="960" cy="120" r="5"/><circle cx="1110" cy="92" r="4"/>
+    <circle cx="1140" cy="420" r="5"/><circle cx="980" cy="520" r="3.6"/>
+    <circle cx="1120" cy="620" r="4"/>
+  </g>
+
+  <!-- 제목 -->
+  <g font-family="Pretendard, 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+    <text x="92" y="138" font-size="30" font-weight="700" letter-spacing="2" fill="#a9741a">공연·전시 · 한성백제박물관</text>
+    <text x="92" y="178" font-size="26" font-weight="600" letter-spacing="1" fill="#4b413a">2천 년 전 서울을 만나다… · 2027. 2. 21.까지</text>
+
+    <line x1="92" y1="226" x2="1108" y2="226" stroke="#12100e" stroke-width="5"/>
+
+    <text x="88" y="420" font-size="128" font-weight="800" letter-spacing="-5" fill="#12100e">다시 깨어나는</text>
+    <text x="88" y="566" font-size="136" font-weight="800" letter-spacing="-5" fill="#12100e">백제의 시간</text>
+
+    <line x1="92" y1="640" x2="1108" y2="640" stroke="#d9cfc1" stroke-width="2"/>
+
+    <text x="92" y="708" font-size="38" font-weight="700" fill="#1b1714">선사고대기획전 《다시, 한성》</text>
+    <text x="92" y="762" font-size="28" font-weight="500" fill="#3e3630">2026. 12. 22.~2027. 2. 21. · 상설전시실 2존 내 기획전시실 · 무료</text>
+    <text x="92" y="836" font-size="24" font-weight="700" letter-spacing="4" fill="#8a4a35">시선마루 · 문화예술정보지</text>
+  </g>
+
+  <rect width="1200" height="900" filter="url(#grain)" opacity="0.6"/>
+</svg>
