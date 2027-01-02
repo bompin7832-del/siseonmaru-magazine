@@ -257,6 +257,23 @@
     .sharebar__actions { flex: 1 1 100%; }
     .sharebtn { flex: 1 1 0; }
   }
+
+  /* 2027-01-02 · 지도 바로 보기 버튼 — 본문 기본 링크 색(파랑·밑줄)이 덮지 않도록 (1·2호선편과 같은 수정) */
+  .mapcta { display: grid; gap: 12px; justify-items: start; margin: 26px 0; padding: 18px 20px; background: #fff; border: 1px solid #ece4d9; border-radius: 12px; }
+  .mapcta p { margin: 0 !important; width: 100%; }
+  .mapcta__kicker { font-size: 12.5px !important; font-weight: 700; letter-spacing: .08em; color: #C2412C; }
+  .mapcta__title { font-size: 18px !important; font-weight: 800; color: #1E1A17; }
+  .mapcta__desc { font-size: 15px !important; color: #3A332D; }
+  article .mapcta__btn, article .mapcta__btn:link, article .mapcta__btn:visited,
+  article .mapcta__btn:hover, article .mapcta__btn:active, article .mapcta__btn:focus, article .mapcta__btn:focus-visible {
+    display: inline-flex; align-items: center; justify-content: center; gap: 4px;
+    min-height: 46px; padding: 10px 20px; border-radius: 999px;
+    background: #16130f; color: #ffffff !important;
+    font-size: 15px; font-weight: 700; text-decoration: none !important; word-break: keep-all;
+  }
+  article .mapcta__btn:hover, article .mapcta__btn:focus-visible { background: #e0553f; color: #ffffff !important; }
+  article .mapcta__btn:focus-visible { outline: 3px solid rgba(224, 85, 63, .45); outline-offset: 2px; }
+  @media (max-width: 560px) { article .mapcta__btn { width: 100%; } }
 </style>
   <link rel="stylesheet" href="../../likes.css?v=20270101-likebtn" />
 </head>
