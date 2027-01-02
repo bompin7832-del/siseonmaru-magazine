@@ -4492,3 +4492,10 @@ mark.hl {
   text-decoration: none !important;
   font-weight: 700;
 }
+
+/* ---------- 2027-01-02 《노인의 꿈》 공식 포스터·공연 스틸 (수컴퍼니 제공) ----------
+   스틸 2장은 원본 비율(3:2) 그대로 object-fit: contain으로 보여 주고,
+   좁은 화면에서는 한 장씩 세로로 쌓아 크게 본다. */
+@media (max-width: 520px) {
+  .article__body .figure--stills .figure__pair { grid-template-columns: 1fr; }
+}
