@@ -382,7 +382,7 @@
 }
 
 /* =========================================================
-   2027-01-02 · 리플리히청소년오케스트라 인터뷰 — 사진 22장 반영 (신문형 지면)
+   2027-01-02 · 리플리히청소년오케스트라 인터뷰 — 사진 20장 반영 (신문형 지면)
    ========================================================= */
 /* 지면 폭 — 사진이 있는 특집 인터뷰용으로 조금 넓힌다 */
 .preview-wrap { width: min(1000px, 100% - 24px); }
@@ -471,7 +471,7 @@
   display: block; aspect-ratio: 4 / 3; overflow: hidden;
   border: 1px solid var(--line-soft); border-radius: 12px; background: var(--paper-2);
 }
-.pv-album__thumb img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.pv-album__thumb img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center; }
 .pv-album__item figcaption {
   margin-top: 7px; font-family: var(--sans); font-size: .76rem; line-height: 1.66;
   color: var(--ink-2); word-break: keep-all;
