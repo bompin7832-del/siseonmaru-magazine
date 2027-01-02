@@ -3632,6 +3632,71 @@
     toastTimer = setTimeout(function () { toast.classList.remove('is-on'); }, 2800);
   }
 
+  /* ---------------------------------------------------------
+     1면 헤더 '공유' 버튼 — 모바일은 공유 시트, PC는 주소 복사
+     (#toast 는 기사 읽기 창 안에 있어서 1면에서는 보이지 않으므로
+      지면 위에 따로 둔 #shareToast 로 안내합니다)
+     --------------------------------------------------------- */
+  var shareHomeBtn = document.getElementById('shareHome');
+  var shareToast = document.getElementById('shareToast');
+  var shareToastTimer = null;
+  var HOME_SHARE_TITLE = '시선마루 · 문화예술정보지';
+  var HOME_SHARE_TEXT = '공연·전시·영화·독서·가족 나들이 — 문화예술정보지 시선마루';
+  var HOME_SHARE_URL = 'https://siseonmaru.com/';
+
+  function showShareToast(msg) {
+    if (!shareToast) return;
+    shareToast.textContent = msg;
+    shareToast.classList.add('is-on');
+    clearTimeout(shareToastTimer);
+    shareToastTimer = setTimeout(function () { shareToast.classList.remove('is-on'); }, 2200);
+  }
+
+  /* 읽기 창 밖(1면)에서도 쓸 수 있는 예전 방식 복사 */
+  function legacyCopyToBody(text) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.cssText = 'position:fixed;top:-1000px;left:0;opacity:0;';
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (err) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+
+  function copyHomeLink() {
+    function done(ok) {
+      if (ok) showShareToast('링크가 복사됐어요!');
+      else showShareToast('주소창의 주소를 복사해 주세요.');
+    }
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(HOME_SHARE_URL).then(function () { done(true); }, function () { done(legacyCopyToBody(HOME_SHARE_URL)); });
+    } else {
+      done(legacyCopyToBody(HOME_SHARE_URL));
+    }
+  }
+
+  function shareHome() {
+    var data = { title: HOME_SHARE_TITLE, text: HOME_SHARE_TEXT, url: HOME_SHARE_URL };
+    if (typeof navigator.share === 'function') {
+      try {
+        navigator.share(data).then(function () {}, function (err) {
+          /* 공유 창을 그냥 닫았을 때(AbortError)는 조용히 넘어갑니다 */
+          if (err && (err.name === 'AbortError' || err.code === 20)) return;
+          copyHomeLink();
+        });
+        return;
+      } catch (err) {
+        /* 공유 호출이 막힌 브라우저는 링크 복사로 */
+      }
+    }
+    copyHomeLink();
+  }
+
+  if (shareHomeBtn) shareHomeBtn.addEventListener('click', shareHome);
+
   /* 사이트 주소 — 미리보기(OG) 카드가 붙는 기사별 공유 주소를 만드는 기준 */
   var SHARE_ORIGIN = 'https://siseonmaru.com';
 

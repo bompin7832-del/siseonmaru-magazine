@@ -39,7 +39,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;600;700&display=swap">
-<link rel="stylesheet" href="styles.css?v=20270102-byline">
+<link rel="stylesheet" href="styles.css?v=20270102-share">
 <link rel="stylesheet" href="likes.css?v=20270101-likebtn">
 <script type="application/ld+json">
 {
@@ -93,12 +93,7 @@
     <div class="wrap sitehead__mainrow">
       <a class="brand" href="/" aria-label="시선마루 홈">
         <span class="brand__mark" aria-hidden="true">
-          <svg viewBox="0 0 32 32" width="32" height="32" fill="none">
-            <rect width="32" height="32" rx="10" fill="#E0553F"/>
-            <circle cx="16" cy="11.6" r="3.3" fill="#fff"/>
-            <path d="M7.4 20.2h17.2" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
-            <path d="M10.2 25.2h11.6" stroke="#fff" stroke-width="2.6" stroke-linecap="round" opacity=".5"/>
-          </svg>
+          <img src="assets/maru-kkachi-header-icon.jpg?v=20270102-header" alt="" width="192" height="192" decoding="async">
         </span>
         <span class="brand__word">시선마루</span>
         <span class="brand__tag">문화예술정보지</span>
@@ -117,6 +112,11 @@
           <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </button>
       </form>
+
+      <button class="headshare" type="button" id="shareHome" aria-label="시선마루 공유하기">
+        <svg class="headshare__icon" width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 10.5V2m0 0L4.8 5.2M8 2l3.2 3.2M2.5 9.5v3a1 1 0 0 0 1 1h9a1 1 0 0 0 1-1v-3" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="headshare__label">공유</span>
+      </button>
     </div>
   </div>
 
@@ -599,6 +599,8 @@
   </div>
 </footer>
 
+<div class="toast toast--home" id="shareToast" role="status" aria-live="polite"></div>
+
 <dialog class="reader" id="reader" aria-labelledby="readerTitle">
   <div class="reader__scroll" id="readerScroll">
     <div class="reader__head">
@@ -653,6 +655,6 @@
 </dialog>
 
 <script src="likes.js?v=20270101-likebtn"></script>
-<script src="app.js?v=20270102-byline"></script>
+<script src="app.js?v=20270102-share"></script>
 </body>
 </html>
