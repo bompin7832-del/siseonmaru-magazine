@@ -3525,7 +3525,7 @@
     return a.catLabel + (sub ? ' · ' + sub : '') + (a.sample ? ' · 샘플' : '');
   }
 
-  /* 카드에 짧게 쓰는 필자 이름 — '시선마루 편집부 (AI …)' → '시선마루 편집부' */
+  /* 카드에 짧게 쓰는 필자 이름 — '글 · 최하진 발행인 (편집 정리 AI 지원)' → '최하진', '시선마루 편집부' → '시선마루 편집부' */
   function shortBy(a) {
     var t = String(a.reporter || '')
       .replace(/\([^)]*\)/g, ' ')
