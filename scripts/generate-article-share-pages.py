@@ -725,7 +725,7 @@ def build_jsonld(article: dict, site: str, images: list[str], sources: list[str]
             "@id": f"{site}/#organization",
             "name": "시선마루",
             "url": f"{site}/",
-            "logo": {"@type": "ImageObject", "url": f"{site}/assets/maru-kkachi-cover.jpg"},
+            "logo": {"@type": "ImageObject", "url": f"{site}/assets/maru-kkachi-cover-gat.jpg?v=20270102-gat"},
         },
         "isAccessibleForFree": True,
         "copyrightHolder": {"@type": "Organization", "name": "공간21 프로덕션"},
@@ -849,7 +849,7 @@ def build_page(article: dict, site: str, root: Path) -> str:
     title = plain(article.get("title")) or "시선마루"
     desc = description_of(article) or plain(article.get("subtag"))
     img_path = image_of(article)
-    image = to_url(img_path, site) if img_path else f"{site}/assets/maru-kkachi-cover.jpg"
+    image = to_url(img_path, site) if img_path else f"{site}/assets/maru-kkachi-cover-gat.jpg?v=20270102-gat"
     image_alt = plain(article.get("alt")) or title
     share_url = f"{site}/article/{aid}/"
     target = f"{site}/#/article/{aid}"
