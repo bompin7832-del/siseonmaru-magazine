@@ -3197,7 +3197,28 @@
   /* =========================================================
      첫 화면 — 히어로 캐러셀 · 섹션 블록
      ========================================================= */
+  /* 날짜 기반 헤드뉴스 로테이션 — 2027-01-02 개편
+     Asia/Seoul 오늘 날짜로 첫 슬라이드가 매일 아침 바뀝니다.
+     HERO 순서가 날짜별 순서입니다: 1/2 《오베라는 남자》 → 1/3 영하 십이 도 → 1/4 지하철 2호선편
+     → 1/5 천 원으로 만나는 클래식 → 1/6 60대 추천도서 20선 → 1/7 1월 신년 공연 29선 (6일마다 반복). */
+  var HERO_ROTATION_BASE = '2027-01-02';
   var HERO = [
+    {
+      id: 'a-man-called-ove-20270102',
+      art: true,
+      href: '/article/a-man-called-ove-20270102/',
+      label: '당신의 이웃은 안녕하십니까? — 영화 《오베라는 남자》(A Man Called Ove, 2015), 최하진의 영화인문학',
+      kicker: '최하진의 영화인문학 · 영화 《오베라는 남자》',
+      titleHTML: '당신의 이웃은<br>안녕하십니까?',
+      dek: '괴팍한 이웃 오베와 그 곁에 남은 사람들 — 《오베라는 남자》(2015)를 통해 이웃의 안부를 묻는 최하진 발행인의 영화 칼럼.',
+      by: '2027. 1. 2. · 글 · 최하진 발행인',
+      cta: '영화 이야기 읽기',
+      img: 'assets/hero-ove-20270102.svg',
+      alt: "한지 바탕에 ‘당신의 이웃은 안녕하십니까?’라고 적힌 영화 《오베라는 남자》 최하진의 영화인문학 제목 그림",
+      badge: '영화인문학 · 오베라는 남자',
+      bg: '#edf2f8', ink: '#2d5b86'
+    },
+
     {
       id: 'weekend-20270102',
       art: true,
@@ -3215,18 +3236,34 @@
     },
 
     {
-      id: 'newyear-concerts-2027',
-      href: '/article/newyear-concerts-2027/',
-      label: '2027년 1월 서울 신년 공연·문화예술 일정 모음 — 신년음악회 11편, 전통·가족·뮤지컬·연극 9편, 겨울 전시 9편',
-      kicker: '2027년 1월 일정 모음',
-      titleHTML: '2027년 1월<br>서울 신년 공연·문화예술 일정',
-      dek: '신년음악회 11편, 전통·가족·뮤지컬·연극 9편, 겨울 전시 9편 — 날짜와 가격, 예매 방식과 휴관일을 담았다.',
-      by: '2026. 12. 31. · 시선마루 편집부',
+      id: 'subway-line2-2027',
+      href: '/article/subway-line2-2027/',
+      label: '지하철 2호선으로 만나는 서울 문화공간 — 뚝섬에서 을지로입구까지, 2호선 한 바퀴에 놓인 네 곳',
+      kicker: '2027년 1월 특집 · 지하철 1~9호선 ② 2호선편',
+      titleHTML: '지하철 2호선으로<br>만나는 서울 문화공간',
+      dek: '뚝섬에서 을지로입구까지, 2호선 한 바퀴에 놓인 네 곳 — 서울숲, DDP, KT&G 상상마당 홍대, 한국은행 화폐박물관.',
+      by: '2027. 1. 2. · 시선마루 편집부',
       cta: '기사 읽기',
-      img: 'article/newyear-concerts-2027/cover-2027-01.png',
-      alt: "2027년 1월 서울 신년 공연·문화예술 29선 — 시선마루 표지 카드",
-      badge: '1월 일정 · 29선',
-      bg: '#f6efe6', ink: '#8a4a35'
+      img: 'article/subway-line2-2027/seoulforest.jpg',
+      alt: "서울숲의 물가에 비친 나무와 하늘. 초록빛 산책로와 잔잔한 수면이 거울처럼 이어지고, 멀리 사람의 작은 그림자가 보인다.",
+      badge: '지하철 2호선편',
+      bg: '#eaf6ee', ink: '#00733a'
+    },
+
+    {
+      id: 'classic-for-all-20270107',
+      art: true,
+      href: '/article/classic-for-all-20270107/',
+      label: '천 원으로 만나는 클래식… 세종문화회관, 문화의 문턱을 낮추다 — 2027 누구나 클래식',
+      kicker: '공연·전시 · 세종문화회관 2027 누구나 클래식',
+      titleHTML: '천 원으로 만나는<br>클래식',
+      dek: '관람료 선택제 ‘2027 누구나 클래식’ — 1월 7일 세종대극장, 경기필하모닉과 김다미. 1,000원부터 10,000원까지 시민이 고른다.',
+      by: '2027. 1. 2. · 시선마루 | 문화예술',
+      cta: '기사 읽기',
+      img: 'assets/thumb-classic-for-all-20270107.svg',
+      alt: "한지 바탕에 ‘천 원으로 만나는 클래식… 세종문화회관, 문화의 문턱을 낮추다’라고 적힌 2027 누구나 클래식 기사 제목 그림",
+      badge: '공연·전시 · 세종문화회관',
+      bg: '#fbf1e6', ink: '#8a4a35'
     },
 
     {
@@ -3246,50 +3283,48 @@
     },
 
     {
-      id: 'subway-line1-2027',
-      href: '/article/subway-line1-2027/',
-      label: '지하철 1호선으로 만나는 서울 문화공간 — 서울역에서 종로3가까지, 1호선 한 줄에 놓인 네 곳',
-      kicker: '2027년 1월 특집 · 지하철 1~9호선 ① 1호선편',
-      titleHTML: '지하철 1호선으로<br>만나는 서울 문화공간',
-      dek: '서울역에서 종로3가까지, 1호선 한 줄에 놓인 네 곳 — 새해 첫날 문을 여는 곳은 한 곳뿐이다.',
-      by: '2027. 1. 1. · 시선마루 편집부',
-      cta: '기사 읽기',
-      img: 'article/subway-line1-2027/subway-284-facade.jpg',
-      alt: "서울역 광장에서 바라본 문화역서울284. 붉은 벽돌과 화강암의 입면, 초록빛 돔과 시계, 현관 위 '문화역서울284' 간판이 보인다.",
-      badge: '지하철 1호선편',
-      bg: '#eef3fd', ink: '#2b5cb8'
-    },
-
-    {
-      id: 'toddler-culture-202701',
-      href: '/article/toddler-culture-202701/',
-      label: '돌에서 세 돌까지 — 12~36개월 아기와 함께 가는 서울 실내 문화공간 10',
-      kicker: '공간·체험 · 영유아 특집 12~36개월',
-      titleHTML: '돌에서 세 돌까지,<br>아기와 가는<br>서울 실내 문화공간 10',
-      dek: '수유실·유모차·무료 입장·예약 경쟁까지, 유아차 밀고 가기 전에 꼭 확인할 것들.',
+      id: 'newyear-concerts-2027',
+      href: '/article/newyear-concerts-2027/',
+      label: '2027년 1월 서울 신년 공연·문화예술 일정 모음 — 신년음악회 11편, 전통·가족·뮤지컬·연극 9편, 겨울 전시 9편',
+      kicker: '2027년 1월 일정 모음',
+      titleHTML: '2027년 1월<br>서울 신년 공연·문화예술 일정',
+      dek: '신년음악회 11편, 전통·가족·뮤지컬·연극 9편, 겨울 전시 9편 — 날짜와 가격, 예매 방식과 휴관일을 담았다.',
       by: '2026. 12. 31. · 시선마루 편집부',
       cta: '기사 읽기',
-      img: 'article/toddler-culture-202701/maru-kkachi-stroller.jpg',
-      alt: '한옥과 미술관 사이의 겨울 산책길에서 흰 배의 까치 마루까치가 검은 선비 갓과 금테 둥근 안경, 테라코타색 배자를 갖춰 입고 파스텔빛 유모차를 밀며 걷는다.',
-      badge: '영유아 · 12~36개월',
-      bg: '#fbf1e8', ink: '#a3522f'
-    },
-
-    {
-      id: 'interview-janchimadang-20261231',
-      href: '/article/interview-janchimadang-20261231/',
-      label: '국악으로 아이들의 꿈을 키우고, 세대를 잇고, 세계와 소통하다 — 전통연희단 잔치마당 서광일 대표',
-      kicker: '인물 · 문화예술 현장을 지키는 사람들',
-      titleHTML: '국악으로 아이들의 꿈을 키우고,<br>세대를 잇고, 세계와 소통하다',
-      dek: '‘K-컬처의 원류는 국악.’ 1992년 인천에서 창단한 전통연희단 잔치마당의 서광일 대표가 들려주는 신명의 힘.',
-      by: '2026. 12. 31. · 시선마루 편집부',
-      cta: '인터뷰 읽기',
-      img: 'assets/interview-janchimadang-01.jpg',
-      alt: "가족 국악극 〈금다래꿍〉 공연 장면 — 노란 호랑이 탈을 쓴 배우가 꽹과리를 들고, 얼룩무늬 탈을 쓴 배우가 북을 앞에 두고 무대 위에 서 있다",
-      badge: '인물 · 서광일 대표',
-      bg: '#fdf6e8', ink: '#8a5a1f'
+      img: 'article/newyear-concerts-2027/cover-2027-01.png',
+      alt: "2027년 1월 서울 신년 공연·문화예술 29선 — 시선마루 표지 카드",
+      badge: '1월 일정 · 29선',
+      bg: '#f6efe6', ink: '#8a4a35'
     }
   ];
+
+  /* Asia/Seoul 오늘 날짜(YYYY-MM-DD) → 1970-01-01부터 센 일수 → HERO 회전 위치 */
+  function seoulDateKey(now) {
+    var d = now || new Date();
+    try {
+      var parts = new Intl.DateTimeFormat('en-US', {
+        timeZone: 'Asia/Seoul', year: 'numeric', month: '2-digit', day: '2-digit'
+      }).formatToParts(d);
+      var y = '', m = '', dd = '';
+      parts.forEach(function (p) {
+        if (p.type === 'year') y = p.value;
+        else if (p.type === 'month') m = p.value;
+        else if (p.type === 'day') dd = p.value;
+      });
+      if (y && m && dd) return y + '-' + m + '-' + dd;
+    } catch (err) { /* 구형 브라우저는 아래로 */ }
+    var mm = d.getMonth() + 1, day = d.getDate();
+    return d.getFullYear() + '-' + (mm < 10 ? '0' : '') + mm + '-' + (day < 10 ? '0' : '') + day;
+  }
+  function dateKeyToDayNumber(key) {
+    var p = String(key).split('-');
+    return Math.floor(Date.UTC(parseInt(p[0], 10), parseInt(p[1], 10) - 1, parseInt(p[2], 10)) / 86400000);
+  }
+  function heroStartIndex(now) {
+    if (!HERO.length) return 0;
+    var diff = dateKeyToDayNumber(seoulDateKey(now)) - dateKeyToDayNumber(HERO_ROTATION_BASE);
+    return ((diff % HERO.length) + HERO.length) % HERO.length;
+  }
 
   /* ---------------------------------------------------------
      7개 섹션 배치 — 2026-12-18 개편, 2026-12-26 영화·교육 섹션 추가
@@ -4255,7 +4290,8 @@
   /* ---------------------------------------------------------
      히어로 캐러셀 — 좌우 버튼 · 점 · 스와이프 · 키보드
      --------------------------------------------------------- */
-  var heroIndex = 0;
+  /* 오늘(Asia/Seoul) 날짜 기준으로 첫 슬라이드를 정합니다 — 매일 아침 헤드뉴스가 바뀝니다 */
+  var heroIndex = heroStartIndex();
 
   function renderHero() {
     if (!heroStage) return;
@@ -4265,9 +4301,9 @@
       var by = h.by || (a ? a.dateLabel + ' · ' + shortBy(a) : '');
       var title = h.titleHTML || (a ? a.title : '');
       var tag = 'h2';
-      return '<article class="hslide' + (i === 0 ? ' is-active' : '') + '" role="group"' +
+      return '<article class="hslide' + (i === heroIndex ? ' is-active' : '') + '" role="group"' +
         ' aria-roledescription="슬라이드" aria-label="' + (i + 1) + ' / ' + HERO.length + '"' +
-        ' aria-hidden="' + (i === 0 ? 'false' : 'true') + '"' +
+        ' aria-hidden="' + (i === heroIndex ? 'false' : 'true') + '"' +
         ' style="--hs-bg:' + h.bg + ';--hs-ink:' + h.ink + '">' +
         '<div class="hslide__inner">' +
         '<div class="hslide__text">' +
@@ -4277,12 +4313,12 @@
         '<p class="hslide__by">' + by + '</p>' +
         '<div class="hslide__actions">' +
         '<a class="btn btn--primary" href="' + (h.map ? mapHref(h.href) : h.href) + '">' + h.cta + '</a>' +
-        (i === 0 ? '<button class="btn btn--soft" type="button" data-open="apply">누구나 투고 안내</button>' : '') +
+        (i === heroIndex ? '<button class="btn btn--soft" type="button" data-open="apply">누구나 투고 안내</button>' : '') +
         '</div></div>' +
         '<figure class="hslide__fig' + (isCoverArt(h.img) ? ' hslide__fig--cover' : '') + (h.art ? ' hslide__fig--art' : '') + '">' +
         '<div class="hslide__shot">' +
         '<img src="' + h.img + '" alt="' + h.alt + '" width="1600" height="1000"' +
-        (i === 0 ? ' fetchpriority="high"' : ' loading="lazy"') + ' decoding="async">' +
+        (i === heroIndex ? ' fetchpriority="high"' : ' loading="lazy"') + ' decoding="async">' +
         '<span class="hslide__badge">' + h.badge + '</span>' +
         '</div></figure>' +
         '</div></article>';
@@ -4292,7 +4328,7 @@
       heroDots.innerHTML = HERO.map(function (h, i) {
         return '<button class="hero__dot" type="button" data-hero="' + i + '"' +
           ' aria-label="' + (i + 1) + '번째 이야기 — ' + h.label + '"' +
-          ' aria-current="' + (i === 0 ? 'true' : 'false') + '"></button>';
+          ' aria-current="' + (i === heroIndex ? 'true' : 'false') + '"></button>';
       }).join('');
     }
   }

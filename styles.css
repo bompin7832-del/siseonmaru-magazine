@@ -4439,3 +4439,56 @@ mark.hl {
   .article__body table.overview--l2-route > * > tr > :nth-child(n),
   .article__body table.overview--l2-jan > * > tr > :nth-child(n) { width: 100%; }
 }
+
+
+/* ---------- 2027-01-02 1면 개편 — 2027 신년사 · 창간사를 기사 섹션 아래, 푸터 바로 위로 ---------- */
+.closingnotes { padding: clamp(30px, 4vw, 52px) 0 clamp(22px, 3vw, 36px); }
+.closingnotes__grid {
+  display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr);
+  gap: clamp(14px, 1.8vw, 22px); align-items: stretch;
+}
+.closingnotes__grid > section { display: flex; min-width: 0; padding: 0; }
+.closingnotes__grid .newyear__strip,
+.closingnotes__grid .launch__strip { flex: 1 1 auto; width: 100%; height: 100%; }
+@media (max-width: 900px) {
+  .closingnotes__grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* ---------- 2027-01-02 긴급 수정 — 기사 본문 안 버튼 링크(mapcta__btn) 가독성 ----------
+   .article__body a 규칙(color: accent-ink, underline)이 버튼의 흰 글씨와 밑줄 없음을 덮지 않도록
+   우선순위를 올려 모든 상태(:link, :visited, :hover, :focus, :active)에서 흰 글씨를 유지합니다. */
+.article__body a.btn,
+.article__body a.btn:link,
+.article__body a.btn:visited,
+.article__body a.btn:hover,
+.article__body a.btn:active,
+.article__body a.btn:focus,
+.article__body a.btn:focus-visible,
+.article__body a.mapcta__btn,
+.article__body a.mapcta__btn:link,
+.article__body a.mapcta__btn:visited,
+.article__body a.mapcta__btn:hover,
+.article__body a.mapcta__btn:active,
+.article__body a.mapcta__btn:focus,
+.article__body a.mapcta__btn:focus-visible {
+  text-decoration: none !important;
+  word-break: keep-all;
+}
+.article__body a.btn--primary,
+.article__body a.btn--primary:link,
+.article__body a.btn--primary:visited,
+.article__body a.btn--primary:hover,
+.article__body a.btn--primary:active,
+.article__body a.btn--primary:focus,
+.article__body a.btn--primary:focus-visible,
+.article__body a.mapcta__btn,
+.article__body a.mapcta__btn:link,
+.article__body a.mapcta__btn:visited,
+.article__body a.mapcta__btn:hover,
+.article__body a.mapcta__btn:active,
+.article__body a.mapcta__btn:focus,
+.article__body a.mapcta__btn:focus-visible {
+  color: #ffffff !important;
+  text-decoration: none !important;
+  font-weight: 700;
+}

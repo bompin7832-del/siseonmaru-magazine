@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 825" width="1200" height="825" role="img" aria-label="한지 바탕에 ‘당신의 이웃은 안녕하십니까?’라고 적힌 영화 《오베라는 남자》 최하진의 영화인문학 제목 그림">
+  <defs>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.05"/></feComponentTransfer>
+    </filter>
+    <linearGradient id="winter" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d7e4f1" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#f2f4f7" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="825" fill="#f2f4f7"/>
+  <rect width="1200" height="825" fill="url(#winter)"/>
+
+  <!-- 겨울 저녁의 동네 지붕 실루엣 -->
+  <g opacity="0.55">
+    <path d="M846 690 L934 604 L1022 690 V790 H846 Z" fill="#c4d5e5"/>
+    <path d="M1000 704 L1074 636 L1148 704 V790 H1000 Z" fill="#b9cde0"/>
+    <rect x="912" y="712" width="24" height="30" fill="#fdf3e2"/>
+    <rect x="962" y="712" width="24" height="30" fill="#fdf3e2"/>
+    <rect x="1058" y="726" width="22" height="28" fill="#fdf3e2"/>
+  </g>
+  <!-- 눈송이 -->
+  <g stroke="#8fa8b8" stroke-width="3" stroke-linecap="round" opacity="0.55">
+    <g transform="translate(1010 150)">
+      <path d="M0 -26V26M-23 -13L23 13M-23 13L23 -13"/>
+      <path d="M0 -34l-7 7M0 -34l7 7M0 34l-7 -7M0 34l7 -7"/>
+    </g>
+    <g transform="translate(1110 330) scale(0.62)">
+      <path d="M0 -26V26M-23 -13L23 13M-23 13L23 -13"/>
+      <path d="M0 -34l-7 7M0 -34l7 7M0 34l-7 -7M0 34l7 -7"/>
+    </g>
+    <g transform="translate(884 408) scale(0.44)">
+      <path d="M0 -26V26M-23 -13L23 13M-23 13L23 -13"/>
+      <path d="M0 -34l-7 7M0 -34l7 7M0 34l-7 -7M0 34l7 -7"/>
+    </g>
+  </g>
+  <g fill="#8fa8b8" opacity="0.5">
+    <circle cx="950" cy="86" r="4"/><circle cx="1122" cy="140" r="5"/>
+    <circle cx="1064" cy="486" r="3.5"/><circle cx="1148" cy="566" r="4.5"/>
+    <circle cx="876" cy="286" r="3"/><circle cx="992" cy="590" r="3"/>
+  </g>
+
+  <!-- 제목 -->
+  <g font-family="Pretendard, 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+    <text x="92" y="138" font-size="30" font-weight="700" letter-spacing="2" fill="#2d5b86">최하진의 영화인문학</text>
+    <text x="92" y="178" font-size="26" font-weight="600" letter-spacing="1" fill="#4b5563">영화 《오베라는 남자》 · A Man Called Ove · 2015</text>
+
+    <line x1="92" y1="226" x2="1108" y2="226" stroke="#12100e" stroke-width="5"/>
+
+    <text x="88" y="420" font-size="118" font-weight="800" letter-spacing="-5" fill="#12100e">당신의 이웃은</text>
+    <text x="88" y="566" font-size="118" font-weight="800" letter-spacing="-5" fill="#12100e">안녕하십니까?</text>
+
+    <line x1="92" y1="640" x2="1108" y2="640" stroke="#cfd9e3" stroke-width="2"/>
+
+    <text x="92" y="706" font-size="34" font-weight="700" fill="#1b1714">괴팍한 이웃 오베와, 그 곁에 남은 사람들</text>
+    <text x="92" y="756" font-size="28" font-weight="500" fill="#3e4a57">스웨덴 · 116분 · 《오베라는 남자》(2015) 영화 칼럼</text>
+    <text x="92" y="806" font-size="24" font-weight="700" letter-spacing="4" fill="#2d5b86">시선마루 · 문화예술정보지</text>
+  </g>
+
+  <rect width="1200" height="825" filter="url(#grain)" opacity="0.6"/>
+</svg>

@@ -4137,3 +4137,42 @@ mark.hl {
   .article__body table.overview--l1-route > * > tr > :nth-child(n),
   .article__body table.overview--l1-jan > * > tr > :nth-child(n) { width: 100%; }
 }
+
+/* ---------- 2027-01-02 긴급 수정 — 기사 본문 안 버튼 링크(mapcta__btn) 가독성 ----------
+   .article__body a 규칙(color: accent-ink, underline)이 버튼의 흰 글씨와 밑줄 없음을 덮지 않도록
+   우선순위를 올려 모든 상태(:link, :visited, :hover, :focus, :active)에서 흰 글씨를 유지합니다. */
+.article__body a.btn,
+.article__body a.btn:link,
+.article__body a.btn:visited,
+.article__body a.btn:hover,
+.article__body a.btn:active,
+.article__body a.btn:focus,
+.article__body a.btn:focus-visible,
+.article__body a.mapcta__btn,
+.article__body a.mapcta__btn:link,
+.article__body a.mapcta__btn:visited,
+.article__body a.mapcta__btn:hover,
+.article__body a.mapcta__btn:active,
+.article__body a.mapcta__btn:focus,
+.article__body a.mapcta__btn:focus-visible {
+  text-decoration: none !important;
+  word-break: keep-all;
+}
+.article__body a.btn--primary,
+.article__body a.btn--primary:link,
+.article__body a.btn--primary:visited,
+.article__body a.btn--primary:hover,
+.article__body a.btn--primary:active,
+.article__body a.btn--primary:focus,
+.article__body a.btn--primary:focus-visible,
+.article__body a.mapcta__btn,
+.article__body a.mapcta__btn:link,
+.article__body a.mapcta__btn:visited,
+.article__body a.mapcta__btn:hover,
+.article__body a.mapcta__btn:active,
+.article__body a.mapcta__btn:focus,
+.article__body a.mapcta__btn:focus-visible {
+  color: #ffffff !important;
+  text-decoration: none !important;
+  font-weight: 700;
+}
